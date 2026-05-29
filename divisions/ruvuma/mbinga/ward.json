@@ -1,0 +1,1838 @@
+[
+  {
+    "id": "TZ1003111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kambarage",
+      "en": "Kambarage",
+      "slug": "kambarage"
+    },
+    "code": {
+      "id": "TZ1003111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.103",
+      "lon": "34.84"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003033",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kigonsera",
+      "en": "Kigonsera",
+      "slug": "kigonsera"
+    },
+    "code": {
+      "id": "TZ1003033",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.76",
+      "lon": "35.104"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kihangi Mahuka",
+      "en": "Kihangi Mahuka",
+      "slug": "kihangi-mahuka"
+    },
+    "code": {
+      "id": "TZ1003041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.793",
+      "lon": "34.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kihungu",
+      "en": "Kihungu",
+      "slug": "kihungu"
+    },
+    "code": {
+      "id": "TZ1003091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.026",
+      "lon": "35.225"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kikolo",
+      "en": "Kikolo",
+      "slug": "kikolo"
+    },
+    "code": {
+      "id": "TZ1003101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.015",
+      "lon": "35.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilimani",
+      "en": "Kilimani",
+      "slug": "kilimani"
+    },
+    "code": {
+      "id": "TZ1003071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.994",
+      "lon": "35.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kipapa",
+      "en": "Kipapa",
+      "slug": "kipapa"
+    },
+    "code": {
+      "id": "TZ1003131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.011",
+      "lon": "34.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kipololo",
+      "en": "Kipololo",
+      "slug": "kipololo"
+    },
+    "code": {
+      "id": "TZ1003141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.883",
+      "lon": "34.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003301",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kitanda",
+      "en": "Kitanda",
+      "slug": "kitanda"
+    },
+    "code": {
+      "id": "TZ1003301",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.901",
+      "lon": "35.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kitumbalomo",
+      "en": "Kitumbalomo",
+      "slug": "kitumbalomo"
+    },
+    "code": {
+      "id": "TZ1003181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.73",
+      "lon": "34.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003311",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kitura",
+      "en": "Kitura",
+      "slug": "kitura"
+    },
+    "code": {
+      "id": "TZ1003311",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.917",
+      "lon": "34.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Langiro",
+      "en": "Langiro",
+      "slug": "langiro"
+    },
+    "code": {
+      "id": "TZ1003211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.978",
+      "lon": "34.762"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Linda",
+      "en": "Linda",
+      "slug": "linda"
+    },
+    "code": {
+      "id": "TZ1003271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.83",
+      "lon": "34.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Litembo",
+      "en": "Litembo",
+      "slug": "litembo"
+    },
+    "code": {
+      "id": "TZ1003231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.972",
+      "lon": "34.828"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Litumbandyosi",
+      "en": "Litumbandyosi",
+      "slug": "litumbandyosi"
+    },
+    "code": {
+      "id": "TZ1003021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.379",
+      "lon": "35.084"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luwaita",
+      "en": "Luwaita",
+      "slug": "luwaita"
+    },
+    "code": {
+      "id": "TZ1003161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.983",
+      "lon": "34.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003173",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maguu",
+      "en": "Maguu",
+      "slug": "maguu"
+    },
+    "code": {
+      "id": "TZ1003173",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.051",
+      "lon": "34.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mapera",
+      "en": "Mapera",
+      "slug": "mapera"
+    },
+    "code": {
+      "id": "TZ1003121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.077",
+      "lon": "34.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003283",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matiri",
+      "en": "Matiri",
+      "slug": "matiri"
+    },
+    "code": {
+      "id": "TZ1003283",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.694",
+      "lon": "34.803"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbangamao",
+      "en": "Mbangamao",
+      "slug": "mbangamao"
+    },
+    "code": {
+      "id": "TZ1003081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.081",
+      "lon": "35.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003063",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbinga Mjini",
+      "en": "Mbinga Mjini",
+      "slug": "mbinga-mjini"
+    },
+    "code": {
+      "id": "TZ1003063",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.942",
+      "lon": "35.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbuji",
+      "en": "Mbuji",
+      "slug": "mbuji"
+    },
+    "code": {
+      "id": "TZ1003221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.012",
+      "lon": "34.877"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mikalanga",
+      "en": "Mikalanga",
+      "slug": "mikalanga"
+    },
+    "code": {
+      "id": "TZ1003201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.19",
+      "lon": "34.857"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkako",
+      "en": "Mkako",
+      "slug": "mkako"
+    },
+    "code": {
+      "id": "TZ1003191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.684",
+      "lon": "35.132"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkumbi",
+      "en": "Mkumbi",
+      "slug": "mkumbi"
+    },
+    "code": {
+      "id": "TZ1003261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.88",
+      "lon": "34.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003341",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpapa",
+      "en": "Mpapa",
+      "slug": "mpapa"
+    },
+    "code": {
+      "id": "TZ1003341",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.185",
+      "lon": "34.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003331",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpepai",
+      "en": "Mpepai",
+      "slug": "mpepai"
+    },
+    "code": {
+      "id": "TZ1003331",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.135",
+      "lon": "35.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Myangayanga",
+      "en": "Myangayanga",
+      "slug": "myangayanga"
+    },
+    "code": {
+      "id": "TZ1003251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.92",
+      "lon": "34.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003321",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namswea",
+      "en": "Namswea",
+      "slug": "namswea"
+    },
+    "code": {
+      "id": "TZ1003321",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.568",
+      "lon": "34.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngima",
+      "en": "Ngima",
+      "slug": "ngima"
+    },
+    "code": {
+      "id": "TZ1003241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.922",
+      "lon": "34.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyoni",
+      "en": "Nyoni",
+      "slug": "nyoni"
+    },
+    "code": {
+      "id": "TZ1003151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.066",
+      "lon": "34.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ruanda",
+      "en": "Ruanda",
+      "slug": "ruanda"
+    },
+    "code": {
+      "id": "TZ1003011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.49",
+      "lon": "34.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003291",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ukata",
+      "en": "Ukata",
+      "slug": "ukata"
+    },
+    "code": {
+      "id": "TZ1003291",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.829",
+      "lon": "34.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1003051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Utiri",
+      "en": "Utiri",
+      "slug": "utiri"
+    },
+    "code": {
+      "id": "TZ1003051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1003",
+      "level": 2,
+      "name": {
+        "local": "Mbinga",
+        "en": "Mbinga",
+        "slug": "mbinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1003",
+        "level": 2,
+        "name": {
+          "local": "Mbinga",
+          "en": "Mbinga",
+          "slug": "mbinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.871",
+      "lon": "35.047"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

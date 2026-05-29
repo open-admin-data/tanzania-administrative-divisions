@@ -1,0 +1,1028 @@
+[
+  {
+    "id": "TZ0503151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chisano",
+      "en": "Chisano",
+      "slug": "chisano"
+    },
+    "code": {
+      "id": "TZ0503151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0503",
+      "level": 2,
+      "name": {
+        "local": "Kilombero",
+        "en": "Kilombero",
+        "slug": "kilombero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0503",
+        "level": 2,
+        "name": {
+          "local": "Kilombero",
+          "en": "Kilombero",
+          "slug": "kilombero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.696",
+      "lon": "35.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0503141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chita",
+      "en": "Chita",
+      "slug": "chita"
+    },
+    "code": {
+      "id": "TZ0503141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0503",
+      "level": 2,
+      "name": {
+        "local": "Kilombero",
+        "en": "Kilombero",
+        "slug": "kilombero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0503",
+        "level": 2,
+        "name": {
+          "local": "Kilombero",
+          "en": "Kilombero",
+          "slug": "kilombero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.571",
+      "lon": "36.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0503101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Idete",
+      "en": "Idete",
+      "slug": "idete"
+    },
+    "code": {
+      "id": "TZ0503101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0503",
+      "level": 2,
+      "name": {
+        "local": "Kilombero",
+        "en": "Kilombero",
+        "slug": "kilombero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0503",
+        "level": 2,
+        "name": {
+          "local": "Kilombero",
+          "en": "Kilombero",
+          "slug": "kilombero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.147",
+      "lon": "36.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0503083",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ifakara",
+      "en": "Ifakara",
+      "slug": "ifakara"
+    },
+    "code": {
+      "id": "TZ0503083",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0503",
+      "level": 2,
+      "name": {
+        "local": "Kilombero",
+        "en": "Kilombero",
+        "slug": "kilombero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0503",
+        "level": 2,
+        "name": {
+          "local": "Kilombero",
+          "en": "Kilombero",
+          "slug": "kilombero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.178",
+      "lon": "36.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0503073",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibaoni",
+      "en": "Kibaoni",
+      "slug": "kibaoni"
+    },
+    "code": {
+      "id": "TZ0503073",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0503",
+      "level": 2,
+      "name": {
+        "local": "Kilombero",
+        "en": "Kilombero",
+        "slug": "kilombero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0503",
+        "level": 2,
+        "name": {
+          "local": "Kilombero",
+          "en": "Kilombero",
+          "slug": "kilombero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.106",
+      "lon": "36.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0503061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiberege",
+      "en": "Kiberege",
+      "slug": "kiberege"
+    },
+    "code": {
+      "id": "TZ0503061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0503",
+      "level": 2,
+      "name": {
+        "local": "Kilombero",
+        "en": "Kilombero",
+        "slug": "kilombero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0503",
+        "level": 2,
+        "name": {
+          "local": "Kilombero",
+          "en": "Kilombero",
+          "slug": "kilombero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.048",
+      "lon": "36.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0503013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kidatu",
+      "en": "Kidatu",
+      "slug": "kidatu"
+    },
+    "code": {
+      "id": "TZ0503013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0503",
+      "level": 2,
+      "name": {
+        "local": "Kilombero",
+        "en": "Kilombero",
+        "slug": "kilombero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0503",
+        "level": 2,
+        "name": {
+          "local": "Kilombero",
+          "en": "Kilombero",
+          "slug": "kilombero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.764",
+      "lon": "36.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0503051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisawasawa",
+      "en": "Kisawasawa",
+      "slug": "kisawasawa"
+    },
+    "code": {
+      "id": "TZ0503051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0503",
+      "level": 2,
+      "name": {
+        "local": "Kilombero",
+        "en": "Kilombero",
+        "slug": "kilombero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0503",
+        "level": 2,
+        "name": {
+          "local": "Kilombero",
+          "en": "Kilombero",
+          "slug": "kilombero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.232",
+      "lon": "37.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0503091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lumemo",
+      "en": "Lumemo",
+      "slug": "lumemo"
+    },
+    "code": {
+      "id": "TZ0503091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0503",
+      "level": 2,
+      "name": {
+        "local": "Kilombero",
+        "en": "Kilombero",
+        "slug": "kilombero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0503",
+        "level": 2,
+        "name": {
+          "local": "Kilombero",
+          "en": "Kilombero",
+          "slug": "kilombero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.151",
+      "lon": "36.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0503043",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mang'ula",
+      "en": "Mang'ula",
+      "slug": "mangula"
+    },
+    "code": {
+      "id": "TZ0503043",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0503",
+      "level": 2,
+      "name": {
+        "local": "Kilombero",
+        "en": "Kilombero",
+        "slug": "kilombero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0503",
+        "level": 2,
+        "name": {
+          "local": "Kilombero",
+          "en": "Kilombero",
+          "slug": "kilombero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.928",
+      "lon": "37.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0503181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masagati",
+      "en": "Masagati",
+      "slug": "masagati"
+    },
+    "code": {
+      "id": "TZ0503181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0503",
+      "level": 2,
+      "name": {
+        "local": "Kilombero",
+        "en": "Kilombero",
+        "slug": "kilombero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0503",
+        "level": 2,
+        "name": {
+          "local": "Kilombero",
+          "en": "Kilombero",
+          "slug": "kilombero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.11",
+      "lon": "35.679"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0503111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbingu",
+      "en": "Mbingu",
+      "slug": "mbingu"
+    },
+    "code": {
+      "id": "TZ0503111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0503",
+      "level": 2,
+      "name": {
+        "local": "Kilombero",
+        "en": "Kilombero",
+        "slug": "kilombero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0503",
+        "level": 2,
+        "name": {
+          "local": "Kilombero",
+          "en": "Kilombero",
+          "slug": "kilombero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.216",
+      "lon": "36.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0503131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mchombe",
+      "en": "Mchombe",
+      "slug": "mchombe"
+    },
+    "code": {
+      "id": "TZ0503131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0503",
+      "level": 2,
+      "name": {
+        "local": "Kilombero",
+        "en": "Kilombero",
+        "slug": "kilombero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0503",
+        "level": 2,
+        "name": {
+          "local": "Kilombero",
+          "en": "Kilombero",
+          "slug": "kilombero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.366",
+      "lon": "36.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0503031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkula",
+      "en": "Mkula",
+      "slug": "mkula"
+    },
+    "code": {
+      "id": "TZ0503031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0503",
+      "level": 2,
+      "name": {
+        "local": "Kilombero",
+        "en": "Kilombero",
+        "slug": "kilombero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0503",
+        "level": 2,
+        "name": {
+          "local": "Kilombero",
+          "en": "Kilombero",
+          "slug": "kilombero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.834",
+      "lon": "36.887"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0503163",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mlimba",
+      "en": "Mlimba",
+      "slug": "mlimba"
+    },
+    "code": {
+      "id": "TZ0503163",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0503",
+      "level": 2,
+      "name": {
+        "local": "Kilombero",
+        "en": "Kilombero",
+        "slug": "kilombero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0503",
+        "level": 2,
+        "name": {
+          "local": "Kilombero",
+          "en": "Kilombero",
+          "slug": "kilombero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.846",
+      "lon": "35.8"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0503121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mofu",
+      "en": "Mofu",
+      "slug": "mofu"
+    },
+    "code": {
+      "id": "TZ0503121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0503",
+      "level": 2,
+      "name": {
+        "local": "Kilombero",
+        "en": "Kilombero",
+        "slug": "kilombero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0503",
+        "level": 2,
+        "name": {
+          "local": "Kilombero",
+          "en": "Kilombero",
+          "slug": "kilombero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.346",
+      "lon": "36.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0503021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sanje",
+      "en": "Sanje",
+      "slug": "sanje"
+    },
+    "code": {
+      "id": "TZ0503021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0503",
+      "level": 2,
+      "name": {
+        "local": "Kilombero",
+        "en": "Kilombero",
+        "slug": "kilombero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0503",
+        "level": 2,
+        "name": {
+          "local": "Kilombero",
+          "en": "Kilombero",
+          "slug": "kilombero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.767",
+      "lon": "36.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0503191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uchindile",
+      "en": "Uchindile",
+      "slug": "uchindile"
+    },
+    "code": {
+      "id": "TZ0503191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0503",
+      "level": 2,
+      "name": {
+        "local": "Kilombero",
+        "en": "Kilombero",
+        "slug": "kilombero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0503",
+        "level": 2,
+        "name": {
+          "local": "Kilombero",
+          "en": "Kilombero",
+          "slug": "kilombero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.843",
+      "lon": "35.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0503171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Utengule",
+      "en": "Utengule",
+      "slug": "utengule"
+    },
+    "code": {
+      "id": "TZ0503171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0503",
+      "level": 2,
+      "name": {
+        "local": "Kilombero",
+        "en": "Kilombero",
+        "slug": "kilombero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0503",
+        "level": 2,
+        "name": {
+          "local": "Kilombero",
+          "en": "Kilombero",
+          "slug": "kilombero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.022",
+      "lon": "35.821"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

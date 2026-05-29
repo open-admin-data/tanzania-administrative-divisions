@@ -1,0 +1,7 @@
+id,name.local,name.en,name.slug,code.id,children_count.ward,geo.lat,geo.lon
+TZ2101,Babati,Babati,babati,TZ2101,21,-4.024,35.75
+TZ2106,Babati Urban,Babati Urban,babati-urban,TZ2106,8,-4.214,35.727
+TZ2102,Hanang,Hanang,hanang,TZ2102,25,-4.56,35.265
+TZ2105,Kiteto,Kiteto,kiteto,TZ2105,19,-5.194,36.817
+TZ2103,Mbulu,Mbulu,mbulu,TZ2103,32,-3.94,35.295
+TZ2104,Simanjiro,Simanjiro,simanjiro,TZ2104,17,-4.321,37.145

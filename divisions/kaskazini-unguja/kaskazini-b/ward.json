@@ -1,0 +1,1568 @@
+[
+  {
+    "id": "TZ5102061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Donge  Mchangani",
+      "en": "Donge  Mchangani",
+      "slug": "donge-mchangani"
+    },
+    "code": {
+      "id": "TZ5102061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.926",
+      "lon": "39.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Donge Karange",
+      "en": "Donge Karange",
+      "slug": "donge-karange"
+    },
+    "code": {
+      "id": "TZ5102141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.961",
+      "lon": "39.275"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Donge Kipange",
+      "en": "Donge Kipange",
+      "slug": "donge-kipange"
+    },
+    "code": {
+      "id": "TZ5102161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.911",
+      "lon": "39.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Donge Mbiji",
+      "en": "Donge Mbiji",
+      "slug": "donge-mbiji"
+    },
+    "code": {
+      "id": "TZ5102151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.954",
+      "lon": "39.246"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Donge Mtambile",
+      "en": "Donge Mtambile",
+      "slug": "donge-mtambile"
+    },
+    "code": {
+      "id": "TZ5102121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.927",
+      "lon": "39.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Donge Vijibweni",
+      "en": "Donge Vijibweni",
+      "slug": "donge-vijibweni"
+    },
+    "code": {
+      "id": "TZ5102171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.941",
+      "lon": "39.266"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Fujoni",
+      "en": "Fujoni",
+      "slug": "fujoni"
+    },
+    "code": {
+      "id": "TZ5102041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.011",
+      "lon": "39.203"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kidanzini",
+      "en": "Kidanzini",
+      "slug": "kidanzini"
+    },
+    "code": {
+      "id": "TZ5102251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.981",
+      "lon": "39.206"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilombero",
+      "en": "Kilombero",
+      "slug": "kilombero"
+    },
+    "code": {
+      "id": "TZ5102211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.022",
+      "lon": "39.33"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kinduni",
+      "en": "Kinduni",
+      "slug": "kinduni"
+    },
+    "code": {
+      "id": "TZ5102131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.987",
+      "lon": "39.27"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiomba Mvua",
+      "en": "Kiomba Mvua",
+      "slug": "kiomba-mvua"
+    },
+    "code": {
+      "id": "TZ5102051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.026",
+      "lon": "39.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kitope",
+      "en": "Kitope",
+      "slug": "kitope"
+    },
+    "code": {
+      "id": "TZ5102091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.02",
+      "lon": "39.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiwengwa",
+      "en": "Kiwengwa",
+      "slug": "kiwengwa"
+    },
+    "code": {
+      "id": "TZ5102191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.988",
+      "lon": "39.375"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mafufuni",
+      "en": "Mafufuni",
+      "slug": "mafufuni"
+    },
+    "code": {
+      "id": "TZ5102271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.923",
+      "lon": "39.215"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102103",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mahonda",
+      "en": "Mahonda",
+      "slug": "mahonda"
+    },
+    "code": {
+      "id": "TZ5102103",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.998",
+      "lon": "39.243"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makoba",
+      "en": "Makoba",
+      "slug": "makoba"
+    },
+    "code": {
+      "id": "TZ5102021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.953",
+      "lon": "39.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mangapwani",
+      "en": "Mangapwani",
+      "slug": "mangapwani"
+    },
+    "code": {
+      "id": "TZ5102031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.993",
+      "lon": "39.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matetema",
+      "en": "Matetema",
+      "slug": "matetema"
+    },
+    "code": {
+      "id": "TZ5102241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.018",
+      "lon": "39.235"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbaleni",
+      "en": "Mbaleni",
+      "slug": "mbaleni"
+    },
+    "code": {
+      "id": "TZ5102261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.02",
+      "lon": "39.279"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mgambo",
+      "en": "Mgambo",
+      "slug": "mgambo"
+    },
+    "code": {
+      "id": "TZ5102221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.988",
+      "lon": "39.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Misufini",
+      "en": "Misufini",
+      "slug": "misufini"
+    },
+    "code": {
+      "id": "TZ5102011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.964",
+      "lon": "39.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkadini",
+      "en": "Mkadini",
+      "slug": "mkadini"
+    },
+    "code": {
+      "id": "TZ5102071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.032",
+      "lon": "39.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102283",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkataleni",
+      "en": "Mkataleni",
+      "slug": "mkataleni"
+    },
+    "code": {
+      "id": "TZ5102283",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.981",
+      "lon": "39.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mnyimbi",
+      "en": "Mnyimbi",
+      "slug": "mnyimbi"
+    },
+    "code": {
+      "id": "TZ5102111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.97",
+      "lon": "39.245"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muwanda",
+      "en": "Muwanda",
+      "slug": "muwanda"
+    },
+    "code": {
+      "id": "TZ5102231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.906",
+      "lon": "39.226"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102291",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Njia ya Mtoni",
+      "en": "Njia ya Mtoni",
+      "slug": "njia-ya-mtoni"
+    },
+    "code": {
+      "id": "TZ5102291",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.928",
+      "lon": "39.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Pangeni",
+      "en": "Pangeni",
+      "slug": "pangeni"
+    },
+    "code": {
+      "id": "TZ5102201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.002",
+      "lon": "39.318"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Upenja",
+      "en": "Upenja",
+      "slug": "upenja"
+    },
+    "code": {
+      "id": "TZ5102181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.981",
+      "lon": "39.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Zingwe Zingwe",
+      "en": "Zingwe Zingwe",
+      "slug": "zingwe-zingwe"
+    },
+    "code": {
+      "id": "TZ5102081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5102",
+      "level": 2,
+      "name": {
+        "local": "Kaskazini B",
+        "en": "Kaskazini B",
+        "slug": "kaskazini-b"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      },
+      {
+        "id": "TZ5102",
+        "level": 2,
+        "name": {
+          "local": "Kaskazini B",
+          "en": "Kaskazini B",
+          "slug": "kaskazini-b"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.007",
+      "lon": "39.224"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

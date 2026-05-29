@@ -1,0 +1,758 @@
+[
+  {
+    "id": "TZ1605021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Buhingu",
+      "en": "Buhingu",
+      "slug": "buhingu"
+    },
+    "code": {
+      "id": "TZ1605021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1605",
+      "level": 2,
+      "name": {
+        "local": "Uvinza",
+        "en": "Uvinza",
+        "slug": "uvinza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1605",
+        "level": 2,
+        "name": {
+          "local": "Uvinza",
+          "en": "Uvinza",
+          "slug": "uvinza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.197",
+      "lon": "29.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1605031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igalula",
+      "en": "Igalula",
+      "slug": "igalula"
+    },
+    "code": {
+      "id": "TZ1605031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1605",
+      "level": 2,
+      "name": {
+        "local": "Uvinza",
+        "en": "Uvinza",
+        "slug": "uvinza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1605",
+        "level": 2,
+        "name": {
+          "local": "Uvinza",
+          "en": "Uvinza",
+          "slug": "uvinza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.08",
+      "lon": "30.065"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1605061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilagala",
+      "en": "Ilagala",
+      "slug": "ilagala"
+    },
+    "code": {
+      "id": "TZ1605061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1605",
+      "level": 2,
+      "name": {
+        "local": "Uvinza",
+        "en": "Uvinza",
+        "slug": "uvinza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1605",
+        "level": 2,
+        "name": {
+          "local": "Uvinza",
+          "en": "Uvinza",
+          "slug": "uvinza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.17",
+      "lon": "29.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1605141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itebula",
+      "en": "Itebula",
+      "slug": "itebula"
+    },
+    "code": {
+      "id": "TZ1605141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1605",
+      "level": 2,
+      "name": {
+        "local": "Uvinza",
+        "en": "Uvinza",
+        "slug": "uvinza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1605",
+        "level": 2,
+        "name": {
+          "local": "Uvinza",
+          "en": "Uvinza",
+          "slug": "uvinza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.193",
+      "lon": "31.073"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1605011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalya",
+      "en": "Kalya",
+      "slug": "kalya"
+    },
+    "code": {
+      "id": "TZ1605011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1605",
+      "level": 2,
+      "name": {
+        "local": "Uvinza",
+        "en": "Uvinza",
+        "slug": "uvinza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1605",
+        "level": 2,
+        "name": {
+          "local": "Uvinza",
+          "en": "Uvinza",
+          "slug": "uvinza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.433",
+      "lon": "30.087"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1605081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kandaga",
+      "en": "Kandaga",
+      "slug": "kandaga"
+    },
+    "code": {
+      "id": "TZ1605081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1605",
+      "level": 2,
+      "name": {
+        "local": "Uvinza",
+        "en": "Uvinza",
+        "slug": "uvinza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1605",
+        "level": 2,
+        "name": {
+          "local": "Uvinza",
+          "en": "Uvinza",
+          "slug": "uvinza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.956",
+      "lon": "29.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1605091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kazuramimba",
+      "en": "Kazuramimba",
+      "slug": "kazuramimba"
+    },
+    "code": {
+      "id": "TZ1605091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1605",
+      "level": 2,
+      "name": {
+        "local": "Uvinza",
+        "en": "Uvinza",
+        "slug": "uvinza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1605",
+        "level": 2,
+        "name": {
+          "local": "Uvinza",
+          "en": "Uvinza",
+          "slug": "uvinza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.068",
+      "lon": "30.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1605111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mganza",
+      "en": "Mganza",
+      "slug": "mganza"
+    },
+    "code": {
+      "id": "TZ1605111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1605",
+      "level": 2,
+      "name": {
+        "local": "Uvinza",
+        "en": "Uvinza",
+        "slug": "uvinza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1605",
+        "level": 2,
+        "name": {
+          "local": "Uvinza",
+          "en": "Uvinza",
+          "slug": "uvinza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.106",
+      "lon": "30.903"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1605121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtego wa Noti",
+      "en": "Mtego wa Noti",
+      "slug": "mtego-wa-noti"
+    },
+    "code": {
+      "id": "TZ1605121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1605",
+      "level": 2,
+      "name": {
+        "local": "Uvinza",
+        "en": "Uvinza",
+        "slug": "uvinza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1605",
+        "level": 2,
+        "name": {
+          "local": "Uvinza",
+          "en": "Uvinza",
+          "slug": "uvinza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.006",
+      "lon": "31.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1605133",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nguruka",
+      "en": "Nguruka",
+      "slug": "nguruka"
+    },
+    "code": {
+      "id": "TZ1605133",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1605",
+      "level": 2,
+      "name": {
+        "local": "Uvinza",
+        "en": "Uvinza",
+        "slug": "uvinza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1605",
+        "level": 2,
+        "name": {
+          "local": "Uvinza",
+          "en": "Uvinza",
+          "slug": "uvinza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.109",
+      "lon": "31.121"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1605041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sigunga",
+      "en": "Sigunga",
+      "slug": "sigunga"
+    },
+    "code": {
+      "id": "TZ1605041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1605",
+      "level": 2,
+      "name": {
+        "local": "Uvinza",
+        "en": "Uvinza",
+        "slug": "uvinza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1605",
+        "level": 2,
+        "name": {
+          "local": "Uvinza",
+          "en": "Uvinza",
+          "slug": "uvinza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.669",
+      "lon": "30.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1605071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Simbo",
+      "en": "Simbo",
+      "slug": "simbo"
+    },
+    "code": {
+      "id": "TZ1605071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1605",
+      "level": 2,
+      "name": {
+        "local": "Uvinza",
+        "en": "Uvinza",
+        "slug": "uvinza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1605",
+        "level": 2,
+        "name": {
+          "local": "Uvinza",
+          "en": "Uvinza",
+          "slug": "uvinza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.956",
+      "lon": "29.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1605051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sunuka",
+      "en": "Sunuka",
+      "slug": "sunuka"
+    },
+    "code": {
+      "id": "TZ1605051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1605",
+      "level": 2,
+      "name": {
+        "local": "Uvinza",
+        "en": "Uvinza",
+        "slug": "uvinza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1605",
+        "level": 2,
+        "name": {
+          "local": "Uvinza",
+          "en": "Uvinza",
+          "slug": "uvinza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.388",
+      "lon": "29.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1605103",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uvinza",
+      "en": "Uvinza",
+      "slug": "uvinza"
+    },
+    "code": {
+      "id": "TZ1605103",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1605",
+      "level": 2,
+      "name": {
+        "local": "Uvinza",
+        "en": "Uvinza",
+        "slug": "uvinza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1605",
+        "level": 2,
+        "name": {
+          "local": "Uvinza",
+          "en": "Uvinza",
+          "slug": "uvinza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.031",
+      "lon": "30.429"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

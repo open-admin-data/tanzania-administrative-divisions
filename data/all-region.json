@@ -1,0 +1,932 @@
+[
+  {
+    "id": "TZ01",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Dodoma",
+      "en": "Dodoma",
+      "slug": "dodoma"
+    },
+    "code": {
+      "id": "TZ01",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 7,
+      "ward": 189
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.845",
+      "lon": "36.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ02",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Arusha",
+      "en": "Arusha",
+      "slug": "arusha"
+    },
+    "code": {
+      "id": "TZ02",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 7,
+      "ward": 123
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.918",
+      "lon": "36.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ03",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Kilimanjaro",
+      "en": "Kilimanjaro",
+      "slug": "kilimanjaro"
+    },
+    "code": {
+      "id": "TZ03",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 7,
+      "ward": 153
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.732",
+      "lon": "37.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ04",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Tanga",
+      "en": "Tanga",
+      "slug": "tanga"
+    },
+    "code": {
+      "id": "TZ04",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 10,
+      "ward": 215
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.064",
+      "lon": "38.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ05",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Morogoro",
+      "en": "Morogoro",
+      "slug": "morogoro"
+    },
+    "code": {
+      "id": "TZ05",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 7,
+      "ward": 154
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.861",
+      "lon": "36.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ06",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Pwani",
+      "en": "Pwani",
+      "slug": "pwani"
+    },
+    "code": {
+      "id": "TZ06",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 7,
+      "ward": 111
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.177",
+      "lon": "38.851"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ07",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Dar-es-salaam",
+      "en": "Dar-es-salaam",
+      "slug": "dar-es-salaam"
+    },
+    "code": {
+      "id": "TZ07",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 3,
+      "ward": 90
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.872",
+      "lon": "39.28"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ08",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Lindi",
+      "en": "Lindi",
+      "slug": "lindi"
+    },
+    "code": {
+      "id": "TZ08",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 6,
+      "ward": 136
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.334",
+      "lon": "38.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ09",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Mtwara",
+      "en": "Mtwara",
+      "slug": "mtwara"
+    },
+    "code": {
+      "id": "TZ09",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 7,
+      "ward": 149
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.771",
+      "lon": "39.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ10",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Ruvuma",
+      "en": "Ruvuma",
+      "slug": "ruvuma"
+    },
+    "code": {
+      "id": "TZ10",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 6,
+      "ward": 140
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.505",
+      "lon": "36.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ11",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Iringa",
+      "en": "Iringa",
+      "slug": "iringa"
+    },
+    "code": {
+      "id": "TZ11",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 5,
+      "ward": 93
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.964",
+      "lon": "35.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ12",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Mbeya",
+      "en": "Mbeya",
+      "slug": "mbeya"
+    },
+    "code": {
+      "id": "TZ12",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 6,
+      "ward": 154
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.292",
+      "lon": "33.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ26",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Songwe",
+      "en": "Songwe",
+      "slug": "songwe"
+    },
+    "code": {
+      "id": "TZ26",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 5,
+      "ward": 64
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.275",
+      "lon": "32.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ13",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Singida",
+      "en": "Singida",
+      "slug": "singida"
+    },
+    "code": {
+      "id": "TZ13",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 6,
+      "ward": 124
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.668",
+      "lon": "34.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ14",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Tabora",
+      "en": "Tabora",
+      "slug": "tabora"
+    },
+    "code": {
+      "id": "TZ14",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 7,
+      "ward": 166
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.427",
+      "lon": "32.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ15",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Rukwa",
+      "en": "Rukwa",
+      "slug": "rukwa"
+    },
+    "code": {
+      "id": "TZ15",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 4,
+      "ward": 64
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.979",
+      "lon": "31.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ16",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Kigoma",
+      "en": "Kigoma",
+      "slug": "kigoma"
+    },
+    "code": {
+      "id": "TZ16",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 8,
+      "ward": 111
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.699",
+      "lon": "30.541"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ17",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Shinyanga",
+      "en": "Shinyanga",
+      "slug": "shinyanga"
+    },
+    "code": {
+      "id": "TZ17",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 5,
+      "ward": 118
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.76",
+      "lon": "32.958"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ18",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Kagera",
+      "en": "Kagera",
+      "slug": "kagera"
+    },
+    "code": {
+      "id": "TZ18",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 8,
+      "ward": 181
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.172",
+      "lon": "31.514"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ19",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Mwanza",
+      "en": "Mwanza",
+      "slug": "mwanza"
+    },
+    "code": {
+      "id": "TZ19",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 7,
+      "ward": 154
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.551",
+      "lon": "32.861"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ20",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Mara",
+      "en": "Mara",
+      "slug": "mara"
+    },
+    "code": {
+      "id": "TZ20",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 7,
+      "ward": 154
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.762",
+      "lon": "34.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ21",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Manyara",
+      "en": "Manyara",
+      "slug": "manyara"
+    },
+    "code": {
+      "id": "TZ21",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 6,
+      "ward": 122
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.7",
+      "lon": "36.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ22",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Njombe",
+      "en": "Njombe",
+      "slug": "njombe"
+    },
+    "code": {
+      "id": "TZ22",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 6,
+      "ward": 96
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.601",
+      "lon": "34.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ23",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Katavi",
+      "en": "Katavi",
+      "slug": "katavi"
+    },
+    "code": {
+      "id": "TZ23",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 3,
+      "ward": 42
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.373",
+      "lon": "31.331"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ24",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Simiyu",
+      "en": "Simiyu",
+      "slug": "simiyu"
+    },
+    "code": {
+      "id": "TZ24",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 5,
+      "ward": 111
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.132",
+      "lon": "34.323"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ25",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Geita",
+      "en": "Geita",
+      "slug": "geita"
+    },
+    "code": {
+      "id": "TZ25",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 5,
+      "ward": 98
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.353",
+      "lon": "31.971"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ51",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Kaskazini Unguja",
+      "en": "Kaskazini Unguja",
+      "slug": "kaskazini-unguja"
+    },
+    "code": {
+      "id": "TZ51",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 2,
+      "ward": 65
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.881",
+      "lon": "39.291"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ52",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Kusini Unguja",
+      "en": "Kusini Unguja",
+      "slug": "kusini-unguja"
+    },
+    "code": {
+      "id": "TZ52",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 2,
+      "ward": 61
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.25",
+      "lon": "39.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ53",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Mjini Magharibi",
+      "en": "Mjini Magharibi",
+      "slug": "mjini-magharibi"
+    },
+    "code": {
+      "id": "TZ53",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 2,
+      "ward": 84
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.174",
+      "lon": "39.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ54",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Kaskazini Pemba",
+      "en": "Kaskazini Pemba",
+      "slug": "kaskazini-pemba"
+    },
+    "code": {
+      "id": "TZ54",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 2,
+      "ward": 59
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.036",
+      "lon": "39.753"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ55",
+    "level": 1,
+    "level_name": {
+      "local": "Mkoa",
+      "en": "Region"
+    },
+    "name": {
+      "local": "Kusini Pemba",
+      "en": "Kusini Pemba",
+      "slug": "kusini-pemba"
+    },
+    "code": {
+      "id": "TZ55",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 2,
+      "ward": 62
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.323",
+      "lon": "39.709"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

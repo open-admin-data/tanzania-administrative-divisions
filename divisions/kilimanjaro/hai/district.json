@@ -1,0 +1,47 @@
+{
+  "id": "TZ0305",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Hai",
+    "en": "Hai",
+    "slug": "hai"
+  },
+  "code": {
+    "id": "TZ0305",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ03",
+    "level": 1,
+    "name": {
+      "local": "Kilimanjaro",
+      "en": "Kilimanjaro",
+      "slug": "kilimanjaro"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ03",
+      "level": 1,
+      "name": {
+        "local": "Kilimanjaro",
+        "en": "Kilimanjaro",
+        "slug": "kilimanjaro"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-3.24",
+    "lon": "37.187"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,30 @@
+{
+  "id": "TZ15",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Rukwa",
+    "en": "Rukwa",
+    "slug": "rukwa"
+  },
+  "code": {
+    "id": "TZ15",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 4,
+    "ward": 64
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.979",
+    "lon": "31.477"
+  },
+  "metadata": {},
+  "source": {}
+}

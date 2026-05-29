@@ -1,0 +1,1298 @@
+[
+  {
+    "id": "TZ0404012",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Central",
+      "en": "Central",
+      "slug": "central"
+    },
+    "code": {
+      "id": "TZ0404012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.062",
+      "lon": "39.11"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0404241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chongoleani",
+      "en": "Chongoleani",
+      "slug": "chongoleani"
+    },
+    "code": {
+      "id": "TZ0404241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.995",
+      "lon": "39.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0404042",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chumbageni",
+      "en": "Chumbageni",
+      "slug": "chumbageni"
+    },
+    "code": {
+      "id": "TZ0404042",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.068",
+      "lon": "39.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0404192",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Duga",
+      "en": "Duga",
+      "slug": "duga"
+    },
+    "code": {
+      "id": "TZ0404192",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.103",
+      "lon": "39.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0404231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiomoni",
+      "en": "Kiomoni",
+      "slug": "kiomoni"
+    },
+    "code": {
+      "id": "TZ0404231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.057",
+      "lon": "38.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0404221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kirare",
+      "en": "Kirare",
+      "slug": "kirare"
+    },
+    "code": {
+      "id": "TZ0404221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.26",
+      "lon": "38.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0404142",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mabawa",
+      "en": "Mabawa",
+      "slug": "mabawa"
+    },
+    "code": {
+      "id": "TZ0404142",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.101",
+      "lon": "39.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0404211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mabokweni",
+      "en": "Mabokweni",
+      "slug": "mabokweni"
+    },
+    "code": {
+      "id": "TZ0404211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5",
+      "lon": "39.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0404022",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Majengo",
+      "en": "Majengo",
+      "slug": "majengo"
+    },
+    "code": {
+      "id": "TZ0404022",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.077",
+      "lon": "39.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0404092",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makorora",
+      "en": "Makorora",
+      "slug": "makorora"
+    },
+    "code": {
+      "id": "TZ0404092",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.086",
+      "lon": "39.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0404161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Marungu",
+      "en": "Marungu",
+      "slug": "marungu"
+    },
+    "code": {
+      "id": "TZ0404161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.213",
+      "lon": "39.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0404181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maweni",
+      "en": "Maweni",
+      "slug": "maweni"
+    },
+    "code": {
+      "id": "TZ0404181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.123",
+      "lon": "39.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0404112",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msambweni",
+      "en": "Msambweni",
+      "slug": "msambweni"
+    },
+    "code": {
+      "id": "TZ0404112",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.087",
+      "lon": "39.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0404122",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwanzange",
+      "en": "Mwanzange",
+      "slug": "mwanzange"
+    },
+    "code": {
+      "id": "TZ0404122",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.09",
+      "lon": "39.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0404102",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mzingani",
+      "en": "Mzingani",
+      "slug": "mzingani"
+    },
+    "code": {
+      "id": "TZ0404102",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.096",
+      "lon": "39.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0404203",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mzizima",
+      "en": "Mzizima",
+      "slug": "mzizima"
+    },
+    "code": {
+      "id": "TZ0404203",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.029",
+      "lon": "39.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0404052",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngamiani Kaskazini",
+      "en": "Ngamiani Kaskazini",
+      "slug": "ngamiani-kaskazini"
+    },
+    "code": {
+      "id": "TZ0404052",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.073",
+      "lon": "39.101"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0404062",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngamiani Kati",
+      "en": "Ngamiani Kati",
+      "slug": "ngamiani-kati"
+    },
+    "code": {
+      "id": "TZ0404062",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.077",
+      "lon": "39.101"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0404072",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngamiani Kusini",
+      "en": "Ngamiani Kusini",
+      "slug": "ngamiani-kusini"
+    },
+    "code": {
+      "id": "TZ0404072",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.081",
+      "lon": "39.101"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0404032",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nguvumali",
+      "en": "Nguvumali",
+      "slug": "nguvumali"
+    },
+    "code": {
+      "id": "TZ0404032",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.079",
+      "lon": "39.071"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0404173",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Pongwe",
+      "en": "Pongwe",
+      "slug": "pongwe"
+    },
+    "code": {
+      "id": "TZ0404173",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.149",
+      "lon": "38.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0404133",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tangasisi",
+      "en": "Tangasisi",
+      "slug": "tangasisi"
+    },
+    "code": {
+      "id": "TZ0404133",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.139",
+      "lon": "39.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0404151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tongoni",
+      "en": "Tongoni",
+      "slug": "tongoni"
+    },
+    "code": {
+      "id": "TZ0404151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.213",
+      "lon": "39.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0404082",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Usagara",
+      "en": "Usagara",
+      "slug": "usagara"
+    },
+    "code": {
+      "id": "TZ0404082",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0404",
+      "level": 2,
+      "name": {
+        "local": "Tanga Urban",
+        "en": "Tanga Urban",
+        "slug": "tanga-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0404",
+        "level": 2,
+        "name": {
+          "local": "Tanga Urban",
+          "en": "Tanga Urban",
+          "slug": "tanga-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.076",
+      "lon": "39.11"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

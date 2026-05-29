@@ -1,0 +1,866 @@
+[
+  {
+    "id": "TZ0207031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Eleng'ata Dapash",
+      "en": "Eleng'ata Dapash",
+      "slug": "elengata-dapash"
+    },
+    "code": {
+      "id": "TZ0207031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0207",
+      "level": 2,
+      "name": {
+        "local": "Longido",
+        "en": "Longido",
+        "slug": "longido"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0207",
+        "level": 2,
+        "name": {
+          "local": "Longido",
+          "en": "Longido",
+          "slug": "longido"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.968",
+      "lon": "36.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0207081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Engarenaibor",
+      "en": "Engarenaibor",
+      "slug": "engarenaibor"
+    },
+    "code": {
+      "id": "TZ0207081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0207",
+      "level": 2,
+      "name": {
+        "local": "Longido",
+        "en": "Longido",
+        "slug": "longido"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0207",
+        "level": 2,
+        "name": {
+          "local": "Longido",
+          "en": "Longido",
+          "slug": "longido"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.491",
+      "lon": "36.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0207021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Engikaret",
+      "en": "Engikaret",
+      "slug": "engikaret"
+    },
+    "code": {
+      "id": "TZ0207021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0207",
+      "level": 2,
+      "name": {
+        "local": "Longido",
+        "en": "Longido",
+        "slug": "longido"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0207",
+        "level": 2,
+        "name": {
+          "local": "Longido",
+          "en": "Longido",
+          "slug": "longido"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.927",
+      "lon": "36.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0207061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gelai lumbwa",
+      "en": "Gelai lumbwa",
+      "slug": "gelai-lumbwa"
+    },
+    "code": {
+      "id": "TZ0207061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0207",
+      "level": 2,
+      "name": {
+        "local": "Longido",
+        "en": "Longido",
+        "slug": "longido"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0207",
+        "level": 2,
+        "name": {
+          "local": "Longido",
+          "en": "Longido",
+          "slug": "longido"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.528",
+      "lon": "36.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0207051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gelai Meirugoi",
+      "en": "Gelai Meirugoi",
+      "slug": "gelai-meirugoi"
+    },
+    "code": {
+      "id": "TZ0207051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0207",
+      "level": 2,
+      "name": {
+        "local": "Longido",
+        "en": "Longido",
+        "slug": "longido"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0207",
+        "level": 2,
+        "name": {
+          "local": "Longido",
+          "en": "Longido",
+          "slug": "longido"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.731",
+      "lon": "36.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0207041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilorienito",
+      "en": "Ilorienito",
+      "slug": "ilorienito"
+    },
+    "code": {
+      "id": "TZ0207041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0207",
+      "level": 2,
+      "name": {
+        "local": "Longido",
+        "en": "Longido",
+        "slug": "longido"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0207",
+        "level": 2,
+        "name": {
+          "local": "Longido",
+          "en": "Longido",
+          "slug": "longido"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.87",
+      "lon": "36.195"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0207161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamwanga",
+      "en": "Kamwanga",
+      "slug": "kamwanga"
+    },
+    "code": {
+      "id": "TZ0207161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0207",
+      "level": 2,
+      "name": {
+        "local": "Longido",
+        "en": "Longido",
+        "slug": "longido"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0207",
+        "level": 2,
+        "name": {
+          "local": "Longido",
+          "en": "Longido",
+          "slug": "longido"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.852",
+      "lon": "37.326"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0207101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kimokouwa",
+      "en": "Kimokouwa",
+      "slug": "kimokouwa"
+    },
+    "code": {
+      "id": "TZ0207101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0207",
+      "level": 2,
+      "name": {
+        "local": "Longido",
+        "en": "Longido",
+        "slug": "longido"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0207",
+        "level": 2,
+        "name": {
+          "local": "Longido",
+          "en": "Longido",
+          "slug": "longido"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.604",
+      "lon": "36.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0207011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kitumbeine",
+      "en": "Kitumbeine",
+      "slug": "kitumbeine"
+    },
+    "code": {
+      "id": "TZ0207011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0207",
+      "level": 2,
+      "name": {
+        "local": "Longido",
+        "en": "Longido",
+        "slug": "longido"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0207",
+        "level": 2,
+        "name": {
+          "local": "Longido",
+          "en": "Longido",
+          "slug": "longido"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.816",
+      "lon": "36.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0207132",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Longido",
+      "en": "Longido",
+      "slug": "longido"
+    },
+    "code": {
+      "id": "TZ0207132",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0207",
+      "level": 2,
+      "name": {
+        "local": "Longido",
+        "en": "Longido",
+        "slug": "longido"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0207",
+        "level": 2,
+        "name": {
+          "local": "Longido",
+          "en": "Longido",
+          "slug": "longido"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.713",
+      "lon": "36.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0207071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matale",
+      "en": "Matale",
+      "slug": "matale"
+    },
+    "code": {
+      "id": "TZ0207071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0207",
+      "level": 2,
+      "name": {
+        "local": "Longido",
+        "en": "Longido",
+        "slug": "longido"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0207",
+        "level": 2,
+        "name": {
+          "local": "Longido",
+          "en": "Longido",
+          "slug": "longido"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.328",
+      "lon": "36.285"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0207091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mundarara",
+      "en": "Mundarara",
+      "slug": "mundarara"
+    },
+    "code": {
+      "id": "TZ0207091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0207",
+      "level": 2,
+      "name": {
+        "local": "Longido",
+        "en": "Longido",
+        "slug": "longido"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0207",
+        "level": 2,
+        "name": {
+          "local": "Longido",
+          "en": "Longido",
+          "slug": "longido"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.621",
+      "lon": "36.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0207113",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namanga",
+      "en": "Namanga",
+      "slug": "namanga"
+    },
+    "code": {
+      "id": "TZ0207113",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0207",
+      "level": 2,
+      "name": {
+        "local": "Longido",
+        "en": "Longido",
+        "slug": "longido"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0207",
+        "level": 2,
+        "name": {
+          "local": "Longido",
+          "en": "Longido",
+          "slug": "longido"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.553",
+      "lon": "36.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0207151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Olmolog",
+      "en": "Olmolog",
+      "slug": "olmolog"
+    },
+    "code": {
+      "id": "TZ0207151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0207",
+      "level": 2,
+      "name": {
+        "local": "Longido",
+        "en": "Longido",
+        "slug": "longido"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0207",
+        "level": 2,
+        "name": {
+          "local": "Longido",
+          "en": "Longido",
+          "slug": "longido"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.845",
+      "lon": "37.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0207121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Orbomba",
+      "en": "Orbomba",
+      "slug": "orbomba"
+    },
+    "code": {
+      "id": "TZ0207121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0207",
+      "level": 2,
+      "name": {
+        "local": "Longido",
+        "en": "Longido",
+        "slug": "longido"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0207",
+        "level": 2,
+        "name": {
+          "local": "Longido",
+          "en": "Longido",
+          "slug": "longido"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.766",
+      "lon": "36.697"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0207141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tingatinga",
+      "en": "Tingatinga",
+      "slug": "tingatinga"
+    },
+    "code": {
+      "id": "TZ0207141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0207",
+      "level": 2,
+      "name": {
+        "local": "Longido",
+        "en": "Longido",
+        "slug": "longido"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0207",
+        "level": 2,
+        "name": {
+          "local": "Longido",
+          "en": "Longido",
+          "slug": "longido"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.835",
+      "lon": "36.934"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

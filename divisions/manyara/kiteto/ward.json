@@ -1,0 +1,1028 @@
+[
+  {
+    "id": "TZ2105153",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bwagamoyo",
+      "en": "Bwagamoyo",
+      "slug": "bwagamoyo"
+    },
+    "code": {
+      "id": "TZ2105153",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2105",
+      "level": 2,
+      "name": {
+        "local": "Kiteto",
+        "en": "Kiteto",
+        "slug": "kiteto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2105",
+        "level": 2,
+        "name": {
+          "local": "Kiteto",
+          "en": "Kiteto",
+          "slug": "kiteto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.3",
+      "lon": "36.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2105181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chapakazi",
+      "en": "Chapakazi",
+      "slug": "chapakazi"
+    },
+    "code": {
+      "id": "TZ2105181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2105",
+      "level": 2,
+      "name": {
+        "local": "Kiteto",
+        "en": "Kiteto",
+        "slug": "kiteto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2105",
+        "level": 2,
+        "name": {
+          "local": "Kiteto",
+          "en": "Kiteto",
+          "slug": "kiteto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.448",
+      "lon": "36.391"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2105101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dongo",
+      "en": "Dongo",
+      "slug": "dongo"
+    },
+    "code": {
+      "id": "TZ2105101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2105",
+      "level": 2,
+      "name": {
+        "local": "Kiteto",
+        "en": "Kiteto",
+        "slug": "kiteto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2105",
+        "level": 2,
+        "name": {
+          "local": "Kiteto",
+          "en": "Kiteto",
+          "slug": "kiteto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.805",
+      "lon": "36.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2105121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dosidosi",
+      "en": "Dosidosi",
+      "slug": "dosidosi"
+    },
+    "code": {
+      "id": "TZ2105121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2105",
+      "level": 2,
+      "name": {
+        "local": "Kiteto",
+        "en": "Kiteto",
+        "slug": "kiteto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2105",
+        "level": 2,
+        "name": {
+          "local": "Kiteto",
+          "en": "Kiteto",
+          "slug": "kiteto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.576",
+      "lon": "36.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2105131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Engusero",
+      "en": "Engusero",
+      "slug": "engusero"
+    },
+    "code": {
+      "id": "TZ2105131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2105",
+      "level": 2,
+      "name": {
+        "local": "Kiteto",
+        "en": "Kiteto",
+        "slug": "kiteto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2105",
+        "level": 2,
+        "name": {
+          "local": "Kiteto",
+          "en": "Kiteto",
+          "slug": "kiteto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.564",
+      "lon": "36.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2105012",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibaya",
+      "en": "Kibaya",
+      "slug": "kibaya"
+    },
+    "code": {
+      "id": "TZ2105012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2105",
+      "level": 2,
+      "name": {
+        "local": "Kiteto",
+        "en": "Kiteto",
+        "slug": "kiteto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2105",
+        "level": 2,
+        "name": {
+          "local": "Kiteto",
+          "en": "Kiteto",
+          "slug": "kiteto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.311",
+      "lon": "36.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2105071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kijungu",
+      "en": "Kijungu",
+      "slug": "kijungu"
+    },
+    "code": {
+      "id": "TZ2105071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2105",
+      "level": 2,
+      "name": {
+        "local": "Kiteto",
+        "en": "Kiteto",
+        "slug": "kiteto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2105",
+        "level": 2,
+        "name": {
+          "local": "Kiteto",
+          "en": "Kiteto",
+          "slug": "kiteto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.411",
+      "lon": "37.056"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2105081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lengatei",
+      "en": "Lengatei",
+      "slug": "lengatei"
+    },
+    "code": {
+      "id": "TZ2105081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2105",
+      "level": 2,
+      "name": {
+        "local": "Kiteto",
+        "en": "Kiteto",
+        "slug": "kiteto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2105",
+        "level": 2,
+        "name": {
+          "local": "Kiteto",
+          "en": "Kiteto",
+          "slug": "kiteto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.558",
+      "lon": "37.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2105161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Loolera",
+      "en": "Loolera",
+      "slug": "loolera"
+    },
+    "code": {
+      "id": "TZ2105161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2105",
+      "level": 2,
+      "name": {
+        "local": "Kiteto",
+        "en": "Kiteto",
+        "slug": "kiteto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2105",
+        "level": 2,
+        "name": {
+          "local": "Kiteto",
+          "en": "Kiteto",
+          "slug": "kiteto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.291",
+      "lon": "37.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2105171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magungu",
+      "en": "Magungu",
+      "slug": "magungu"
+    },
+    "code": {
+      "id": "TZ2105171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2105",
+      "level": 2,
+      "name": {
+        "local": "Kiteto",
+        "en": "Kiteto",
+        "slug": "kiteto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2105",
+        "level": 2,
+        "name": {
+          "local": "Kiteto",
+          "en": "Kiteto",
+          "slug": "kiteto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.725",
+      "lon": "36.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2105051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makame",
+      "en": "Makame",
+      "slug": "makame"
+    },
+    "code": {
+      "id": "TZ2105051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2105",
+      "level": 2,
+      "name": {
+        "local": "Kiteto",
+        "en": "Kiteto",
+        "slug": "kiteto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2105",
+        "level": 2,
+        "name": {
+          "local": "Kiteto",
+          "en": "Kiteto",
+          "slug": "kiteto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.76",
+      "lon": "36.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2105143",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matui",
+      "en": "Matui",
+      "slug": "matui"
+    },
+    "code": {
+      "id": "TZ2105143",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2105",
+      "level": 2,
+      "name": {
+        "local": "Kiteto",
+        "en": "Kiteto",
+        "slug": "kiteto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2105",
+        "level": 2,
+        "name": {
+          "local": "Kiteto",
+          "en": "Kiteto",
+          "slug": "kiteto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.444",
+      "lon": "36.348"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2105191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namelock",
+      "en": "Namelock",
+      "slug": "namelock"
+    },
+    "code": {
+      "id": "TZ2105191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2105",
+      "level": 2,
+      "name": {
+        "local": "Kiteto",
+        "en": "Kiteto",
+        "slug": "kiteto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2105",
+        "level": 2,
+        "name": {
+          "local": "Kiteto",
+          "en": "Kiteto",
+          "slug": "kiteto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.466",
+      "lon": "36.752"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2105061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndedo",
+      "en": "Ndedo",
+      "slug": "ndedo"
+    },
+    "code": {
+      "id": "TZ2105061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2105",
+      "level": 2,
+      "name": {
+        "local": "Kiteto",
+        "en": "Kiteto",
+        "slug": "kiteto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2105",
+        "level": 2,
+        "name": {
+          "local": "Kiteto",
+          "en": "Kiteto",
+          "slug": "kiteto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.97",
+      "lon": "36.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2105031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Njoro",
+      "en": "Njoro",
+      "slug": "njoro"
+    },
+    "code": {
+      "id": "TZ2105031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2105",
+      "level": 2,
+      "name": {
+        "local": "Kiteto",
+        "en": "Kiteto",
+        "slug": "kiteto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2105",
+        "level": 2,
+        "name": {
+          "local": "Kiteto",
+          "en": "Kiteto",
+          "slug": "kiteto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.2",
+      "lon": "36.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2105043",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Olboroti",
+      "en": "Olboroti",
+      "slug": "olboroti"
+    },
+    "code": {
+      "id": "TZ2105043",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2105",
+      "level": 2,
+      "name": {
+        "local": "Kiteto",
+        "en": "Kiteto",
+        "slug": "kiteto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2105",
+        "level": 2,
+        "name": {
+          "local": "Kiteto",
+          "en": "Kiteto",
+          "slug": "kiteto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.241",
+      "lon": "36.352"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2105021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Partimbo",
+      "en": "Partimbo",
+      "slug": "partimbo"
+    },
+    "code": {
+      "id": "TZ2105021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2105",
+      "level": 2,
+      "name": {
+        "local": "Kiteto",
+        "en": "Kiteto",
+        "slug": "kiteto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2105",
+        "level": 2,
+        "name": {
+          "local": "Kiteto",
+          "en": "Kiteto",
+          "slug": "kiteto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.324",
+      "lon": "36.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2105111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Songambele",
+      "en": "Songambele",
+      "slug": "songambele"
+    },
+    "code": {
+      "id": "TZ2105111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2105",
+      "level": 2,
+      "name": {
+        "local": "Kiteto",
+        "en": "Kiteto",
+        "slug": "kiteto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2105",
+        "level": 2,
+        "name": {
+          "local": "Kiteto",
+          "en": "Kiteto",
+          "slug": "kiteto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.674",
+      "lon": "36.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2105091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sunya",
+      "en": "Sunya",
+      "slug": "sunya"
+    },
+    "code": {
+      "id": "TZ2105091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2105",
+      "level": 2,
+      "name": {
+        "local": "Kiteto",
+        "en": "Kiteto",
+        "slug": "kiteto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2105",
+        "level": 2,
+        "name": {
+          "local": "Kiteto",
+          "en": "Kiteto",
+          "slug": "kiteto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.739",
+      "lon": "36.939"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

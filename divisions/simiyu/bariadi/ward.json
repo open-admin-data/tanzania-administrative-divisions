@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "TZ2401233",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bariadi",
+      "en": "Bariadi",
+      "slug": "bariadi"
+    },
+    "code": {
+      "id": "TZ2401233",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.797",
+      "lon": "33.969"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bunamhala",
+      "en": "Bunamhala",
+      "slug": "bunamhala"
+    },
+    "code": {
+      "id": "TZ2401081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.901",
+      "lon": "34.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401183",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dutwa",
+      "en": "Dutwa",
+      "slug": "dutwa"
+    },
+    "code": {
+      "id": "TZ2401183",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.508",
+      "lon": "33.958"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gambosi",
+      "en": "Gambosi",
+      "slug": "gambosi"
+    },
+    "code": {
+      "id": "TZ2401141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.607",
+      "lon": "33.808"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gilya",
+      "en": "Gilya",
+      "slug": "gilya"
+    },
+    "code": {
+      "id": "TZ2401211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.408",
+      "lon": "34.157"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Guduwi",
+      "en": "Guduwi",
+      "slug": "guduwi"
+    },
+    "code": {
+      "id": "TZ2401151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.651",
+      "lon": "33.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikungulyabashashi",
+      "en": "Ikungulyabashashi",
+      "slug": "ikungulyabashashi"
+    },
+    "code": {
+      "id": "TZ2401161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.596",
+      "lon": "33.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isanga",
+      "en": "Isanga",
+      "slug": "isanga"
+    },
+    "code": {
+      "id": "TZ2401221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.838",
+      "lon": "33.941"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasoli",
+      "en": "Kasoli",
+      "slug": "kasoli"
+    },
+    "code": {
+      "id": "TZ2401131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.588",
+      "lon": "33.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilalo",
+      "en": "Kilalo",
+      "slug": "kilalo"
+    },
+    "code": {
+      "id": "TZ2401121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.617",
+      "lon": "33.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Madobana",
+      "en": "Madobana",
+      "slug": "madobana"
+    },
+    "code": {
+      "id": "TZ2401051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.576",
+      "lon": "34.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401243",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malambo",
+      "en": "Malambo",
+      "slug": "malambo"
+    },
+    "code": {
+      "id": "TZ2401243",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.803",
+      "lon": "34.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matongo",
+      "en": "Matongo",
+      "slug": "matongo"
+    },
+    "code": {
+      "id": "TZ2401201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.33",
+      "lon": "34.094"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mhango",
+      "en": "Mhango",
+      "slug": "mhango"
+    },
+    "code": {
+      "id": "TZ2401111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.707",
+      "lon": "33.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwaubinge",
+      "en": "Mwaubinge",
+      "slug": "mwaubinge"
+    },
+    "code": {
+      "id": "TZ2401021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.487",
+      "lon": "34.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwaumatondo",
+      "en": "Mwaumatondo",
+      "slug": "mwaumatondo"
+    },
+    "code": {
+      "id": "TZ2401041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.589",
+      "lon": "34.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401103",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngulyati",
+      "en": "Ngulyati",
+      "slug": "ngulyati"
+    },
+    "code": {
+      "id": "TZ2401103",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.683",
+      "lon": "33.79"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkindwabiye",
+      "en": "Nkindwabiye",
+      "slug": "nkindwabiye"
+    },
+    "code": {
+      "id": "TZ2401011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.46",
+      "lon": "34.322"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401033",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkololo",
+      "en": "Nkololo",
+      "slug": "nkololo"
+    },
+    "code": {
+      "id": "TZ2401033",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.649",
+      "lon": "34.172"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401173",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyakabindi",
+      "en": "Nyakabindi",
+      "slug": "nyakabindi"
+    },
+    "code": {
+      "id": "TZ2401173",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.631",
+      "lon": "34.002"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyangokolwa",
+      "en": "Nyangokolwa",
+      "slug": "nyangokolwa"
+    },
+    "code": {
+      "id": "TZ2401061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.733",
+      "lon": "34.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sakwe",
+      "en": "Sakwe",
+      "slug": "sakwe"
+    },
+    "code": {
+      "id": "TZ2401091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.784",
+      "lon": "33.875"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sapiwi",
+      "en": "Sapiwi",
+      "slug": "sapiwi"
+    },
+    "code": {
+      "id": "TZ2401191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.339",
+      "lon": "33.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401253",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sima",
+      "en": "Sima",
+      "slug": "sima"
+    },
+    "code": {
+      "id": "TZ2401253",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.812",
+      "lon": "33.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2401073",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Somanda",
+      "en": "Somanda",
+      "slug": "somanda"
+    },
+    "code": {
+      "id": "TZ2401073",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2401",
+      "level": 2,
+      "name": {
+        "local": "Bariadi",
+        "en": "Bariadi",
+        "slug": "bariadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2401",
+        "level": 2,
+        "name": {
+          "local": "Bariadi",
+          "en": "Bariadi",
+          "slug": "bariadi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.749",
+      "lon": "33.992"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

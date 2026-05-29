@@ -1,0 +1,866 @@
+[
+  {
+    "id": "TZ1201111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chalangwa",
+      "en": "Chalangwa",
+      "slug": "chalangwa"
+    },
+    "code": {
+      "id": "TZ1201111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1201",
+      "level": 2,
+      "name": {
+        "local": "Chunya",
+        "en": "Chunya",
+        "slug": "chunya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1201",
+        "level": 2,
+        "name": {
+          "local": "Chunya",
+          "en": "Chunya",
+          "slug": "chunya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.638",
+      "lon": "33.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1201093",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chokaa",
+      "en": "Chokaa",
+      "slug": "chokaa"
+    },
+    "code": {
+      "id": "TZ1201093",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1201",
+      "level": 2,
+      "name": {
+        "local": "Chunya",
+        "en": "Chunya",
+        "slug": "chunya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1201",
+        "level": 2,
+        "name": {
+          "local": "Chunya",
+          "en": "Chunya",
+          "slug": "chunya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.396",
+      "lon": "33.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1201121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ifumbo",
+      "en": "Ifumbo",
+      "slug": "ifumbo"
+    },
+    "code": {
+      "id": "TZ1201121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1201",
+      "level": 2,
+      "name": {
+        "local": "Chunya",
+        "en": "Chunya",
+        "slug": "chunya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1201",
+        "level": 2,
+        "name": {
+          "local": "Chunya",
+          "en": "Chunya",
+          "slug": "chunya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.672",
+      "lon": "33.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1201083",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itewe",
+      "en": "Itewe",
+      "slug": "itewe"
+    },
+    "code": {
+      "id": "TZ1201083",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1201",
+      "level": 2,
+      "name": {
+        "local": "Chunya",
+        "en": "Chunya",
+        "slug": "chunya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1201",
+        "level": 2,
+        "name": {
+          "local": "Chunya",
+          "en": "Chunya",
+          "slug": "chunya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.548",
+      "lon": "33.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1201011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kambikatoto",
+      "en": "Kambikatoto",
+      "slug": "kambikatoto"
+    },
+    "code": {
+      "id": "TZ1201011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1201",
+      "level": 2,
+      "name": {
+        "local": "Chunya",
+        "en": "Chunya",
+        "slug": "chunya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1201",
+        "level": 2,
+        "name": {
+          "local": "Chunya",
+          "en": "Chunya",
+          "slug": "chunya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.112",
+      "lon": "33.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1201051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lupatingatinga",
+      "en": "Lupatingatinga",
+      "slug": "lupatingatinga"
+    },
+    "code": {
+      "id": "TZ1201051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1201",
+      "level": 2,
+      "name": {
+        "local": "Chunya",
+        "en": "Chunya",
+        "slug": "chunya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1201",
+        "level": 2,
+        "name": {
+          "local": "Chunya",
+          "en": "Chunya",
+          "slug": "chunya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.002",
+      "lon": "33.225"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1201061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luwalaje",
+      "en": "Luwalaje",
+      "slug": "luwalaje"
+    },
+    "code": {
+      "id": "TZ1201061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1201",
+      "level": 2,
+      "name": {
+        "local": "Chunya",
+        "en": "Chunya",
+        "slug": "chunya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1201",
+        "level": 2,
+        "name": {
+          "local": "Chunya",
+          "en": "Chunya",
+          "slug": "chunya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.898",
+      "lon": "33.807"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1201021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mafyeko",
+      "en": "Mafyeko",
+      "slug": "mafyeko"
+    },
+    "code": {
+      "id": "TZ1201021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1201",
+      "level": 2,
+      "name": {
+        "local": "Chunya",
+        "en": "Chunya",
+        "slug": "chunya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1201",
+        "level": 2,
+        "name": {
+          "local": "Chunya",
+          "en": "Chunya",
+          "slug": "chunya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.509",
+      "lon": "33.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1201292",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makongorosi",
+      "en": "Makongorosi",
+      "slug": "makongorosi"
+    },
+    "code": {
+      "id": "TZ1201292",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1201",
+      "level": 2,
+      "name": {
+        "local": "Chunya",
+        "en": "Chunya",
+        "slug": "chunya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1201",
+        "level": 2,
+        "name": {
+          "local": "Chunya",
+          "en": "Chunya",
+          "slug": "chunya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.505",
+      "lon": "33.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1201231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mamba",
+      "en": "Mamba",
+      "slug": "mamba"
+    },
+    "code": {
+      "id": "TZ1201231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1201",
+      "level": 2,
+      "name": {
+        "local": "Chunya",
+        "en": "Chunya",
+        "slug": "chunya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1201",
+        "level": 2,
+        "name": {
+          "local": "Chunya",
+          "en": "Chunya",
+          "slug": "chunya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.177",
+      "lon": "33.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1201302",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matundasi",
+      "en": "Matundasi",
+      "slug": "matundasi"
+    },
+    "code": {
+      "id": "TZ1201302",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1201",
+      "level": 2,
+      "name": {
+        "local": "Chunya",
+        "en": "Chunya",
+        "slug": "chunya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1201",
+        "level": 2,
+        "name": {
+          "local": "Chunya",
+          "en": "Chunya",
+          "slug": "chunya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.473",
+      "lon": "33.287"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1201031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matwiga",
+      "en": "Matwiga",
+      "slug": "matwiga"
+    },
+    "code": {
+      "id": "TZ1201031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1201",
+      "level": 2,
+      "name": {
+        "local": "Chunya",
+        "en": "Chunya",
+        "slug": "chunya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1201",
+        "level": 2,
+        "name": {
+          "local": "Chunya",
+          "en": "Chunya",
+          "slug": "chunya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.702",
+      "lon": "33.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1201101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbugani",
+      "en": "Mbugani",
+      "slug": "mbugani"
+    },
+    "code": {
+      "id": "TZ1201101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1201",
+      "level": 2,
+      "name": {
+        "local": "Chunya",
+        "en": "Chunya",
+        "slug": "chunya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1201",
+        "level": 2,
+        "name": {
+          "local": "Chunya",
+          "en": "Chunya",
+          "slug": "chunya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.605",
+      "lon": "33.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1201282",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkola",
+      "en": "Mkola",
+      "slug": "mkola"
+    },
+    "code": {
+      "id": "TZ1201282",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1201",
+      "level": 2,
+      "name": {
+        "local": "Chunya",
+        "en": "Chunya",
+        "slug": "chunya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1201",
+        "level": 2,
+        "name": {
+          "local": "Chunya",
+          "en": "Chunya",
+          "slug": "chunya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.337",
+      "lon": "33.194"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1201041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtanila",
+      "en": "Mtanila",
+      "slug": "mtanila"
+    },
+    "code": {
+      "id": "TZ1201041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1201",
+      "level": 2,
+      "name": {
+        "local": "Chunya",
+        "en": "Chunya",
+        "slug": "chunya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1201",
+        "level": 2,
+        "name": {
+          "local": "Chunya",
+          "en": "Chunya",
+          "slug": "chunya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.889",
+      "lon": "33.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1201071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sangambi",
+      "en": "Sangambi",
+      "slug": "sangambi"
+    },
+    "code": {
+      "id": "TZ1201071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1201",
+      "level": 2,
+      "name": {
+        "local": "Chunya",
+        "en": "Chunya",
+        "slug": "chunya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1201",
+        "level": 2,
+        "name": {
+          "local": "Chunya",
+          "en": "Chunya",
+          "slug": "chunya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.405",
+      "lon": "33.615"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

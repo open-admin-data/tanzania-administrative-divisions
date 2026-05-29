@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "TZ0402091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bungu",
+      "en": "Bungu",
+      "slug": "bungu"
+    },
+    "code": {
+      "id": "TZ0402091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0402",
+      "level": 2,
+      "name": {
+        "local": "Korogwe",
+        "en": "Korogwe",
+        "slug": "korogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0402",
+        "level": 2,
+        "name": {
+          "local": "Korogwe",
+          "en": "Korogwe",
+          "slug": "korogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.022",
+      "lon": "38.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0402121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chekelei",
+      "en": "Chekelei",
+      "slug": "chekelei"
+    },
+    "code": {
+      "id": "TZ0402121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0402",
+      "level": 2,
+      "name": {
+        "local": "Korogwe",
+        "en": "Korogwe",
+        "slug": "korogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0402",
+        "level": 2,
+        "name": {
+          "local": "Korogwe",
+          "en": "Korogwe",
+          "slug": "korogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.985",
+      "lon": "38.3"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0402081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dindira",
+      "en": "Dindira",
+      "slug": "dindira"
+    },
+    "code": {
+      "id": "TZ0402081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0402",
+      "level": 2,
+      "name": {
+        "local": "Korogwe",
+        "en": "Korogwe",
+        "slug": "korogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0402",
+        "level": 2,
+        "name": {
+          "local": "Korogwe",
+          "en": "Korogwe",
+          "slug": "korogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.998",
+      "lon": "38.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0402041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kerenge",
+      "en": "Kerenge",
+      "slug": "kerenge"
+    },
+    "code": {
+      "id": "TZ0402041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0402",
+      "level": 2,
+      "name": {
+        "local": "Korogwe",
+        "en": "Korogwe",
+        "slug": "korogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0402",
+        "level": 2,
+        "name": {
+          "local": "Korogwe",
+          "en": "Korogwe",
+          "slug": "korogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.983",
+      "lon": "38.581"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0402021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kizara",
+      "en": "Kizara",
+      "slug": "kizara"
+    },
+    "code": {
+      "id": "TZ0402021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0402",
+      "level": 2,
+      "name": {
+        "local": "Korogwe",
+        "en": "Korogwe",
+        "slug": "korogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0402",
+        "level": 2,
+        "name": {
+          "local": "Korogwe",
+          "en": "Korogwe",
+          "slug": "korogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.859",
+      "lon": "38.651"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0402051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwagunda",
+      "en": "Kwagunda",
+      "slug": "kwagunda"
+    },
+    "code": {
+      "id": "TZ0402051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0402",
+      "level": 2,
+      "name": {
+        "local": "Korogwe",
+        "en": "Korogwe",
+        "slug": "korogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0402",
+        "level": 2,
+        "name": {
+          "local": "Korogwe",
+          "en": "Korogwe",
+          "slug": "korogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.13",
+      "lon": "38.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0402171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwashemshi",
+      "en": "Kwashemshi",
+      "slug": "kwashemshi"
+    },
+    "code": {
+      "id": "TZ0402171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0402",
+      "level": 2,
+      "name": {
+        "local": "Korogwe",
+        "en": "Korogwe",
+        "slug": "korogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0402",
+        "level": 2,
+        "name": {
+          "local": "Korogwe",
+          "en": "Korogwe",
+          "slug": "korogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.043",
+      "lon": "38.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0402101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lutindi",
+      "en": "Lutindi",
+      "slug": "lutindi"
+    },
+    "code": {
+      "id": "TZ0402101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0402",
+      "level": 2,
+      "name": {
+        "local": "Korogwe",
+        "en": "Korogwe",
+        "slug": "korogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0402",
+        "level": 2,
+        "name": {
+          "local": "Korogwe",
+          "en": "Korogwe",
+          "slug": "korogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.091",
+      "lon": "38.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0402201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magamba Kwalukonge",
+      "en": "Magamba Kwalukonge",
+      "slug": "magamba-kwalukonge"
+    },
+    "code": {
+      "id": "TZ0402201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0402",
+      "level": 2,
+      "name": {
+        "local": "Korogwe",
+        "en": "Korogwe",
+        "slug": "korogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0402",
+        "level": 2,
+        "name": {
+          "local": "Korogwe",
+          "en": "Korogwe",
+          "slug": "korogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.021",
+      "lon": "38.201"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0402031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magoma",
+      "en": "Magoma",
+      "slug": "magoma"
+    },
+    "code": {
+      "id": "TZ0402031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0402",
+      "level": 2,
+      "name": {
+        "local": "Korogwe",
+        "en": "Korogwe",
+        "slug": "korogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0402",
+        "level": 2,
+        "name": {
+          "local": "Korogwe",
+          "en": "Korogwe",
+          "slug": "korogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.922",
+      "lon": "38.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0402111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makuyuni",
+      "en": "Makuyuni",
+      "slug": "makuyuni"
+    },
+    "code": {
+      "id": "TZ0402111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0402",
+      "level": 2,
+      "name": {
+        "local": "Korogwe",
+        "en": "Korogwe",
+        "slug": "korogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0402",
+        "level": 2,
+        "name": {
+          "local": "Korogwe",
+          "en": "Korogwe",
+          "slug": "korogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.068",
+      "lon": "38.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0402011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mashewa",
+      "en": "Mashewa",
+      "slug": "mashewa"
+    },
+    "code": {
+      "id": "TZ0402011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0402",
+      "level": 2,
+      "name": {
+        "local": "Korogwe",
+        "en": "Korogwe",
+        "slug": "korogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0402",
+        "level": 2,
+        "name": {
+          "local": "Korogwe",
+          "en": "Korogwe",
+          "slug": "korogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.675",
+      "lon": "38.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0402153",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mazinde",
+      "en": "Mazinde",
+      "slug": "mazinde"
+    },
+    "code": {
+      "id": "TZ0402153",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0402",
+      "level": 2,
+      "name": {
+        "local": "Korogwe",
+        "en": "Korogwe",
+        "slug": "korogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0402",
+        "level": 2,
+        "name": {
+          "local": "Korogwe",
+          "en": "Korogwe",
+          "slug": "korogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.762",
+      "lon": "38.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0402141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkalamo",
+      "en": "Mkalamo",
+      "slug": "mkalamo"
+    },
+    "code": {
+      "id": "TZ0402141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0402",
+      "level": 2,
+      "name": {
+        "local": "Korogwe",
+        "en": "Korogwe",
+        "slug": "korogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0402",
+        "level": 2,
+        "name": {
+          "local": "Korogwe",
+          "en": "Korogwe",
+          "slug": "korogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.962",
+      "lon": "38.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0402161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkomazi",
+      "en": "Mkomazi",
+      "slug": "mkomazi"
+    },
+    "code": {
+      "id": "TZ0402161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0402",
+      "level": 2,
+      "name": {
+        "local": "Korogwe",
+        "en": "Korogwe",
+        "slug": "korogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0402",
+        "level": 2,
+        "name": {
+          "local": "Korogwe",
+          "en": "Korogwe",
+          "slug": "korogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.677",
+      "lon": "38.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0402063",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mnyuzi",
+      "en": "Mnyuzi",
+      "slug": "mnyuzi"
+    },
+    "code": {
+      "id": "TZ0402063",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0402",
+      "level": 2,
+      "name": {
+        "local": "Korogwe",
+        "en": "Korogwe",
+        "slug": "korogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0402",
+        "level": 2,
+        "name": {
+          "local": "Korogwe",
+          "en": "Korogwe",
+          "slug": "korogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.278",
+      "lon": "38.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0402133",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mombo",
+      "en": "Mombo",
+      "slug": "mombo"
+    },
+    "code": {
+      "id": "TZ0402133",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0402",
+      "level": 2,
+      "name": {
+        "local": "Korogwe",
+        "en": "Korogwe",
+        "slug": "korogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0402",
+        "level": 2,
+        "name": {
+          "local": "Korogwe",
+          "en": "Korogwe",
+          "slug": "korogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.903",
+      "lon": "38.244"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0402181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpale",
+      "en": "Mpale",
+      "slug": "mpale"
+    },
+    "code": {
+      "id": "TZ0402181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0402",
+      "level": 2,
+      "name": {
+        "local": "Korogwe",
+        "en": "Korogwe",
+        "slug": "korogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0402",
+        "level": 2,
+        "name": {
+          "local": "Korogwe",
+          "en": "Korogwe",
+          "slug": "korogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.999",
+      "lon": "38.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0402191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mswaha",
+      "en": "Mswaha",
+      "slug": "mswaha"
+    },
+    "code": {
+      "id": "TZ0402191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0402",
+      "level": 2,
+      "name": {
+        "local": "Korogwe",
+        "en": "Korogwe",
+        "slug": "korogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0402",
+        "level": 2,
+        "name": {
+          "local": "Korogwe",
+          "en": "Korogwe",
+          "slug": "korogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.099",
+      "lon": "38.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0402071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Vugiri",
+      "en": "Vugiri",
+      "slug": "vugiri"
+    },
+    "code": {
+      "id": "TZ0402071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0402",
+      "level": 2,
+      "name": {
+        "local": "Korogwe",
+        "en": "Korogwe",
+        "slug": "korogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0402",
+        "level": 2,
+        "name": {
+          "local": "Korogwe",
+          "en": "Korogwe",
+          "slug": "korogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.085",
+      "lon": "38.425"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

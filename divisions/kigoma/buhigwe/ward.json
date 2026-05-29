@@ -1,0 +1,812 @@
+[
+  {
+    "id": "TZ1606021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Biharu",
+      "en": "Biharu",
+      "slug": "biharu"
+    },
+    "code": {
+      "id": "TZ1606021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1606",
+      "level": 2,
+      "name": {
+        "local": "Buhigwe",
+        "en": "Buhigwe",
+        "slug": "buhigwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1606",
+        "level": 2,
+        "name": {
+          "local": "Buhigwe",
+          "en": "Buhigwe",
+          "slug": "buhigwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.309",
+      "lon": "30.006"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1606081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Buhigwe",
+      "en": "Buhigwe",
+      "slug": "buhigwe"
+    },
+    "code": {
+      "id": "TZ1606081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1606",
+      "level": 2,
+      "name": {
+        "local": "Buhigwe",
+        "en": "Buhigwe",
+        "slug": "buhigwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1606",
+        "level": 2,
+        "name": {
+          "local": "Buhigwe",
+          "en": "Buhigwe",
+          "slug": "buhigwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.484",
+      "lon": "29.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1606101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Janda",
+      "en": "Janda",
+      "slug": "janda"
+    },
+    "code": {
+      "id": "TZ1606101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1606",
+      "level": 2,
+      "name": {
+        "local": "Buhigwe",
+        "en": "Buhigwe",
+        "slug": "buhigwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1606",
+        "level": 2,
+        "name": {
+          "local": "Buhigwe",
+          "en": "Buhigwe",
+          "slug": "buhigwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.61",
+      "lon": "29.892"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1606041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kajana",
+      "en": "Kajana",
+      "slug": "kajana"
+    },
+    "code": {
+      "id": "TZ1606041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1606",
+      "level": 2,
+      "name": {
+        "local": "Buhigwe",
+        "en": "Buhigwe",
+        "slug": "buhigwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1606",
+        "level": 2,
+        "name": {
+          "local": "Buhigwe",
+          "en": "Buhigwe",
+          "slug": "buhigwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.345",
+      "lon": "30.124"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1606091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibande",
+      "en": "Kibande",
+      "slug": "kibande"
+    },
+    "code": {
+      "id": "TZ1606091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1606",
+      "level": 2,
+      "name": {
+        "local": "Buhigwe",
+        "en": "Buhigwe",
+        "slug": "buhigwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1606",
+        "level": 2,
+        "name": {
+          "local": "Buhigwe",
+          "en": "Buhigwe",
+          "slug": "buhigwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.388",
+      "lon": "29.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1606061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilelema",
+      "en": "Kilelema",
+      "slug": "kilelema"
+    },
+    "code": {
+      "id": "TZ1606061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1606",
+      "level": 2,
+      "name": {
+        "local": "Buhigwe",
+        "en": "Buhigwe",
+        "slug": "buhigwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1606",
+        "level": 2,
+        "name": {
+          "local": "Buhigwe",
+          "en": "Buhigwe",
+          "slug": "buhigwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.205",
+      "lon": "30.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1606051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mugera",
+      "en": "Mugera",
+      "slug": "mugera"
+    },
+    "code": {
+      "id": "TZ1606051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1606",
+      "level": 2,
+      "name": {
+        "local": "Buhigwe",
+        "en": "Buhigwe",
+        "slug": "buhigwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1606",
+        "level": 2,
+        "name": {
+          "local": "Buhigwe",
+          "en": "Buhigwe",
+          "slug": "buhigwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.259",
+      "lon": "30.155"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1606131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muhinda",
+      "en": "Muhinda",
+      "slug": "muhinda"
+    },
+    "code": {
+      "id": "TZ1606131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1606",
+      "level": 2,
+      "name": {
+        "local": "Buhigwe",
+        "en": "Buhigwe",
+        "slug": "buhigwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1606",
+        "level": 2,
+        "name": {
+          "local": "Buhigwe",
+          "en": "Buhigwe",
+          "slug": "buhigwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.549",
+      "lon": "29.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1606141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munanila",
+      "en": "Munanila",
+      "slug": "munanila"
+    },
+    "code": {
+      "id": "TZ1606141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1606",
+      "level": 2,
+      "name": {
+        "local": "Buhigwe",
+        "en": "Buhigwe",
+        "slug": "buhigwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1606",
+        "level": 2,
+        "name": {
+          "local": "Buhigwe",
+          "en": "Buhigwe",
+          "slug": "buhigwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.436",
+      "lon": "29.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1606071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munyegera",
+      "en": "Munyegera",
+      "slug": "munyegera"
+    },
+    "code": {
+      "id": "TZ1606071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1606",
+      "level": 2,
+      "name": {
+        "local": "Buhigwe",
+        "en": "Buhigwe",
+        "slug": "buhigwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1606",
+        "level": 2,
+        "name": {
+          "local": "Buhigwe",
+          "en": "Buhigwe",
+          "slug": "buhigwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.449",
+      "lon": "30.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1606111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munzeze",
+      "en": "Munzeze",
+      "slug": "munzeze"
+    },
+    "code": {
+      "id": "TZ1606111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1606",
+      "level": 2,
+      "name": {
+        "local": "Buhigwe",
+        "en": "Buhigwe",
+        "slug": "buhigwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1606",
+        "level": 2,
+        "name": {
+          "local": "Buhigwe",
+          "en": "Buhigwe",
+          "slug": "buhigwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.766",
+      "lon": "29.864"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1606031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muyama",
+      "en": "Muyama",
+      "slug": "muyama"
+    },
+    "code": {
+      "id": "TZ1606031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1606",
+      "level": 2,
+      "name": {
+        "local": "Buhigwe",
+        "en": "Buhigwe",
+        "slug": "buhigwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1606",
+        "level": 2,
+        "name": {
+          "local": "Buhigwe",
+          "en": "Buhigwe",
+          "slug": "buhigwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.333",
+      "lon": "30.08"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1606151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwayaya",
+      "en": "Mwayaya",
+      "slug": "mwayaya"
+    },
+    "code": {
+      "id": "TZ1606151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1606",
+      "level": 2,
+      "name": {
+        "local": "Buhigwe",
+        "en": "Buhigwe",
+        "slug": "buhigwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1606",
+        "level": 2,
+        "name": {
+          "local": "Buhigwe",
+          "en": "Buhigwe",
+          "slug": "buhigwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.458",
+      "lon": "29.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1606011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamugali",
+      "en": "Nyamugali",
+      "slug": "nyamugali"
+    },
+    "code": {
+      "id": "TZ1606011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1606",
+      "level": 2,
+      "name": {
+        "local": "Buhigwe",
+        "en": "Buhigwe",
+        "slug": "buhigwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1606",
+        "level": 2,
+        "name": {
+          "local": "Buhigwe",
+          "en": "Buhigwe",
+          "slug": "buhigwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.376",
+      "lon": "29.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1606121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rusaba",
+      "en": "Rusaba",
+      "slug": "rusaba"
+    },
+    "code": {
+      "id": "TZ1606121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1606",
+      "level": 2,
+      "name": {
+        "local": "Buhigwe",
+        "en": "Buhigwe",
+        "slug": "buhigwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1606",
+        "level": 2,
+        "name": {
+          "local": "Buhigwe",
+          "en": "Buhigwe",
+          "slug": "buhigwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.633",
+      "lon": "29.81"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

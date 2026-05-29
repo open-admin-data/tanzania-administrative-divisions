@@ -1,0 +1,920 @@
+[
+  {
+    "id": "TZ1501011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasanga",
+      "en": "Kasanga",
+      "slug": "kasanga"
+    },
+    "code": {
+      "id": "TZ1501011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1501",
+      "level": 2,
+      "name": {
+        "local": "Kalambo",
+        "en": "Kalambo",
+        "slug": "kalambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1501",
+        "level": 2,
+        "name": {
+          "local": "Kalambo",
+          "en": "Kalambo",
+          "slug": "kalambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.407",
+      "lon": "31.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1501071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katazi",
+      "en": "Katazi",
+      "slug": "katazi"
+    },
+    "code": {
+      "id": "TZ1501071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1501",
+      "level": 2,
+      "name": {
+        "local": "Kalambo",
+        "en": "Kalambo",
+        "slug": "kalambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1501",
+        "level": 2,
+        "name": {
+          "local": "Kalambo",
+          "en": "Kalambo",
+          "slug": "kalambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.574",
+      "lon": "31.824"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1501141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katete",
+      "en": "Katete",
+      "slug": "katete"
+    },
+    "code": {
+      "id": "TZ1501141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1501",
+      "level": 2,
+      "name": {
+        "local": "Kalambo",
+        "en": "Kalambo",
+        "slug": "kalambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1501",
+        "level": 2,
+        "name": {
+          "local": "Kalambo",
+          "en": "Kalambo",
+          "slug": "kalambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.59",
+      "lon": "31.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1501171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilesha",
+      "en": "Kilesha",
+      "slug": "kilesha"
+    },
+    "code": {
+      "id": "TZ1501171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1501",
+      "level": 2,
+      "name": {
+        "local": "Kalambo",
+        "en": "Kalambo",
+        "slug": "kalambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1501",
+        "level": 2,
+        "name": {
+          "local": "Kalambo",
+          "en": "Kalambo",
+          "slug": "kalambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.458",
+      "lon": "31.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1501151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisumba",
+      "en": "Kisumba",
+      "slug": "kisumba"
+    },
+    "code": {
+      "id": "TZ1501151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1501",
+      "level": 2,
+      "name": {
+        "local": "Kalambo",
+        "en": "Kalambo",
+        "slug": "kalambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1501",
+        "level": 2,
+        "name": {
+          "local": "Kalambo",
+          "en": "Kalambo",
+          "slug": "kalambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.41",
+      "lon": "31.256"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1501111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Legeza Mwendo",
+      "en": "Legeza Mwendo",
+      "slug": "legeza-mwendo"
+    },
+    "code": {
+      "id": "TZ1501111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1501",
+      "level": 2,
+      "name": {
+        "local": "Kalambo",
+        "en": "Kalambo",
+        "slug": "kalambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1501",
+        "level": 2,
+        "name": {
+          "local": "Kalambo",
+          "en": "Kalambo",
+          "slug": "kalambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.84",
+      "lon": "32.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1501091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mabwekenya",
+      "en": "Mabwekenya",
+      "slug": "mabwekenya"
+    },
+    "code": {
+      "id": "TZ1501091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1501",
+      "level": 2,
+      "name": {
+        "local": "Kalambo",
+        "en": "Kalambo",
+        "slug": "kalambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1501",
+        "level": 2,
+        "name": {
+          "local": "Kalambo",
+          "en": "Kalambo",
+          "slug": "kalambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.847",
+      "lon": "31.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1501043",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matai",
+      "en": "Matai",
+      "slug": "matai"
+    },
+    "code": {
+      "id": "TZ1501043",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1501",
+      "level": 2,
+      "name": {
+        "local": "Kalambo",
+        "en": "Kalambo",
+        "slug": "kalambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1501",
+        "level": 2,
+        "name": {
+          "local": "Kalambo",
+          "en": "Kalambo",
+          "slug": "kalambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.303",
+      "lon": "31.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1501161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkali",
+      "en": "Mkali",
+      "slug": "mkali"
+    },
+    "code": {
+      "id": "TZ1501161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1501",
+      "level": 2,
+      "name": {
+        "local": "Kalambo",
+        "en": "Kalambo",
+        "slug": "kalambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1501",
+        "level": 2,
+        "name": {
+          "local": "Kalambo",
+          "en": "Kalambo",
+          "slug": "kalambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.355",
+      "lon": "31.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1501021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkowe",
+      "en": "Mkowe",
+      "slug": "mkowe"
+    },
+    "code": {
+      "id": "TZ1501021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1501",
+      "level": 2,
+      "name": {
+        "local": "Kalambo",
+        "en": "Kalambo",
+        "slug": "kalambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1501",
+        "level": 2,
+        "name": {
+          "local": "Kalambo",
+          "en": "Kalambo",
+          "slug": "kalambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.248",
+      "lon": "31.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1501131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mnamba",
+      "en": "Mnamba",
+      "slug": "mnamba"
+    },
+    "code": {
+      "id": "TZ1501131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1501",
+      "level": 2,
+      "name": {
+        "local": "Kalambo",
+        "en": "Kalambo",
+        "slug": "kalambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1501",
+        "level": 2,
+        "name": {
+          "local": "Kalambo",
+          "en": "Kalambo",
+          "slug": "kalambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.807",
+      "lon": "31.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1501031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msanzi",
+      "en": "Msanzi",
+      "slug": "msanzi"
+    },
+    "code": {
+      "id": "TZ1501031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1501",
+      "level": 2,
+      "name": {
+        "local": "Kalambo",
+        "en": "Kalambo",
+        "slug": "kalambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1501",
+        "level": 2,
+        "name": {
+          "local": "Kalambo",
+          "en": "Kalambo",
+          "slug": "kalambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.125",
+      "lon": "31.436"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1501061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwazye",
+      "en": "Mwazye",
+      "slug": "mwazye"
+    },
+    "code": {
+      "id": "TZ1501061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1501",
+      "level": 2,
+      "name": {
+        "local": "Kalambo",
+        "en": "Kalambo",
+        "slug": "kalambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1501",
+        "level": 2,
+        "name": {
+          "local": "Kalambo",
+          "en": "Kalambo",
+          "slug": "kalambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.404",
+      "lon": "31.752"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1501101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwembenkoswe",
+      "en": "Mwembenkoswe",
+      "slug": "mwembenkoswe"
+    },
+    "code": {
+      "id": "TZ1501101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1501",
+      "level": 2,
+      "name": {
+        "local": "Kalambo",
+        "en": "Kalambo",
+        "slug": "kalambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1501",
+        "level": 2,
+        "name": {
+          "local": "Kalambo",
+          "en": "Kalambo",
+          "slug": "kalambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.963",
+      "lon": "31.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1501081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwimbi",
+      "en": "Mwimbi",
+      "slug": "mwimbi"
+    },
+    "code": {
+      "id": "TZ1501081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1501",
+      "level": 2,
+      "name": {
+        "local": "Kalambo",
+        "en": "Kalambo",
+        "slug": "kalambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1501",
+        "level": 2,
+        "name": {
+          "local": "Kalambo",
+          "en": "Kalambo",
+          "slug": "kalambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.658",
+      "lon": "31.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1501051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sopa",
+      "en": "Sopa",
+      "slug": "sopa"
+    },
+    "code": {
+      "id": "TZ1501051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1501",
+      "level": 2,
+      "name": {
+        "local": "Kalambo",
+        "en": "Kalambo",
+        "slug": "kalambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1501",
+        "level": 2,
+        "name": {
+          "local": "Kalambo",
+          "en": "Kalambo",
+          "slug": "kalambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.496",
+      "lon": "31.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1501121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ulumi",
+      "en": "Ulumi",
+      "slug": "ulumi"
+    },
+    "code": {
+      "id": "TZ1501121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1501",
+      "level": 2,
+      "name": {
+        "local": "Kalambo",
+        "en": "Kalambo",
+        "slug": "kalambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1501",
+        "level": 2,
+        "name": {
+          "local": "Kalambo",
+          "en": "Kalambo",
+          "slug": "kalambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.742",
+      "lon": "31.788"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

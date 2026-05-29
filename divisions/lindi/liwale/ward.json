@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "TZ0804061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Barikiwa",
+      "en": "Barikiwa",
+      "slug": "barikiwa"
+    },
+    "code": {
+      "id": "TZ0804061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0804",
+      "level": 2,
+      "name": {
+        "local": "Liwale",
+        "en": "Liwale",
+        "slug": "liwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0804",
+        "level": 2,
+        "name": {
+          "local": "Liwale",
+          "en": "Liwale",
+          "slug": "liwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.473",
+      "lon": "37.592"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0804101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiangara",
+      "en": "Kiangara",
+      "slug": "kiangara"
+    },
+    "code": {
+      "id": "TZ0804101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0804",
+      "level": 2,
+      "name": {
+        "local": "Liwale",
+        "en": "Liwale",
+        "slug": "liwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0804",
+        "level": 2,
+        "name": {
+          "local": "Liwale",
+          "en": "Liwale",
+          "slug": "liwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.897",
+      "lon": "38.285"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0804111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibutuka",
+      "en": "Kibutuka",
+      "slug": "kibutuka"
+    },
+    "code": {
+      "id": "TZ0804111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0804",
+      "level": 2,
+      "name": {
+        "local": "Liwale",
+        "en": "Liwale",
+        "slug": "liwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0804",
+        "level": 2,
+        "name": {
+          "local": "Liwale",
+          "en": "Liwale",
+          "slug": "liwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.959",
+      "lon": "38.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0804191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kichonda",
+      "en": "Kichonda",
+      "slug": "kichonda"
+    },
+    "code": {
+      "id": "TZ0804191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0804",
+      "level": 2,
+      "name": {
+        "local": "Liwale",
+        "en": "Liwale",
+        "slug": "liwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0804",
+        "level": 2,
+        "name": {
+          "local": "Liwale",
+          "en": "Liwale",
+          "slug": "liwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.651",
+      "lon": "38.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0804091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kimambi",
+      "en": "Kimambi",
+      "slug": "kimambi"
+    },
+    "code": {
+      "id": "TZ0804091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0804",
+      "level": 2,
+      "name": {
+        "local": "Liwale",
+        "en": "Liwale",
+        "slug": "liwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0804",
+        "level": 2,
+        "name": {
+          "local": "Liwale",
+          "en": "Liwale",
+          "slug": "liwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.936",
+      "lon": "38.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0804183",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Likongowele",
+      "en": "Likongowele",
+      "slug": "likongowele"
+    },
+    "code": {
+      "id": "TZ0804183",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0804",
+      "level": 2,
+      "name": {
+        "local": "Liwale",
+        "en": "Liwale",
+        "slug": "liwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0804",
+        "level": 2,
+        "name": {
+          "local": "Liwale",
+          "en": "Liwale",
+          "slug": "liwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.781",
+      "lon": "37.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0804201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lilombe",
+      "en": "Lilombe",
+      "slug": "lilombe"
+    },
+    "code": {
+      "id": "TZ0804201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0804",
+      "level": 2,
+      "name": {
+        "local": "Liwale",
+        "en": "Liwale",
+        "slug": "liwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0804",
+        "level": 2,
+        "name": {
+          "local": "Liwale",
+          "en": "Liwale",
+          "slug": "liwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.286",
+      "lon": "37.561"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0804151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Liwale 'B'",
+      "en": "Liwale 'B'",
+      "slug": "liwale-b"
+    },
+    "code": {
+      "id": "TZ0804151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0804",
+      "level": 2,
+      "name": {
+        "local": "Liwale",
+        "en": "Liwale",
+        "slug": "liwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0804",
+        "level": 2,
+        "name": {
+          "local": "Liwale",
+          "en": "Liwale",
+          "slug": "liwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.878",
+      "lon": "38.057"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0804013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Liwale Mjini",
+      "en": "Liwale Mjini",
+      "slug": "liwale-mjini"
+    },
+    "code": {
+      "id": "TZ0804013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0804",
+      "level": 2,
+      "name": {
+        "local": "Liwale",
+        "en": "Liwale",
+        "slug": "liwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0804",
+        "level": 2,
+        "name": {
+          "local": "Liwale",
+          "en": "Liwale",
+          "slug": "liwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.758",
+      "lon": "37.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0804051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makata",
+      "en": "Makata",
+      "slug": "makata"
+    },
+    "code": {
+      "id": "TZ0804051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0804",
+      "level": 2,
+      "name": {
+        "local": "Liwale",
+        "en": "Liwale",
+        "slug": "liwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0804",
+        "level": 2,
+        "name": {
+          "local": "Liwale",
+          "en": "Liwale",
+          "slug": "liwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.726",
+      "lon": "37.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0804161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mangirikiti",
+      "en": "Mangirikiti",
+      "slug": "mangirikiti"
+    },
+    "code": {
+      "id": "TZ0804161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0804",
+      "level": 2,
+      "name": {
+        "local": "Liwale",
+        "en": "Liwale",
+        "slug": "liwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0804",
+        "level": 2,
+        "name": {
+          "local": "Liwale",
+          "en": "Liwale",
+          "slug": "liwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.879",
+      "lon": "37.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0804081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbaya",
+      "en": "Mbaya",
+      "slug": "mbaya"
+    },
+    "code": {
+      "id": "TZ0804081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0804",
+      "level": 2,
+      "name": {
+        "local": "Liwale",
+        "en": "Liwale",
+        "slug": "liwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0804",
+        "level": 2,
+        "name": {
+          "local": "Liwale",
+          "en": "Liwale",
+          "slug": "liwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.596",
+      "lon": "37.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0804021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mihumo",
+      "en": "Mihumo",
+      "slug": "mihumo"
+    },
+    "code": {
+      "id": "TZ0804021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0804",
+      "level": 2,
+      "name": {
+        "local": "Liwale",
+        "en": "Liwale",
+        "slug": "liwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0804",
+        "level": 2,
+        "name": {
+          "local": "Liwale",
+          "en": "Liwale",
+          "slug": "liwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.948",
+      "lon": "37.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0804141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mirui",
+      "en": "Mirui",
+      "slug": "mirui"
+    },
+    "code": {
+      "id": "TZ0804141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0804",
+      "level": 2,
+      "name": {
+        "local": "Liwale",
+        "en": "Liwale",
+        "slug": "liwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0804",
+        "level": 2,
+        "name": {
+          "local": "Liwale",
+          "en": "Liwale",
+          "slug": "liwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.82",
+      "lon": "38.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0804071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkutano",
+      "en": "Mkutano",
+      "slug": "mkutano"
+    },
+    "code": {
+      "id": "TZ0804071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0804",
+      "level": 2,
+      "name": {
+        "local": "Liwale",
+        "en": "Liwale",
+        "slug": "liwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0804",
+        "level": 2,
+        "name": {
+          "local": "Liwale",
+          "en": "Liwale",
+          "slug": "liwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.714",
+      "lon": "37.739"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0804041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mlembwe",
+      "en": "Mlembwe",
+      "slug": "mlembwe"
+    },
+    "code": {
+      "id": "TZ0804041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0804",
+      "level": 2,
+      "name": {
+        "local": "Liwale",
+        "en": "Liwale",
+        "slug": "liwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0804",
+        "level": 2,
+        "name": {
+          "local": "Liwale",
+          "en": "Liwale",
+          "slug": "liwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.685",
+      "lon": "37.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0804131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpigamiti",
+      "en": "Mpigamiti",
+      "slug": "mpigamiti"
+    },
+    "code": {
+      "id": "TZ0804131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0804",
+      "level": 2,
+      "name": {
+        "local": "Liwale",
+        "en": "Liwale",
+        "slug": "liwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0804",
+        "level": 2,
+        "name": {
+          "local": "Liwale",
+          "en": "Liwale",
+          "slug": "liwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.974",
+      "lon": "37.274"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0804173",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nangando",
+      "en": "Nangando",
+      "slug": "nangando"
+    },
+    "code": {
+      "id": "TZ0804173",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0804",
+      "level": 2,
+      "name": {
+        "local": "Liwale",
+        "en": "Liwale",
+        "slug": "liwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0804",
+        "level": 2,
+        "name": {
+          "local": "Liwale",
+          "en": "Liwale",
+          "slug": "liwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.84",
+      "lon": "37.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0804121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nangano",
+      "en": "Nangano",
+      "slug": "nangano"
+    },
+    "code": {
+      "id": "TZ0804121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0804",
+      "level": 2,
+      "name": {
+        "local": "Liwale",
+        "en": "Liwale",
+        "slug": "liwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0804",
+        "level": 2,
+        "name": {
+          "local": "Liwale",
+          "en": "Liwale",
+          "slug": "liwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.184",
+      "lon": "38.321"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0804031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngongowele",
+      "en": "Ngongowele",
+      "slug": "ngongowele"
+    },
+    "code": {
+      "id": "TZ0804031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0804",
+      "level": 2,
+      "name": {
+        "local": "Liwale",
+        "en": "Liwale",
+        "slug": "liwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0804",
+        "level": 2,
+        "name": {
+          "local": "Liwale",
+          "en": "Liwale",
+          "slug": "liwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.075",
+      "lon": "37.808"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

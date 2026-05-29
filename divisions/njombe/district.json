@@ -1,0 +1,284 @@
+[
+  {
+    "id": "TZ2205",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ludewa",
+      "en": "Ludewa",
+      "slug": "ludewa"
+    },
+    "code": {
+      "id": "TZ2205",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ22",
+      "level": 1,
+      "name": {
+        "local": "Njombe",
+        "en": "Njombe",
+        "slug": "njombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 25
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.023",
+      "lon": "34.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2206",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Makambako Township Authority",
+      "en": "Makambako Township Authority",
+      "slug": "makambako-township-authority"
+    },
+    "code": {
+      "id": "TZ2206",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ22",
+      "level": 1,
+      "name": {
+        "local": "Njombe",
+        "en": "Njombe",
+        "slug": "njombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.902",
+      "lon": "34.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2203",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Makete",
+      "en": "Makete",
+      "slug": "makete"
+    },
+    "code": {
+      "id": "TZ2203",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ22",
+      "level": 1,
+      "name": {
+        "local": "Njombe",
+        "en": "Njombe",
+        "slug": "njombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 22
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.274",
+      "lon": "34.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2204",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Njombe",
+      "en": "Njombe",
+      "slug": "njombe"
+    },
+    "code": {
+      "id": "TZ2204",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ22",
+      "level": 1,
+      "name": {
+        "local": "Njombe",
+        "en": "Njombe",
+        "slug": "njombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.284",
+      "lon": "35.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2201",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Njombe Urban",
+      "en": "Njombe Urban",
+      "slug": "njombe-urban"
+    },
+    "code": {
+      "id": "TZ2201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ22",
+      "level": 1,
+      "name": {
+        "local": "Njombe",
+        "en": "Njombe",
+        "slug": "njombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.468",
+      "lon": "34.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2202",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Wanging'ombe",
+      "en": "Wanging'ombe",
+      "slug": "wangingombe"
+    },
+    "code": {
+      "id": "TZ2202",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ22",
+      "level": 1,
+      "name": {
+        "local": "Njombe",
+        "en": "Njombe",
+        "slug": "njombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.053",
+      "lon": "34.584"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

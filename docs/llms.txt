@@ -1,0 +1,114 @@
+# Tanzania Administrative Divisions
+
+> Open dataset of Tanzania's administrative hierarchy:
+> 31 regions, 170 districts, 3,643 wards.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total regions: 31
+- Total districts: 170
+- Total wards: 3,643
+- Coordinates: included (all levels)
+- Last updated: 2026-05-29
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All regions (JSON)](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/data/all-region.json)
+- [All districts (JSON)](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/data/all-district.json)
+- [All wards (JSON)](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/data/all-ward.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/data/schema.json)
+
+## Browse by Region
+
+- [Dodoma](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/dodoma/) — 7 districts, 189 wards
+- [Arusha](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/arusha/) — 7 districts, 123 wards
+- [Kilimanjaro](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/kilimanjaro/) — 7 districts, 153 wards
+- [Tanga](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/tanga/) — 10 districts, 215 wards
+- [Morogoro](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/morogoro/) — 7 districts, 154 wards
+- [Pwani](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/pwani/) — 7 districts, 111 wards
+- [Dar-es-salaam](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/dar-es-salaam/) — 3 districts, 90 wards
+- [Lindi](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/lindi/) — 6 districts, 136 wards
+- [Mtwara](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/mtwara/) — 7 districts, 149 wards
+- [Ruvuma](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/ruvuma/) — 6 districts, 140 wards
+- [Iringa](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/iringa/) — 5 districts, 93 wards
+- [Mbeya](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/mbeya/) — 6 districts, 154 wards
+- [Songwe](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/songwe/) — 5 districts, 64 wards
+- [Singida](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/singida/) — 6 districts, 124 wards
+- [Tabora](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/tabora/) — 7 districts, 166 wards
+- [Rukwa](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/rukwa/) — 4 districts, 64 wards
+- [Kigoma](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/kigoma/) — 8 districts, 111 wards
+- [Shinyanga](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/shinyanga/) — 5 districts, 118 wards
+- [Kagera](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/kagera/) — 8 districts, 181 wards
+- [Mwanza](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/mwanza/) — 7 districts, 154 wards
+- [Mara](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/mara/) — 7 districts, 154 wards
+- [Manyara](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/manyara/) — 6 districts, 122 wards
+- [Njombe](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/njombe/) — 6 districts, 96 wards
+- [Katavi](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/katavi/) — 3 districts, 42 wards
+- [Simiyu](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/simiyu/) — 5 districts, 111 wards
+- [Geita](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/geita/) — 5 districts, 98 wards
+- [Kaskazini Unguja](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/kaskazini-unguja/) — 2 districts, 65 wards
+- [Kusini Unguja](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/kusini-unguja/) — 2 districts, 61 wards
+- [Mjini Magharibi](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/mjini-magharibi/) — 2 districts, 84 wards
+- [Kaskazini Pemba](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/kaskazini-pemba/) — 2 districts, 59 wards
+- [Kusini Pemba](https://github.com/open-admin-data/tanzania-administrative-divisions/tree/main/divisions/kusini-pemba/) — 2 districts, 62 wards
+
+## Per-Region Full Data
+
+- [Dodoma](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/dodoma.txt)
+- [Arusha](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/arusha.txt)
+- [Kilimanjaro](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/kilimanjaro.txt)
+- [Tanga](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/tanga.txt)
+- [Morogoro](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/morogoro.txt)
+- [Pwani](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/pwani.txt)
+- [Dar-es-salaam](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/dar-es-salaam.txt)
+- [Lindi](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/lindi.txt)
+- [Mtwara](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/mtwara.txt)
+- [Ruvuma](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/ruvuma.txt)
+- [Iringa](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/iringa.txt)
+- [Mbeya](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/mbeya.txt)
+- [Songwe](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/songwe.txt)
+- [Singida](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/singida.txt)
+- [Tabora](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/tabora.txt)
+- [Rukwa](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/rukwa.txt)
+- [Kigoma](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/kigoma.txt)
+- [Shinyanga](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/shinyanga.txt)
+- [Kagera](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/kagera.txt)
+- [Mwanza](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/mwanza.txt)
+- [Mara](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/mara.txt)
+- [Manyara](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/manyara.txt)
+- [Njombe](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/njombe.txt)
+- [Katavi](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/katavi.txt)
+- [Simiyu](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/simiyu.txt)
+- [Geita](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/geita.txt)
+- [Kaskazini Unguja](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/kaskazini-unguja.txt)
+- [Kusini Unguja](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/kusini-unguja.txt)
+- [Mjini Magharibi](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/mjini-magharibi.txt)
+- [Kaskazini Pemba](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/kaskazini-pemba.txt)
+- [Kusini Pemba](https://raw.githubusercontent.com/open-admin-data/tanzania-administrative-divisions/main/docs/llms-full/kusini-pemba.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (region), 2 (district), 3 (ward)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Tanzania Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/tanzania-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

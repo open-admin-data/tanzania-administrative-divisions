@@ -1,0 +1,30 @@
+{
+  "id": "TZ10",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Ruvuma",
+    "en": "Ruvuma",
+    "slug": "ruvuma"
+  },
+  "code": {
+    "id": "TZ10",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 6,
+    "ward": 140
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-10.505",
+    "lon": "36.341"
+  },
+  "metadata": {},
+  "source": {}
+}

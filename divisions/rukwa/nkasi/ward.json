@@ -1,0 +1,920 @@
+[
+  {
+    "id": "TZ1503043",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chala",
+      "en": "Chala",
+      "slug": "chala"
+    },
+    "code": {
+      "id": "TZ1503043",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1503",
+      "level": 2,
+      "name": {
+        "local": "Nkasi",
+        "en": "Nkasi",
+        "slug": "nkasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1503",
+        "level": 2,
+        "name": {
+          "local": "Nkasi",
+          "en": "Nkasi",
+          "slug": "nkasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.559",
+      "lon": "31.255"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1503061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isale",
+      "en": "Isale",
+      "slug": "isale"
+    },
+    "code": {
+      "id": "TZ1503061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1503",
+      "level": 2,
+      "name": {
+        "local": "Nkasi",
+        "en": "Nkasi",
+        "slug": "nkasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1503",
+        "level": 2,
+        "name": {
+          "local": "Nkasi",
+          "en": "Nkasi",
+          "slug": "nkasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.658",
+      "lon": "31.034"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1503133",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabwe",
+      "en": "Kabwe",
+      "slug": "kabwe"
+    },
+    "code": {
+      "id": "TZ1503133",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1503",
+      "level": 2,
+      "name": {
+        "local": "Nkasi",
+        "en": "Nkasi",
+        "slug": "nkasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1503",
+        "level": 2,
+        "name": {
+          "local": "Nkasi",
+          "en": "Nkasi",
+          "slug": "nkasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.028",
+      "lon": "30.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1503091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kala",
+      "en": "Kala",
+      "slug": "kala"
+    },
+    "code": {
+      "id": "TZ1503091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1503",
+      "level": 2,
+      "name": {
+        "local": "Nkasi",
+        "en": "Nkasi",
+        "slug": "nkasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1503",
+        "level": 2,
+        "name": {
+          "local": "Nkasi",
+          "en": "Nkasi",
+          "slug": "nkasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.177",
+      "lon": "31.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1503071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kate",
+      "en": "Kate",
+      "slug": "kate"
+    },
+    "code": {
+      "id": "TZ1503071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1503",
+      "level": 2,
+      "name": {
+        "local": "Nkasi",
+        "en": "Nkasi",
+        "slug": "nkasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1503",
+        "level": 2,
+        "name": {
+          "local": "Nkasi",
+          "en": "Nkasi",
+          "slug": "nkasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.813",
+      "lon": "31.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1503051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kipande",
+      "en": "Kipande",
+      "slug": "kipande"
+    },
+    "code": {
+      "id": "TZ1503051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1503",
+      "level": 2,
+      "name": {
+        "local": "Nkasi",
+        "en": "Nkasi",
+        "slug": "nkasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1503",
+        "level": 2,
+        "name": {
+          "local": "Nkasi",
+          "en": "Nkasi",
+          "slug": "nkasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.808",
+      "lon": "31.407"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1503141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kipili",
+      "en": "Kipili",
+      "slug": "kipili"
+    },
+    "code": {
+      "id": "TZ1503141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1503",
+      "level": 2,
+      "name": {
+        "local": "Nkasi",
+        "en": "Nkasi",
+        "slug": "nkasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1503",
+        "level": 2,
+        "name": {
+          "local": "Nkasi",
+          "en": "Nkasi",
+          "slug": "nkasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.477",
+      "lon": "30.697"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1503123",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kirando",
+      "en": "Kirando",
+      "slug": "kirando"
+    },
+    "code": {
+      "id": "TZ1503123",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1503",
+      "level": 2,
+      "name": {
+        "local": "Nkasi",
+        "en": "Nkasi",
+        "slug": "nkasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1503",
+        "level": 2,
+        "name": {
+          "local": "Nkasi",
+          "en": "Nkasi",
+          "slug": "nkasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.365",
+      "lon": "30.753"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1503013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Korongwe",
+      "en": "Korongwe",
+      "slug": "korongwe"
+    },
+    "code": {
+      "id": "TZ1503013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1503",
+      "level": 2,
+      "name": {
+        "local": "Nkasi",
+        "en": "Nkasi",
+        "slug": "nkasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1503",
+        "level": 2,
+        "name": {
+          "local": "Nkasi",
+          "en": "Nkasi",
+          "slug": "nkasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.211",
+      "lon": "30.651"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1503031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkwamba",
+      "en": "Mkwamba",
+      "slug": "mkwamba"
+    },
+    "code": {
+      "id": "TZ1503031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1503",
+      "level": 2,
+      "name": {
+        "local": "Nkasi",
+        "en": "Nkasi",
+        "slug": "nkasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1503",
+        "level": 2,
+        "name": {
+          "local": "Nkasi",
+          "en": "Nkasi",
+          "slug": "nkasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.419",
+      "lon": "31.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1503021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtenga",
+      "en": "Mtenga",
+      "slug": "mtenga"
+    },
+    "code": {
+      "id": "TZ1503021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1503",
+      "level": 2,
+      "name": {
+        "local": "Nkasi",
+        "en": "Nkasi",
+        "slug": "nkasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1503",
+        "level": 2,
+        "name": {
+          "local": "Nkasi",
+          "en": "Nkasi",
+          "slug": "nkasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.215",
+      "lon": "31.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1503162",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namanyere",
+      "en": "Namanyere",
+      "slug": "namanyere"
+    },
+    "code": {
+      "id": "TZ1503162",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1503",
+      "level": 2,
+      "name": {
+        "local": "Nkasi",
+        "en": "Nkasi",
+        "slug": "nkasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1503",
+        "level": 2,
+        "name": {
+          "local": "Nkasi",
+          "en": "Nkasi",
+          "slug": "nkasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.537",
+      "lon": "31.079"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1503111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ninde",
+      "en": "Ninde",
+      "slug": "ninde"
+    },
+    "code": {
+      "id": "TZ1503111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1503",
+      "level": 2,
+      "name": {
+        "local": "Nkasi",
+        "en": "Nkasi",
+        "slug": "nkasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1503",
+        "level": 2,
+        "name": {
+          "local": "Nkasi",
+          "en": "Nkasi",
+          "slug": "nkasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.67",
+      "lon": "30.844"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1503151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkandasi",
+      "en": "Nkandasi",
+      "slug": "nkandasi"
+    },
+    "code": {
+      "id": "TZ1503151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1503",
+      "level": 2,
+      "name": {
+        "local": "Nkasi",
+        "en": "Nkasi",
+        "slug": "nkasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1503",
+        "level": 2,
+        "name": {
+          "local": "Nkasi",
+          "en": "Nkasi",
+          "slug": "nkasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.671",
+      "lon": "31.363"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1503172",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkomolo",
+      "en": "Nkomolo",
+      "slug": "nkomolo"
+    },
+    "code": {
+      "id": "TZ1503172",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1503",
+      "level": 2,
+      "name": {
+        "local": "Nkasi",
+        "en": "Nkasi",
+        "slug": "nkasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1503",
+        "level": 2,
+        "name": {
+          "local": "Nkasi",
+          "en": "Nkasi",
+          "slug": "nkasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.467",
+      "lon": "30.941"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1503081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sintali",
+      "en": "Sintali",
+      "slug": "sintali"
+    },
+    "code": {
+      "id": "TZ1503081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1503",
+      "level": 2,
+      "name": {
+        "local": "Nkasi",
+        "en": "Nkasi",
+        "slug": "nkasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1503",
+        "level": 2,
+        "name": {
+          "local": "Nkasi",
+          "en": "Nkasi",
+          "slug": "nkasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.048",
+      "lon": "31.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1503101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Wampembe",
+      "en": "Wampembe",
+      "slug": "wampembe"
+    },
+    "code": {
+      "id": "TZ1503101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1503",
+      "level": 2,
+      "name": {
+        "local": "Nkasi",
+        "en": "Nkasi",
+        "slug": "nkasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1503",
+        "level": 2,
+        "name": {
+          "local": "Nkasi",
+          "en": "Nkasi",
+          "slug": "nkasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.945",
+      "lon": "30.956"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

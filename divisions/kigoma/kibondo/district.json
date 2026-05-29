@@ -1,0 +1,47 @@
+{
+  "id": "TZ1601",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kibondo",
+    "en": "Kibondo",
+    "slug": "kibondo"
+  },
+  "code": {
+    "id": "TZ1601",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ16",
+    "level": 1,
+    "name": {
+      "local": "Kigoma",
+      "en": "Kigoma",
+      "slug": "kigoma"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ16",
+      "level": 1,
+      "name": {
+        "local": "Kigoma",
+        "en": "Kigoma",
+        "slug": "kigoma"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-4.184",
+    "lon": "30.94"
+  },
+  "metadata": {},
+  "source": {}
+}

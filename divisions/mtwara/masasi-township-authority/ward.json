@@ -1,0 +1,650 @@
+[
+  {
+    "id": "TZ0907092",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Jida",
+      "en": "Jida",
+      "slug": "jida"
+    },
+    "code": {
+      "id": "TZ0907092",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0907",
+      "level": 2,
+      "name": {
+        "local": "Masasi  Township Authority",
+        "en": "Masasi  Township Authority",
+        "slug": "masasi-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0907",
+        "level": 2,
+        "name": {
+          "local": "Masasi  Township Authority",
+          "en": "Masasi  Township Authority",
+          "slug": "masasi-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.705",
+      "lon": "38.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0907063",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Marika",
+      "en": "Marika",
+      "slug": "marika"
+    },
+    "code": {
+      "id": "TZ0907063",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0907",
+      "level": 2,
+      "name": {
+        "local": "Masasi  Township Authority",
+        "en": "Masasi  Township Authority",
+        "slug": "masasi-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0907",
+        "level": 2,
+        "name": {
+          "local": "Masasi  Township Authority",
+          "en": "Masasi  Township Authority",
+          "slug": "masasi-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.783",
+      "lon": "38.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0907102",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Migongo",
+      "en": "Migongo",
+      "slug": "migongo"
+    },
+    "code": {
+      "id": "TZ0907102",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0907",
+      "level": 2,
+      "name": {
+        "local": "Masasi  Township Authority",
+        "en": "Masasi  Township Authority",
+        "slug": "masasi-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0907",
+        "level": 2,
+        "name": {
+          "local": "Masasi  Township Authority",
+          "en": "Masasi  Township Authority",
+          "slug": "masasi-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.711",
+      "lon": "38.786"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0907072",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkomaindo",
+      "en": "Mkomaindo",
+      "slug": "mkomaindo"
+    },
+    "code": {
+      "id": "TZ0907072",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0907",
+      "level": 2,
+      "name": {
+        "local": "Masasi  Township Authority",
+        "en": "Masasi  Township Authority",
+        "slug": "masasi-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0907",
+        "level": 2,
+        "name": {
+          "local": "Masasi  Township Authority",
+          "en": "Masasi  Township Authority",
+          "slug": "masasi-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.731",
+      "lon": "38.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0907032",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkuti",
+      "en": "Mkuti",
+      "slug": "mkuti"
+    },
+    "code": {
+      "id": "TZ0907032",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0907",
+      "level": 2,
+      "name": {
+        "local": "Masasi  Township Authority",
+        "en": "Masasi  Township Authority",
+        "slug": "masasi-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0907",
+        "level": 2,
+        "name": {
+          "local": "Masasi  Township Authority",
+          "en": "Masasi  Township Authority",
+          "slug": "masasi-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.725",
+      "lon": "38.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0907043",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpindimbi",
+      "en": "Mpindimbi",
+      "slug": "mpindimbi"
+    },
+    "code": {
+      "id": "TZ0907043",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0907",
+      "level": 2,
+      "name": {
+        "local": "Masasi  Township Authority",
+        "en": "Masasi  Township Authority",
+        "slug": "masasi-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0907",
+        "level": 2,
+        "name": {
+          "local": "Masasi  Township Authority",
+          "en": "Masasi  Township Authority",
+          "slug": "masasi-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.687",
+      "lon": "38.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0907082",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtandi",
+      "en": "Mtandi",
+      "slug": "mtandi"
+    },
+    "code": {
+      "id": "TZ0907082",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0907",
+      "level": 2,
+      "name": {
+        "local": "Masasi  Township Authority",
+        "en": "Masasi  Township Authority",
+        "slug": "masasi-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0907",
+        "level": 2,
+        "name": {
+          "local": "Masasi  Township Authority",
+          "en": "Masasi  Township Authority",
+          "slug": "masasi-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.692",
+      "lon": "38.838"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0907113",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwenge",
+      "en": "Mwenge",
+      "slug": "mwenge"
+    },
+    "code": {
+      "id": "TZ0907113",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0907",
+      "level": 2,
+      "name": {
+        "local": "Masasi  Township Authority",
+        "en": "Masasi  Township Authority",
+        "slug": "masasi-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0907",
+        "level": 2,
+        "name": {
+          "local": "Masasi  Township Authority",
+          "en": "Masasi  Township Authority",
+          "slug": "masasi-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.82",
+      "lon": "38.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0907013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwenge Mtapika",
+      "en": "Mwenge Mtapika",
+      "slug": "mwenge-mtapika"
+    },
+    "code": {
+      "id": "TZ0907013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0907",
+      "level": 2,
+      "name": {
+        "local": "Masasi  Township Authority",
+        "en": "Masasi  Township Authority",
+        "slug": "masasi-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0907",
+        "level": 2,
+        "name": {
+          "local": "Masasi  Township Authority",
+          "en": "Masasi  Township Authority",
+          "slug": "masasi-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.734",
+      "lon": "38.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0907052",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyasa",
+      "en": "Nyasa",
+      "slug": "nyasa"
+    },
+    "code": {
+      "id": "TZ0907052",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0907",
+      "level": 2,
+      "name": {
+        "local": "Masasi  Township Authority",
+        "en": "Masasi  Township Authority",
+        "slug": "masasi-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0907",
+        "level": 2,
+        "name": {
+          "local": "Masasi  Township Authority",
+          "en": "Masasi  Township Authority",
+          "slug": "masasi-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.748",
+      "lon": "38.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0907123",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sululu",
+      "en": "Sululu",
+      "slug": "sululu"
+    },
+    "code": {
+      "id": "TZ0907123",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0907",
+      "level": 2,
+      "name": {
+        "local": "Masasi  Township Authority",
+        "en": "Masasi  Township Authority",
+        "slug": "masasi-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0907",
+        "level": 2,
+        "name": {
+          "local": "Masasi  Township Authority",
+          "en": "Masasi  Township Authority",
+          "slug": "masasi-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.788",
+      "lon": "38.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0907023",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Temeke",
+      "en": "Temeke",
+      "slug": "temeke"
+    },
+    "code": {
+      "id": "TZ0907023",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0907",
+      "level": 2,
+      "name": {
+        "local": "Masasi  Township Authority",
+        "en": "Masasi  Township Authority",
+        "slug": "masasi-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0907",
+        "level": 2,
+        "name": {
+          "local": "Masasi  Township Authority",
+          "en": "Masasi  Township Authority",
+          "slug": "masasi-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.67",
+      "lon": "38.75"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "TZ1904261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bugando",
+      "en": "Bugando",
+      "slug": "bugando"
+    },
+    "code": {
+      "id": "TZ1904261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.715",
+      "lon": "33.462"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bungulwa",
+      "en": "Bungulwa",
+      "slug": "bungulwa"
+    },
+    "code": {
+      "id": "TZ1904021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.773",
+      "lon": "33.296"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bupamwa",
+      "en": "Bupamwa",
+      "slug": "bupamwa"
+    },
+    "code": {
+      "id": "TZ1904211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.228",
+      "lon": "33.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Fukalo",
+      "en": "Fukalo",
+      "slug": "fukalo"
+    },
+    "code": {
+      "id": "TZ1904221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.202",
+      "lon": "33.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Hungumalwa",
+      "en": "Hungumalwa",
+      "slug": "hungumalwa"
+    },
+    "code": {
+      "id": "TZ1904171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.155",
+      "lon": "33.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igongwa",
+      "en": "Igongwa",
+      "slug": "igongwa"
+    },
+    "code": {
+      "id": "TZ1904241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.988",
+      "lon": "33.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904291",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilula",
+      "en": "Ilula",
+      "slug": "ilula"
+    },
+    "code": {
+      "id": "TZ1904291",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.264",
+      "lon": "33.361"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iseni",
+      "en": "Iseni",
+      "slug": "iseni"
+    },
+    "code": {
+      "id": "TZ1904081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.733",
+      "lon": "33.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kikubiji",
+      "en": "Kikubiji",
+      "slug": "kikubiji"
+    },
+    "code": {
+      "id": "TZ1904191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.354",
+      "lon": "33.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lyoma",
+      "en": "Lyoma",
+      "slug": "lyoma"
+    },
+    "code": {
+      "id": "TZ1904131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.017",
+      "lon": "33.436"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maligisu",
+      "en": "Maligisu",
+      "slug": "maligisu"
+    },
+    "code": {
+      "id": "TZ1904101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.815",
+      "lon": "33.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904123",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malya",
+      "en": "Malya",
+      "slug": "malya"
+    },
+    "code": {
+      "id": "TZ1904123",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.965",
+      "lon": "33.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mantare",
+      "en": "Mantare",
+      "slug": "mantare"
+    },
+    "code": {
+      "id": "TZ1904041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.694",
+      "lon": "33.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mhande",
+      "en": "Mhande",
+      "slug": "mhande"
+    },
+    "code": {
+      "id": "TZ1904201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.304",
+      "lon": "33.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwabomba",
+      "en": "Mwabomba",
+      "slug": "mwabomba"
+    },
+    "code": {
+      "id": "TZ1904061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.704",
+      "lon": "33.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwagi",
+      "en": "Mwagi",
+      "slug": "mwagi"
+    },
+    "code": {
+      "id": "TZ1904071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.808",
+      "lon": "33.371"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwakilambiti",
+      "en": "Mwakilambiti",
+      "slug": "mwakilambiti"
+    },
+    "code": {
+      "id": "TZ1904161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.182",
+      "lon": "33.362"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwamala",
+      "en": "Mwamala",
+      "slug": "mwamala"
+    },
+    "code": {
+      "id": "TZ1904181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.187",
+      "lon": "33.194"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwandu",
+      "en": "Mwandu",
+      "slug": "mwandu"
+    },
+    "code": {
+      "id": "TZ1904111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.88",
+      "lon": "33.445"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwang'halanga",
+      "en": "Mwang'halanga",
+      "slug": "mwanghalanga"
+    },
+    "code": {
+      "id": "TZ1904141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.039",
+      "lon": "33.344"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904281",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwankulwe",
+      "en": "Mwankulwe",
+      "slug": "mwankulwe"
+    },
+    "code": {
+      "id": "TZ1904281",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.132",
+      "lon": "33.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ng'hundi",
+      "en": "Ng'hundi",
+      "slug": "nghundi"
+    },
+    "code": {
+      "id": "TZ1904231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.061",
+      "lon": "33.244"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904252",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngudu",
+      "en": "Ngudu",
+      "slug": "ngudu"
+    },
+    "code": {
+      "id": "TZ1904252",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.949",
+      "lon": "33.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngulla",
+      "en": "Ngulla",
+      "slug": "ngulla"
+    },
+    "code": {
+      "id": "TZ1904051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.693",
+      "lon": "33.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkalalo",
+      "en": "Nkalalo",
+      "slug": "nkalalo"
+    },
+    "code": {
+      "id": "TZ1904271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.758",
+      "lon": "33.415"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyambiti",
+      "en": "Nyambiti",
+      "slug": "nyambiti"
+    },
+    "code": {
+      "id": "TZ1904091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.812",
+      "lon": "33.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamilama",
+      "en": "Nyamilama",
+      "slug": "nyamilama"
+    },
+    "code": {
+      "id": "TZ1904151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.099",
+      "lon": "33.352"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904301",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shilembo",
+      "en": "Shilembo",
+      "slug": "shilembo"
+    },
+    "code": {
+      "id": "TZ1904301",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.293",
+      "lon": "33.263"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sumve",
+      "en": "Sumve",
+      "slug": "sumve"
+    },
+    "code": {
+      "id": "TZ1904031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.771",
+      "lon": "33.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1904011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Walla",
+      "en": "Walla",
+      "slug": "walla"
+    },
+    "code": {
+      "id": "TZ1904011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1904",
+      "level": 2,
+      "name": {
+        "local": "Kwimba",
+        "en": "Kwimba",
+        "slug": "kwimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1904",
+        "level": 2,
+        "name": {
+          "local": "Kwimba",
+          "en": "Kwimba",
+          "slug": "kwimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.845",
+      "lon": "33.327"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

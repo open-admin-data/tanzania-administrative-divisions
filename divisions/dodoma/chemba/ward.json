@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "TZ0107111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chandama",
+      "en": "Chandama",
+      "slug": "chandama"
+    },
+    "code": {
+      "id": "TZ0107111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0107",
+      "level": 2,
+      "name": {
+        "local": "Chemba",
+        "en": "Chemba",
+        "slug": "chemba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0107",
+        "level": 2,
+        "name": {
+          "local": "Chemba",
+          "en": "Chemba",
+          "slug": "chemba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.162",
+      "lon": "36.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0107131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chemba",
+      "en": "Chemba",
+      "slug": "chemba"
+    },
+    "code": {
+      "id": "TZ0107131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0107",
+      "level": 2,
+      "name": {
+        "local": "Chemba",
+        "en": "Chemba",
+        "slug": "chemba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0107",
+        "level": 2,
+        "name": {
+          "local": "Chemba",
+          "en": "Chemba",
+          "slug": "chemba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.299",
+      "lon": "35.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0107051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Churuku",
+      "en": "Churuku",
+      "slug": "churuku"
+    },
+    "code": {
+      "id": "TZ0107051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0107",
+      "level": 2,
+      "name": {
+        "local": "Chemba",
+        "en": "Chemba",
+        "slug": "chemba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0107",
+        "level": 2,
+        "name": {
+          "local": "Chemba",
+          "en": "Chemba",
+          "slug": "chemba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.012",
+      "lon": "36.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0107081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dalai",
+      "en": "Dalai",
+      "slug": "dalai"
+    },
+    "code": {
+      "id": "TZ0107081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0107",
+      "level": 2,
+      "name": {
+        "local": "Chemba",
+        "en": "Chemba",
+        "slug": "chemba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0107",
+        "level": 2,
+        "name": {
+          "local": "Chemba",
+          "en": "Chemba",
+          "slug": "chemba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.007",
+      "lon": "35.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0107161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Farkwa",
+      "en": "Farkwa",
+      "slug": "farkwa"
+    },
+    "code": {
+      "id": "TZ0107161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0107",
+      "level": 2,
+      "name": {
+        "local": "Chemba",
+        "en": "Chemba",
+        "slug": "chemba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0107",
+        "level": 2,
+        "name": {
+          "local": "Chemba",
+          "en": "Chemba",
+          "slug": "chemba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.405",
+      "lon": "35.515"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0107121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Goima",
+      "en": "Goima",
+      "slug": "goima"
+    },
+    "code": {
+      "id": "TZ0107121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0107",
+      "level": 2,
+      "name": {
+        "local": "Chemba",
+        "en": "Chemba",
+        "slug": "chemba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0107",
+        "level": 2,
+        "name": {
+          "local": "Chemba",
+          "en": "Chemba",
+          "slug": "chemba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.12",
+      "lon": "35.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0107151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gwandi",
+      "en": "Gwandi",
+      "slug": "gwandi"
+    },
+    "code": {
+      "id": "TZ0107151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0107",
+      "level": 2,
+      "name": {
+        "local": "Chemba",
+        "en": "Chemba",
+        "slug": "chemba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0107",
+        "level": 2,
+        "name": {
+          "local": "Chemba",
+          "en": "Chemba",
+          "slug": "chemba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.382",
+      "lon": "35.725"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0107091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Jangalo",
+      "en": "Jangalo",
+      "slug": "jangalo"
+    },
+    "code": {
+      "id": "TZ0107091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0107",
+      "level": 2,
+      "name": {
+        "local": "Chemba",
+        "en": "Chemba",
+        "slug": "chemba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0107",
+        "level": 2,
+        "name": {
+          "local": "Chemba",
+          "en": "Chemba",
+          "slug": "chemba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.015",
+      "lon": "36.249"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0107041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kimaha",
+      "en": "Kimaha",
+      "slug": "kimaha"
+    },
+    "code": {
+      "id": "TZ0107041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0107",
+      "level": 2,
+      "name": {
+        "local": "Chemba",
+        "en": "Chemba",
+        "slug": "chemba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0107",
+        "level": 2,
+        "name": {
+          "local": "Chemba",
+          "en": "Chemba",
+          "slug": "chemba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.331",
+      "lon": "36.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0107191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwamtoro",
+      "en": "Kwamtoro",
+      "slug": "kwamtoro"
+    },
+    "code": {
+      "id": "TZ0107191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0107",
+      "level": 2,
+      "name": {
+        "local": "Chemba",
+        "en": "Chemba",
+        "slug": "chemba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0107",
+        "level": 2,
+        "name": {
+          "local": "Chemba",
+          "en": "Chemba",
+          "slug": "chemba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.19",
+      "lon": "35.501"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0107201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lalta",
+      "en": "Lalta",
+      "slug": "lalta"
+    },
+    "code": {
+      "id": "TZ0107201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0107",
+      "level": 2,
+      "name": {
+        "local": "Chemba",
+        "en": "Chemba",
+        "slug": "chemba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0107",
+        "level": 2,
+        "name": {
+          "local": "Chemba",
+          "en": "Chemba",
+          "slug": "chemba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.033",
+      "lon": "35.349"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0107011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makorongo",
+      "en": "Makorongo",
+      "slug": "makorongo"
+    },
+    "code": {
+      "id": "TZ0107011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0107",
+      "level": 2,
+      "name": {
+        "local": "Chemba",
+        "en": "Chemba",
+        "slug": "chemba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0107",
+        "level": 2,
+        "name": {
+          "local": "Chemba",
+          "en": "Chemba",
+          "slug": "chemba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.561",
+      "lon": "35.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0107071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mondo",
+      "en": "Mondo",
+      "slug": "mondo"
+    },
+    "code": {
+      "id": "TZ0107071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0107",
+      "level": 2,
+      "name": {
+        "local": "Chemba",
+        "en": "Chemba",
+        "slug": "chemba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0107",
+        "level": 2,
+        "name": {
+          "local": "Chemba",
+          "en": "Chemba",
+          "slug": "chemba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.002",
+      "lon": "35.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0107171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpendo",
+      "en": "Mpendo",
+      "slug": "mpendo"
+    },
+    "code": {
+      "id": "TZ0107171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0107",
+      "level": 2,
+      "name": {
+        "local": "Chemba",
+        "en": "Chemba",
+        "slug": "chemba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0107",
+        "level": 2,
+        "name": {
+          "local": "Chemba",
+          "en": "Chemba",
+          "slug": "chemba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.568",
+      "lon": "35.328"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0107103",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mrijo",
+      "en": "Mrijo",
+      "slug": "mrijo"
+    },
+    "code": {
+      "id": "TZ0107103",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0107",
+      "level": 2,
+      "name": {
+        "local": "Chemba",
+        "en": "Chemba",
+        "slug": "chemba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0107",
+        "level": 2,
+        "name": {
+          "local": "Chemba",
+          "en": "Chemba",
+          "slug": "chemba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.177",
+      "lon": "36.259"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0107031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msaada",
+      "en": "Msaada",
+      "slug": "msaada"
+    },
+    "code": {
+      "id": "TZ0107031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0107",
+      "level": 2,
+      "name": {
+        "local": "Chemba",
+        "en": "Chemba",
+        "slug": "chemba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0107",
+        "level": 2,
+        "name": {
+          "local": "Chemba",
+          "en": "Chemba",
+          "slug": "chemba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.332",
+      "lon": "36.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0107021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ovada",
+      "en": "Ovada",
+      "slug": "ovada"
+    },
+    "code": {
+      "id": "TZ0107021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0107",
+      "level": 2,
+      "name": {
+        "local": "Chemba",
+        "en": "Chemba",
+        "slug": "chemba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0107",
+        "level": 2,
+        "name": {
+          "local": "Chemba",
+          "en": "Chemba",
+          "slug": "chemba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.185",
+      "lon": "35.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0107141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Paranga",
+      "en": "Paranga",
+      "slug": "paranga"
+    },
+    "code": {
+      "id": "TZ0107141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0107",
+      "level": 2,
+      "name": {
+        "local": "Chemba",
+        "en": "Chemba",
+        "slug": "chemba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0107",
+        "level": 2,
+        "name": {
+          "local": "Chemba",
+          "en": "Chemba",
+          "slug": "chemba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.133",
+      "lon": "35.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0107181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sanzawa",
+      "en": "Sanzawa",
+      "slug": "sanzawa"
+    },
+    "code": {
+      "id": "TZ0107181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0107",
+      "level": 2,
+      "name": {
+        "local": "Chemba",
+        "en": "Chemba",
+        "slug": "chemba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0107",
+        "level": 2,
+        "name": {
+          "local": "Chemba",
+          "en": "Chemba",
+          "slug": "chemba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.369",
+      "lon": "35.318"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0107061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Songoro",
+      "en": "Songoro",
+      "slug": "songoro"
+    },
+    "code": {
+      "id": "TZ0107061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0107",
+      "level": 2,
+      "name": {
+        "local": "Chemba",
+        "en": "Chemba",
+        "slug": "chemba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0107",
+        "level": 2,
+        "name": {
+          "local": "Chemba",
+          "en": "Chemba",
+          "slug": "chemba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.119",
+      "lon": "36.073"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

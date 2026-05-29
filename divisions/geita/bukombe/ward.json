@@ -1,0 +1,704 @@
+[
+  {
+    "id": "TZ2504111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bugelenga",
+      "en": "Bugelenga",
+      "slug": "bugelenga"
+    },
+    "code": {
+      "id": "TZ2504111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2504",
+      "level": 2,
+      "name": {
+        "local": "Bukombe",
+        "en": "Bukombe",
+        "slug": "bukombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2504",
+        "level": 2,
+        "name": {
+          "local": "Bukombe",
+          "en": "Bukombe",
+          "slug": "bukombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.646",
+      "lon": "32.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2504101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bukombe",
+      "en": "Bukombe",
+      "slug": "bukombe"
+    },
+    "code": {
+      "id": "TZ2504101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2504",
+      "level": 2,
+      "name": {
+        "local": "Bukombe",
+        "en": "Bukombe",
+        "slug": "bukombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2504",
+        "level": 2,
+        "name": {
+          "local": "Bukombe",
+          "en": "Bukombe",
+          "slug": "bukombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.547",
+      "lon": "32.071"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2504051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Busonzo",
+      "en": "Busonzo",
+      "slug": "busonzo"
+    },
+    "code": {
+      "id": "TZ2504051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2504",
+      "level": 2,
+      "name": {
+        "local": "Bukombe",
+        "en": "Bukombe",
+        "slug": "bukombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2504",
+        "level": 2,
+        "name": {
+          "local": "Bukombe",
+          "en": "Bukombe",
+          "slug": "bukombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.222",
+      "lon": "31.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2504071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Butinzya",
+      "en": "Butinzya",
+      "slug": "butinzya"
+    },
+    "code": {
+      "id": "TZ2504071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2504",
+      "level": 2,
+      "name": {
+        "local": "Bukombe",
+        "en": "Bukombe",
+        "slug": "bukombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2504",
+        "level": 2,
+        "name": {
+          "local": "Bukombe",
+          "en": "Bukombe",
+          "slug": "bukombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.36",
+      "lon": "31.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2504133",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igulwa",
+      "en": "Igulwa",
+      "slug": "igulwa"
+    },
+    "code": {
+      "id": "TZ2504133",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2504",
+      "level": 2,
+      "name": {
+        "local": "Bukombe",
+        "en": "Bukombe",
+        "slug": "bukombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2504",
+        "level": 2,
+        "name": {
+          "local": "Bukombe",
+          "en": "Bukombe",
+          "slug": "bukombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.492",
+      "lon": "31.814"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2504121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iyogelo",
+      "en": "Iyogelo",
+      "slug": "iyogelo"
+    },
+    "code": {
+      "id": "TZ2504121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2504",
+      "level": 2,
+      "name": {
+        "local": "Bukombe",
+        "en": "Bukombe",
+        "slug": "bukombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2504",
+        "level": 2,
+        "name": {
+          "local": "Bukombe",
+          "en": "Bukombe",
+          "slug": "bukombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.985",
+      "lon": "31.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2504091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lyambamgongo",
+      "en": "Lyambamgongo",
+      "slug": "lyambamgongo"
+    },
+    "code": {
+      "id": "TZ2504091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2504",
+      "level": 2,
+      "name": {
+        "local": "Bukombe",
+        "en": "Bukombe",
+        "slug": "bukombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2504",
+        "level": 2,
+        "name": {
+          "local": "Bukombe",
+          "en": "Bukombe",
+          "slug": "bukombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.475",
+      "lon": "32.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2504031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namonge",
+      "en": "Namonge",
+      "slug": "namonge"
+    },
+    "code": {
+      "id": "TZ2504031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2504",
+      "level": 2,
+      "name": {
+        "local": "Bukombe",
+        "en": "Bukombe",
+        "slug": "bukombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2504",
+        "level": 2,
+        "name": {
+          "local": "Bukombe",
+          "en": "Bukombe",
+          "slug": "bukombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.634",
+      "lon": "31.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2504061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ng'anzo",
+      "en": "Ng'anzo",
+      "slug": "nganzo"
+    },
+    "code": {
+      "id": "TZ2504061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2504",
+      "level": 2,
+      "name": {
+        "local": "Bukombe",
+        "en": "Bukombe",
+        "slug": "bukombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2504",
+        "level": 2,
+        "name": {
+          "local": "Bukombe",
+          "en": "Bukombe",
+          "slug": "bukombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.338",
+      "lon": "31.77"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2504021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Runzewe Magharibi",
+      "en": "Runzewe Magharibi",
+      "slug": "runzewe-magharibi"
+    },
+    "code": {
+      "id": "TZ2504021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2504",
+      "level": 2,
+      "name": {
+        "local": "Bukombe",
+        "en": "Bukombe",
+        "slug": "bukombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2504",
+        "level": 2,
+        "name": {
+          "local": "Bukombe",
+          "en": "Bukombe",
+          "slug": "bukombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.816",
+      "lon": "31.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2504011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Runzewe Mashariki",
+      "en": "Runzewe Mashariki",
+      "slug": "runzewe-mashariki"
+    },
+    "code": {
+      "id": "TZ2504011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2504",
+      "level": 2,
+      "name": {
+        "local": "Bukombe",
+        "en": "Bukombe",
+        "slug": "bukombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2504",
+        "level": 2,
+        "name": {
+          "local": "Bukombe",
+          "en": "Bukombe",
+          "slug": "bukombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.575",
+      "lon": "31.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2504081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ushirombo",
+      "en": "Ushirombo",
+      "slug": "ushirombo"
+    },
+    "code": {
+      "id": "TZ2504081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2504",
+      "level": 2,
+      "name": {
+        "local": "Bukombe",
+        "en": "Bukombe",
+        "slug": "bukombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2504",
+        "level": 2,
+        "name": {
+          "local": "Bukombe",
+          "en": "Bukombe",
+          "slug": "bukombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.503",
+      "lon": "31.857"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2504043",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uyovu",
+      "en": "Uyovu",
+      "slug": "uyovu"
+    },
+    "code": {
+      "id": "TZ2504043",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2504",
+      "level": 2,
+      "name": {
+        "local": "Bukombe",
+        "en": "Bukombe",
+        "slug": "bukombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2504",
+        "level": 2,
+        "name": {
+          "local": "Bukombe",
+          "en": "Bukombe",
+          "slug": "bukombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.323",
+      "lon": "31.498"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "TZ0102141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Berege",
+      "en": "Berege",
+      "slug": "berege"
+    },
+    "code": {
+      "id": "TZ0102141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.507",
+      "lon": "36.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102291",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chipogoro",
+      "en": "Chipogoro",
+      "slug": "chipogoro"
+    },
+    "code": {
+      "id": "TZ0102291",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.842",
+      "lon": "36.048"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chitemo",
+      "en": "Chitemo",
+      "slug": "chitemo"
+    },
+    "code": {
+      "id": "TZ0102221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.558",
+      "lon": "36.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chunyu",
+      "en": "Chunyu",
+      "slug": "chunyu"
+    },
+    "code": {
+      "id": "TZ0102151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.347",
+      "lon": "36.279"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Galigali",
+      "en": "Galigali",
+      "slug": "galigali"
+    },
+    "code": {
+      "id": "TZ0102271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.996",
+      "lon": "36.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Godegode",
+      "en": "Godegode",
+      "slug": "godegode"
+    },
+    "code": {
+      "id": "TZ0102171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.573",
+      "lon": "36.579"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gulwe",
+      "en": "Gulwe",
+      "slug": "gulwe"
+    },
+    "code": {
+      "id": "TZ0102201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.449",
+      "lon": "36.399"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ipera",
+      "en": "Ipera",
+      "slug": "ipera"
+    },
+    "code": {
+      "id": "TZ0102091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.113",
+      "lon": "36.423"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iwondo",
+      "en": "Iwondo",
+      "slug": "iwondo"
+    },
+    "code": {
+      "id": "TZ0102231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.635",
+      "lon": "36.045"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102053",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibakwe",
+      "en": "Kibakwe",
+      "slug": "kibakwe"
+    },
+    "code": {
+      "id": "TZ0102053",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.688",
+      "lon": "36.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kimagai",
+      "en": "Kimagai",
+      "slug": "kimagai"
+    },
+    "code": {
+      "id": "TZ0102041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.506",
+      "lon": "36.556"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kingiti",
+      "en": "Kingiti",
+      "slug": "kingiti"
+    },
+    "code": {
+      "id": "TZ0102241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.591",
+      "lon": "36.395"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lufu",
+      "en": "Lufu",
+      "slug": "lufu"
+    },
+    "code": {
+      "id": "TZ0102251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.824",
+      "lon": "36.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luhundwa",
+      "en": "Luhundwa",
+      "slug": "luhundwa"
+    },
+    "code": {
+      "id": "TZ0102071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.793",
+      "lon": "36.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lumuma",
+      "en": "Lumuma",
+      "slug": "lumuma"
+    },
+    "code": {
+      "id": "TZ0102061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.778",
+      "lon": "36.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lupeta",
+      "en": "Lupeta",
+      "slug": "lupeta"
+    },
+    "code": {
+      "id": "TZ0102191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.394",
+      "lon": "36.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102301",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malolo",
+      "en": "Malolo",
+      "slug": "malolo"
+    },
+    "code": {
+      "id": "TZ0102301",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.288",
+      "lon": "36.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Massa",
+      "en": "Massa",
+      "slug": "massa"
+    },
+    "code": {
+      "id": "TZ0102081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.988",
+      "lon": "36.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matomondo",
+      "en": "Matomondo",
+      "slug": "matomondo"
+    },
+    "code": {
+      "id": "TZ0102031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.476",
+      "lon": "36.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mazae",
+      "en": "Mazae",
+      "slug": "mazae"
+    },
+    "code": {
+      "id": "TZ0102011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.318",
+      "lon": "36.412"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbuga",
+      "en": "Mbuga",
+      "slug": "mbuga"
+    },
+    "code": {
+      "id": "TZ0102161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.954",
+      "lon": "36.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mima",
+      "en": "Mima",
+      "slug": "mima"
+    },
+    "code": {
+      "id": "TZ0102131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.595",
+      "lon": "36.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mlunduzi",
+      "en": "Mlunduzi",
+      "slug": "mlunduzi"
+    },
+    "code": {
+      "id": "TZ0102111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.825",
+      "lon": "36.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102183",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpwapwa",
+      "en": "Mpwapwa",
+      "slug": "mpwapwa"
+    },
+    "code": {
+      "id": "TZ0102183",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.332",
+      "lon": "36.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102281",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtera",
+      "en": "Mtera",
+      "slug": "mtera"
+    },
+    "code": {
+      "id": "TZ0102281",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.038",
+      "lon": "35.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nghambi",
+      "en": "Nghambi",
+      "slug": "nghambi"
+    },
+    "code": {
+      "id": "TZ0102211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.207",
+      "lon": "36.311"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Pwaga",
+      "en": "Pwaga",
+      "slug": "pwaga"
+    },
+    "code": {
+      "id": "TZ0102261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.72",
+      "lon": "36.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rudi",
+      "en": "Rudi",
+      "slug": "rudi"
+    },
+    "code": {
+      "id": "TZ0102101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.04",
+      "lon": "36.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102023",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Vingh'awe",
+      "en": "Vingh'awe",
+      "slug": "vinghawe"
+    },
+    "code": {
+      "id": "TZ0102023",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.402",
+      "lon": "36.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0102121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Wotta",
+      "en": "Wotta",
+      "slug": "wotta"
+    },
+    "code": {
+      "id": "TZ0102121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0102",
+      "level": 2,
+      "name": {
+        "local": "Mpwapwa",
+        "en": "Mpwapwa",
+        "slug": "mpwapwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0102",
+        "level": 2,
+        "name": {
+          "local": "Mpwapwa",
+          "en": "Mpwapwa",
+          "slug": "mpwapwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.737",
+      "lon": "36.287"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

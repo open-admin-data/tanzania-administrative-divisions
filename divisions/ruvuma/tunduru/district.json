@@ -1,0 +1,47 @@
+{
+  "id": "TZ1001",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tunduru",
+    "en": "Tunduru",
+    "slug": "tunduru"
+  },
+  "code": {
+    "id": "TZ1001",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ10",
+    "level": 1,
+    "name": {
+      "local": "Ruvuma",
+      "en": "Ruvuma",
+      "slug": "ruvuma"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ10",
+      "level": 1,
+      "name": {
+        "local": "Ruvuma",
+        "en": "Ruvuma",
+        "slug": "ruvuma"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 35
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-10.895",
+    "lon": "37.322"
+  },
+  "metadata": {},
+  "source": {}
+}

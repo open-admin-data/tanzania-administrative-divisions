@@ -1,0 +1,47 @@
+{
+  "id": "TZ2605",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ileje",
+    "en": "Ileje",
+    "slug": "ileje"
+  },
+  "code": {
+    "id": "TZ2605",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ26",
+    "level": 1,
+    "name": {
+      "local": "Songwe",
+      "en": "Songwe",
+      "slug": "songwe"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ26",
+      "level": 1,
+      "name": {
+        "local": "Songwe",
+        "en": "Songwe",
+        "slug": "songwe"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 18
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-9.39",
+    "lon": "33.282"
+  },
+  "metadata": {},
+  "source": {}
+}

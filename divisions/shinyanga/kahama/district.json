@@ -1,0 +1,47 @@
+{
+  "id": "TZ1704",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kahama",
+    "en": "Kahama",
+    "slug": "kahama"
+  },
+  "code": {
+    "id": "TZ1704",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ17",
+    "level": 1,
+    "name": {
+      "local": "Shinyanga",
+      "en": "Shinyanga",
+      "slug": "shinyanga"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ17",
+      "level": 1,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 35
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-3.76",
+    "lon": "32.341"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,30 @@
+{
+  "id": "TZ09",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Mtwara",
+    "en": "Mtwara",
+    "slug": "mtwara"
+  },
+  "code": {
+    "id": "TZ09",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 7,
+    "ward": 149
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-10.771",
+    "lon": "39.222"
+  },
+  "metadata": {},
+  "source": {}
+}

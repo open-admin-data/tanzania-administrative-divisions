@@ -1,0 +1,7 @@
+id,name.local,name.en,name.slug,code.id,children_count.ward,geo.lat,geo.lon
+TZ1201,Chunya,Chunya,chunya,TZ1201,16,-7.806,33.582
+TZ1203,Kyela,Kyela,kyela,TZ1203,20,-9.544,33.879
+TZ1207,Mbarali,Mbarali,mbarali,TZ1207,20,-8.278,34.259
+TZ1202,Mbeya,Mbeya,mbeya,TZ1202,25,-8.971,33.419
+TZ1208,Mbeya Urban,Mbeya Urban,mbeya-urban,TZ1208,36,-8.905,33.475
+TZ1204,Rungwe,Rungwe,rungwe,TZ1204,37,-9.236,33.706

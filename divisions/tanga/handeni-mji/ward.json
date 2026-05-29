@@ -1,0 +1,650 @@
+[
+  {
+    "id": "TZ0410102",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chanika",
+      "en": "Chanika",
+      "slug": "chanika"
+    },
+    "code": {
+      "id": "TZ0410102",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0410",
+      "level": 2,
+      "name": {
+        "local": "Handeni Mji",
+        "en": "Handeni Mji",
+        "slug": "handeni-mji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0410",
+        "level": 2,
+        "name": {
+          "local": "Handeni Mji",
+          "en": "Handeni Mji",
+          "slug": "handeni-mji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.439",
+      "lon": "38.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0410072",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kideleko",
+      "en": "Kideleko",
+      "slug": "kideleko"
+    },
+    "code": {
+      "id": "TZ0410072",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0410",
+      "level": 2,
+      "name": {
+        "local": "Handeni Mji",
+        "en": "Handeni Mji",
+        "slug": "handeni-mji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0410",
+        "level": 2,
+        "name": {
+          "local": "Handeni Mji",
+          "en": "Handeni Mji",
+          "slug": "handeni-mji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.49",
+      "lon": "37.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0410042",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Konje",
+      "en": "Konje",
+      "slug": "konje"
+    },
+    "code": {
+      "id": "TZ0410042",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0410",
+      "level": 2,
+      "name": {
+        "local": "Handeni Mji",
+        "en": "Handeni Mji",
+        "slug": "handeni-mji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0410",
+        "level": 2,
+        "name": {
+          "local": "Handeni Mji",
+          "en": "Handeni Mji",
+          "slug": "handeni-mji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.417",
+      "lon": "38.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0410082",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwamagome",
+      "en": "Kwamagome",
+      "slug": "kwamagome"
+    },
+    "code": {
+      "id": "TZ0410082",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0410",
+      "level": 2,
+      "name": {
+        "local": "Handeni Mji",
+        "en": "Handeni Mji",
+        "slug": "handeni-mji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0410",
+        "level": 2,
+        "name": {
+          "local": "Handeni Mji",
+          "en": "Handeni Mji",
+          "slug": "handeni-mji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.566",
+      "lon": "37.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0410122",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwediyamba",
+      "en": "Kwediyamba",
+      "slug": "kwediyamba"
+    },
+    "code": {
+      "id": "TZ0410122",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0410",
+      "level": 2,
+      "name": {
+        "local": "Handeni Mji",
+        "en": "Handeni Mji",
+        "slug": "handeni-mji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0410",
+        "level": 2,
+        "name": {
+          "local": "Handeni Mji",
+          "en": "Handeni Mji",
+          "slug": "handeni-mji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.429",
+      "lon": "37.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0410022",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwenjugo",
+      "en": "Kwenjugo",
+      "slug": "kwenjugo"
+    },
+    "code": {
+      "id": "TZ0410022",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0410",
+      "level": 2,
+      "name": {
+        "local": "Handeni Mji",
+        "en": "Handeni Mji",
+        "slug": "handeni-mji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0410",
+        "level": 2,
+        "name": {
+          "local": "Handeni Mji",
+          "en": "Handeni Mji",
+          "slug": "handeni-mji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.384",
+      "lon": "38.029"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0410032",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mabanda",
+      "en": "Mabanda",
+      "slug": "mabanda"
+    },
+    "code": {
+      "id": "TZ0410032",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0410",
+      "level": 2,
+      "name": {
+        "local": "Handeni Mji",
+        "en": "Handeni Mji",
+        "slug": "handeni-mji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0410",
+        "level": 2,
+        "name": {
+          "local": "Handeni Mji",
+          "en": "Handeni Mji",
+          "slug": "handeni-mji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.324",
+      "lon": "38.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0410012",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malezi",
+      "en": "Malezi",
+      "slug": "malezi"
+    },
+    "code": {
+      "id": "TZ0410012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0410",
+      "level": 2,
+      "name": {
+        "local": "Handeni Mji",
+        "en": "Handeni Mji",
+        "slug": "handeni-mji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0410",
+        "level": 2,
+        "name": {
+          "local": "Handeni Mji",
+          "en": "Handeni Mji",
+          "slug": "handeni-mji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.333",
+      "lon": "38"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0410112",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mdoe",
+      "en": "Mdoe",
+      "slug": "mdoe"
+    },
+    "code": {
+      "id": "TZ0410112",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0410",
+      "level": 2,
+      "name": {
+        "local": "Handeni Mji",
+        "en": "Handeni Mji",
+        "slug": "handeni-mji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0410",
+        "level": 2,
+        "name": {
+          "local": "Handeni Mji",
+          "en": "Handeni Mji",
+          "slug": "handeni-mji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.43",
+      "lon": "38.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0410052",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mlimani",
+      "en": "Mlimani",
+      "slug": "mlimani"
+    },
+    "code": {
+      "id": "TZ0410052",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0410",
+      "level": 2,
+      "name": {
+        "local": "Handeni Mji",
+        "en": "Handeni Mji",
+        "slug": "handeni-mji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0410",
+        "level": 2,
+        "name": {
+          "local": "Handeni Mji",
+          "en": "Handeni Mji",
+          "slug": "handeni-mji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.446",
+      "lon": "38.078"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0410062",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msasa",
+      "en": "Msasa",
+      "slug": "msasa"
+    },
+    "code": {
+      "id": "TZ0410062",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0410",
+      "level": 2,
+      "name": {
+        "local": "Handeni Mji",
+        "en": "Handeni Mji",
+        "slug": "handeni-mji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0410",
+        "level": 2,
+        "name": {
+          "local": "Handeni Mji",
+          "en": "Handeni Mji",
+          "slug": "handeni-mji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.491",
+      "lon": "38.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0410092",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Vibaoni",
+      "en": "Vibaoni",
+      "slug": "vibaoni"
+    },
+    "code": {
+      "id": "TZ0410092",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0410",
+      "level": 2,
+      "name": {
+        "local": "Handeni Mji",
+        "en": "Handeni Mji",
+        "slug": "handeni-mji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0410",
+        "level": 2,
+        "name": {
+          "local": "Handeni Mji",
+          "en": "Handeni Mji",
+          "slug": "handeni-mji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.444",
+      "lon": "38.029"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

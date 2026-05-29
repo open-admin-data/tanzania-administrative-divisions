@@ -1,0 +1,30 @@
+{
+  "id": "TZ54",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Kaskazini Pemba",
+    "en": "Kaskazini Pemba",
+    "slug": "kaskazini-pemba"
+  },
+  "code": {
+    "id": "TZ54",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 2,
+    "ward": 59
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.036",
+    "lon": "39.753"
+  },
+  "metadata": {},
+  "source": {}
+}

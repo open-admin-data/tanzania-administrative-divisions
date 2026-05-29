@@ -1,0 +1,640 @@
+# Mtwara — Tanzania Administrative Divisions
+
+> 7 districts, 149 wards
+> Code: TZ09
+> Coordinates: -10.771, 39.222
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Masasi
+
+Code: TZ0903, Coordinates: -10.762, 38.821
+Wards: 22
+
+#### Chigugu
+
+Code: TZ0903071, Coordinates: -10.572, 38.922
+
+#### Chikolopola
+
+Code: TZ0903211, Coordinates: -11.066, 39.327
+
+#### Chiungutwa
+
+Code: TZ0903143, Coordinates: -10.908, 38.942
+
+#### Chiwale
+
+Code: TZ0903041, Coordinates: -10.582, 38.618
+
+#### Chiwata
+
+Code: TZ0903101, Coordinates: -10.607, 39.016
+
+#### Lipumburu
+
+Code: TZ0903161, Coordinates: -11.042, 38.867
+
+#### Lukuledi
+
+Code: TZ0903053, Coordinates: -10.605, 38.795
+
+#### Lulindi
+
+Code: TZ0903223, Coordinates: -10.849, 39.124
+
+#### Mbuyuni
+
+Code: TZ0903151, Coordinates: -10.941, 39.042
+
+#### Mchauru
+
+Code: TZ0903191, Coordinates: -11.031, 39.159
+
+#### Mkululu
+
+Code: TZ0903121, Coordinates: -10.802, 39.104
+
+#### Mkundi
+
+Code: TZ0903111, Coordinates: -10.756, 39.077
+
+#### Mlingula
+
+Code: TZ0903031, Coordinates: -10.715, 38.653
+
+#### Mnavira
+
+Code: TZ0903201, Coordinates: -11.067, 39.256
+
+#### Mpanyani
+
+Code: TZ0903061, Coordinates: -10.539, 38.703
+
+#### Mwena
+
+Code: TZ0903083, Coordinates: -10.514, 39.005
+
+#### Namajani
+
+Code: TZ0903021, Coordinates: -10.751, 38.614
+
+#### Namalenga
+
+Code: TZ0903183, Coordinates: -10.9, 39.14
+
+#### Namatutwe
+
+Code: TZ0903011, Coordinates: -10.689, 38.438
+
+#### Nanganga
+
+Code: TZ0903093, Coordinates: -10.449, 39.163
+
+#### Nanjota
+
+Code: TZ0903131, Coordinates: -10.8, 38.99
+
+#### Sindano
+
+Code: TZ0903171, Coordinates: -11.063, 39.051
+
+### Masasi  Township Authority
+
+Code: TZ0907, Coordinates: -10.751, 38.879
+Wards: 12
+
+#### Jida
+
+Code: TZ0907092, Coordinates: -10.705, 38.819
+
+#### Marika
+
+Code: TZ0907063, Coordinates: -10.783, 38.896
+
+#### Migongo
+
+Code: TZ0907102, Coordinates: -10.711, 38.786
+
+#### Mkomaindo
+
+Code: TZ0907072, Coordinates: -10.731, 38.787
+
+#### Mkuti
+
+Code: TZ0907032, Coordinates: -10.725, 38.819
+
+#### Mpindimbi
+
+Code: TZ0907043, Coordinates: -10.687, 38.974
+
+#### Mtandi
+
+Code: TZ0907082, Coordinates: -10.692, 38.838
+
+#### Mwenge
+
+Code: TZ0907113, Coordinates: -10.82, 38.799
+
+#### Mwenge Mtapika
+
+Code: TZ0907013, Coordinates: -10.734, 38.741
+
+#### Nyasa
+
+Code: TZ0907052, Coordinates: -10.748, 38.812
+
+#### Sululu
+
+Code: TZ0907123, Coordinates: -10.788, 38.705
+
+#### Temeke
+
+Code: TZ0907023, Coordinates: -10.67, 38.75
+
+### Mtwara
+
+Code: TZ0901, Coordinates: -10.477, 40.045
+Wards: 28
+
+#### Chawi
+
+Code: TZ0901171, Coordinates: -10.574, 40.124
+
+#### Dihimba
+
+Code: TZ0901111, Coordinates: -10.451, 39.941
+
+#### Kiromba
+
+Code: TZ0901061, Coordinates: -10.646, 40.035
+
+#### Kitaya
+
+Code: TZ0901051, Coordinates: -10.617, 40.207
+
+#### Kitere
+
+Code: TZ0901131, Coordinates: -10.333, 39.771
+
+#### Kiyanga
+
+Code: TZ0901251, Coordinates: -10.699, 39.968
+
+#### Libobe
+
+Code: TZ0901191, Coordinates: -10.312, 39.837
+
+#### Madimba
+
+Code: TZ0901013, Coordinates: -10.358, 40.33
+
+#### Mahurunga
+
+Code: TZ0901041, Coordinates: -10.524, 40.313
+
+#### Mayanga
+
+Code: TZ0901151, Coordinates: -10.307, 40.074
+
+#### Mbawala
+
+Code: TZ0901221, Coordinates: -10.449, 40.145
+
+#### Mbembaleo
+
+Code: TZ0901271, Coordinates: -10.691, 39.885
+
+#### Milango Minne
+
+Code: TZ0901261, Coordinates: -10.744, 39.845
+
+#### Mnima
+
+Code: TZ0901121, Coordinates: -10.433, 39.805
+
+#### Mpapura
+
+Code: TZ0901201, Coordinates: -10.27, 39.931
+
+#### Msanga Mkuu
+
+Code: TZ0901231, Coordinates: -10.279, 40.283
+
+#### Mtimbwilimbwi
+
+Code: TZ0901281, Coordinates: -10.599, 39.862
+
+#### Mtiniko
+
+Code: TZ0901101, Coordinates: -10.591, 39.97
+
+#### Muungano
+
+Code: TZ0901211, Coordinates: -10.344, 39.957
+
+#### Namtumbuka
+
+Code: TZ0901181, Coordinates: -10.777, 39.969
+
+#### Nanguruwe
+
+Code: TZ0901031, Coordinates: -10.47, 40.046
+
+#### Nanyamba
+
+Code: TZ0901093, Coordinates: -10.686, 39.797
+
+#### Naumbu
+
+Code: TZ0901161, Coordinates: -10.194, 40.053
+
+#### Ndumbwe
+
+Code: TZ0901141, Coordinates: -10.254, 39.974
+
+#### Nitekela
+
+Code: TZ0901081, Coordinates: -10.648, 39.717
+
+#### Njengwa
+
+Code: TZ0901071, Coordinates: -10.559, 39.764
+
+#### Tangazo
+
+Code: TZ0901241, Coordinates: -10.486, 40.295
+
+#### Ziwani
+
+Code: TZ0901021, Coordinates: -10.372, 40.237
+
+### Mtwara Urban
+
+Code: TZ0905, Coordinates: -10.316, 40.148
+Wards: 15
+
+#### Chikongola
+
+Code: TZ0905022, Coordinates: -10.289, 40.184
+
+#### Chuno
+
+Code: TZ0905072, Coordinates: -10.274, 40.164
+
+#### Jangwani
+
+Code: TZ0905083, Coordinates: -10.299, 40.087
+
+#### Kisungule
+
+Code: TZ0905092, Coordinates: -10.298, 40.106
+
+#### Likombe
+
+Code: TZ0905032, Coordinates: -10.321, 40.205
+
+#### Magengeni
+
+Code: TZ0905132, Coordinates: -10.297, 40.122
+
+#### Majengo
+
+Code: TZ0905012, Coordinates: -10.284, 40.195
+
+#### Mitengo
+
+Code: TZ0905102, Coordinates: -10.279, 40.135
+
+#### Mtonya
+
+Code: TZ0905112, Coordinates: -10.297, 40.11
+
+#### Naliendele
+
+Code: TZ0905151, Coordinates: -10.346, 40.154
+
+#### Rahaleo
+
+Code: TZ0905142, Coordinates: -10.277, 40.178
+
+#### Railway
+
+Code: TZ0905042, Coordinates: -10.273, 40.199
+
+#### Shangani
+
+Code: TZ0905052, Coordinates: -10.265, 40.174
+
+#### Ufukoni
+
+Code: TZ0905122, Coordinates: -10.299, 40.158
+
+#### Vigaeni
+
+Code: TZ0905062, Coordinates: -10.277, 40.189
+
+### Nanyumbu
+
+Code: TZ0906, Coordinates: -11.051, 38.443
+Wards: 14
+
+#### Chipuputa
+
+Code: TZ0906131, Coordinates: -11.08, 38.396
+
+#### Likokona
+
+Code: TZ0906043, Coordinates: -10.842, 38.214
+
+#### Lumesule
+
+Code: TZ0906031, Coordinates: -10.84, 38.071
+
+#### Mangaka
+
+Code: TZ0906013, Coordinates: -10.938, 38.377
+
+#### Maratani
+
+Code: TZ0906081, Coordinates: -10.988, 38.633
+
+#### Masuguru
+
+Code: TZ0906121, Coordinates: -11.298, 38.391
+
+#### Mikangaula
+
+Code: TZ0906071, Coordinates: -10.853, 38.597
+
+#### Mkonona
+
+Code: TZ0906101, Coordinates: -11.187, 38.701
+
+#### Mnanje
+
+Code: TZ0906061, Coordinates: -10.895, 38.702
+
+#### Nandete
+
+Code: TZ0906091, Coordinates: -10.94, 38.793
+
+#### Nangomba
+
+Code: TZ0906021, Coordinates: -10.902, 38.472
+
+#### Nanyumbu
+
+Code: TZ0906111, Coordinates: -11.169, 38.5
+
+#### Napacho
+
+Code: TZ0906141, Coordinates: -11.126, 38.19
+
+#### Sengenya
+
+Code: TZ0906051, Coordinates: -10.823, 38.319
+
+### Newala
+
+Code: TZ0902, Coordinates: -10.7, 39.261
+Wards: 28
+
+#### Chihangu
+
+Code: TZ0902241, Coordinates: -10.603, 39.229
+
+#### Chilangala
+
+Code: TZ0902101, Coordinates: -10.559, 39.151
+
+#### Chitekete
+
+Code: TZ0902081, Coordinates: -10.797, 39.224
+
+#### Chiwonga
+
+Code: TZ0902161, Coordinates: -10.547, 39.367
+
+#### Kitangari
+
+Code: TZ0902123, Coordinates: -10.663, 39.325
+
+#### Luchindu
+
+Code: TZ0902013, Coordinates: -10.93, 39.267
+
+#### Makonga
+
+Code: TZ0902221, Coordinates: -10.845, 39.285
+
+#### Makote
+
+Code: TZ0902021, Coordinates: -10.928, 39.342
+
+#### Makukwe
+
+Code: TZ0902181, Coordinates: -10.815, 39.385
+
+#### Malatu
+
+Code: TZ0902131, Coordinates: -10.728, 39.231
+
+#### Maputi
+
+Code: TZ0902171, Coordinates: -10.627, 39.295
+
+#### Mchemo
+
+Code: TZ0902141, Coordinates: -10.709, 39.312
+
+#### Mcholi I
+
+Code: TZ0902051, Coordinates: -10.991, 39.433
+
+#### Mcholi II
+
+Code: TZ0902201, Coordinates: -10.925, 39.415
+
+#### Mdimba MpeleMpele
+
+Code: TZ0902281, Coordinates: -10.785, 39.29
+
+#### Mkoma II
+
+Code: TZ0902111, Coordinates: -10.412, 39.281
+
+#### Mkunya
+
+Code: TZ0902041, Coordinates: -11.008, 39.383
+
+#### Mkwedu
+
+Code: TZ0902191, Coordinates: -10.838, 39.351
+
+#### Mnekachi
+
+Code: TZ0902071, Coordinates: -10.843, 39.212
+
+#### Mnyambe
+
+Code: TZ0902091, Coordinates: -10.677, 39.161
+
+#### Mtonya
+
+Code: TZ0902213, Coordinates: -10.963, 39.288
+
+#### Mtopwa
+
+Code: TZ0902151, Coordinates: -10.678, 39.41
+
+#### Mtunguru
+
+Code: TZ0902271, Coordinates: -10.753, 39.384
+
+#### Nakahako
+
+Code: TZ0902231, Coordinates: -10.757, 39.162
+
+#### Nambali
+
+Code: TZ0902251, Coordinates: -10.509, 39.307
+
+#### Namiyonga
+
+Code: TZ0902061, Coordinates: -10.866, 39.324
+
+#### Nandwahi
+
+Code: TZ0902261, Coordinates: -10.613, 39.395
+
+#### Nanguruwe
+
+Code: TZ0902031, Coordinates: -11.022, 39.346
+
+### Tandahimba
+
+Code: TZ0904, Coordinates: -10.663, 39.619
+Wards: 30
+
+#### Chaume
+
+Code: TZ0904181, Coordinates: -10.638, 39.481
+
+#### Chikongola
+
+Code: TZ0904283, Coordinates: -10.885, 39.447
+
+#### Chingungwe
+
+Code: TZ0904141, Coordinates: -10.808, 39.439
+
+#### Dinduma
+
+Code: TZ0904291, Coordinates: -10.827, 39.487
+
+#### Kitama
+
+Code: TZ0904023, Coordinates: -10.729, 39.699
+
+#### Kwanyama
+
+Code: TZ0904261, Coordinates: -10.846, 39.591
+
+#### Litehu
+
+Code: TZ0904231, Coordinates: -10.488, 39.499
+
+#### Luagala
+
+Code: TZ0904201, Coordinates: -10.527, 39.451
+
+#### Lukokoda
+
+Code: TZ0904111, Coordinates: -10.864, 39.518
+
+#### Lyenje
+
+Code: TZ0904171, Coordinates: -10.665, 39.553
+
+#### Mahuta
+
+Code: TZ0904123, Coordinates: -10.886, 39.414
+
+#### Maundo
+
+Code: TZ0904061, Coordinates: -10.909, 39.655
+
+#### Mchichira
+
+Code: TZ0904271, Coordinates: -10.93, 39.565
+
+#### Mdimba Mnyoma
+
+Code: TZ0904151, Coordinates: -10.762, 39.47
+
+#### Mdumbwe
+
+Code: TZ0904301, Coordinates: -10.725, 39.488
+
+#### Michenjele
+
+Code: TZ0904031, Coordinates: -10.808, 39.843
+
+#### Mihambwe
+
+Code: TZ0904041, Coordinates: -10.832, 39.795
+
+#### Milongodi
+
+Code: TZ0904161, Coordinates: -10.728, 39.567
+
+#### Miuta
+
+Code: TZ0904251, Coordinates: -10.743, 39.773
+
+#### Mkonjowano
+
+Code: TZ0904191, Coordinates: -10.587, 39.56
+
+#### Mkoreha
+
+Code: TZ0904051, Coordinates: -10.864, 39.743
+
+#### Mkundi
+
+Code: TZ0904101, Coordinates: -10.935, 39.484
+
+#### Mkwiti
+
+Code: TZ0904221, Coordinates: -10.393, 39.399
+
+#### Mnyawa
+
+Code: TZ0904091, Coordinates: -10.915, 39.522
+
+#### Nambahu
+
+Code: TZ0904241, Coordinates: -10.67, 39.627
+
+#### Namikupa
+
+Code: TZ0904083, Coordinates: -10.829, 39.648
+
+#### Nanhyanga
+
+Code: TZ0904133, Coordinates: -10.793, 39.536
+
+#### Naputa
+
+Code: TZ0904071, Coordinates: -10.838, 39.678
+
+#### Ngunja
+
+Code: TZ0904211, Coordinates: -10.459, 39.408
+
+#### Tandahimba
+
+Code: TZ0904013, Coordinates: -10.755, 39.632
+

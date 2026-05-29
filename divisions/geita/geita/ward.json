@@ -1,0 +1,1892 @@
+[
+  {
+    "id": "TZ2501101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bugalama",
+      "en": "Bugalama",
+      "slug": "bugalama"
+    },
+    "code": {
+      "id": "TZ2501101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.713",
+      "lon": "32.236"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bugulula",
+      "en": "Bugulula",
+      "slug": "bugulula"
+    },
+    "code": {
+      "id": "TZ2501021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.717",
+      "lon": "32.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bujula",
+      "en": "Bujula",
+      "slug": "bujula"
+    },
+    "code": {
+      "id": "TZ2501201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.152",
+      "lon": "32.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bukoli",
+      "en": "Bukoli",
+      "slug": "bukoli"
+    },
+    "code": {
+      "id": "TZ2501211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.234",
+      "lon": "32.322"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501321",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bukondo",
+      "en": "Bukondo",
+      "slug": "bukondo"
+    },
+    "code": {
+      "id": "TZ2501321",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.703",
+      "lon": "31.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bulela",
+      "en": "Bulela",
+      "slug": "bulela"
+    },
+    "code": {
+      "id": "TZ2501151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.877",
+      "lon": "32.514"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bung'wangoko",
+      "en": "Bung'wangoko",
+      "slug": "bungwangoko"
+    },
+    "code": {
+      "id": "TZ2501141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.782",
+      "lon": "32.366"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Busanda",
+      "en": "Busanda",
+      "slug": "busanda"
+    },
+    "code": {
+      "id": "TZ2501271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.012",
+      "lon": "32.079"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Butobela",
+      "en": "Butobela",
+      "slug": "butobela"
+    },
+    "code": {
+      "id": "TZ2501221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.254",
+      "lon": "32.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501331",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chigunga",
+      "en": "Chigunga",
+      "slug": "chigunga"
+    },
+    "code": {
+      "id": "TZ2501331",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.812",
+      "lon": "31.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ihanamilo",
+      "en": "Ihanamilo",
+      "slug": "ihanamilo"
+    },
+    "code": {
+      "id": "TZ2501161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.958",
+      "lon": "32.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isulwabutunde",
+      "en": "Isulwabutunde",
+      "slug": "isulwabutunde"
+    },
+    "code": {
+      "id": "TZ2501121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.672",
+      "lon": "32.375"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kagu",
+      "en": "Kagu",
+      "slug": "kagu"
+    },
+    "code": {
+      "id": "TZ2501011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.749",
+      "lon": "32.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kakubilo",
+      "en": "Kakubilo",
+      "slug": "kakubilo"
+    },
+    "code": {
+      "id": "TZ2501041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.621",
+      "lon": "32.079"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501352",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalangalala",
+      "en": "Kalangalala",
+      "slug": "kalangalala"
+    },
+    "code": {
+      "id": "TZ2501352",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.879",
+      "lon": "32.28"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamena",
+      "en": "Kamena",
+      "slug": "kamena"
+    },
+    "code": {
+      "id": "TZ2501181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.08",
+      "lon": "32.285"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamhanga",
+      "en": "Kamhanga",
+      "slug": "kamhanga"
+    },
+    "code": {
+      "id": "TZ2501091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.724",
+      "lon": "32.3"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501133",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasamwa",
+      "en": "Kasamwa",
+      "slug": "kasamwa"
+    },
+    "code": {
+      "id": "TZ2501133",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.842",
+      "lon": "32.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaseme",
+      "en": "Kaseme",
+      "slug": "kaseme"
+    },
+    "code": {
+      "id": "TZ2501261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.117",
+      "lon": "31.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katoma",
+      "en": "Katoma",
+      "slug": "katoma"
+    },
+    "code": {
+      "id": "TZ2501061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.542",
+      "lon": "32.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501283",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katoro",
+      "en": "Katoro",
+      "slug": "katoro"
+    },
+    "code": {
+      "id": "TZ2501283",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.044",
+      "lon": "31.971"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubanga",
+      "en": "Lubanga",
+      "slug": "lubanga"
+    },
+    "code": {
+      "id": "TZ2501111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.644",
+      "lon": "32.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lwamgasa",
+      "en": "Lwamgasa",
+      "slug": "lwamgasa"
+    },
+    "code": {
+      "id": "TZ2501251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.124",
+      "lon": "32.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lwezera",
+      "en": "Lwezera",
+      "slug": "lwezera"
+    },
+    "code": {
+      "id": "TZ2501081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.584",
+      "lon": "32.203"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501341",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtakuja",
+      "en": "Mtakuja",
+      "slug": "mtakuja"
+    },
+    "code": {
+      "id": "TZ2501341",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.876",
+      "lon": "32.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501053",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkome",
+      "en": "Nkome",
+      "slug": "nkome"
+    },
+    "code": {
+      "id": "TZ2501053",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.413",
+      "lon": "31.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501311",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyachiluluma",
+      "en": "Nyachiluluma",
+      "slug": "nyachiluluma"
+    },
+    "code": {
+      "id": "TZ2501311",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.753",
+      "lon": "31.875"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501301",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyakagomba",
+      "en": "Nyakagomba",
+      "slug": "nyakagomba"
+    },
+    "code": {
+      "id": "TZ2501301",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.859",
+      "lon": "31.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyakamwaga",
+      "en": "Nyakamwaga",
+      "slug": "nyakamwaga"
+    },
+    "code": {
+      "id": "TZ2501241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.013",
+      "lon": "32.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamalimbe",
+      "en": "Nyamalimbe",
+      "slug": "nyamalimbe"
+    },
+    "code": {
+      "id": "TZ2501191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.097",
+      "lon": "32.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501291",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamigota",
+      "en": "Nyamigota",
+      "slug": "nyamigota"
+    },
+    "code": {
+      "id": "TZ2501291",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.947",
+      "lon": "32.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyanguku",
+      "en": "Nyanguku",
+      "slug": "nyanguku"
+    },
+    "code": {
+      "id": "TZ2501171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.958",
+      "lon": "32.358"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyarugusu",
+      "en": "Nyarugusu",
+      "slug": "nyarugusu"
+    },
+    "code": {
+      "id": "TZ2501231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.165",
+      "lon": "32.245"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nzera",
+      "en": "Nzera",
+      "slug": "nzera"
+    },
+    "code": {
+      "id": "TZ2501071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.596",
+      "lon": "32.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2501031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Senga",
+      "en": "Senga",
+      "slug": "senga"
+    },
+    "code": {
+      "id": "TZ2501031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2501",
+      "level": 2,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2501",
+        "level": 2,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.656",
+      "lon": "32.025"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

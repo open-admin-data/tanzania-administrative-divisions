@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "TZ0904181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chaume",
+      "en": "Chaume",
+      "slug": "chaume"
+    },
+    "code": {
+      "id": "TZ0904181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.638",
+      "lon": "39.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904283",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chikongola",
+      "en": "Chikongola",
+      "slug": "chikongola"
+    },
+    "code": {
+      "id": "TZ0904283",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.885",
+      "lon": "39.447"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chingungwe",
+      "en": "Chingungwe",
+      "slug": "chingungwe"
+    },
+    "code": {
+      "id": "TZ0904141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.808",
+      "lon": "39.439"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904291",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dinduma",
+      "en": "Dinduma",
+      "slug": "dinduma"
+    },
+    "code": {
+      "id": "TZ0904291",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.827",
+      "lon": "39.487"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904023",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kitama",
+      "en": "Kitama",
+      "slug": "kitama"
+    },
+    "code": {
+      "id": "TZ0904023",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.729",
+      "lon": "39.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwanyama",
+      "en": "Kwanyama",
+      "slug": "kwanyama"
+    },
+    "code": {
+      "id": "TZ0904261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.846",
+      "lon": "39.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Litehu",
+      "en": "Litehu",
+      "slug": "litehu"
+    },
+    "code": {
+      "id": "TZ0904231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.488",
+      "lon": "39.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luagala",
+      "en": "Luagala",
+      "slug": "luagala"
+    },
+    "code": {
+      "id": "TZ0904201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.527",
+      "lon": "39.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukokoda",
+      "en": "Lukokoda",
+      "slug": "lukokoda"
+    },
+    "code": {
+      "id": "TZ0904111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.864",
+      "lon": "39.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lyenje",
+      "en": "Lyenje",
+      "slug": "lyenje"
+    },
+    "code": {
+      "id": "TZ0904171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.665",
+      "lon": "39.553"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904123",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mahuta",
+      "en": "Mahuta",
+      "slug": "mahuta"
+    },
+    "code": {
+      "id": "TZ0904123",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.886",
+      "lon": "39.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maundo",
+      "en": "Maundo",
+      "slug": "maundo"
+    },
+    "code": {
+      "id": "TZ0904061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.909",
+      "lon": "39.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mchichira",
+      "en": "Mchichira",
+      "slug": "mchichira"
+    },
+    "code": {
+      "id": "TZ0904271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.93",
+      "lon": "39.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mdimba Mnyoma",
+      "en": "Mdimba Mnyoma",
+      "slug": "mdimba-mnyoma"
+    },
+    "code": {
+      "id": "TZ0904151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.762",
+      "lon": "39.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904301",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mdumbwe",
+      "en": "Mdumbwe",
+      "slug": "mdumbwe"
+    },
+    "code": {
+      "id": "TZ0904301",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.725",
+      "lon": "39.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Michenjele",
+      "en": "Michenjele",
+      "slug": "michenjele"
+    },
+    "code": {
+      "id": "TZ0904031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.808",
+      "lon": "39.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mihambwe",
+      "en": "Mihambwe",
+      "slug": "mihambwe"
+    },
+    "code": {
+      "id": "TZ0904041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.832",
+      "lon": "39.795"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Milongodi",
+      "en": "Milongodi",
+      "slug": "milongodi"
+    },
+    "code": {
+      "id": "TZ0904161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.728",
+      "lon": "39.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Miuta",
+      "en": "Miuta",
+      "slug": "miuta"
+    },
+    "code": {
+      "id": "TZ0904251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.743",
+      "lon": "39.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkonjowano",
+      "en": "Mkonjowano",
+      "slug": "mkonjowano"
+    },
+    "code": {
+      "id": "TZ0904191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.587",
+      "lon": "39.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkoreha",
+      "en": "Mkoreha",
+      "slug": "mkoreha"
+    },
+    "code": {
+      "id": "TZ0904051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.864",
+      "lon": "39.743"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkundi",
+      "en": "Mkundi",
+      "slug": "mkundi"
+    },
+    "code": {
+      "id": "TZ0904101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.935",
+      "lon": "39.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkwiti",
+      "en": "Mkwiti",
+      "slug": "mkwiti"
+    },
+    "code": {
+      "id": "TZ0904221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.393",
+      "lon": "39.399"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mnyawa",
+      "en": "Mnyawa",
+      "slug": "mnyawa"
+    },
+    "code": {
+      "id": "TZ0904091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.915",
+      "lon": "39.522"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nambahu",
+      "en": "Nambahu",
+      "slug": "nambahu"
+    },
+    "code": {
+      "id": "TZ0904241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.67",
+      "lon": "39.627"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904083",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namikupa",
+      "en": "Namikupa",
+      "slug": "namikupa"
+    },
+    "code": {
+      "id": "TZ0904083",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.829",
+      "lon": "39.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904133",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nanhyanga",
+      "en": "Nanhyanga",
+      "slug": "nanhyanga"
+    },
+    "code": {
+      "id": "TZ0904133",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.793",
+      "lon": "39.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Naputa",
+      "en": "Naputa",
+      "slug": "naputa"
+    },
+    "code": {
+      "id": "TZ0904071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.838",
+      "lon": "39.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngunja",
+      "en": "Ngunja",
+      "slug": "ngunja"
+    },
+    "code": {
+      "id": "TZ0904211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.459",
+      "lon": "39.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0904013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tandahimba",
+      "en": "Tandahimba",
+      "slug": "tandahimba"
+    },
+    "code": {
+      "id": "TZ0904013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0904",
+      "level": 2,
+      "name": {
+        "local": "Tandahimba",
+        "en": "Tandahimba",
+        "slug": "tandahimba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0904",
+        "level": 2,
+        "name": {
+          "local": "Tandahimba",
+          "en": "Tandahimba",
+          "slug": "tandahimba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.755",
+      "lon": "39.632"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,1406 @@
+[
+  {
+    "id": "TZ1402031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bukoko",
+      "en": "Bukoko",
+      "slug": "bukoko"
+    },
+    "code": {
+      "id": "TZ1402031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.4",
+      "lon": "33.747"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chabutwa",
+      "en": "Chabutwa",
+      "slug": "chabutwa"
+    },
+    "code": {
+      "id": "TZ1402251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.597",
+      "lon": "33.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402163",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Choma",
+      "en": "Choma",
+      "slug": "choma"
+    },
+    "code": {
+      "id": "TZ1402163",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.021",
+      "lon": "33.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igowero",
+      "en": "Igowero",
+      "slug": "igowero"
+    },
+    "code": {
+      "id": "TZ1402231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.774",
+      "lon": "33.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igunga",
+      "en": "Igunga",
+      "slug": "igunga"
+    },
+    "code": {
+      "id": "TZ1402013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.32",
+      "lon": "33.955"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402103",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igurubi",
+      "en": "Igurubi",
+      "slug": "igurubi"
+    },
+    "code": {
+      "id": "TZ1402103",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.022",
+      "lon": "33.751"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isakamaliwa",
+      "en": "Isakamaliwa",
+      "slug": "isakamaliwa"
+    },
+    "code": {
+      "id": "TZ1402041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.095",
+      "lon": "34.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itumba",
+      "en": "Itumba",
+      "slug": "itumba"
+    },
+    "code": {
+      "id": "TZ1402021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.565",
+      "lon": "33.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itunduru",
+      "en": "Itunduru",
+      "slug": "itunduru"
+    },
+    "code": {
+      "id": "TZ1402141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.124",
+      "lon": "33.634"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kining'inila",
+      "en": "Kining'inila",
+      "slug": "kininginila"
+    },
+    "code": {
+      "id": "TZ1402091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.044",
+      "lon": "33.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kinungu",
+      "en": "Kinungu",
+      "slug": "kinungu"
+    },
+    "code": {
+      "id": "TZ1402121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.969",
+      "lon": "33.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbutu",
+      "en": "Mbutu",
+      "slug": "mbutu"
+    },
+    "code": {
+      "id": "TZ1402081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.199",
+      "lon": "33.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwamashiga",
+      "en": "Mwamashiga",
+      "slug": "mwamashiga"
+    },
+    "code": {
+      "id": "TZ1402151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.191",
+      "lon": "33.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwamashimba",
+      "en": "Mwamashimba",
+      "slug": "mwamashimba"
+    },
+    "code": {
+      "id": "TZ1402111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.079",
+      "lon": "33.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwashiku",
+      "en": "Mwashiku",
+      "slug": "mwashiku"
+    },
+    "code": {
+      "id": "TZ1402171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.988",
+      "lon": "33.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwisi",
+      "en": "Mwisi",
+      "slug": "mwisi"
+    },
+    "code": {
+      "id": "TZ1402241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.52",
+      "lon": "33.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nanga",
+      "en": "Nanga",
+      "slug": "nanga"
+    },
+    "code": {
+      "id": "TZ1402061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.3",
+      "lon": "33.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndembezi",
+      "en": "Ndembezi",
+      "slug": "ndembezi"
+    },
+    "code": {
+      "id": "TZ1402191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.329",
+      "lon": "33.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngulu",
+      "en": "Ngulu",
+      "slug": "ngulu"
+    },
+    "code": {
+      "id": "TZ1402211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.103",
+      "lon": "33.487"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nguvumoja",
+      "en": "Nguvumoja",
+      "slug": "nguvumoja"
+    },
+    "code": {
+      "id": "TZ1402071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.423",
+      "lon": "33.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkinga",
+      "en": "Nkinga",
+      "slug": "nkinga"
+    },
+    "code": {
+      "id": "TZ1402201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.41",
+      "lon": "33.508"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ntobo",
+      "en": "Ntobo",
+      "slug": "ntobo"
+    },
+    "code": {
+      "id": "TZ1402131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.115",
+      "lon": "33.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyandekwa",
+      "en": "Nyandekwa",
+      "slug": "nyandekwa"
+    },
+    "code": {
+      "id": "TZ1402051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.266",
+      "lon": "33.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Simbo",
+      "en": "Simbo",
+      "slug": "simbo"
+    },
+    "code": {
+      "id": "TZ1402221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.654",
+      "lon": "33.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sungwizi",
+      "en": "Sungwizi",
+      "slug": "sungwizi"
+    },
+    "code": {
+      "id": "TZ1402261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.483",
+      "lon": "33.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1402181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ziba",
+      "en": "Ziba",
+      "slug": "ziba"
+    },
+    "code": {
+      "id": "TZ1402181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1402",
+      "level": 2,
+      "name": {
+        "local": "Igunga",
+        "en": "Igunga",
+        "slug": "igunga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1402",
+        "level": 2,
+        "name": {
+          "local": "Igunga",
+          "en": "Igunga",
+          "slug": "igunga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.216",
+      "lon": "33.436"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

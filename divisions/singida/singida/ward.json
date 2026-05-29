@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "TZ1302031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikhanoda",
+      "en": "Ikhanoda",
+      "slug": "ikhanoda"
+    },
+    "code": {
+      "id": "TZ1302031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1302",
+      "level": 2,
+      "name": {
+        "local": "Singida",
+        "en": "Singida",
+        "slug": "singida"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1302",
+        "level": 2,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.56",
+      "lon": "34.954"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1302163",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilongero",
+      "en": "Ilongero",
+      "slug": "ilongero"
+    },
+    "code": {
+      "id": "TZ1302163",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1302",
+      "level": 2,
+      "name": {
+        "local": "Singida",
+        "en": "Singida",
+        "slug": "singida"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1302",
+        "level": 2,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.668",
+      "lon": "34.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1302071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itaja",
+      "en": "Itaja",
+      "slug": "itaja"
+    },
+    "code": {
+      "id": "TZ1302071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1302",
+      "level": 2,
+      "name": {
+        "local": "Singida",
+        "en": "Singida",
+        "slug": "singida"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1302",
+        "level": 2,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.703",
+      "lon": "35.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1302181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kijota",
+      "en": "Kijota",
+      "slug": "kijota"
+    },
+    "code": {
+      "id": "TZ1302181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1302",
+      "level": 2,
+      "name": {
+        "local": "Singida",
+        "en": "Singida",
+        "slug": "singida"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1302",
+        "level": 2,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.6",
+      "lon": "34.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1302121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kinyagigi",
+      "en": "Kinyagigi",
+      "slug": "kinyagigi"
+    },
+    "code": {
+      "id": "TZ1302121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1302",
+      "level": 2,
+      "name": {
+        "local": "Singida",
+        "en": "Singida",
+        "slug": "singida"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1302",
+        "level": 2,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.717",
+      "lon": "34.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1302141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kinyeto",
+      "en": "Kinyeto",
+      "slug": "kinyeto"
+    },
+    "code": {
+      "id": "TZ1302141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1302",
+      "level": 2,
+      "name": {
+        "local": "Singida",
+        "en": "Singida",
+        "slug": "singida"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1302",
+        "level": 2,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.774",
+      "lon": "34.864"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1302061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maghojoa",
+      "en": "Maghojoa",
+      "slug": "maghojoa"
+    },
+    "code": {
+      "id": "TZ1302061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1302",
+      "level": 2,
+      "name": {
+        "local": "Singida",
+        "en": "Singida",
+        "slug": "singida"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1302",
+        "level": 2,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.653",
+      "lon": "35.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1302021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makuro",
+      "en": "Makuro",
+      "slug": "makuro"
+    },
+    "code": {
+      "id": "TZ1302021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1302",
+      "level": 2,
+      "name": {
+        "local": "Singida",
+        "en": "Singida",
+        "slug": "singida"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1302",
+        "level": 2,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.531",
+      "lon": "34.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1302131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Merya",
+      "en": "Merya",
+      "slug": "merya"
+    },
+    "code": {
+      "id": "TZ1302131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1302",
+      "level": 2,
+      "name": {
+        "local": "Singida",
+        "en": "Singida",
+        "slug": "singida"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1302",
+        "level": 2,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.68",
+      "lon": "34.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1302101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mgori",
+      "en": "Mgori",
+      "slug": "mgori"
+    },
+    "code": {
+      "id": "TZ1302101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1302",
+      "level": 2,
+      "name": {
+        "local": "Singida",
+        "en": "Singida",
+        "slug": "singida"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1302",
+        "level": 2,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.844",
+      "lon": "34.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1302171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mrama",
+      "en": "Mrama",
+      "slug": "mrama"
+    },
+    "code": {
+      "id": "TZ1302171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1302",
+      "level": 2,
+      "name": {
+        "local": "Singida",
+        "en": "Singida",
+        "slug": "singida"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1302",
+        "level": 2,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.68",
+      "lon": "34.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1302051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msange",
+      "en": "Msange",
+      "slug": "msange"
+    },
+    "code": {
+      "id": "TZ1302051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1302",
+      "level": 2,
+      "name": {
+        "local": "Singida",
+        "en": "Singida",
+        "slug": "singida"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1302",
+        "level": 2,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.645",
+      "lon": "35.071"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1302211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msisi",
+      "en": "Msisi",
+      "slug": "msisi"
+    },
+    "code": {
+      "id": "TZ1302211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1302",
+      "level": 2,
+      "name": {
+        "local": "Singida",
+        "en": "Singida",
+        "slug": "singida"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1302",
+        "level": 2,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.638",
+      "lon": "34.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1302191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtinko",
+      "en": "Mtinko",
+      "slug": "mtinko"
+    },
+    "code": {
+      "id": "TZ1302191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1302",
+      "level": 2,
+      "name": {
+        "local": "Singida",
+        "en": "Singida",
+        "slug": "singida"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1302",
+        "level": 2,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.516",
+      "lon": "34.818"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1302011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mudida",
+      "en": "Mudida",
+      "slug": "mudida"
+    },
+    "code": {
+      "id": "TZ1302011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1302",
+      "level": 2,
+      "name": {
+        "local": "Singida",
+        "en": "Singida",
+        "slug": "singida"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1302",
+        "level": 2,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.461",
+      "lon": "34.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1302111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mughamo",
+      "en": "Mughamo",
+      "slug": "mughamo"
+    },
+    "code": {
+      "id": "TZ1302111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1302",
+      "level": 2,
+      "name": {
+        "local": "Singida",
+        "en": "Singida",
+        "slug": "singida"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1302",
+        "level": 2,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.807",
+      "lon": "34.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1302091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mughunga",
+      "en": "Mughunga",
+      "slug": "mughunga"
+    },
+    "code": {
+      "id": "TZ1302091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1302",
+      "level": 2,
+      "name": {
+        "local": "Singida",
+        "en": "Singida",
+        "slug": "singida"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1302",
+        "level": 2,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.903",
+      "lon": "35.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1302041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwasauya",
+      "en": "Mwasauya",
+      "slug": "mwasauya"
+    },
+    "code": {
+      "id": "TZ1302041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1302",
+      "level": 2,
+      "name": {
+        "local": "Singida",
+        "en": "Singida",
+        "slug": "singida"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1302",
+        "level": 2,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.566",
+      "lon": "35.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1302081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngimu",
+      "en": "Ngimu",
+      "slug": "ngimu"
+    },
+    "code": {
+      "id": "TZ1302081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1302",
+      "level": 2,
+      "name": {
+        "local": "Singida",
+        "en": "Singida",
+        "slug": "singida"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1302",
+        "level": 2,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.77",
+      "lon": "35.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1302151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ntonge",
+      "en": "Ntonge",
+      "slug": "ntonge"
+    },
+    "code": {
+      "id": "TZ1302151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1302",
+      "level": 2,
+      "name": {
+        "local": "Singida",
+        "en": "Singida",
+        "slug": "singida"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1302",
+        "level": 2,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.707",
+      "lon": "34.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1302201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ughandi",
+      "en": "Ughandi",
+      "slug": "ughandi"
+    },
+    "code": {
+      "id": "TZ1302201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1302",
+      "level": 2,
+      "name": {
+        "local": "Singida",
+        "en": "Singida",
+        "slug": "singida"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1302",
+        "level": 2,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.589",
+      "lon": "34.729"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "TZ1608",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kasulu Township Authority",
+    "en": "Kasulu Township Authority",
+    "slug": "kasulu-township-authority"
+  },
+  "code": {
+    "id": "TZ1608",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ16",
+    "level": 1,
+    "name": {
+      "local": "Kigoma",
+      "en": "Kigoma",
+      "slug": "kigoma"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ16",
+      "level": 1,
+      "name": {
+        "local": "Kigoma",
+        "en": "Kigoma",
+        "slug": "kigoma"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-4.582",
+    "lon": "30.09"
+  },
+  "metadata": {},
+  "source": {}
+}

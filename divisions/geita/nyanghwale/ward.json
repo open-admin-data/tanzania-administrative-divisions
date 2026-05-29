@@ -1,0 +1,650 @@
+[
+  {
+    "id": "TZ2502051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bukwimba",
+      "en": "Bukwimba",
+      "slug": "bukwimba"
+    },
+    "code": {
+      "id": "TZ2502051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2502",
+      "level": 2,
+      "name": {
+        "local": "Nyang'hwale",
+        "en": "Nyang'hwale",
+        "slug": "nyanghwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2502",
+        "level": 2,
+        "name": {
+          "local": "Nyang'hwale",
+          "en": "Nyang'hwale",
+          "slug": "nyanghwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.38",
+      "lon": "32.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2502021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Busolwa",
+      "en": "Busolwa",
+      "slug": "busolwa"
+    },
+    "code": {
+      "id": "TZ2502021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2502",
+      "level": 2,
+      "name": {
+        "local": "Nyang'hwale",
+        "en": "Nyang'hwale",
+        "slug": "nyanghwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2502",
+        "level": 2,
+        "name": {
+          "local": "Nyang'hwale",
+          "en": "Nyang'hwale",
+          "slug": "nyanghwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.996",
+      "lon": "32.613"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2502081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Izunya",
+      "en": "Izunya",
+      "slug": "izunya"
+    },
+    "code": {
+      "id": "TZ2502081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2502",
+      "level": 2,
+      "name": {
+        "local": "Nyang'hwale",
+        "en": "Nyang'hwale",
+        "slug": "nyanghwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2502",
+        "level": 2,
+        "name": {
+          "local": "Nyang'hwale",
+          "en": "Nyang'hwale",
+          "slug": "nyanghwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.207",
+      "lon": "32.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2502061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kafita",
+      "en": "Kafita",
+      "slug": "kafita"
+    },
+    "code": {
+      "id": "TZ2502061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2502",
+      "level": 2,
+      "name": {
+        "local": "Nyang'hwale",
+        "en": "Nyang'hwale",
+        "slug": "nyanghwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2502",
+        "level": 2,
+        "name": {
+          "local": "Nyang'hwale",
+          "en": "Nyang'hwale",
+          "slug": "nyanghwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.256",
+      "lon": "32.598"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2502031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kakura",
+      "en": "Kakura",
+      "slug": "kakura"
+    },
+    "code": {
+      "id": "TZ2502031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2502",
+      "level": 2,
+      "name": {
+        "local": "Nyang'hwale",
+        "en": "Nyang'hwale",
+        "slug": "nyanghwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2502",
+        "level": 2,
+        "name": {
+          "local": "Nyang'hwale",
+          "en": "Nyang'hwale",
+          "slug": "nyanghwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.085",
+      "lon": "32.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2502071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kharumwa",
+      "en": "Kharumwa",
+      "slug": "kharumwa"
+    },
+    "code": {
+      "id": "TZ2502071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2502",
+      "level": 2,
+      "name": {
+        "local": "Nyang'hwale",
+        "en": "Nyang'hwale",
+        "slug": "nyanghwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2502",
+        "level": 2,
+        "name": {
+          "local": "Nyang'hwale",
+          "en": "Nyang'hwale",
+          "slug": "nyanghwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.182",
+      "lon": "32.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2502091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwingiro",
+      "en": "Mwingiro",
+      "slug": "mwingiro"
+    },
+    "code": {
+      "id": "TZ2502091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2502",
+      "level": 2,
+      "name": {
+        "local": "Nyang'hwale",
+        "en": "Nyang'hwale",
+        "slug": "nyanghwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2502",
+        "level": 2,
+        "name": {
+          "local": "Nyang'hwale",
+          "en": "Nyang'hwale",
+          "slug": "nyanghwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.173",
+      "lon": "32.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2502101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyabulanda",
+      "en": "Nyabulanda",
+      "slug": "nyabulanda"
+    },
+    "code": {
+      "id": "TZ2502101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2502",
+      "level": 2,
+      "name": {
+        "local": "Nyang'hwale",
+        "en": "Nyang'hwale",
+        "slug": "nyanghwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2502",
+        "level": 2,
+        "name": {
+          "local": "Nyang'hwale",
+          "en": "Nyang'hwale",
+          "slug": "nyanghwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.106",
+      "lon": "32.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2502111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyang'hwale",
+      "en": "Nyang'hwale",
+      "slug": "nyanghwale"
+    },
+    "code": {
+      "id": "TZ2502111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2502",
+      "level": 2,
+      "name": {
+        "local": "Nyang'hwale",
+        "en": "Nyang'hwale",
+        "slug": "nyanghwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2502",
+        "level": 2,
+        "name": {
+          "local": "Nyang'hwale",
+          "en": "Nyang'hwale",
+          "slug": "nyanghwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.066",
+      "lon": "32.573"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2502121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyijundu",
+      "en": "Nyijundu",
+      "slug": "nyijundu"
+    },
+    "code": {
+      "id": "TZ2502121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2502",
+      "level": 2,
+      "name": {
+        "local": "Nyang'hwale",
+        "en": "Nyang'hwale",
+        "slug": "nyanghwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2502",
+        "level": 2,
+        "name": {
+          "local": "Nyang'hwale",
+          "en": "Nyang'hwale",
+          "slug": "nyanghwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.081",
+      "lon": "32.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2502041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyugwa",
+      "en": "Nyugwa",
+      "slug": "nyugwa"
+    },
+    "code": {
+      "id": "TZ2502041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2502",
+      "level": 2,
+      "name": {
+        "local": "Nyang'hwale",
+        "en": "Nyang'hwale",
+        "slug": "nyanghwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2502",
+        "level": 2,
+        "name": {
+          "local": "Nyang'hwale",
+          "en": "Nyang'hwale",
+          "slug": "nyanghwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.251",
+      "lon": "32.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2502011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shabaka",
+      "en": "Shabaka",
+      "slug": "shabaka"
+    },
+    "code": {
+      "id": "TZ2502011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2502",
+      "level": 2,
+      "name": {
+        "local": "Nyang'hwale",
+        "en": "Nyang'hwale",
+        "slug": "nyanghwale"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2502",
+        "level": 2,
+        "name": {
+          "local": "Nyang'hwale",
+          "en": "Nyang'hwale",
+          "slug": "nyanghwale"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.984",
+      "lon": "32.46"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

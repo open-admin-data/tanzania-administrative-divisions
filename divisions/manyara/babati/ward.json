@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "TZ2101111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Arri",
+      "en": "Arri",
+      "slug": "arri"
+    },
+    "code": {
+      "id": "TZ2101111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2101",
+      "level": 2,
+      "name": {
+        "local": "Babati",
+        "en": "Babati",
+        "slug": "babati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2101",
+        "level": 2,
+        "name": {
+          "local": "Babati",
+          "en": "Babati",
+          "slug": "babati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.201",
+      "lon": "35.571"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2101071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ayasanda",
+      "en": "Ayasanda",
+      "slug": "ayasanda"
+    },
+    "code": {
+      "id": "TZ2101071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2101",
+      "level": 2,
+      "name": {
+        "local": "Babati",
+        "en": "Babati",
+        "slug": "babati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2101",
+        "level": 2,
+        "name": {
+          "local": "Babati",
+          "en": "Babati",
+          "slug": "babati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.36",
+      "lon": "35.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2101151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bashneti",
+      "en": "Bashneti",
+      "slug": "bashneti"
+    },
+    "code": {
+      "id": "TZ2101151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2101",
+      "level": 2,
+      "name": {
+        "local": "Babati",
+        "en": "Babati",
+        "slug": "babati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2101",
+        "level": 2,
+        "name": {
+          "local": "Babati",
+          "en": "Babati",
+          "slug": "babati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.243",
+      "lon": "35.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2101191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Boay",
+      "en": "Boay",
+      "slug": "boay"
+    },
+    "code": {
+      "id": "TZ2101191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2101",
+      "level": 2,
+      "name": {
+        "local": "Babati",
+        "en": "Babati",
+        "slug": "babati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2101",
+        "level": 2,
+        "name": {
+          "local": "Babati",
+          "en": "Babati",
+          "slug": "babati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.42",
+      "lon": "35.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2101131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dabil",
+      "en": "Dabil",
+      "slug": "dabil"
+    },
+    "code": {
+      "id": "TZ2101131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2101",
+      "level": 2,
+      "name": {
+        "local": "Babati",
+        "en": "Babati",
+        "slug": "babati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2101",
+        "level": 2,
+        "name": {
+          "local": "Babati",
+          "en": "Babati",
+          "slug": "babati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.316",
+      "lon": "35.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2101123",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dareda",
+      "en": "Dareda",
+      "slug": "dareda"
+    },
+    "code": {
+      "id": "TZ2101123",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2101",
+      "level": 2,
+      "name": {
+        "local": "Babati",
+        "en": "Babati",
+        "slug": "babati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2101",
+        "level": 2,
+        "name": {
+          "local": "Babati",
+          "en": "Babati",
+          "slug": "babati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.228",
+      "lon": "35.522"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2101091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Duru",
+      "en": "Duru",
+      "slug": "duru"
+    },
+    "code": {
+      "id": "TZ2101091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2101",
+      "level": 2,
+      "name": {
+        "local": "Babati",
+        "en": "Babati",
+        "slug": "babati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2101",
+        "level": 2,
+        "name": {
+          "local": "Babati",
+          "en": "Babati",
+          "slug": "babati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.332",
+      "lon": "35.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2101041b",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Endokise",
+      "en": "Endokise",
+      "slug": "endokise"
+    },
+    "code": {
+      "id": "TZ2101041b",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2101",
+      "level": 2,
+      "name": {
+        "local": "Babati",
+        "en": "Babati",
+        "slug": "babati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2101",
+        "level": 2,
+        "name": {
+          "local": "Babati",
+          "en": "Babati",
+          "slug": "babati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.183",
+      "lon": "36.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2101053",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Galapo",
+      "en": "Galapo",
+      "slug": "galapo"
+    },
+    "code": {
+      "id": "TZ2101053",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2101",
+      "level": 2,
+      "name": {
+        "local": "Babati",
+        "en": "Babati",
+        "slug": "babati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2101",
+        "level": 2,
+        "name": {
+          "local": "Babati",
+          "en": "Babati",
+          "slug": "babati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.243",
+      "lon": "36.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2101081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gidas",
+      "en": "Gidas",
+      "slug": "gidas"
+    },
+    "code": {
+      "id": "TZ2101081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2101",
+      "level": 2,
+      "name": {
+        "local": "Babati",
+        "en": "Babati",
+        "slug": "babati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2101",
+        "level": 2,
+        "name": {
+          "local": "Babati",
+          "en": "Babati",
+          "slug": "babati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.427",
+      "lon": "35.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2101171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiru",
+      "en": "Kiru",
+      "slug": "kiru"
+    },
+    "code": {
+      "id": "TZ2101171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2101",
+      "level": 2,
+      "name": {
+        "local": "Babati",
+        "en": "Babati",
+        "slug": "babati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2101",
+        "level": 2,
+        "name": {
+          "local": "Babati",
+          "en": "Babati",
+          "slug": "babati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.095",
+      "lon": "35.628"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2101161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Madunga",
+      "en": "Madunga",
+      "slug": "madunga"
+    },
+    "code": {
+      "id": "TZ2101161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2101",
+      "level": 2,
+      "name": {
+        "local": "Babati",
+        "en": "Babati",
+        "slug": "babati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2101",
+        "level": 2,
+        "name": {
+          "local": "Babati",
+          "en": "Babati",
+          "slug": "babati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.148",
+      "lon": "35.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2101011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magara",
+      "en": "Magara",
+      "slug": "magara"
+    },
+    "code": {
+      "id": "TZ2101011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2101",
+      "level": 2,
+      "name": {
+        "local": "Babati",
+        "en": "Babati",
+        "slug": "babati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2101",
+        "level": 2,
+        "name": {
+          "local": "Babati",
+          "en": "Babati",
+          "slug": "babati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.719",
+      "lon": "35.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2101183",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magugu",
+      "en": "Magugu",
+      "slug": "magugu"
+    },
+    "code": {
+      "id": "TZ2101183",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2101",
+      "level": 2,
+      "name": {
+        "local": "Babati",
+        "en": "Babati",
+        "slug": "babati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2101",
+        "level": 2,
+        "name": {
+          "local": "Babati",
+          "en": "Babati",
+          "slug": "babati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.022",
+      "lon": "35.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2101041a",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mamire",
+      "en": "Mamire",
+      "slug": "mamire"
+    },
+    "code": {
+      "id": "TZ2101041a",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2101",
+      "level": 2,
+      "name": {
+        "local": "Babati",
+        "en": "Babati",
+        "slug": "babati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2101",
+        "level": 2,
+        "name": {
+          "local": "Babati",
+          "en": "Babati",
+          "slug": "babati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.119",
+      "lon": "36.045"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2101031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwada",
+      "en": "Mwada",
+      "slug": "mwada"
+    },
+    "code": {
+      "id": "TZ2101031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2101",
+      "level": 2,
+      "name": {
+        "local": "Babati",
+        "en": "Babati",
+        "slug": "babati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2101",
+        "level": 2,
+        "name": {
+          "local": "Babati",
+          "en": "Babati",
+          "slug": "babati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.896",
+      "lon": "35.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2101211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nar",
+      "en": "Nar",
+      "slug": "nar"
+    },
+    "code": {
+      "id": "TZ2101211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2101",
+      "level": 2,
+      "name": {
+        "local": "Babati",
+        "en": "Babati",
+        "slug": "babati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2101",
+        "level": 2,
+        "name": {
+          "local": "Babati",
+          "en": "Babati",
+          "slug": "babati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.194",
+      "lon": "35.379"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2101021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkaiti",
+      "en": "Nkaiti",
+      "slug": "nkaiti"
+    },
+    "code": {
+      "id": "TZ2101021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2101",
+      "level": 2,
+      "name": {
+        "local": "Babati",
+        "en": "Babati",
+        "slug": "babati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2101",
+        "level": 2,
+        "name": {
+          "local": "Babati",
+          "en": "Babati",
+          "slug": "babati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.735",
+      "lon": "35.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2101061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Qashi",
+      "en": "Qashi",
+      "slug": "qashi"
+    },
+    "code": {
+      "id": "TZ2101061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2101",
+      "level": 2,
+      "name": {
+        "local": "Babati",
+        "en": "Babati",
+        "slug": "babati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2101",
+        "level": 2,
+        "name": {
+          "local": "Babati",
+          "en": "Babati",
+          "slug": "babati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.35",
+      "lon": "36.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2101101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Riroda",
+      "en": "Riroda",
+      "slug": "riroda"
+    },
+    "code": {
+      "id": "TZ2101101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2101",
+      "level": 2,
+      "name": {
+        "local": "Babati",
+        "en": "Babati",
+        "slug": "babati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2101",
+        "level": 2,
+        "name": {
+          "local": "Babati",
+          "en": "Babati",
+          "slug": "babati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.283",
+      "lon": "35.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2101141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ufana",
+      "en": "Ufana",
+      "slug": "ufana"
+    },
+    "code": {
+      "id": "TZ2101141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2101",
+      "level": 2,
+      "name": {
+        "local": "Babati",
+        "en": "Babati",
+        "slug": "babati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2101",
+        "level": 2,
+        "name": {
+          "local": "Babati",
+          "en": "Babati",
+          "slug": "babati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.266",
+      "lon": "35.296"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

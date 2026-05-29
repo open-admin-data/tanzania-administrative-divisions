@@ -1,0 +1,812 @@
+[
+  {
+    "id": "TZ0201011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Engaruka",
+      "en": "Engaruka",
+      "slug": "engaruka"
+    },
+    "code": {
+      "id": "TZ0201011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0201",
+      "level": 2,
+      "name": {
+        "local": "Monduli",
+        "en": "Monduli",
+        "slug": "monduli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0201",
+        "level": 2,
+        "name": {
+          "local": "Monduli",
+          "en": "Monduli",
+          "slug": "monduli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.923",
+      "lon": "36.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0201043",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Engutoto",
+      "en": "Engutoto",
+      "slug": "engutoto"
+    },
+    "code": {
+      "id": "TZ0201043",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0201",
+      "level": 2,
+      "name": {
+        "local": "Monduli",
+        "en": "Monduli",
+        "slug": "monduli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0201",
+        "level": 2,
+        "name": {
+          "local": "Monduli",
+          "en": "Monduli",
+          "slug": "monduli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.301",
+      "lon": "36.461"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0201101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Esilalei",
+      "en": "Esilalei",
+      "slug": "esilalei"
+    },
+    "code": {
+      "id": "TZ0201101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0201",
+      "level": 2,
+      "name": {
+        "local": "Monduli",
+        "en": "Monduli",
+        "slug": "monduli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0201",
+        "level": 2,
+        "name": {
+          "local": "Monduli",
+          "en": "Monduli",
+          "slug": "monduli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.464",
+      "lon": "35.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0201121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lepurko",
+      "en": "Lepurko",
+      "slug": "lepurko"
+    },
+    "code": {
+      "id": "TZ0201121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0201",
+      "level": 2,
+      "name": {
+        "local": "Monduli",
+        "en": "Monduli",
+        "slug": "monduli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0201",
+        "level": 2,
+        "name": {
+          "local": "Monduli",
+          "en": "Monduli",
+          "slug": "monduli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.353",
+      "lon": "36.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0201081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lolkisale",
+      "en": "Lolkisale",
+      "slug": "lolkisale"
+    },
+    "code": {
+      "id": "TZ0201081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0201",
+      "level": 2,
+      "name": {
+        "local": "Monduli",
+        "en": "Monduli",
+        "slug": "monduli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0201",
+        "level": 2,
+        "name": {
+          "local": "Monduli",
+          "en": "Monduli",
+          "slug": "monduli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.895",
+      "lon": "36.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0201151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Majengo",
+      "en": "Majengo",
+      "slug": "majengo"
+    },
+    "code": {
+      "id": "TZ0201151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0201",
+      "level": 2,
+      "name": {
+        "local": "Monduli",
+        "en": "Monduli",
+        "slug": "monduli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0201",
+        "level": 2,
+        "name": {
+          "local": "Monduli",
+          "en": "Monduli",
+          "slug": "monduli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.341",
+      "lon": "35.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0201091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makuyuni",
+      "en": "Makuyuni",
+      "slug": "makuyuni"
+    },
+    "code": {
+      "id": "TZ0201091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0201",
+      "level": 2,
+      "name": {
+        "local": "Monduli",
+        "en": "Monduli",
+        "slug": "monduli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0201",
+        "level": 2,
+        "name": {
+          "local": "Monduli",
+          "en": "Monduli",
+          "slug": "monduli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.526",
+      "lon": "36.122"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0201131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Meserani",
+      "en": "Meserani",
+      "slug": "meserani"
+    },
+    "code": {
+      "id": "TZ0201131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0201",
+      "level": 2,
+      "name": {
+        "local": "Monduli",
+        "en": "Monduli",
+        "slug": "monduli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0201",
+        "level": 2,
+        "name": {
+          "local": "Monduli",
+          "en": "Monduli",
+          "slug": "monduli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.534",
+      "lon": "36.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0201061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Moita",
+      "en": "Moita",
+      "slug": "moita"
+    },
+    "code": {
+      "id": "TZ0201061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0201",
+      "level": 2,
+      "name": {
+        "local": "Monduli",
+        "en": "Monduli",
+        "slug": "monduli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0201",
+        "level": 2,
+        "name": {
+          "local": "Monduli",
+          "en": "Monduli",
+          "slug": "monduli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.532",
+      "lon": "36.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0201031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Monduli juu",
+      "en": "Monduli juu",
+      "slug": "monduli-juu"
+    },
+    "code": {
+      "id": "TZ0201031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0201",
+      "level": 2,
+      "name": {
+        "local": "Monduli",
+        "en": "Monduli",
+        "slug": "monduli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0201",
+        "level": 2,
+        "name": {
+          "local": "Monduli",
+          "en": "Monduli",
+          "slug": "monduli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.118",
+      "lon": "36.441"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0201052",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Monduli Mjini",
+      "en": "Monduli Mjini",
+      "slug": "monduli-mjini"
+    },
+    "code": {
+      "id": "TZ0201052",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0201",
+      "level": 2,
+      "name": {
+        "local": "Monduli",
+        "en": "Monduli",
+        "slug": "monduli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0201",
+        "level": 2,
+        "name": {
+          "local": "Monduli",
+          "en": "Monduli",
+          "slug": "monduli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.299",
+      "lon": "36.446"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0201141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mswakini",
+      "en": "Mswakini",
+      "slug": "mswakini"
+    },
+    "code": {
+      "id": "TZ0201141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0201",
+      "level": 2,
+      "name": {
+        "local": "Monduli",
+        "en": "Monduli",
+        "slug": "monduli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0201",
+        "level": 2,
+        "name": {
+          "local": "Monduli",
+          "en": "Monduli",
+          "slug": "monduli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.675",
+      "lon": "36.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0201113",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mto wa Mbu",
+      "en": "Mto wa Mbu",
+      "slug": "mto-wa-mbu"
+    },
+    "code": {
+      "id": "TZ0201113",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0201",
+      "level": 2,
+      "name": {
+        "local": "Monduli",
+        "en": "Monduli",
+        "slug": "monduli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0201",
+        "level": 2,
+        "name": {
+          "local": "Monduli",
+          "en": "Monduli",
+          "slug": "monduli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.395",
+      "lon": "35.858"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0201021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Selela",
+      "en": "Selela",
+      "slug": "selela"
+    },
+    "code": {
+      "id": "TZ0201021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0201",
+      "level": 2,
+      "name": {
+        "local": "Monduli",
+        "en": "Monduli",
+        "slug": "monduli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0201",
+        "level": 2,
+        "name": {
+          "local": "Monduli",
+          "en": "Monduli",
+          "slug": "monduli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.243",
+      "lon": "36.094"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0201071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sepeko",
+      "en": "Sepeko",
+      "slug": "sepeko"
+    },
+    "code": {
+      "id": "TZ0201071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0201",
+      "level": 2,
+      "name": {
+        "local": "Monduli",
+        "en": "Monduli",
+        "slug": "monduli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0201",
+        "level": 2,
+        "name": {
+          "local": "Monduli",
+          "en": "Monduli",
+          "slug": "monduli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.399",
+      "lon": "36.364"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

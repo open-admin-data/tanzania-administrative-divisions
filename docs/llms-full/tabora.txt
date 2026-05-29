@@ -1,0 +1,708 @@
+# Tabora — Tanzania Administrative Divisions
+
+> 7 districts, 166 wards
+> Code: TZ14
+> Coordinates: -5.427, 32.64
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Igunga
+
+Code: TZ1402, Coordinates: -4.378, 33.758
+Wards: 26
+
+#### Bukoko
+
+Code: TZ1402031, Coordinates: -4.4, 33.747
+
+#### Chabutwa
+
+Code: TZ1402251, Coordinates: -4.597, 33.468
+
+#### Choma
+
+Code: TZ1402163, Coordinates: -4.021, 33.402
+
+#### Igowero
+
+Code: TZ1402231, Coordinates: -4.774, 33.646
+
+#### Igunga
+
+Code: TZ1402013, Coordinates: -4.32, 33.955
+
+#### Igurubi
+
+Code: TZ1402103, Coordinates: -4.022, 33.751
+
+#### Isakamaliwa
+
+Code: TZ1402041, Coordinates: -4.095, 34.066
+
+#### Itumba
+
+Code: TZ1402021, Coordinates: -4.565, 33.847
+
+#### Itunduru
+
+Code: TZ1402141, Coordinates: -4.124, 33.634
+
+#### Kining&#39;inila
+
+Code: TZ1402091, Coordinates: -4.044, 33.949
+
+#### Kinungu
+
+Code: TZ1402121, Coordinates: -3.969, 33.576
+
+#### Mbutu
+
+Code: TZ1402081, Coordinates: -4.199, 33.945
+
+#### Mwamashiga
+
+Code: TZ1402151, Coordinates: -4.191, 33.75
+
+#### Mwamashimba
+
+Code: TZ1402111, Coordinates: -4.079, 33.787
+
+#### Mwashiku
+
+Code: TZ1402171, Coordinates: -3.988, 33.452
+
+#### Mwisi
+
+Code: TZ1402241, Coordinates: -4.52, 33.49
+
+#### Nanga
+
+Code: TZ1402061, Coordinates: -4.3, 33.693
+
+#### Ndembezi
+
+Code: TZ1402191, Coordinates: -4.329, 33.468
+
+#### Ngulu
+
+Code: TZ1402211, Coordinates: -4.103, 33.487
+
+#### Nguvumoja
+
+Code: TZ1402071, Coordinates: -4.423, 33.848
+
+#### Nkinga
+
+Code: TZ1402201, Coordinates: -4.41, 33.508
+
+#### Ntobo
+
+Code: TZ1402131, Coordinates: -4.115, 33.56
+
+#### Nyandekwa
+
+Code: TZ1402051, Coordinates: -4.266, 33.517
+
+#### Simbo
+
+Code: TZ1402221, Coordinates: -4.654, 33.555
+
+#### Sungwizi
+
+Code: TZ1402261, Coordinates: -4.483, 33.585
+
+#### Ziba
+
+Code: TZ1402181, Coordinates: -4.216, 33.436
+
+### Kaliua
+
+Code: TZ1407, Coordinates: -4.945, 31.766
+Wards: 21
+
+#### Ichemba
+
+Code: TZ1407161, Coordinates: -4.656, 32.348
+
+#### Igagala
+
+Code: TZ1407071, Coordinates: -4.838, 31.529
+
+#### Igombe Mkulu
+
+Code: TZ1407211, Coordinates: -4.551, 32.232
+
+#### Igwisi
+
+Code: TZ1407101, Coordinates: -4.759, 31.787
+
+#### Kaliua
+
+Code: TZ1407053, Coordinates: -5.023, 31.704
+
+#### Kamsekwa
+
+Code: TZ1407081, Coordinates: -4.853, 31.722
+
+#### Kanindo
+
+Code: TZ1407191, Coordinates: -4.687, 32.098
+
+#### Kanoge
+
+Code: TZ1407181, Coordinates: -4.804, 32.298
+
+#### Kashishi
+
+Code: TZ1407131, Coordinates: -4.386, 32.373
+
+#### Kazaroho
+
+Code: TZ1407091, Coordinates: -4.964, 31.876
+
+#### Milambo
+
+Code: TZ1407201, Coordinates: -4.648, 32.183
+
+#### Mwongozo
+
+Code: TZ1407171, Coordinates: -4.78, 32.419
+
+#### Sasu
+
+Code: TZ1407141, Coordinates: -4.446, 32.3
+
+#### Seleli
+
+Code: TZ1407151, Coordinates: -4.317, 32.245
+
+#### Silambo
+
+Code: TZ1407121, Coordinates: -4.373, 31.796
+
+#### Ugunga
+
+Code: TZ1407041, Coordinates: -5.131, 31.69
+
+#### Ukumbi Siganga
+
+Code: TZ1407011, Coordinates: -5.539, 31.398
+
+#### Ushokola
+
+Code: TZ1407031, Coordinates: -5.15, 31.795
+
+#### Usinge
+
+Code: TZ1407061, Coordinates: -5.048, 31.403
+
+#### Uyowa
+
+Code: TZ1407111, Coordinates: -4.63, 31.96
+
+#### Zugimlole
+
+Code: TZ1407021, Coordinates: -5.467, 31.629
+
+### Nzega
+
+Code: TZ1401, Coordinates: -4.4, 32.977
+Wards: 37
+
+#### Budushi
+
+Code: TZ1401031, Coordinates: -4.829, 33.33
+
+#### Bukene
+
+Code: TZ1401303, Coordinates: -4.227, 32.882
+
+#### Igusule
+
+Code: TZ1401261, Coordinates: -4.005, 32.814
+
+#### Ijanija
+
+Code: TZ1401171, Coordinates: -4.187, 33.168
+
+#### Ikindwa
+
+Code: TZ1401371, Coordinates: -4.118, 32.869
+
+#### Isagenhe
+
+Code: TZ1401361, Coordinates: -4.328, 32.936
+
+#### Isanzu
+
+Code: TZ1401211, Coordinates: -4.307, 33.06
+
+#### Itilo
+
+Code: TZ1401141, Coordinates: -4.291, 33.179
+
+#### Itobo
+
+Code: TZ1401221, Coordinates: -4.167, 33.017
+
+#### Kahamanhalanga
+
+Code: TZ1401331, Coordinates: -4.161, 32.749
+
+#### Karitu
+
+Code: TZ1401291, Coordinates: -4.307, 32.968
+
+#### Kasela
+
+Code: TZ1401281, Coordinates: -4.097, 32.991
+
+#### Lusu
+
+Code: TZ1401191, Coordinates: -3.993, 33.26
+
+#### Magengati
+
+Code: TZ1401081, Coordinates: -4.814, 33.093
+
+#### Mambali
+
+Code: TZ1401321, Coordinates: -4.565, 32.735
+
+#### Mbogwe
+
+Code: TZ1401121, Coordinates: -4.138, 33.269
+
+#### Miguwa
+
+Code: TZ1401131, Coordinates: -4.265, 33.301
+
+#### Milambo Itobo
+
+Code: TZ1401071, Coordinates: -4.758, 32.975
+
+#### Mizibaziba
+
+Code: TZ1401061, Coordinates: -4.541, 33.296
+
+#### Mogwa
+
+Code: TZ1401311, Coordinates: -4.323, 32.78
+
+#### Muhugi
+
+Code: TZ1401151, Coordinates: -4.393, 33.278
+
+#### Mwakashanhala
+
+Code: TZ1401041, Coordinates: -4.585, 32.962
+
+#### Mwamala
+
+Code: TZ1401251, Coordinates: -4.069, 32.909
+
+#### Mwangoye
+
+Code: TZ1401231, Coordinates: -4.062, 33.065
+
+#### Nata
+
+Code: TZ1401201, Coordinates: -4.02, 33.144
+
+#### Ndala
+
+Code: TZ1401091, Coordinates: -4.73, 33.269
+
+#### Nkiniziwa
+
+Code: TZ1401021, Coordinates: -4.535, 33.081
+
+#### Nzega Mjini
+
+Code: TZ1401102, Coordinates: -4.212, 33.18
+
+#### Nzegandogo
+
+Code: TZ1401181, Coordinates: -4.105, 33.161
+
+#### Puge
+
+Code: TZ1401011, Coordinates: -4.706, 33.156
+
+#### Semembela
+
+Code: TZ1401351, Coordinates: -4.348, 32.668
+
+#### Shigamba
+
+Code: TZ1401271, Coordinates: -4.191, 33.078
+
+#### Sigili
+
+Code: TZ1401241, Coordinates: -3.956, 33.02
+
+#### Tongi
+
+Code: TZ1401051, Coordinates: -4.659, 33.33
+
+#### Uduka
+
+Code: TZ1401341, Coordinates: -4.192, 32.905
+
+#### Utwigu
+
+Code: TZ1401161, Coordinates: -4.398, 33.091
+
+#### Wela
+
+Code: TZ1401111, Coordinates: -4.11, 33.313
+
+### Sikonge
+
+Code: TZ1405, Coordinates: -6.086, 33.069
+Wards: 17
+
+#### Chabutwa
+
+Code: TZ1405021, Coordinates: -5.739, 32.463
+
+#### Igigwa
+
+Code: TZ1405061, Coordinates: -5.396, 33.087
+
+#### Ipole
+
+Code: TZ1405111, Coordinates: -5.778, 32.392
+
+#### Kaloleli
+
+Code: TZ1405031, Coordinates: -5.909, 33.381
+
+#### Kiloli
+
+Code: TZ1405081, Coordinates: -6.462, 33.443
+
+#### Kipanga
+
+Code: TZ1405041, Coordinates: -5.81, 33.455
+
+#### Kipili
+
+Code: TZ1405091, Coordinates: -6.271, 33.816
+
+#### Kisanga
+
+Code: TZ1405131, Coordinates: -5.572, 33.342
+
+#### Kitunda
+
+Code: TZ1405071, Coordinates: -6.456, 32.83
+
+#### Misheni
+
+Code: TZ1405141, Coordinates: -5.646, 32.515
+
+#### Mole
+
+Code: TZ1405151, Coordinates: -5.396, 32.583
+
+#### Mpombwe
+
+Code: TZ1405161, Coordinates: -5.376, 32.713
+
+#### Ngoywa
+
+Code: TZ1405121, Coordinates: -6.021, 32.484
+
+#### Pangale
+
+Code: TZ1405101, Coordinates: -5.28, 32.678
+
+#### Sikonge
+
+Code: TZ1405053, Coordinates: -5.591, 32.509
+
+#### Tutuo
+
+Code: TZ1405011, Coordinates: -5.486, 32.56
+
+#### Usunga
+
+Code: TZ1405171, Coordinates: -5.699, 33.458
+
+### Tabora Urban
+
+Code: TZ1406, Coordinates: -4.941, 32.813
+Wards: 25
+
+#### Chemchem
+
+Code: TZ1406042, Coordinates: -5.033, 32.782
+
+#### Cheyo
+
+Code: TZ1406102, Coordinates: -5.059, 32.831
+
+#### Gongoni
+
+Code: TZ1406022, Coordinates: -5.014, 32.807
+
+#### Ifucha
+
+Code: TZ1406241, Coordinates: -5.015, 32.924
+
+#### Ikomwa
+
+Code: TZ1406231, Coordinates: -4.745, 32.777
+
+#### Ipuli
+
+Code: TZ1406092, Coordinates: -5.02, 32.849
+
+#### Isevya
+
+Code: TZ1406082, Coordinates: -5.013, 32.822
+
+#### Itetemia
+
+Code: TZ1406181, Coordinates: -5.092, 32.795
+
+#### Itonjanda
+
+Code: TZ1406161, Coordinates: -4.986, 32.945
+
+#### Kabila
+
+Code: TZ1406221, Coordinates: -4.84, 32.722
+
+#### Kakola
+
+Code: TZ1406141, Coordinates: -4.859, 32.821
+
+#### Kalunde
+
+Code: TZ1406201, Coordinates: -4.937, 32.707
+
+#### Kanyenye
+
+Code: TZ1406012, Coordinates: -5.022, 32.81
+
+#### Kiloleni
+
+Code: TZ1406062, Coordinates: -4.995, 32.804
+
+#### Kitete
+
+Code: TZ1406112, Coordinates: -5.062, 32.817
+
+#### Malolo
+
+Code: TZ1406132, Coordinates: -5.034, 32.756
+
+#### Mbugani
+
+Code: TZ1406032, Coordinates: -4.998, 32.783
+
+#### Misha
+
+Code: TZ1406211, Coordinates: -4.925, 32.746
+
+#### Mtendeni
+
+Code: TZ1406072, Coordinates: -4.977, 32.834
+
+#### Ndevelwa
+
+Code: TZ1406171, Coordinates: -5.106, 32.91
+
+#### Ng`ambo
+
+Code: TZ1406122, Coordinates: -5.046, 32.797
+
+#### Ntalikwa
+
+Code: TZ1406251, Coordinates: -5.13, 32.764
+
+#### Tambukareli
+
+Code: TZ1406052, Coordinates: -4.992, 32.793
+
+#### Tumbi
+
+Code: TZ1406191, Coordinates: -5.105, 32.68
+
+#### Uyui
+
+Code: TZ1406151, Coordinates: -4.921, 32.875
+
+### Urambo
+
+Code: TZ1404, Coordinates: -5.233, 32.167
+Wards: 16
+
+#### Imalamakoye
+
+Code: TZ1404141, Coordinates: -5.112, 32.075
+
+#### Kapilula
+
+Code: TZ1404011, Coordinates: -5.077, 32.111
+
+#### Kasisi
+
+Code: TZ1404131, Coordinates: -5.398, 32.177
+
+#### Kiloleni
+
+Code: TZ1404071, Coordinates: -5.009, 32.295
+
+#### Muungano
+
+Code: TZ1404041, Coordinates: -4.991, 32.095
+
+#### Nsenda
+
+Code: TZ1404151, Coordinates: -5.449, 32.089
+
+#### Songambele
+
+Code: TZ1404051, Coordinates: -4.884, 32.139
+
+#### Ugalla
+
+Code: TZ1404101, Coordinates: -5.428, 32.256
+
+#### Ukondamoyo
+
+Code: TZ1404161, Coordinates: -5.423, 31.954
+
+#### Urambo
+
+Code: TZ1404023, Coordinates: -5.058, 32.045
+
+#### Usisya
+
+Code: TZ1404111, Coordinates: -5.069, 32.248
+
+#### Ussoke
+
+Code: TZ1404081, Coordinates: -5.12, 32.309
+
+#### Utundu
+
+Code: TZ1404121, Coordinates: -5.062, 32.172
+
+#### Uyogo
+
+Code: TZ1404061, Coordinates: -4.822, 32.054
+
+#### Uyumbu
+
+Code: TZ1404091, Coordinates: -5.367, 32.385
+
+#### Vumilia
+
+Code: TZ1404031, Coordinates: -5.077, 31.945
+
+### Uyui
+
+Code: TZ1403, Coordinates: -4.94, 33.219
+Wards: 24
+
+#### Bukumbi
+
+Code: TZ1403111, Coordinates: -4.488, 32.524
+
+#### Goweko
+
+Code: TZ1403031, Coordinates: -5.266, 33.179
+
+#### Ibelamilundi
+
+Code: TZ1403241, Coordinates: -4.892, 33.23
+
+#### Ibiri
+
+Code: TZ1403101, Coordinates: -4.817, 32.562
+
+#### Igalula
+
+Code: TZ1403041, Coordinates: -5.273, 32.973
+
+#### Ikongolo
+
+Code: TZ1403121, Coordinates: -4.772, 32.875
+
+#### Ilolanguru
+
+Code: TZ1403053, Coordinates: -5.117, 32.705
+
+#### Isikizya
+
+Code: TZ1403151, Coordinates: -4.871, 33.117
+
+#### Kigwa
+
+Code: TZ1403211, Coordinates: -5.13, 33.133
+
+#### Kizengi
+
+Code: TZ1403021, Coordinates: -5.339, 33.579
+
+#### Loya
+
+Code: TZ1403171, Coordinates: -5.144, 33.884
+
+#### Lutende
+
+Code: TZ1403011, Coordinates: -4.953, 33.5
+
+#### Mabama
+
+Code: TZ1403063, Coordinates: -5.201, 32.514
+
+#### Magiri
+
+Code: TZ1403141, Coordinates: -4.953, 33.142
+
+#### Miswaki
+
+Code: TZ1403181, Coordinates: -4.892, 33.753
+
+#### Miyenze
+
+Code: TZ1403221, Coordinates: -5.127, 33.513
+
+#### Ndono
+
+Code: TZ1403071, Coordinates: -5.083, 32.398
+
+#### Nsimbo
+
+Code: TZ1403231, Coordinates: -5.023, 33.143
+
+#### Nsololo
+
+Code: TZ1403201, Coordinates: -5.384, 33.156
+
+#### Shitage
+
+Code: TZ1403161, Coordinates: -4.257, 32.491
+
+#### Tura
+
+Code: TZ1403191, Coordinates: -5.451, 33.988
+
+#### Ufuluma
+
+Code: TZ1403081, Coordinates: -4.894, 32.343
+
+#### Upuge
+
+Code: TZ1403131, Coordinates: -4.879, 32.979
+
+#### Usagari
+
+Code: TZ1403091, Coordinates: -4.911, 32.511
+

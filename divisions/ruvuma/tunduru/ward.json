@@ -1,0 +1,1892 @@
+[
+  {
+    "id": "TZ1001291",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Jakika",
+      "en": "Jakika",
+      "slug": "jakika"
+    },
+    "code": {
+      "id": "TZ1001291",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.513",
+      "lon": "37.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalulu",
+      "en": "Kalulu",
+      "slug": "kalulu"
+    },
+    "code": {
+      "id": "TZ1001011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.411",
+      "lon": "36.802"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kidodoma",
+      "en": "Kidodoma",
+      "slug": "kidodoma"
+    },
+    "code": {
+      "id": "TZ1001201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.07",
+      "lon": "37.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ligoma",
+      "en": "Ligoma",
+      "slug": "ligoma"
+    },
+    "code": {
+      "id": "TZ1001091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.036",
+      "lon": "37.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ligunga",
+      "en": "Ligunga",
+      "slug": "ligunga"
+    },
+    "code": {
+      "id": "TZ1001021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.587",
+      "lon": "37.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukumbule",
+      "en": "Lukumbule",
+      "slug": "lukumbule"
+    },
+    "code": {
+      "id": "TZ1001141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.47",
+      "lon": "37.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001333",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Majengo",
+      "en": "Majengo",
+      "slug": "majengo"
+    },
+    "code": {
+      "id": "TZ1001333",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.038",
+      "lon": "37.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Marumba",
+      "en": "Marumba",
+      "slug": "marumba"
+    },
+    "code": {
+      "id": "TZ1001171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.297",
+      "lon": "36.853"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001303",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masonya",
+      "en": "Masonya",
+      "slug": "masonya"
+    },
+    "code": {
+      "id": "TZ1001303",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.691",
+      "lon": "37.316"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matemanga",
+      "en": "Matemanga",
+      "slug": "matemanga"
+    },
+    "code": {
+      "id": "TZ1001231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.786",
+      "lon": "37.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbati",
+      "en": "Mbati",
+      "slug": "mbati"
+    },
+    "code": {
+      "id": "TZ1001251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.269",
+      "lon": "37.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbesa",
+      "en": "Mbesa",
+      "slug": "mbesa"
+    },
+    "code": {
+      "id": "TZ1001181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.314",
+      "lon": "37.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001321",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mchangani",
+      "en": "Mchangani",
+      "slug": "mchangani"
+    },
+    "code": {
+      "id": "TZ1001321",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.044",
+      "lon": "37.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mchesi",
+      "en": "Mchesi",
+      "slug": "mchesi"
+    },
+    "code": {
+      "id": "TZ1001131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.511",
+      "lon": "37.306"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mchoteka",
+      "en": "Mchoteka",
+      "slug": "mchoteka"
+    },
+    "code": {
+      "id": "TZ1001161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.469",
+      "lon": "36.878"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mchuluka",
+      "en": "Mchuluka",
+      "slug": "mchuluka"
+    },
+    "code": {
+      "id": "TZ1001271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.034",
+      "lon": "37.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mindu",
+      "en": "Mindu",
+      "slug": "mindu"
+    },
+    "code": {
+      "id": "TZ1001041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.748",
+      "lon": "37.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Misechela",
+      "en": "Misechela",
+      "slug": "misechela"
+    },
+    "code": {
+      "id": "TZ1001101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.235",
+      "lon": "37.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mlingoti  Magharibi",
+      "en": "Mlingoti  Magharibi",
+      "slug": "mlingoti-magharibi"
+    },
+    "code": {
+      "id": "TZ1001191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.101",
+      "lon": "37.281"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001033",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mlingoti  Mashariki",
+      "en": "Mlingoti  Mashariki",
+      "slug": "mlingoti-mashariki"
+    },
+    "code": {
+      "id": "TZ1001033",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.04",
+      "lon": "37.336"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtina",
+      "en": "Mtina",
+      "slug": "mtina"
+    },
+    "code": {
+      "id": "TZ1001121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.255",
+      "lon": "37.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muhuwesi",
+      "en": "Muhuwesi",
+      "slug": "muhuwesi"
+    },
+    "code": {
+      "id": "TZ1001071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.683",
+      "lon": "37.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nakapanya",
+      "en": "Nakapanya",
+      "slug": "nakapanya"
+    },
+    "code": {
+      "id": "TZ1001061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.036",
+      "lon": "37.905"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001353",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nakayaya",
+      "en": "Nakayaya",
+      "slug": "nakayaya"
+    },
+    "code": {
+      "id": "TZ1001353",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.986",
+      "lon": "37.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nalasi Mashariki",
+      "en": "Nalasi Mashariki",
+      "slug": "nalasi-mashariki"
+    },
+    "code": {
+      "id": "TZ1001261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.487",
+      "lon": "37.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nalasi-Magharibi",
+      "en": "Nalasi-Magharibi",
+      "slug": "nalasi-magharibi"
+    },
+    "code": {
+      "id": "TZ1001151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.504",
+      "lon": "36.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namasakata",
+      "en": "Namasakata",
+      "slug": "namasakata"
+    },
+    "code": {
+      "id": "TZ1001111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.172",
+      "lon": "37.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001281",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namiungo",
+      "en": "Namiungo",
+      "slug": "namiungo"
+    },
+    "code": {
+      "id": "TZ1001281",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.83",
+      "lon": "37.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nampungu",
+      "en": "Nampungu",
+      "slug": "nampungu"
+    },
+    "code": {
+      "id": "TZ1001221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.04",
+      "lon": "36.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namwinyu",
+      "en": "Namwinyu",
+      "slug": "namwinyu"
+    },
+    "code": {
+      "id": "TZ1001241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.781",
+      "lon": "36.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nandembo",
+      "en": "Nandembo",
+      "slug": "nandembo"
+    },
+    "code": {
+      "id": "TZ1001211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.909",
+      "lon": "37.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001343",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nanjoka",
+      "en": "Nanjoka",
+      "slug": "nanjoka"
+    },
+    "code": {
+      "id": "TZ1001343",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.06",
+      "lon": "37.326"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngapa",
+      "en": "Ngapa",
+      "slug": "ngapa"
+    },
+    "code": {
+      "id": "TZ1001051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.71",
+      "lon": "37.905"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001311",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sisikwasisi",
+      "en": "Sisikwasisi",
+      "slug": "sisikwasisi"
+    },
+    "code": {
+      "id": "TZ1001311",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.974",
+      "lon": "37.436"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1001081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tuwemacho",
+      "en": "Tuwemacho",
+      "slug": "tuwemacho"
+    },
+    "code": {
+      "id": "TZ1001081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1001",
+      "level": 2,
+      "name": {
+        "local": "Tunduru",
+        "en": "Tunduru",
+        "slug": "tunduru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1001",
+        "level": 2,
+        "name": {
+          "local": "Tunduru",
+          "en": "Tunduru",
+          "slug": "tunduru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.156",
+      "lon": "37.378"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

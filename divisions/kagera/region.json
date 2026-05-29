@@ -1,0 +1,30 @@
+{
+  "id": "TZ18",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Kagera",
+    "en": "Kagera",
+    "slug": "kagera"
+  },
+  "code": {
+    "id": "TZ18",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 8,
+    "ward": 181
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-2.172",
+    "lon": "31.514"
+  },
+  "metadata": {},
+  "source": {}
+}

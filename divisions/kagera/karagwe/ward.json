@@ -1,0 +1,1190 @@
+[
+  {
+    "id": "TZ1801073",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bugene",
+      "en": "Bugene",
+      "slug": "bugene"
+    },
+    "code": {
+      "id": "TZ1801073",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1801",
+      "level": 2,
+      "name": {
+        "local": "Karagwe",
+        "en": "Karagwe",
+        "slug": "karagwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1801",
+        "level": 2,
+        "name": {
+          "local": "Karagwe",
+          "en": "Karagwe",
+          "slug": "karagwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.572",
+      "lon": "31.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1801161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bweranyange",
+      "en": "Bweranyange",
+      "slug": "bweranyange"
+    },
+    "code": {
+      "id": "TZ1801161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1801",
+      "level": 2,
+      "name": {
+        "local": "Karagwe",
+        "en": "Karagwe",
+        "slug": "karagwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1801",
+        "level": 2,
+        "name": {
+          "local": "Karagwe",
+          "en": "Karagwe",
+          "slug": "karagwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.854",
+      "lon": "30.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1801051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chanika",
+      "en": "Chanika",
+      "slug": "chanika"
+    },
+    "code": {
+      "id": "TZ1801051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1801",
+      "level": 2,
+      "name": {
+        "local": "Karagwe",
+        "en": "Karagwe",
+        "slug": "karagwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1801",
+        "level": 2,
+        "name": {
+          "local": "Karagwe",
+          "en": "Karagwe",
+          "slug": "karagwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.464",
+      "lon": "31.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1801221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chonyonyo",
+      "en": "Chonyonyo",
+      "slug": "chonyonyo"
+    },
+    "code": {
+      "id": "TZ1801221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1801",
+      "level": 2,
+      "name": {
+        "local": "Karagwe",
+        "en": "Karagwe",
+        "slug": "karagwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1801",
+        "level": 2,
+        "name": {
+          "local": "Karagwe",
+          "en": "Karagwe",
+          "slug": "karagwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.576",
+      "lon": "31.029"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1801011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igurwa",
+      "en": "Igurwa",
+      "slug": "igurwa"
+    },
+    "code": {
+      "id": "TZ1801011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1801",
+      "level": 2,
+      "name": {
+        "local": "Karagwe",
+        "en": "Karagwe",
+        "slug": "karagwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1801",
+        "level": 2,
+        "name": {
+          "local": "Karagwe",
+          "en": "Karagwe",
+          "slug": "karagwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.284",
+      "lon": "31.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1801211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ihanda",
+      "en": "Ihanda",
+      "slug": "ihanda"
+    },
+    "code": {
+      "id": "TZ1801211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1801",
+      "level": 2,
+      "name": {
+        "local": "Karagwe",
+        "en": "Karagwe",
+        "slug": "karagwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1801",
+        "level": 2,
+        "name": {
+          "local": "Karagwe",
+          "en": "Karagwe",
+          "slug": "karagwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.548",
+      "lon": "31.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1801101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ihembe",
+      "en": "Ihembe",
+      "slug": "ihembe"
+    },
+    "code": {
+      "id": "TZ1801101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1801",
+      "level": 2,
+      "name": {
+        "local": "Karagwe",
+        "en": "Karagwe",
+        "slug": "karagwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1801",
+        "level": 2,
+        "name": {
+          "local": "Karagwe",
+          "en": "Karagwe",
+          "slug": "karagwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.694",
+      "lon": "31.194"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1801021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanoni",
+      "en": "Kanoni",
+      "slug": "kanoni"
+    },
+    "code": {
+      "id": "TZ1801021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1801",
+      "level": 2,
+      "name": {
+        "local": "Karagwe",
+        "en": "Karagwe",
+        "slug": "karagwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1801",
+        "level": 2,
+        "name": {
+          "local": "Karagwe",
+          "en": "Karagwe",
+          "slug": "karagwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.359",
+      "lon": "31.048"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1801063",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kayanga",
+      "en": "Kayanga",
+      "slug": "kayanga"
+    },
+    "code": {
+      "id": "TZ1801063",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1801",
+      "level": 2,
+      "name": {
+        "local": "Karagwe",
+        "en": "Karagwe",
+        "slug": "karagwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1801",
+        "level": 2,
+        "name": {
+          "local": "Karagwe",
+          "en": "Karagwe",
+          "slug": "karagwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.528",
+      "lon": "31.155"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1801171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibondo",
+      "en": "Kibondo",
+      "slug": "kibondo"
+    },
+    "code": {
+      "id": "TZ1801171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1801",
+      "level": 2,
+      "name": {
+        "local": "Karagwe",
+        "en": "Karagwe",
+        "slug": "karagwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1801",
+        "level": 2,
+        "name": {
+          "local": "Karagwe",
+          "en": "Karagwe",
+          "slug": "karagwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.753",
+      "lon": "30.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1801031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kihanga",
+      "en": "Kihanga",
+      "slug": "kihanga"
+    },
+    "code": {
+      "id": "TZ1801031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1801",
+      "level": 2,
+      "name": {
+        "local": "Karagwe",
+        "en": "Karagwe",
+        "slug": "karagwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1801",
+        "level": 2,
+        "name": {
+          "local": "Karagwe",
+          "en": "Karagwe",
+          "slug": "karagwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.342",
+      "lon": "31.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1801191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiruruma",
+      "en": "Kiruruma",
+      "slug": "kiruruma"
+    },
+    "code": {
+      "id": "TZ1801191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1801",
+      "level": 2,
+      "name": {
+        "local": "Karagwe",
+        "en": "Karagwe",
+        "slug": "karagwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1801",
+        "level": 2,
+        "name": {
+          "local": "Karagwe",
+          "en": "Karagwe",
+          "slug": "karagwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.636",
+      "lon": "30.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1801041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kituntu",
+      "en": "Kituntu",
+      "slug": "kituntu"
+    },
+    "code": {
+      "id": "TZ1801041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1801",
+      "level": 2,
+      "name": {
+        "local": "Karagwe",
+        "en": "Karagwe",
+        "slug": "karagwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1801",
+        "level": 2,
+        "name": {
+          "local": "Karagwe",
+          "en": "Karagwe",
+          "slug": "karagwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.405",
+      "lon": "31.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1801083",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndama",
+      "en": "Ndama",
+      "slug": "ndama"
+    },
+    "code": {
+      "id": "TZ1801083",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1801",
+      "level": 2,
+      "name": {
+        "local": "Karagwe",
+        "en": "Karagwe",
+        "slug": "karagwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1801",
+        "level": 2,
+        "name": {
+          "local": "Karagwe",
+          "en": "Karagwe",
+          "slug": "karagwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.497",
+      "lon": "31.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1801181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyabiyonza",
+      "en": "Nyabiyonza",
+      "slug": "nyabiyonza"
+    },
+    "code": {
+      "id": "TZ1801181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1801",
+      "level": 2,
+      "name": {
+        "local": "Karagwe",
+        "en": "Karagwe",
+        "slug": "karagwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1801",
+        "level": 2,
+        "name": {
+          "local": "Karagwe",
+          "en": "Karagwe",
+          "slug": "karagwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.694",
+      "lon": "30.992"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1801111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyaishozi",
+      "en": "Nyaishozi",
+      "slug": "nyaishozi"
+    },
+    "code": {
+      "id": "TZ1801111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1801",
+      "level": 2,
+      "name": {
+        "local": "Karagwe",
+        "en": "Karagwe",
+        "slug": "karagwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1801",
+        "level": 2,
+        "name": {
+          "local": "Karagwe",
+          "en": "Karagwe",
+          "slug": "karagwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.74",
+      "lon": "31.09"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1801151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyakabanga",
+      "en": "Nyakabanga",
+      "slug": "nyakabanga"
+    },
+    "code": {
+      "id": "TZ1801151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1801",
+      "level": 2,
+      "name": {
+        "local": "Karagwe",
+        "en": "Karagwe",
+        "slug": "karagwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1801",
+        "level": 2,
+        "name": {
+          "local": "Karagwe",
+          "en": "Karagwe",
+          "slug": "karagwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.006",
+      "lon": "31.002"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1801203",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyakahanga",
+      "en": "Nyakahanga",
+      "slug": "nyakahanga"
+    },
+    "code": {
+      "id": "TZ1801203",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1801",
+      "level": 2,
+      "name": {
+        "local": "Karagwe",
+        "en": "Karagwe",
+        "slug": "karagwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1801",
+        "level": 2,
+        "name": {
+          "local": "Karagwe",
+          "en": "Karagwe",
+          "slug": "karagwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.649",
+      "lon": "31.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1801141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyakakika",
+      "en": "Nyakakika",
+      "slug": "nyakakika"
+    },
+    "code": {
+      "id": "TZ1801141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1801",
+      "level": 2,
+      "name": {
+        "local": "Karagwe",
+        "en": "Karagwe",
+        "slug": "karagwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1801",
+        "level": 2,
+        "name": {
+          "local": "Karagwe",
+          "en": "Karagwe",
+          "slug": "karagwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.016",
+      "lon": "30.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1801131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyakasimbi",
+      "en": "Nyakasimbi",
+      "slug": "nyakasimbi"
+    },
+    "code": {
+      "id": "TZ1801131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1801",
+      "level": 2,
+      "name": {
+        "local": "Karagwe",
+        "en": "Karagwe",
+        "slug": "karagwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1801",
+        "level": 2,
+        "name": {
+          "local": "Karagwe",
+          "en": "Karagwe",
+          "slug": "karagwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.026",
+      "lon": "31.084"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1801091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rugera",
+      "en": "Rugera",
+      "slug": "rugera"
+    },
+    "code": {
+      "id": "TZ1801091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1801",
+      "level": 2,
+      "name": {
+        "local": "Karagwe",
+        "en": "Karagwe",
+        "slug": "karagwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1801",
+        "level": 2,
+        "name": {
+          "local": "Karagwe",
+          "en": "Karagwe",
+          "slug": "karagwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.486",
+      "lon": "31.28"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1801121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rugu",
+      "en": "Rugu",
+      "slug": "rugu"
+    },
+    "code": {
+      "id": "TZ1801121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1801",
+      "level": 2,
+      "name": {
+        "local": "Karagwe",
+        "en": "Karagwe",
+        "slug": "karagwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1801",
+        "level": 2,
+        "name": {
+          "local": "Karagwe",
+          "en": "Karagwe",
+          "slug": "karagwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.004",
+      "lon": "31.203"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

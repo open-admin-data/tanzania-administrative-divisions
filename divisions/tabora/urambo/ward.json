@@ -1,0 +1,866 @@
+[
+  {
+    "id": "TZ1404141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Imalamakoye",
+      "en": "Imalamakoye",
+      "slug": "imalamakoye"
+    },
+    "code": {
+      "id": "TZ1404141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1404",
+      "level": 2,
+      "name": {
+        "local": "Urambo",
+        "en": "Urambo",
+        "slug": "urambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1404",
+        "level": 2,
+        "name": {
+          "local": "Urambo",
+          "en": "Urambo",
+          "slug": "urambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.112",
+      "lon": "32.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1404011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapilula",
+      "en": "Kapilula",
+      "slug": "kapilula"
+    },
+    "code": {
+      "id": "TZ1404011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1404",
+      "level": 2,
+      "name": {
+        "local": "Urambo",
+        "en": "Urambo",
+        "slug": "urambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1404",
+        "level": 2,
+        "name": {
+          "local": "Urambo",
+          "en": "Urambo",
+          "slug": "urambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.077",
+      "lon": "32.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1404131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasisi",
+      "en": "Kasisi",
+      "slug": "kasisi"
+    },
+    "code": {
+      "id": "TZ1404131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1404",
+      "level": 2,
+      "name": {
+        "local": "Urambo",
+        "en": "Urambo",
+        "slug": "urambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1404",
+        "level": 2,
+        "name": {
+          "local": "Urambo",
+          "en": "Urambo",
+          "slug": "urambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.398",
+      "lon": "32.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1404071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiloleni",
+      "en": "Kiloleni",
+      "slug": "kiloleni"
+    },
+    "code": {
+      "id": "TZ1404071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1404",
+      "level": 2,
+      "name": {
+        "local": "Urambo",
+        "en": "Urambo",
+        "slug": "urambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1404",
+        "level": 2,
+        "name": {
+          "local": "Urambo",
+          "en": "Urambo",
+          "slug": "urambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.009",
+      "lon": "32.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1404041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muungano",
+      "en": "Muungano",
+      "slug": "muungano"
+    },
+    "code": {
+      "id": "TZ1404041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1404",
+      "level": 2,
+      "name": {
+        "local": "Urambo",
+        "en": "Urambo",
+        "slug": "urambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1404",
+        "level": 2,
+        "name": {
+          "local": "Urambo",
+          "en": "Urambo",
+          "slug": "urambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.991",
+      "lon": "32.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1404151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nsenda",
+      "en": "Nsenda",
+      "slug": "nsenda"
+    },
+    "code": {
+      "id": "TZ1404151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1404",
+      "level": 2,
+      "name": {
+        "local": "Urambo",
+        "en": "Urambo",
+        "slug": "urambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1404",
+        "level": 2,
+        "name": {
+          "local": "Urambo",
+          "en": "Urambo",
+          "slug": "urambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.449",
+      "lon": "32.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1404051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Songambele",
+      "en": "Songambele",
+      "slug": "songambele"
+    },
+    "code": {
+      "id": "TZ1404051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1404",
+      "level": 2,
+      "name": {
+        "local": "Urambo",
+        "en": "Urambo",
+        "slug": "urambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1404",
+        "level": 2,
+        "name": {
+          "local": "Urambo",
+          "en": "Urambo",
+          "slug": "urambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.884",
+      "lon": "32.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1404101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ugalla",
+      "en": "Ugalla",
+      "slug": "ugalla"
+    },
+    "code": {
+      "id": "TZ1404101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1404",
+      "level": 2,
+      "name": {
+        "local": "Urambo",
+        "en": "Urambo",
+        "slug": "urambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1404",
+        "level": 2,
+        "name": {
+          "local": "Urambo",
+          "en": "Urambo",
+          "slug": "urambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.428",
+      "lon": "32.256"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1404161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ukondamoyo",
+      "en": "Ukondamoyo",
+      "slug": "ukondamoyo"
+    },
+    "code": {
+      "id": "TZ1404161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1404",
+      "level": 2,
+      "name": {
+        "local": "Urambo",
+        "en": "Urambo",
+        "slug": "urambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1404",
+        "level": 2,
+        "name": {
+          "local": "Urambo",
+          "en": "Urambo",
+          "slug": "urambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.423",
+      "lon": "31.954"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1404023",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Urambo",
+      "en": "Urambo",
+      "slug": "urambo"
+    },
+    "code": {
+      "id": "TZ1404023",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1404",
+      "level": 2,
+      "name": {
+        "local": "Urambo",
+        "en": "Urambo",
+        "slug": "urambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1404",
+        "level": 2,
+        "name": {
+          "local": "Urambo",
+          "en": "Urambo",
+          "slug": "urambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.058",
+      "lon": "32.045"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1404111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Usisya",
+      "en": "Usisya",
+      "slug": "usisya"
+    },
+    "code": {
+      "id": "TZ1404111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1404",
+      "level": 2,
+      "name": {
+        "local": "Urambo",
+        "en": "Urambo",
+        "slug": "urambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1404",
+        "level": 2,
+        "name": {
+          "local": "Urambo",
+          "en": "Urambo",
+          "slug": "urambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.069",
+      "lon": "32.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1404081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ussoke",
+      "en": "Ussoke",
+      "slug": "ussoke"
+    },
+    "code": {
+      "id": "TZ1404081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1404",
+      "level": 2,
+      "name": {
+        "local": "Urambo",
+        "en": "Urambo",
+        "slug": "urambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1404",
+        "level": 2,
+        "name": {
+          "local": "Urambo",
+          "en": "Urambo",
+          "slug": "urambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.12",
+      "lon": "32.309"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1404121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Utundu",
+      "en": "Utundu",
+      "slug": "utundu"
+    },
+    "code": {
+      "id": "TZ1404121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1404",
+      "level": 2,
+      "name": {
+        "local": "Urambo",
+        "en": "Urambo",
+        "slug": "urambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1404",
+        "level": 2,
+        "name": {
+          "local": "Urambo",
+          "en": "Urambo",
+          "slug": "urambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.062",
+      "lon": "32.172"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1404061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uyogo",
+      "en": "Uyogo",
+      "slug": "uyogo"
+    },
+    "code": {
+      "id": "TZ1404061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1404",
+      "level": 2,
+      "name": {
+        "local": "Urambo",
+        "en": "Urambo",
+        "slug": "urambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1404",
+        "level": 2,
+        "name": {
+          "local": "Urambo",
+          "en": "Urambo",
+          "slug": "urambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.822",
+      "lon": "32.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1404091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uyumbu",
+      "en": "Uyumbu",
+      "slug": "uyumbu"
+    },
+    "code": {
+      "id": "TZ1404091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1404",
+      "level": 2,
+      "name": {
+        "local": "Urambo",
+        "en": "Urambo",
+        "slug": "urambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1404",
+        "level": 2,
+        "name": {
+          "local": "Urambo",
+          "en": "Urambo",
+          "slug": "urambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.367",
+      "lon": "32.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1404031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Vumilia",
+      "en": "Vumilia",
+      "slug": "vumilia"
+    },
+    "code": {
+      "id": "TZ1404031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1404",
+      "level": 2,
+      "name": {
+        "local": "Urambo",
+        "en": "Urambo",
+        "slug": "urambo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1404",
+        "level": 2,
+        "name": {
+          "local": "Urambo",
+          "en": "Urambo",
+          "slug": "urambo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.077",
+      "lon": "31.945"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

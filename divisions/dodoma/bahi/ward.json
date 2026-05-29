@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "TZ0106031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Babayu",
+      "en": "Babayu",
+      "slug": "babayu"
+    },
+    "code": {
+      "id": "TZ0106031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0106",
+      "level": 2,
+      "name": {
+        "local": "Bahi",
+        "en": "Bahi",
+        "slug": "bahi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0106",
+        "level": 2,
+        "name": {
+          "local": "Bahi",
+          "en": "Bahi",
+          "slug": "bahi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.701",
+      "lon": "35.674"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0106071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bahi",
+      "en": "Bahi",
+      "slug": "bahi"
+    },
+    "code": {
+      "id": "TZ0106071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0106",
+      "level": 2,
+      "name": {
+        "local": "Bahi",
+        "en": "Bahi",
+        "slug": "bahi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0106",
+        "level": 2,
+        "name": {
+          "local": "Bahi",
+          "en": "Bahi",
+          "slug": "bahi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.895",
+      "lon": "35.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0106141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chali",
+      "en": "Chali",
+      "slug": "chali"
+    },
+    "code": {
+      "id": "TZ0106141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0106",
+      "level": 2,
+      "name": {
+        "local": "Bahi",
+        "en": "Bahi",
+        "slug": "bahi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0106",
+        "level": 2,
+        "name": {
+          "local": "Bahi",
+          "en": "Bahi",
+          "slug": "bahi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.271",
+      "lon": "35.259"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0106181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chibelela",
+      "en": "Chibelela",
+      "slug": "chibelela"
+    },
+    "code": {
+      "id": "TZ0106181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0106",
+      "level": 2,
+      "name": {
+        "local": "Bahi",
+        "en": "Bahi",
+        "slug": "bahi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0106",
+        "level": 2,
+        "name": {
+          "local": "Bahi",
+          "en": "Bahi",
+          "slug": "bahi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.392",
+      "lon": "35.679"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0106121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chikola",
+      "en": "Chikola",
+      "slug": "chikola"
+    },
+    "code": {
+      "id": "TZ0106121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0106",
+      "level": 2,
+      "name": {
+        "local": "Bahi",
+        "en": "Bahi",
+        "slug": "bahi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0106",
+        "level": 2,
+        "name": {
+          "local": "Bahi",
+          "en": "Bahi",
+          "slug": "bahi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.139",
+      "lon": "35.327"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0106131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chipanga",
+      "en": "Chipanga",
+      "slug": "chipanga"
+    },
+    "code": {
+      "id": "TZ0106131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0106",
+      "level": 2,
+      "name": {
+        "local": "Bahi",
+        "en": "Bahi",
+        "slug": "bahi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0106",
+        "level": 2,
+        "name": {
+          "local": "Bahi",
+          "en": "Bahi",
+          "slug": "bahi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.258",
+      "lon": "35.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0106091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ibihwa",
+      "en": "Ibihwa",
+      "slug": "ibihwa"
+    },
+    "code": {
+      "id": "TZ0106091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0106",
+      "level": 2,
+      "name": {
+        "local": "Bahi",
+        "en": "Bahi",
+        "slug": "bahi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0106",
+        "level": 2,
+        "name": {
+          "local": "Bahi",
+          "en": "Bahi",
+          "slug": "bahi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.957",
+      "lon": "35.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0106171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ibugule",
+      "en": "Ibugule",
+      "slug": "ibugule"
+    },
+    "code": {
+      "id": "TZ0106171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0106",
+      "level": 2,
+      "name": {
+        "local": "Bahi",
+        "en": "Bahi",
+        "slug": "bahi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0106",
+        "level": 2,
+        "name": {
+          "local": "Bahi",
+          "en": "Bahi",
+          "slug": "bahi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.387",
+      "lon": "35.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0106101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilindi",
+      "en": "Ilindi",
+      "slug": "ilindi"
+    },
+    "code": {
+      "id": "TZ0106101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0106",
+      "level": 2,
+      "name": {
+        "local": "Bahi",
+        "en": "Bahi",
+        "slug": "bahi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0106",
+        "level": 2,
+        "name": {
+          "local": "Bahi",
+          "en": "Bahi",
+          "slug": "bahi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.92",
+      "lon": "35.537"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0106111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kigwe",
+      "en": "Kigwe",
+      "slug": "kigwe"
+    },
+    "code": {
+      "id": "TZ0106111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0106",
+      "level": 2,
+      "name": {
+        "local": "Bahi",
+        "en": "Bahi",
+        "slug": "bahi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0106",
+        "level": 2,
+        "name": {
+          "local": "Bahi",
+          "en": "Bahi",
+          "slug": "bahi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.142",
+      "lon": "35.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0106021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lamaiti",
+      "en": "Lamaiti",
+      "slug": "lamaiti"
+    },
+    "code": {
+      "id": "TZ0106021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0106",
+      "level": 2,
+      "name": {
+        "local": "Bahi",
+        "en": "Bahi",
+        "slug": "bahi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0106",
+        "level": 2,
+        "name": {
+          "local": "Bahi",
+          "en": "Bahi",
+          "slug": "bahi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.761",
+      "lon": "35.492"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0106011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makanda",
+      "en": "Makanda",
+      "slug": "makanda"
+    },
+    "code": {
+      "id": "TZ0106011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0106",
+      "level": 2,
+      "name": {
+        "local": "Bahi",
+        "en": "Bahi",
+        "slug": "bahi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0106",
+        "level": 2,
+        "name": {
+          "local": "Bahi",
+          "en": "Bahi",
+          "slug": "bahi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.761",
+      "lon": "35.38"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0106161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpalanga",
+      "en": "Mpalanga",
+      "slug": "mpalanga"
+    },
+    "code": {
+      "id": "TZ0106161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0106",
+      "level": 2,
+      "name": {
+        "local": "Bahi",
+        "en": "Bahi",
+        "slug": "bahi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0106",
+        "level": 2,
+        "name": {
+          "local": "Bahi",
+          "en": "Bahi",
+          "slug": "bahi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.313",
+      "lon": "35.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0106081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpamantwa",
+      "en": "Mpamantwa",
+      "slug": "mpamantwa"
+    },
+    "code": {
+      "id": "TZ0106081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0106",
+      "level": 2,
+      "name": {
+        "local": "Bahi",
+        "en": "Bahi",
+        "slug": "bahi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0106",
+        "level": 2,
+        "name": {
+          "local": "Bahi",
+          "en": "Bahi",
+          "slug": "bahi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.951",
+      "lon": "35.316"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0106051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msisi",
+      "en": "Msisi",
+      "slug": "msisi"
+    },
+    "code": {
+      "id": "TZ0106051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0106",
+      "level": 2,
+      "name": {
+        "local": "Bahi",
+        "en": "Bahi",
+        "slug": "bahi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0106",
+        "level": 2,
+        "name": {
+          "local": "Bahi",
+          "en": "Bahi",
+          "slug": "bahi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.806",
+      "lon": "35.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0106201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtitaa",
+      "en": "Mtitaa",
+      "slug": "mtitaa"
+    },
+    "code": {
+      "id": "TZ0106201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0106",
+      "level": 2,
+      "name": {
+        "local": "Bahi",
+        "en": "Bahi",
+        "slug": "bahi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0106",
+        "level": 2,
+        "name": {
+          "local": "Bahi",
+          "en": "Bahi",
+          "slug": "bahi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.46",
+      "lon": "35.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0106061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mundemu",
+      "en": "Mundemu",
+      "slug": "mundemu"
+    },
+    "code": {
+      "id": "TZ0106061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0106",
+      "level": 2,
+      "name": {
+        "local": "Bahi",
+        "en": "Bahi",
+        "slug": "bahi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0106",
+        "level": 2,
+        "name": {
+          "local": "Bahi",
+          "en": "Bahi",
+          "slug": "bahi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.921",
+      "lon": "35.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0106191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwitikira",
+      "en": "Mwitikira",
+      "slug": "mwitikira"
+    },
+    "code": {
+      "id": "TZ0106191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0106",
+      "level": 2,
+      "name": {
+        "local": "Bahi",
+        "en": "Bahi",
+        "slug": "bahi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0106",
+        "level": 2,
+        "name": {
+          "local": "Bahi",
+          "en": "Bahi",
+          "slug": "bahi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.587",
+      "lon": "35.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0106151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nondwa",
+      "en": "Nondwa",
+      "slug": "nondwa"
+    },
+    "code": {
+      "id": "TZ0106151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0106",
+      "level": 2,
+      "name": {
+        "local": "Bahi",
+        "en": "Bahi",
+        "slug": "bahi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0106",
+        "level": 2,
+        "name": {
+          "local": "Bahi",
+          "en": "Bahi",
+          "slug": "bahi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.527",
+      "lon": "35.323"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0106041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Zanka",
+      "en": "Zanka",
+      "slug": "zanka"
+    },
+    "code": {
+      "id": "TZ0106041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0106",
+      "level": 2,
+      "name": {
+        "local": "Bahi",
+        "en": "Bahi",
+        "slug": "bahi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0106",
+        "level": 2,
+        "name": {
+          "local": "Bahi",
+          "en": "Bahi",
+          "slug": "bahi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.773",
+      "lon": "35.85"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

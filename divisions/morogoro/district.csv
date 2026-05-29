@@ -1,0 +1,8 @@
+id,name.local,name.en,name.slug,code.id,children_count.ward,geo.lat,geo.lon
+TZ0507,Gairo,Gairo,gairo,TZ0507,11,-6.228,37.055
+TZ0503,Kilombero,Kilombero,kilombero,TZ0503,19,-8.562,36.562
+TZ0501,Kilosa,Kilosa,kilosa,TZ0501,35,-6.957,36.988
+TZ0502,Morogoro,Morogoro,morogoro,TZ0502,29,-7.052,37.826
+TZ0505,Morogoro Urban,Morogoro Urban,morogoro-urban,TZ0505,19,-6.786,37.667
+TZ0506,Mvomero,Mvomero,mvomero,TZ0506,17,-6.599,37.634
+TZ0504,Ulanga,Ulanga,ulanga,TZ0504,24,-9.043,36.555

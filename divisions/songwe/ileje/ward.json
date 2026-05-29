@@ -1,0 +1,974 @@
+[
+  {
+    "id": "TZ2605131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bupigu",
+      "en": "Bupigu",
+      "slug": "bupigu"
+    },
+    "code": {
+      "id": "TZ2605131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2605",
+      "level": 2,
+      "name": {
+        "local": "Ileje",
+        "en": "Ileje",
+        "slug": "ileje"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2605",
+        "level": 2,
+        "name": {
+          "local": "Ileje",
+          "en": "Ileje",
+          "slug": "ileje"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.475",
+      "lon": "33.321"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2605151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chitete",
+      "en": "Chitete",
+      "slug": "chitete"
+    },
+    "code": {
+      "id": "TZ2605151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2605",
+      "level": 2,
+      "name": {
+        "local": "Ileje",
+        "en": "Ileje",
+        "slug": "ileje"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2605",
+        "level": 2,
+        "name": {
+          "local": "Ileje",
+          "en": "Ileje",
+          "slug": "ileje"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.385",
+      "lon": "33.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2605031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ibaba",
+      "en": "Ibaba",
+      "slug": "ibaba"
+    },
+    "code": {
+      "id": "TZ2605031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2605",
+      "level": 2,
+      "name": {
+        "local": "Ileje",
+        "en": "Ileje",
+        "slug": "ileje"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2605",
+        "level": 2,
+        "name": {
+          "local": "Ileje",
+          "en": "Ileje",
+          "slug": "ileje"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.373",
+      "lon": "33.371"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2605101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikinga",
+      "en": "Ikinga",
+      "slug": "ikinga"
+    },
+    "code": {
+      "id": "TZ2605101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2605",
+      "level": 2,
+      "name": {
+        "local": "Ileje",
+        "en": "Ileje",
+        "slug": "ileje"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2605",
+        "level": 2,
+        "name": {
+          "local": "Ileje",
+          "en": "Ileje",
+          "slug": "ileje"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.529",
+      "lon": "33.603"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2605143",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isongole",
+      "en": "Isongole",
+      "slug": "isongole"
+    },
+    "code": {
+      "id": "TZ2605143",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2605",
+      "level": 2,
+      "name": {
+        "local": "Ileje",
+        "en": "Ileje",
+        "slug": "ileje"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2605",
+        "level": 2,
+        "name": {
+          "local": "Ileje",
+          "en": "Ileje",
+          "slug": "ileje"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.47",
+      "lon": "33.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2605021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itale",
+      "en": "Itale",
+      "slug": "itale"
+    },
+    "code": {
+      "id": "TZ2605021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2605",
+      "level": 2,
+      "name": {
+        "local": "Ileje",
+        "en": "Ileje",
+        "slug": "ileje"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2605",
+        "level": 2,
+        "name": {
+          "local": "Ileje",
+          "en": "Ileje",
+          "slug": "ileje"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.298",
+      "lon": "33.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2605013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itumba",
+      "en": "Itumba",
+      "slug": "itumba"
+    },
+    "code": {
+      "id": "TZ2605013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2605",
+      "level": 2,
+      "name": {
+        "local": "Ileje",
+        "en": "Ileje",
+        "slug": "ileje"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2605",
+        "level": 2,
+        "name": {
+          "local": "Ileje",
+          "en": "Ileje",
+          "slug": "ileje"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.418",
+      "lon": "33.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2605111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kafule",
+      "en": "Kafule",
+      "slug": "kafule"
+    },
+    "code": {
+      "id": "TZ2605111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2605",
+      "level": 2,
+      "name": {
+        "local": "Ileje",
+        "en": "Ileje",
+        "slug": "ileje"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2605",
+        "level": 2,
+        "name": {
+          "local": "Ileje",
+          "en": "Ileje",
+          "slug": "ileje"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.534",
+      "lon": "33.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2605181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalembo",
+      "en": "Kalembo",
+      "slug": "kalembo"
+    },
+    "code": {
+      "id": "TZ2605181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2605",
+      "level": 2,
+      "name": {
+        "local": "Ileje",
+        "en": "Ileje",
+        "slug": "ileje"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2605",
+        "level": 2,
+        "name": {
+          "local": "Ileje",
+          "en": "Ileje",
+          "slug": "ileje"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.459",
+      "lon": "33.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2605071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubanda",
+      "en": "Lubanda",
+      "slug": "lubanda"
+    },
+    "code": {
+      "id": "TZ2605071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2605",
+      "level": 2,
+      "name": {
+        "local": "Ileje",
+        "en": "Ileje",
+        "slug": "ileje"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2605",
+        "level": 2,
+        "name": {
+          "local": "Ileje",
+          "en": "Ileje",
+          "slug": "ileje"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.361",
+      "lon": "33.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2605051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luswisi",
+      "en": "Luswisi",
+      "slug": "luswisi"
+    },
+    "code": {
+      "id": "TZ2605051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2605",
+      "level": 2,
+      "name": {
+        "local": "Ileje",
+        "en": "Ileje",
+        "slug": "ileje"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2605",
+        "level": 2,
+        "name": {
+          "local": "Ileje",
+          "en": "Ileje",
+          "slug": "ileje"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.354",
+      "lon": "33.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2605121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malangali",
+      "en": "Malangali",
+      "slug": "malangali"
+    },
+    "code": {
+      "id": "TZ2605121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2605",
+      "level": 2,
+      "name": {
+        "local": "Ileje",
+        "en": "Ileje",
+        "slug": "ileje"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2605",
+        "level": 2,
+        "name": {
+          "local": "Ileje",
+          "en": "Ileje",
+          "slug": "ileje"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.563",
+      "lon": "33.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2605161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbebe",
+      "en": "Mbebe",
+      "slug": "mbebe"
+    },
+    "code": {
+      "id": "TZ2605161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2605",
+      "level": 2,
+      "name": {
+        "local": "Ileje",
+        "en": "Ileje",
+        "slug": "ileje"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2605",
+        "level": 2,
+        "name": {
+          "local": "Ileje",
+          "en": "Ileje",
+          "slug": "ileje"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.341",
+      "lon": "32.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2605171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mlale",
+      "en": "Mlale",
+      "slug": "mlale"
+    },
+    "code": {
+      "id": "TZ2605171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2605",
+      "level": 2,
+      "name": {
+        "local": "Ileje",
+        "en": "Ileje",
+        "slug": "ileje"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2605",
+        "level": 2,
+        "name": {
+          "local": "Ileje",
+          "en": "Ileje",
+          "slug": "ileje"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.339",
+      "lon": "33.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2605041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndola",
+      "en": "Ndola",
+      "slug": "ndola"
+    },
+    "code": {
+      "id": "TZ2605041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2605",
+      "level": 2,
+      "name": {
+        "local": "Ileje",
+        "en": "Ileje",
+        "slug": "ileje"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2605",
+        "level": 2,
+        "name": {
+          "local": "Ileje",
+          "en": "Ileje",
+          "slug": "ileje"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.327",
+      "lon": "33.242"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2605061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngulilo",
+      "en": "Ngulilo",
+      "slug": "ngulilo"
+    },
+    "code": {
+      "id": "TZ2605061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2605",
+      "level": 2,
+      "name": {
+        "local": "Ileje",
+        "en": "Ileje",
+        "slug": "ileje"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2605",
+        "level": 2,
+        "name": {
+          "local": "Ileje",
+          "en": "Ileje",
+          "slug": "ileje"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.24",
+      "lon": "33.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2605081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngulugulu",
+      "en": "Ngulugulu",
+      "slug": "ngulugulu"
+    },
+    "code": {
+      "id": "TZ2605081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2605",
+      "level": 2,
+      "name": {
+        "local": "Ileje",
+        "en": "Ileje",
+        "slug": "ileje"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2605",
+        "level": 2,
+        "name": {
+          "local": "Ileje",
+          "en": "Ileje",
+          "slug": "ileje"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.426",
+      "lon": "33.564"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2605091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sange",
+      "en": "Sange",
+      "slug": "sange"
+    },
+    "code": {
+      "id": "TZ2605091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2605",
+      "level": 2,
+      "name": {
+        "local": "Ileje",
+        "en": "Ileje",
+        "slug": "ileje"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2605",
+        "level": 2,
+        "name": {
+          "local": "Ileje",
+          "en": "Ileje",
+          "slug": "ileje"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.414",
+      "lon": "33.493"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

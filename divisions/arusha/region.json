@@ -1,0 +1,30 @@
+{
+  "id": "TZ02",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Arusha",
+    "en": "Arusha",
+    "slug": "arusha"
+  },
+  "code": {
+    "id": "TZ02",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 7,
+    "ward": 123
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-2.918",
+    "lon": "36.089"
+  },
+  "metadata": {},
+  "source": {}
+}

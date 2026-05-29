@@ -1,0 +1,1190 @@
+[
+  {
+    "id": "TZ0601123",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bwilingu",
+      "en": "Bwilingu",
+      "slug": "bwilingu"
+    },
+    "code": {
+      "id": "TZ0601123",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0601",
+      "level": 2,
+      "name": {
+        "local": "Bagamoyo",
+        "en": "Bagamoyo",
+        "slug": "bagamoyo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0601",
+        "level": 2,
+        "name": {
+          "local": "Bagamoyo",
+          "en": "Bagamoyo",
+          "slug": "bagamoyo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.616",
+      "lon": "38.281"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0601062",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dunda",
+      "en": "Dunda",
+      "slug": "dunda"
+    },
+    "code": {
+      "id": "TZ0601062",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0601",
+      "level": 2,
+      "name": {
+        "local": "Bagamoyo",
+        "en": "Bagamoyo",
+        "slug": "bagamoyo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0601",
+        "level": 2,
+        "name": {
+          "local": "Bagamoyo",
+          "en": "Bagamoyo",
+          "slug": "bagamoyo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.461",
+      "lon": "38.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0601171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Fukayose",
+      "en": "Fukayose",
+      "slug": "fukayose"
+    },
+    "code": {
+      "id": "TZ0601171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0601",
+      "level": 2,
+      "name": {
+        "local": "Bagamoyo",
+        "en": "Bagamoyo",
+        "slug": "bagamoyo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0601",
+        "level": 2,
+        "name": {
+          "local": "Bagamoyo",
+          "en": "Bagamoyo",
+          "slug": "bagamoyo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.397",
+      "lon": "38.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0601181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kerege",
+      "en": "Kerege",
+      "slug": "kerege"
+    },
+    "code": {
+      "id": "TZ0601181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0601",
+      "level": 2,
+      "name": {
+        "local": "Bagamoyo",
+        "en": "Bagamoyo",
+        "slug": "bagamoyo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0601",
+        "level": 2,
+        "name": {
+          "local": "Bagamoyo",
+          "en": "Bagamoyo",
+          "slug": "bagamoyo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.578",
+      "lon": "39.061"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0601161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibindu",
+      "en": "Kibindu",
+      "slug": "kibindu"
+    },
+    "code": {
+      "id": "TZ0601161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0601",
+      "level": 2,
+      "name": {
+        "local": "Bagamoyo",
+        "en": "Bagamoyo",
+        "slug": "bagamoyo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0601",
+        "level": 2,
+        "name": {
+          "local": "Bagamoyo",
+          "en": "Bagamoyo",
+          "slug": "bagamoyo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.008",
+      "lon": "37.982"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0601211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kimange",
+      "en": "Kimange",
+      "slug": "kimange"
+    },
+    "code": {
+      "id": "TZ0601211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0601",
+      "level": 2,
+      "name": {
+        "local": "Bagamoyo",
+        "en": "Bagamoyo",
+        "slug": "bagamoyo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0601",
+        "level": 2,
+        "name": {
+          "local": "Bagamoyo",
+          "en": "Bagamoyo",
+          "slug": "bagamoyo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.158",
+      "lon": "38.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0601071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiromo",
+      "en": "Kiromo",
+      "slug": "kiromo"
+    },
+    "code": {
+      "id": "TZ0601071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0601",
+      "level": 2,
+      "name": {
+        "local": "Bagamoyo",
+        "en": "Bagamoyo",
+        "slug": "bagamoyo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0601",
+        "level": 2,
+        "name": {
+          "local": "Bagamoyo",
+          "en": "Bagamoyo",
+          "slug": "bagamoyo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.532",
+      "lon": "38.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0601011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiwangwa",
+      "en": "Kiwangwa",
+      "slug": "kiwangwa"
+    },
+    "code": {
+      "id": "TZ0601011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0601",
+      "level": 2,
+      "name": {
+        "local": "Bagamoyo",
+        "en": "Bagamoyo",
+        "slug": "bagamoyo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0601",
+        "level": 2,
+        "name": {
+          "local": "Bagamoyo",
+          "en": "Bagamoyo",
+          "slug": "bagamoyo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.356",
+      "lon": "38.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0601133",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lugoba",
+      "en": "Lugoba",
+      "slug": "lugoba"
+    },
+    "code": {
+      "id": "TZ0601133",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0601",
+      "level": 2,
+      "name": {
+        "local": "Bagamoyo",
+        "en": "Bagamoyo",
+        "slug": "bagamoyo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0601",
+        "level": 2,
+        "name": {
+          "local": "Bagamoyo",
+          "en": "Bagamoyo",
+          "slug": "bagamoyo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.397",
+      "lon": "38.284"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0601053",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magomeni",
+      "en": "Magomeni",
+      "slug": "magomeni"
+    },
+    "code": {
+      "id": "TZ0601053",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0601",
+      "level": 2,
+      "name": {
+        "local": "Bagamoyo",
+        "en": "Bagamoyo",
+        "slug": "bagamoyo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0601",
+        "level": 2,
+        "name": {
+          "local": "Bagamoyo",
+          "en": "Bagamoyo",
+          "slug": "bagamoyo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.406",
+      "lon": "38.808"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0601221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mandera",
+      "en": "Mandera",
+      "slug": "mandera"
+    },
+    "code": {
+      "id": "TZ0601221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0601",
+      "level": 2,
+      "name": {
+        "local": "Bagamoyo",
+        "en": "Bagamoyo",
+        "slug": "bagamoyo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0601",
+        "level": 2,
+        "name": {
+          "local": "Bagamoyo",
+          "en": "Bagamoyo",
+          "slug": "bagamoyo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.194",
+      "lon": "38.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0601153",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbwewe",
+      "en": "Mbwewe",
+      "slug": "mbwewe"
+    },
+    "code": {
+      "id": "TZ0601153",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0601",
+      "level": 2,
+      "name": {
+        "local": "Bagamoyo",
+        "en": "Bagamoyo",
+        "slug": "bagamoyo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0601",
+        "level": 2,
+        "name": {
+          "local": "Bagamoyo",
+          "en": "Bagamoyo",
+          "slug": "bagamoyo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.048",
+      "lon": "38.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0601033",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Miono",
+      "en": "Miono",
+      "slug": "miono"
+    },
+    "code": {
+      "id": "TZ0601033",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0601",
+      "level": 2,
+      "name": {
+        "local": "Bagamoyo",
+        "en": "Bagamoyo",
+        "slug": "bagamoyo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0601",
+        "level": 2,
+        "name": {
+          "local": "Bagamoyo",
+          "en": "Bagamoyo",
+          "slug": "bagamoyo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.091",
+      "lon": "38.446"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0601041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkange",
+      "en": "Mkange",
+      "slug": "mkange"
+    },
+    "code": {
+      "id": "TZ0601041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0601",
+      "level": 2,
+      "name": {
+        "local": "Bagamoyo",
+        "en": "Bagamoyo",
+        "slug": "bagamoyo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0601",
+        "level": 2,
+        "name": {
+          "local": "Bagamoyo",
+          "en": "Bagamoyo",
+          "slug": "bagamoyo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.111",
+      "lon": "38.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0601021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msata",
+      "en": "Msata",
+      "slug": "msata"
+    },
+    "code": {
+      "id": "TZ0601021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0601",
+      "level": 2,
+      "name": {
+        "local": "Bagamoyo",
+        "en": "Bagamoyo",
+        "slug": "bagamoyo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0601",
+        "level": 2,
+        "name": {
+          "local": "Bagamoyo",
+          "en": "Bagamoyo",
+          "slug": "bagamoyo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.314",
+      "lon": "38.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0601203",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msoga",
+      "en": "Msoga",
+      "slug": "msoga"
+    },
+    "code": {
+      "id": "TZ0601203",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0601",
+      "level": 2,
+      "name": {
+        "local": "Bagamoyo",
+        "en": "Bagamoyo",
+        "slug": "bagamoyo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0601",
+        "level": 2,
+        "name": {
+          "local": "Bagamoyo",
+          "en": "Bagamoyo",
+          "slug": "bagamoyo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.519",
+      "lon": "38.294"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0601193",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Pera",
+      "en": "Pera",
+      "slug": "pera"
+    },
+    "code": {
+      "id": "TZ0601193",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0601",
+      "level": 2,
+      "name": {
+        "local": "Bagamoyo",
+        "en": "Bagamoyo",
+        "slug": "bagamoyo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0601",
+        "level": 2,
+        "name": {
+          "local": "Bagamoyo",
+          "en": "Bagamoyo",
+          "slug": "bagamoyo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.629",
+      "lon": "38.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0601111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Talawanda",
+      "en": "Talawanda",
+      "slug": "talawanda"
+    },
+    "code": {
+      "id": "TZ0601111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0601",
+      "level": 2,
+      "name": {
+        "local": "Bagamoyo",
+        "en": "Bagamoyo",
+        "slug": "bagamoyo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0601",
+        "level": 2,
+        "name": {
+          "local": "Bagamoyo",
+          "en": "Bagamoyo",
+          "slug": "bagamoyo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.507",
+      "lon": "38.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0601141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ubenazomozi",
+      "en": "Ubenazomozi",
+      "slug": "ubenazomozi"
+    },
+    "code": {
+      "id": "TZ0601141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0601",
+      "level": 2,
+      "name": {
+        "local": "Bagamoyo",
+        "en": "Bagamoyo",
+        "slug": "bagamoyo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0601",
+        "level": 2,
+        "name": {
+          "local": "Bagamoyo",
+          "en": "Bagamoyo",
+          "slug": "bagamoyo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.49",
+      "lon": "38.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0601101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Vigwaza",
+      "en": "Vigwaza",
+      "slug": "vigwaza"
+    },
+    "code": {
+      "id": "TZ0601101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0601",
+      "level": 2,
+      "name": {
+        "local": "Bagamoyo",
+        "en": "Bagamoyo",
+        "slug": "bagamoyo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0601",
+        "level": 2,
+        "name": {
+          "local": "Bagamoyo",
+          "en": "Bagamoyo",
+          "slug": "bagamoyo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.659",
+      "lon": "38.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0601091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Yombo",
+      "en": "Yombo",
+      "slug": "yombo"
+    },
+    "code": {
+      "id": "TZ0601091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0601",
+      "level": 2,
+      "name": {
+        "local": "Bagamoyo",
+        "en": "Bagamoyo",
+        "slug": "bagamoyo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0601",
+        "level": 2,
+        "name": {
+          "local": "Bagamoyo",
+          "en": "Bagamoyo",
+          "slug": "bagamoyo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.58",
+      "lon": "38.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0601081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Zinga",
+      "en": "Zinga",
+      "slug": "zinga"
+    },
+    "code": {
+      "id": "TZ0601081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0601",
+      "level": 2,
+      "name": {
+        "local": "Bagamoyo",
+        "en": "Bagamoyo",
+        "slug": "bagamoyo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0601",
+        "level": 2,
+        "name": {
+          "local": "Bagamoyo",
+          "en": "Bagamoyo",
+          "slug": "bagamoyo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.513",
+      "lon": "39.004"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

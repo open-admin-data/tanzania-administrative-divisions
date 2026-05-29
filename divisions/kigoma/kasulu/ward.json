@@ -1,0 +1,1028 @@
+[
+  {
+    "id": "TZ1602121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Asante Nyerere",
+      "en": "Asante Nyerere",
+      "slug": "asante-nyerere"
+    },
+    "code": {
+      "id": "TZ1602121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1602",
+      "level": 2,
+      "name": {
+        "local": "Kasulu",
+        "en": "Kasulu",
+        "slug": "kasulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1602",
+        "level": 2,
+        "name": {
+          "local": "Kasulu",
+          "en": "Kasulu",
+          "slug": "kasulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.869",
+      "lon": "30.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1602161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bugaga",
+      "en": "Bugaga",
+      "slug": "bugaga"
+    },
+    "code": {
+      "id": "TZ1602161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1602",
+      "level": 2,
+      "name": {
+        "local": "Kasulu",
+        "en": "Kasulu",
+        "slug": "kasulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1602",
+        "level": 2,
+        "name": {
+          "local": "Kasulu",
+          "en": "Kasulu",
+          "slug": "kasulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.685",
+      "lon": "30.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1602061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Buhoro",
+      "en": "Buhoro",
+      "slug": "buhoro"
+    },
+    "code": {
+      "id": "TZ1602061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1602",
+      "level": 2,
+      "name": {
+        "local": "Kasulu",
+        "en": "Kasulu",
+        "slug": "kasulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1602",
+        "level": 2,
+        "name": {
+          "local": "Kasulu",
+          "en": "Kasulu",
+          "slug": "kasulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.374",
+      "lon": "30.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1602021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Heru Shingo",
+      "en": "Heru Shingo",
+      "slug": "heru-shingo"
+    },
+    "code": {
+      "id": "TZ1602021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1602",
+      "level": 2,
+      "name": {
+        "local": "Kasulu",
+        "en": "Kasulu",
+        "slug": "kasulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1602",
+        "level": 2,
+        "name": {
+          "local": "Kasulu",
+          "en": "Kasulu",
+          "slug": "kasulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.122",
+      "lon": "30.303"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1602091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kagerankanda",
+      "en": "Kagerankanda",
+      "slug": "kagerankanda"
+    },
+    "code": {
+      "id": "TZ1602091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1602",
+      "level": 2,
+      "name": {
+        "local": "Kasulu",
+        "en": "Kasulu",
+        "slug": "kasulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1602",
+        "level": 2,
+        "name": {
+          "local": "Kasulu",
+          "en": "Kasulu",
+          "slug": "kasulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.718",
+      "lon": "30.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1602171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kigembe",
+      "en": "Kigembe",
+      "slug": "kigembe"
+    },
+    "code": {
+      "id": "TZ1602171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1602",
+      "level": 2,
+      "name": {
+        "local": "Kasulu",
+        "en": "Kasulu",
+        "slug": "kasulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1602",
+        "level": 2,
+        "name": {
+          "local": "Kasulu",
+          "en": "Kasulu",
+          "slug": "kasulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.88",
+      "lon": "30.087"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1602041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kitagata",
+      "en": "Kitagata",
+      "slug": "kitagata"
+    },
+    "code": {
+      "id": "TZ1602041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1602",
+      "level": 2,
+      "name": {
+        "local": "Kasulu",
+        "en": "Kasulu",
+        "slug": "kasulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1602",
+        "level": 2,
+        "name": {
+          "local": "Kasulu",
+          "en": "Kasulu",
+          "slug": "kasulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.279",
+      "lon": "30.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1602011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kitanga",
+      "en": "Kitanga",
+      "slug": "kitanga"
+    },
+    "code": {
+      "id": "TZ1602011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1602",
+      "level": 2,
+      "name": {
+        "local": "Kasulu",
+        "en": "Kasulu",
+        "slug": "kasulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1602",
+        "level": 2,
+        "name": {
+          "local": "Kasulu",
+          "en": "Kasulu",
+          "slug": "kasulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.888",
+      "lon": "30.319"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1602101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kurugongo",
+      "en": "Kurugongo",
+      "slug": "kurugongo"
+    },
+    "code": {
+      "id": "TZ1602101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1602",
+      "level": 2,
+      "name": {
+        "local": "Kasulu",
+        "en": "Kasulu",
+        "slug": "kasulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1602",
+        "level": 2,
+        "name": {
+          "local": "Kasulu",
+          "en": "Kasulu",
+          "slug": "kasulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.723",
+      "lon": "30.368"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1602191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwaga",
+      "en": "Kwaga",
+      "slug": "kwaga"
+    },
+    "code": {
+      "id": "TZ1602191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1602",
+      "level": 2,
+      "name": {
+        "local": "Kasulu",
+        "en": "Kasulu",
+        "slug": "kasulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1602",
+        "level": 2,
+        "name": {
+          "local": "Kasulu",
+          "en": "Kasulu",
+          "slug": "kasulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.824",
+      "lon": "29.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1602151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muzye",
+      "en": "Muzye",
+      "slug": "muzye"
+    },
+    "code": {
+      "id": "TZ1602151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1602",
+      "level": 2,
+      "name": {
+        "local": "Kasulu",
+        "en": "Kasulu",
+        "slug": "kasulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1602",
+        "level": 2,
+        "name": {
+          "local": "Kasulu",
+          "en": "Kasulu",
+          "slug": "kasulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.73",
+      "lon": "30.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1602051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyachenda",
+      "en": "Nyachenda",
+      "slug": "nyachenda"
+    },
+    "code": {
+      "id": "TZ1602051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1602",
+      "level": 2,
+      "name": {
+        "local": "Kasulu",
+        "en": "Kasulu",
+        "slug": "kasulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1602",
+        "level": 2,
+        "name": {
+          "local": "Kasulu",
+          "en": "Kasulu",
+          "slug": "kasulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.361",
+      "lon": "30.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1602081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyakitonto",
+      "en": "Nyakitonto",
+      "slug": "nyakitonto"
+    },
+    "code": {
+      "id": "TZ1602081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1602",
+      "level": 2,
+      "name": {
+        "local": "Kasulu",
+        "en": "Kasulu",
+        "slug": "kasulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1602",
+        "level": 2,
+        "name": {
+          "local": "Kasulu",
+          "en": "Kasulu",
+          "slug": "kasulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.484",
+      "lon": "30.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1602031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamidaho",
+      "en": "Nyamidaho",
+      "slug": "nyamidaho"
+    },
+    "code": {
+      "id": "TZ1602031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1602",
+      "level": 2,
+      "name": {
+        "local": "Kasulu",
+        "en": "Kasulu",
+        "slug": "kasulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1602",
+        "level": 2,
+        "name": {
+          "local": "Kasulu",
+          "en": "Kasulu",
+          "slug": "kasulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.155",
+      "lon": "30.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1602071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamnyusi",
+      "en": "Nyamnyusi",
+      "slug": "nyamnyusi"
+    },
+    "code": {
+      "id": "TZ1602071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1602",
+      "level": 2,
+      "name": {
+        "local": "Kasulu",
+        "en": "Kasulu",
+        "slug": "kasulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1602",
+        "level": 2,
+        "name": {
+          "local": "Kasulu",
+          "en": "Kasulu",
+          "slug": "kasulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.551",
+      "lon": "30.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1602111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rungwe Mpya",
+      "en": "Rungwe Mpya",
+      "slug": "rungwe-mpya"
+    },
+    "code": {
+      "id": "TZ1602111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1602",
+      "level": 2,
+      "name": {
+        "local": "Kasulu",
+        "en": "Kasulu",
+        "slug": "kasulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1602",
+        "level": 2,
+        "name": {
+          "local": "Kasulu",
+          "en": "Kasulu",
+          "slug": "kasulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.852",
+      "lon": "30.245"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1602183",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rusesa",
+      "en": "Rusesa",
+      "slug": "rusesa"
+    },
+    "code": {
+      "id": "TZ1602183",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1602",
+      "level": 2,
+      "name": {
+        "local": "Kasulu",
+        "en": "Kasulu",
+        "slug": "kasulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1602",
+        "level": 2,
+        "name": {
+          "local": "Kasulu",
+          "en": "Kasulu",
+          "slug": "kasulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.925",
+      "lon": "30.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1602141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shunguliba",
+      "en": "Shunguliba",
+      "slug": "shunguliba"
+    },
+    "code": {
+      "id": "TZ1602141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1602",
+      "level": 2,
+      "name": {
+        "local": "Kasulu",
+        "en": "Kasulu",
+        "slug": "kasulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1602",
+        "level": 2,
+        "name": {
+          "local": "Kasulu",
+          "en": "Kasulu",
+          "slug": "kasulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.73",
+      "lon": "30.284"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1602131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Titye",
+      "en": "Titye",
+      "slug": "titye"
+    },
+    "code": {
+      "id": "TZ1602131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1602",
+      "level": 2,
+      "name": {
+        "local": "Kasulu",
+        "en": "Kasulu",
+        "slug": "kasulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1602",
+        "level": 2,
+        "name": {
+          "local": "Kasulu",
+          "en": "Kasulu",
+          "slug": "kasulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.67",
+      "lon": "30.282"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

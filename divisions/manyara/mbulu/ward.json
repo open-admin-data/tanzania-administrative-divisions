@@ -1,0 +1,1730 @@
+[
+  {
+    "id": "TZ2103062",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ayamaami",
+      "en": "Ayamaami",
+      "slug": "ayamaami"
+    },
+    "code": {
+      "id": "TZ2103062",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.882",
+      "lon": "35.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103252",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ayamohe",
+      "en": "Ayamohe",
+      "slug": "ayamohe"
+    },
+    "code": {
+      "id": "TZ2103252",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.845",
+      "lon": "35.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bargish",
+      "en": "Bargish",
+      "slug": "bargish"
+    },
+    "code": {
+      "id": "TZ2103021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.799",
+      "lon": "35.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bashay",
+      "en": "Bashay",
+      "slug": "bashay"
+    },
+    "code": {
+      "id": "TZ2103091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.971",
+      "lon": "35.285"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Daudi",
+      "en": "Daudi",
+      "slug": "daudi"
+    },
+    "code": {
+      "id": "TZ2103011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.748",
+      "lon": "35.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dinamu",
+      "en": "Dinamu",
+      "slug": "dinamu"
+    },
+    "code": {
+      "id": "TZ2103241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.053",
+      "lon": "35.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103103",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dongobesh",
+      "en": "Dongobesh",
+      "slug": "dongobesh"
+    },
+    "code": {
+      "id": "TZ2103103",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.093",
+      "lon": "35.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103282",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Endagikot",
+      "en": "Endagikot",
+      "slug": "endagikot"
+    },
+    "code": {
+      "id": "TZ2103282",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.882",
+      "lon": "35.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Endamilay",
+      "en": "Endamilay",
+      "slug": "endamilay"
+    },
+    "code": {
+      "id": "TZ2103201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.065",
+      "lon": "35.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103311",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Eshkesh",
+      "en": "Eshkesh",
+      "slug": "eshkesh"
+    },
+    "code": {
+      "id": "TZ2103311",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.971",
+      "lon": "35.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gehandu",
+      "en": "Gehandu",
+      "slug": "gehandu"
+    },
+    "code": {
+      "id": "TZ2103031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.815",
+      "lon": "35.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103291",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Geterer",
+      "en": "Geterer",
+      "slug": "geterer"
+    },
+    "code": {
+      "id": "TZ2103291",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.208",
+      "lon": "35.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103321",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gidihim",
+      "en": "Gidihim",
+      "slug": "gidihim"
+    },
+    "code": {
+      "id": "TZ2103321",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.122",
+      "lon": "35.33"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gunyoda",
+      "en": "Gunyoda",
+      "slug": "gunyoda"
+    },
+    "code": {
+      "id": "TZ2103181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.81",
+      "lon": "35.457"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103301",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Hayderer",
+      "en": "Hayderer",
+      "slug": "hayderer"
+    },
+    "code": {
+      "id": "TZ2103301",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.211",
+      "lon": "35.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103143",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Haydom",
+      "en": "Haydom",
+      "slug": "haydom"
+    },
+    "code": {
+      "id": "TZ2103143",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.181",
+      "lon": "35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103272",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Imboru",
+      "en": "Imboru",
+      "slug": "imboru"
+    },
+    "code": {
+      "id": "TZ2103272",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.847",
+      "lon": "35.514"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kainam",
+      "en": "Kainam",
+      "slug": "kainam"
+    },
+    "code": {
+      "id": "TZ2103041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.906",
+      "lon": "35.586"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maghang",
+      "en": "Maghang",
+      "slug": "maghang"
+    },
+    "code": {
+      "id": "TZ2103131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.118",
+      "lon": "35.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Marang",
+      "en": "Marang",
+      "slug": "marang"
+    },
+    "code": {
+      "id": "TZ2103171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.714",
+      "lon": "35.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maretadu",
+      "en": "Maretadu",
+      "slug": "maretadu"
+    },
+    "code": {
+      "id": "TZ2103121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.137",
+      "lon": "35.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masieda",
+      "en": "Masieda",
+      "slug": "masieda"
+    },
+    "code": {
+      "id": "TZ2103161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.719",
+      "lon": "35.387"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masqaroda",
+      "en": "Masqaroda",
+      "slug": "masqaroda"
+    },
+    "code": {
+      "id": "TZ2103221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.881",
+      "lon": "35.373"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Murray",
+      "en": "Murray",
+      "slug": "murray"
+    },
+    "code": {
+      "id": "TZ2103051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.017",
+      "lon": "35.561"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nahasey",
+      "en": "Nahasey",
+      "slug": "nahasey"
+    },
+    "code": {
+      "id": "TZ2103191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.89",
+      "lon": "35.644"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nambisi",
+      "en": "Nambisi",
+      "slug": "nambisi"
+    },
+    "code": {
+      "id": "TZ2103231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.939",
+      "lon": "35.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103262",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sanu Baray",
+      "en": "Sanu Baray",
+      "slug": "sanu-baray"
+    },
+    "code": {
+      "id": "TZ2103262",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.859",
+      "lon": "35.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tlawi",
+      "en": "Tlawi",
+      "slug": "tlawi"
+    },
+    "code": {
+      "id": "TZ2103081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.924",
+      "lon": "35.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tumati",
+      "en": "Tumati",
+      "slug": "tumati"
+    },
+    "code": {
+      "id": "TZ2103111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.087",
+      "lon": "35.453"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103072",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uhuru",
+      "en": "Uhuru",
+      "slug": "uhuru"
+    },
+    "code": {
+      "id": "TZ2103072",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.831",
+      "lon": "35.561"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Yaeda Ampa",
+      "en": "Yaeda Ampa",
+      "slug": "yaeda-ampa"
+    },
+    "code": {
+      "id": "TZ2103211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.003",
+      "lon": "35.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2103151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Yaeda Chini",
+      "en": "Yaeda Chini",
+      "slug": "yaeda-chini"
+    },
+    "code": {
+      "id": "TZ2103151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2103",
+      "level": 2,
+      "name": {
+        "local": "Mbulu",
+        "en": "Mbulu",
+        "slug": "mbulu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2103",
+        "level": 2,
+        "name": {
+          "local": "Mbulu",
+          "en": "Mbulu",
+          "slug": "mbulu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.865",
+      "lon": "35.203"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

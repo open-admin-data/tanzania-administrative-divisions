@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "TZ1406042",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chemchem",
+      "en": "Chemchem",
+      "slug": "chemchem"
+    },
+    "code": {
+      "id": "TZ1406042",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.033",
+      "lon": "32.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406102",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Cheyo",
+      "en": "Cheyo",
+      "slug": "cheyo"
+    },
+    "code": {
+      "id": "TZ1406102",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.059",
+      "lon": "32.831"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406022",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gongoni",
+      "en": "Gongoni",
+      "slug": "gongoni"
+    },
+    "code": {
+      "id": "TZ1406022",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.014",
+      "lon": "32.807"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ifucha",
+      "en": "Ifucha",
+      "slug": "ifucha"
+    },
+    "code": {
+      "id": "TZ1406241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.015",
+      "lon": "32.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikomwa",
+      "en": "Ikomwa",
+      "slug": "ikomwa"
+    },
+    "code": {
+      "id": "TZ1406231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.745",
+      "lon": "32.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406092",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ipuli",
+      "en": "Ipuli",
+      "slug": "ipuli"
+    },
+    "code": {
+      "id": "TZ1406092",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.02",
+      "lon": "32.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406082",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isevya",
+      "en": "Isevya",
+      "slug": "isevya"
+    },
+    "code": {
+      "id": "TZ1406082",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.013",
+      "lon": "32.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itetemia",
+      "en": "Itetemia",
+      "slug": "itetemia"
+    },
+    "code": {
+      "id": "TZ1406181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.092",
+      "lon": "32.795"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itonjanda",
+      "en": "Itonjanda",
+      "slug": "itonjanda"
+    },
+    "code": {
+      "id": "TZ1406161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.986",
+      "lon": "32.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabila",
+      "en": "Kabila",
+      "slug": "kabila"
+    },
+    "code": {
+      "id": "TZ1406221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.84",
+      "lon": "32.722"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kakola",
+      "en": "Kakola",
+      "slug": "kakola"
+    },
+    "code": {
+      "id": "TZ1406141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.859",
+      "lon": "32.821"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalunde",
+      "en": "Kalunde",
+      "slug": "kalunde"
+    },
+    "code": {
+      "id": "TZ1406201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.937",
+      "lon": "32.707"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406012",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanyenye",
+      "en": "Kanyenye",
+      "slug": "kanyenye"
+    },
+    "code": {
+      "id": "TZ1406012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.022",
+      "lon": "32.81"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406062",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiloleni",
+      "en": "Kiloleni",
+      "slug": "kiloleni"
+    },
+    "code": {
+      "id": "TZ1406062",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.995",
+      "lon": "32.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406112",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kitete",
+      "en": "Kitete",
+      "slug": "kitete"
+    },
+    "code": {
+      "id": "TZ1406112",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.062",
+      "lon": "32.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406132",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malolo",
+      "en": "Malolo",
+      "slug": "malolo"
+    },
+    "code": {
+      "id": "TZ1406132",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.034",
+      "lon": "32.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406032",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbugani",
+      "en": "Mbugani",
+      "slug": "mbugani"
+    },
+    "code": {
+      "id": "TZ1406032",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.998",
+      "lon": "32.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Misha",
+      "en": "Misha",
+      "slug": "misha"
+    },
+    "code": {
+      "id": "TZ1406211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.925",
+      "lon": "32.746"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406072",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtendeni",
+      "en": "Mtendeni",
+      "slug": "mtendeni"
+    },
+    "code": {
+      "id": "TZ1406072",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.977",
+      "lon": "32.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndevelwa",
+      "en": "Ndevelwa",
+      "slug": "ndevelwa"
+    },
+    "code": {
+      "id": "TZ1406171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.106",
+      "lon": "32.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406122",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ng`ambo",
+      "en": "Ng`ambo",
+      "slug": "ngambo"
+    },
+    "code": {
+      "id": "TZ1406122",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.046",
+      "lon": "32.797"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ntalikwa",
+      "en": "Ntalikwa",
+      "slug": "ntalikwa"
+    },
+    "code": {
+      "id": "TZ1406251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.13",
+      "lon": "32.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406052",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tambukareli",
+      "en": "Tambukareli",
+      "slug": "tambukareli"
+    },
+    "code": {
+      "id": "TZ1406052",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.992",
+      "lon": "32.793"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tumbi",
+      "en": "Tumbi",
+      "slug": "tumbi"
+    },
+    "code": {
+      "id": "TZ1406191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.105",
+      "lon": "32.68"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uyui",
+      "en": "Uyui",
+      "slug": "uyui"
+    },
+    "code": {
+      "id": "TZ1406151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1406",
+      "level": 2,
+      "name": {
+        "local": "Tabora Urban",
+        "en": "Tabora Urban",
+        "slug": "tabora-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1406",
+        "level": 2,
+        "name": {
+          "local": "Tabora Urban",
+          "en": "Tabora Urban",
+          "slug": "tabora-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.921",
+      "lon": "32.875"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

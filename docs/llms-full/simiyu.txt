@@ -1,0 +1,478 @@
+# Simiyu — Tanzania Administrative Divisions
+
+> 5 districts, 111 wards
+> Code: TZ24
+> Coordinates: -3.132, 34.323
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Bariadi
+
+Code: TZ2401, Coordinates: -2.601, 34.423
+Wards: 25
+
+#### Bariadi
+
+Code: TZ2401233, Coordinates: -2.797, 33.969
+
+#### Bunamhala
+
+Code: TZ2401081, Coordinates: -2.901, 34.039
+
+#### Dutwa
+
+Code: TZ2401183, Coordinates: -2.508, 33.958
+
+#### Gambosi
+
+Code: TZ2401141, Coordinates: -2.607, 33.808
+
+#### Gilya
+
+Code: TZ2401211, Coordinates: -2.408, 34.157
+
+#### Guduwi
+
+Code: TZ2401151, Coordinates: -2.651, 33.9
+
+#### Ikungulyabashashi
+
+Code: TZ2401161, Coordinates: -2.596, 33.925
+
+#### Isanga
+
+Code: TZ2401221, Coordinates: -2.838, 33.941
+
+#### Kasoli
+
+Code: TZ2401131, Coordinates: -2.588, 33.694
+
+#### Kilalo
+
+Code: TZ2401121, Coordinates: -2.617, 33.719
+
+#### Madobana
+
+Code: TZ2401051, Coordinates: -2.576, 34.098
+
+#### Malambo
+
+Code: TZ2401243, Coordinates: -2.803, 34.011
+
+#### Matongo
+
+Code: TZ2401201, Coordinates: -2.33, 34.094
+
+#### Mhango
+
+Code: TZ2401111, Coordinates: -2.707, 33.885
+
+#### Mwaubinge
+
+Code: TZ2401021, Coordinates: -2.487, 34.15
+
+#### Mwaumatondo
+
+Code: TZ2401041, Coordinates: -2.589, 34.699
+
+#### Ngulyati
+
+Code: TZ2401103, Coordinates: -2.683, 33.79
+
+#### Nkindwabiye
+
+Code: TZ2401011, Coordinates: -2.46, 34.322
+
+#### Nkololo
+
+Code: TZ2401033, Coordinates: -2.649, 34.172
+
+#### Nyakabindi
+
+Code: TZ2401173, Coordinates: -2.631, 34.002
+
+#### Nyangokolwa
+
+Code: TZ2401061, Coordinates: -2.733, 34.067
+
+#### Sakwe
+
+Code: TZ2401091, Coordinates: -2.784, 33.875
+
+#### Sapiwi
+
+Code: TZ2401191, Coordinates: -2.339, 33.972
+
+#### Sima
+
+Code: TZ2401253, Coordinates: -2.812, 33.989
+
+#### Somanda
+
+Code: TZ2401073, Coordinates: -2.749, 33.992
+
+### Busega
+
+Code: TZ2405, Coordinates: -2.377, 33.761
+Wards: 13
+
+#### Badugu
+
+Code: TZ2405021, Coordinates: -2.458, 33.666
+
+#### Igalukilo
+
+Code: TZ2405131, Coordinates: -2.39, 33.78
+
+#### Kabita
+
+Code: TZ2405063, Coordinates: -2.324, 33.659
+
+#### Kalemela
+
+Code: TZ2405073, Coordinates: -2.308, 33.754
+
+#### Kiloleli
+
+Code: TZ2405041, Coordinates: -2.444, 33.542
+
+#### Lamadi
+
+Code: TZ2405083, Coordinates: -2.237, 33.875
+
+#### Lutubiga
+
+Code: TZ2405091, Coordinates: -2.269, 33.886
+
+#### Malili
+
+Code: TZ2405121, Coordinates: -2.465, 33.793
+
+#### Mkula
+
+Code: TZ2405101, Coordinates: -2.307, 33.919
+
+#### Mwamanyili
+
+Code: TZ2405051, Coordinates: -2.395, 33.595
+
+#### Ngasamo
+
+Code: TZ2405111, Coordinates: -2.481, 33.836
+
+#### Nyaluhande
+
+Code: TZ2405031, Coordinates: -2.499, 33.616
+
+#### Shigala
+
+Code: TZ2405011, Coordinates: -2.368, 33.69
+
+### Itilima
+
+Code: TZ2402, Coordinates: -2.888, 34.423
+Wards: 22
+
+#### Budalabujiga
+
+Code: TZ2402121, Coordinates: -2.891, 34.114
+
+#### Bumera
+
+Code: TZ2402011, Coordinates: -2.756, 34.144
+
+#### Chinamili
+
+Code: TZ2402091, Coordinates: -2.866, 34.216
+
+#### Ikindiro
+
+Code: TZ2402021, Coordinates: -2.821, 34.169
+
+#### Kinang&#39;weli
+
+Code: TZ2402201, Coordinates: -2.943, 33.732
+
+#### Lagangabilili
+
+Code: TZ2402111, Coordinates: -2.957, 34.172
+
+#### Lugulu
+
+Code: TZ2402173, Coordinates: -2.92, 33.972
+
+#### Mbita
+
+Code: TZ2402211, Coordinates: -2.865, 33.766
+
+#### Mhunze
+
+Code: TZ2402071, Coordinates: -2.962, 34.216
+
+#### Migato
+
+Code: TZ2402081, Coordinates: -2.925, 34.705
+
+#### Mwalushu
+
+Code: TZ2402141, Coordinates: -3.054, 33.976
+
+#### Mwamapalala
+
+Code: TZ2402153, Coordinates: -3.036, 33.876
+
+#### Mwamtani
+
+Code: TZ2402031, Coordinates: -2.72, 34.703
+
+#### Mwaswale
+
+Code: TZ2402051, Coordinates: -2.811, 34.731
+
+#### Ndolelezi
+
+Code: TZ2402101, Coordinates: -2.899, 34.297
+
+#### Nhobora
+
+Code: TZ2402181, Coordinates: -2.886, 33.885
+
+#### Nkoma
+
+Code: TZ2402131, Coordinates: -3.003, 34.049
+
+#### Nkuyu
+
+Code: TZ2402061, Coordinates: -2.871, 34.732
+
+#### Nyamalapa
+
+Code: TZ2402161, Coordinates: -2.961, 33.911
+
+#### Sagata
+
+Code: TZ2402041, Coordinates: -2.773, 34.236
+
+#### Sawida
+
+Code: TZ2402221, Coordinates: -2.872, 33.723
+
+#### Zagayu
+
+Code: TZ2402191, Coordinates: -2.972, 33.813
+
+### Maswa
+
+Code: TZ2404, Coordinates: -3.202, 33.786
+Wards: 26
+
+#### Badi
+
+Code: TZ2404241, Coordinates: -3.238, 33.511
+
+#### Binza
+
+Code: TZ2404263, Coordinates: -3.21, 33.769
+
+#### Buchambi
+
+Code: TZ2404171, Coordinates: -3.088, 33.719
+
+#### Budekwa
+
+Code: TZ2404101, Coordinates: -3.473, 33.831
+
+#### Busilili
+
+Code: TZ2404111, Coordinates: -3.339, 33.781
+
+#### Dakama
+
+Code: TZ2404081, Coordinates: -3.49, 34.047
+
+#### Ipililo
+
+Code: TZ2404031, Coordinates: -3.095, 34.066
+
+#### Isanga
+
+Code: TZ2404141, Coordinates: -3.21, 33.644
+
+#### Kadoto
+
+Code: TZ2404181, Coordinates: -3.006, 33.678
+
+#### Kulimi
+
+Code: TZ2404221, Coordinates: -3.092, 33.621
+
+#### Lalago
+
+Code: TZ2404093, Coordinates: -3.412, 33.945
+
+#### Malampaka
+
+Code: TZ2404233, Coordinates: -3.117, 33.52
+
+#### Masela
+
+Code: TZ2404131, Coordinates: -3.334, 33.636
+
+#### Mpindo
+
+Code: TZ2404071, Coordinates: -3.347, 34.047
+
+#### Mwamanenge
+
+Code: TZ2404051, Coordinates: -3.197, 33.976
+
+#### Mwamashimba
+
+Code: TZ2404161, Coordinates: -3.079, 33.786
+
+#### Mwang&#39;honoli
+
+Code: TZ2404211, Coordinates: -3.04, 33.584
+
+#### Ng&#39;wigwa
+
+Code: TZ2404011, Coordinates: -3.213, 33.894
+
+#### Nguliguli
+
+Code: TZ2404021, Coordinates: -3.128, 33.923
+
+#### Nyabubinza
+
+Code: TZ2404201, Coordinates: -2.953, 33.533
+
+#### Nyalikungu
+
+Code: TZ2404253, Coordinates: -3.155, 33.789
+
+#### Senani
+
+Code: TZ2404041, Coordinates: -3.195, 34.062
+
+#### Sengwa
+
+Code: TZ2404121, Coordinates: -3.45, 33.719
+
+#### Shishiyu
+
+Code: TZ2404191, Coordinates: -2.899, 33.604
+
+#### Sukuma
+
+Code: TZ2404061, Coordinates: -3.247, 33.835
+
+#### Zanzui
+
+Code: TZ2404151, Coordinates: -3.099, 33.849
+
+### Meatu
+
+Code: TZ2403, Coordinates: -3.507, 34.468
+Wards: 25
+
+#### Bukundi
+
+Code: TZ2403191, Coordinates: -3.761, 34.657
+
+#### Imalaseko
+
+Code: TZ2403101, Coordinates: -3.706, 34.155
+
+#### Itinje
+
+Code: TZ2403051, Coordinates: -3.421, 34.16
+
+#### Kimali
+
+Code: TZ2403031, Coordinates: -3.437, 34.411
+
+#### Kisesa
+
+Code: TZ2403061, Coordinates: -3.063, 34.165
+
+#### Lingeka
+
+Code: TZ2403081, Coordinates: -3.104, 34.333
+
+#### Lubiga
+
+Code: TZ2403161, Coordinates: -3.321, 34.177
+
+#### Mwabuma
+
+Code: TZ2403141, Coordinates: -3.035, 34.272
+
+#### Mwabusalu
+
+Code: TZ2403151, Coordinates: -3.197, 34.135
+
+#### Mwabuzo
+
+Code: TZ2403111, Coordinates: -3.907, 34.226
+
+#### Mwakisandu
+
+Code: TZ2403231, Coordinates: -3.225, 34.297
+
+#### Mwamalole
+
+Code: TZ2403121, Coordinates: -3.937, 34.361
+
+#### Mwamanimba
+
+Code: TZ2403211, Coordinates: -3.75, 34.325
+
+#### Mwamanongu
+
+Code: TZ2403171, Coordinates: -3.759, 34.253
+
+#### Mwamishali
+
+Code: TZ2403041, Coordinates: -3.584, 34.247
+
+#### Mwandoya
+
+Code: TZ2403071, Coordinates: -3.176, 34.226
+
+#### Mwangundo
+
+Code: TZ2403241, Coordinates: -3.342, 34.68
+
+#### Mwanhuzi
+
+Code: TZ2403013, Coordinates: -3.532, 34.349
+
+#### Mwanjolo
+
+Code: TZ2403131, Coordinates: -3.663, 34.61
+
+#### Mwanyahina
+
+Code: TZ2403251, Coordinates: -3.416, 34.317
+
+#### Mwasengela
+
+Code: TZ2403201, Coordinates: -3.038, 34.598
+
+#### Nghoboko
+
+Code: TZ2403181, Coordinates: -3.559, 34.129
+
+#### Nkoma
+
+Code: TZ2403021, Coordinates: -3.595, 34.395
+
+#### Sakasaka
+
+Code: TZ2403091, Coordinates: -3.219, 34.461
+
+#### Tindabuligi
+
+Code: TZ2403221, Coordinates: -3.132, 34.443
+

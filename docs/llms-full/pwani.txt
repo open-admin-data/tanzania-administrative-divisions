@@ -1,0 +1,488 @@
+# Pwani — Tanzania Administrative Divisions
+
+> 7 districts, 111 wards
+> Code: TZ06
+> Coordinates: -7.177, 38.851
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Bagamoyo
+
+Code: TZ0601, Coordinates: -6.309, 38.46
+Wards: 22
+
+#### Bwilingu
+
+Code: TZ0601123, Coordinates: -6.616, 38.281
+
+#### Dunda
+
+Code: TZ0601062, Coordinates: -6.461, 38.927
+
+#### Fukayose
+
+Code: TZ0601171, Coordinates: -6.397, 38.621
+
+#### Kerege
+
+Code: TZ0601181, Coordinates: -6.578, 39.061
+
+#### Kibindu
+
+Code: TZ0601161, Coordinates: -6.008, 37.982
+
+#### Kimange
+
+Code: TZ0601211, Coordinates: -6.158, 38.248
+
+#### Kiromo
+
+Code: TZ0601071, Coordinates: -6.532, 38.911
+
+#### Kiwangwa
+
+Code: TZ0601011, Coordinates: -6.356, 38.536
+
+#### Lugoba
+
+Code: TZ0601133, Coordinates: -6.397, 38.284
+
+#### Magomeni
+
+Code: TZ0601053, Coordinates: -6.406, 38.808
+
+#### Mandera
+
+Code: TZ0601221, Coordinates: -6.194, 38.39
+
+#### Mbwewe
+
+Code: TZ0601153, Coordinates: -6.048, 38.17
+
+#### Miono
+
+Code: TZ0601033, Coordinates: -6.091, 38.446
+
+#### Mkange
+
+Code: TZ0601041, Coordinates: -6.111, 38.664
+
+#### Msata
+
+Code: TZ0601021, Coordinates: -6.314, 38.267
+
+#### Msoga
+
+Code: TZ0601203, Coordinates: -6.519, 38.294
+
+#### Pera
+
+Code: TZ0601193, Coordinates: -6.629, 38.455
+
+#### Talawanda
+
+Code: TZ0601111, Coordinates: -6.507, 38.495
+
+#### Ubenazomozi
+
+Code: TZ0601141, Coordinates: -6.49, 38.123
+
+#### Vigwaza
+
+Code: TZ0601101, Coordinates: -6.659, 38.656
+
+#### Yombo
+
+Code: TZ0601091, Coordinates: -6.58, 38.845
+
+#### Zinga
+
+Code: TZ0601081, Coordinates: -6.513, 39.004
+
+### Kibaha
+
+Code: TZ0602, Coordinates: -6.806, 38.61
+Wards: 11
+
+#### Bokomnemela
+
+Code: TZ0602111, Coordinates: -6.868, 38.927
+
+#### Dutumi
+
+Code: TZ0602021, Coordinates: -6.889, 38.518
+
+#### Gwata
+
+Code: TZ0602011, Coordinates: -6.742, 38.339
+
+#### Janga
+
+Code: TZ0602103, Coordinates: -6.785, 38.754
+
+#### Kikongo
+
+Code: TZ0602051, Coordinates: -6.809, 38.718
+
+#### Kilangalanga
+
+Code: TZ0602093, Coordinates: -6.76, 38.703
+
+#### Kwala
+
+Code: TZ0602081, Coordinates: -6.766, 38.538
+
+#### Magindu
+
+Code: TZ0602031, Coordinates: -6.873, 38.345
+
+#### Mlandizi
+
+Code: TZ0602073, Coordinates: -6.699, 38.732
+
+#### Ruvu
+
+Code: TZ0602061, Coordinates: -6.837, 38.632
+
+#### Soga
+
+Code: TZ0602041, Coordinates: -6.835, 38.849
+
+### Kibaha Urban
+
+Code: TZ0607, Coordinates: -6.691, 38.913
+Wards: 11
+
+#### Kibaha
+
+Code: TZ0607062, Coordinates: -6.737, 38.901
+
+#### Kongowe
+
+Code: TZ0607082, Coordinates: -6.71, 38.888
+
+#### Mailimoja
+
+Code: TZ0607022, Coordinates: -6.763, 39.007
+
+#### Mbwawa
+
+Code: TZ0607112, Coordinates: -6.622, 38.786
+
+#### Misugusugu
+
+Code: TZ0607092, Coordinates: -6.721, 38.819
+
+#### Mkuza
+
+Code: TZ0607052, Coordinates: -6.755, 38.927
+
+#### Msangani
+
+Code: TZ0607072, Coordinates: -6.633, 38.948
+
+#### Pangani
+
+Code: TZ0607012, Coordinates: -6.684, 39.022
+
+#### Picha ya Ndege
+
+Code: TZ0607042, Coordinates: -6.751, 38.953
+
+#### Tumbi
+
+Code: TZ0607032, Coordinates: -6.799, 38.972
+
+#### Visiga
+
+Code: TZ0607102, Coordinates: -6.713, 38.798
+
+### Kisarawe
+
+Code: TZ0603, Coordinates: -7.182, 38.692
+Wards: 15
+
+#### Cholesamvula
+
+Code: TZ0603091, Coordinates: -7.245, 38.619
+
+#### Kibuta
+
+Code: TZ0603041, Coordinates: -7.111, 38.922
+
+#### Kiluvya
+
+Code: TZ0603153, Coordinates: -6.83, 39.005
+
+#### Kisarawe
+
+Code: TZ0603013, Coordinates: -6.923, 38.979
+
+#### Kurui
+
+Code: TZ0603121, Coordinates: -7.048, 38.723
+
+#### Mafizi
+
+Code: TZ0603111, Coordinates: -7.1, 38.473
+
+#### Maneromango
+
+Code: TZ0603063, Coordinates: -7.216, 38.812
+
+#### Marui
+
+Code: TZ0603081, Coordinates: -7.45, 38.774
+
+#### Marumbo
+
+Code: TZ0603051, Coordinates: -7.111, 38.749
+
+#### Masaki
+
+Code: TZ0603031, Coordinates: -7.028, 38.946
+
+#### Msanga
+
+Code: TZ0603073, Coordinates: -7.285, 38.771
+
+#### Msimbu
+
+Code: TZ0603021, Coordinates: -7.076, 39.015
+
+#### Mzenga
+
+Code: TZ0603131, Coordinates: -6.953, 38.767
+
+#### Vihingo
+
+Code: TZ0603141, Coordinates: -6.888, 38.718
+
+#### Vikumbulu
+
+Code: TZ0603101, Coordinates: -7.441, 38.491
+
+### Mafia
+
+Code: TZ0606, Coordinates: -7.86, 39.706
+Wards: 8
+
+#### Baleni
+
+Code: TZ0606031, Coordinates: -7.871, 39.809
+
+#### Jibondo
+
+Code: TZ0606071, Coordinates: -8.013, 39.73
+
+#### Kanga
+
+Code: TZ0606011, Coordinates: -7.677, 39.855
+
+#### Kiegeani
+
+Code: TZ0606061, Coordinates: -7.948, 39.702
+
+#### Kilindoni
+
+Code: TZ0606043, Coordinates: -7.912, 39.611
+
+#### Kirongwe
+
+Code: TZ0606021, Coordinates: -7.753, 39.784
+
+#### Miburani
+
+Code: TZ0606051, Coordinates: -7.972, 39.641
+
+#### Ndagoni
+
+Code: TZ0606081, Coordinates: -7.856, 39.751
+
+### Mkuranga
+
+Code: TZ0604, Coordinates: -7.246, 39.136
+Wards: 18
+
+#### Bupu
+
+Code: TZ0604141, Coordinates: -7.205, 39.043
+
+#### Kimanzichana
+
+Code: TZ0604113, Coordinates: -7.326, 39.079
+
+#### Kiparang&#39;anda
+
+Code: TZ0604181, Coordinates: -7.147, 39.155
+
+#### Kisiju
+
+Code: TZ0604061, Coordinates: -7.39, 39.311
+
+#### Kitomondo
+
+Code: TZ0604081, Coordinates: -7.285, 39.177
+
+#### Lukanga
+
+Code: TZ0604091, Coordinates: -7.466, 39.153
+
+#### Magawa
+
+Code: TZ0604071, Coordinates: -7.463, 39.278
+
+#### Mbezi
+
+Code: TZ0604041, Coordinates: -7.188, 39.267
+
+#### Mkamba
+
+Code: TZ0604121, Coordinates: -7.401, 38.968
+
+#### Mkuranga
+
+Code: TZ0604013, Coordinates: -7.096, 39.205
+
+#### Mwarusembe
+
+Code: TZ0604153, Coordinates: -7.239, 39.139
+
+#### Njia nne
+
+Code: TZ0604171, Coordinates: -7.355, 39.188
+
+#### Nyamato
+
+Code: TZ0604101, Coordinates: -7.454, 39.068
+
+#### Panzuo
+
+Code: TZ0604131, Coordinates: -7.317, 38.928
+
+#### Shungubweni
+
+Code: TZ0604051, Coordinates: -7.195, 39.361
+
+#### Tambani
+
+Code: TZ0604021, Coordinates: -7.029, 39.181
+
+#### Vianzi
+
+Code: TZ0604161, Coordinates: -7.077, 39.346
+
+#### Vikindu
+
+Code: TZ0604033, Coordinates: -7.011, 39.331
+
+### Rufiji
+
+Code: TZ0605, Coordinates: -7.991, 38.62
+Wards: 26
+
+#### Bungu
+
+Code: TZ0605093, Coordinates: -7.592, 39.04
+
+#### Chemchem
+
+Code: TZ0605203, Coordinates: -8.085, 38.67
+
+#### Chumbi
+
+Code: TZ0605123, Coordinates: -8.177, 39.161
+
+#### Dimani
+
+Code: TZ0605221, Coordinates: -7.702, 38.822
+
+#### Ikwiriri
+
+Code: TZ0605013, Coordinates: -7.957, 39
+
+#### Kibiti
+
+Code: TZ0605083, Coordinates: -7.656, 38.911
+
+#### Kiongoroni
+
+Code: TZ0605181, Coordinates: -8.209, 39.299
+
+#### Mahege
+
+Code: TZ0605101, Coordinates: -7.681, 39.189
+
+#### Maparoni
+
+Code: TZ0605191, Coordinates: -8, 39.357
+
+#### Mbuchi
+
+Code: TZ0605171, Coordinates: -8.091, 39.326
+
+#### Mbwara
+
+Code: TZ0605131, Coordinates: -8.226, 38.886
+
+#### Mchukwi
+
+Code: TZ0605111, Coordinates: -7.792, 39.009
+
+#### Mgomba
+
+Code: TZ0605023, Coordinates: -7.933, 38.93
+
+#### Mjawa
+
+Code: TZ0605241, Coordinates: -7.564, 39.103
+
+#### Mkongo
+
+Code: TZ0605051, Coordinates: -7.902, 38.813
+
+#### Mlanzi
+
+Code: TZ0605251, Coordinates: -7.705, 39.099
+
+#### Mtawanya
+
+Code: TZ0605231, Coordinates: -7.595, 38.93
+
+#### Mtunda
+
+Code: TZ0605141, Coordinates: -7.921, 39.144
+
+#### Mwambao
+
+Code: TZ0605261, Coordinates: -7.623, 39.223
+
+#### Mwaseni
+
+Code: TZ0605071, Coordinates: -7.9, 38.105
+
+#### Ngarambe
+
+Code: TZ0605211, Coordinates: -8.316, 38.596
+
+#### Ngorongo
+
+Code: TZ0605061, Coordinates: -7.773, 38.555
+
+#### Ruaruke
+
+Code: TZ0605151, Coordinates: -7.801, 39.151
+
+#### Salale
+
+Code: TZ0605161, Coordinates: -7.827, 39.344
+
+#### Umwe
+
+Code: TZ0605032, Coordinates: -7.918, 38.998
+
+#### Utete
+
+Code: TZ0605043, Coordinates: -8, 38.595
+

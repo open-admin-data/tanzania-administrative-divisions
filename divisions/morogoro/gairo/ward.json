@@ -1,0 +1,596 @@
+[
+  {
+    "id": "TZ0507091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chagongwe",
+      "en": "Chagongwe",
+      "slug": "chagongwe"
+    },
+    "code": {
+      "id": "TZ0507091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0507",
+      "level": 2,
+      "name": {
+        "local": "Gairo",
+        "en": "Gairo",
+        "slug": "gairo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0507",
+        "level": 2,
+        "name": {
+          "local": "Gairo",
+          "en": "Gairo",
+          "slug": "gairo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.403",
+      "lon": "36.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0507011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chakwale",
+      "en": "Chakwale",
+      "slug": "chakwale"
+    },
+    "code": {
+      "id": "TZ0507011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0507",
+      "level": 2,
+      "name": {
+        "local": "Gairo",
+        "en": "Gairo",
+        "slug": "gairo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0507",
+        "level": 2,
+        "name": {
+          "local": "Gairo",
+          "en": "Gairo",
+          "slug": "gairo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.015",
+      "lon": "37.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0507101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chanjale",
+      "en": "Chanjale",
+      "slug": "chanjale"
+    },
+    "code": {
+      "id": "TZ0507101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0507",
+      "level": 2,
+      "name": {
+        "local": "Gairo",
+        "en": "Gairo",
+        "slug": "gairo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0507",
+        "level": 2,
+        "name": {
+          "local": "Gairo",
+          "en": "Gairo",
+          "slug": "gairo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.493",
+      "lon": "36.824"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0507063",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gairo",
+      "en": "Gairo",
+      "slug": "gairo"
+    },
+    "code": {
+      "id": "TZ0507063",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0507",
+      "level": 2,
+      "name": {
+        "local": "Gairo",
+        "en": "Gairo",
+        "slug": "gairo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0507",
+        "level": 2,
+        "name": {
+          "local": "Gairo",
+          "en": "Gairo",
+          "slug": "gairo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.102",
+      "lon": "36.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0507031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Idibo",
+      "en": "Idibo",
+      "slug": "idibo"
+    },
+    "code": {
+      "id": "TZ0507031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0507",
+      "level": 2,
+      "name": {
+        "local": "Gairo",
+        "en": "Gairo",
+        "slug": "gairo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0507",
+        "level": 2,
+        "name": {
+          "local": "Gairo",
+          "en": "Gairo",
+          "slug": "gairo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.972",
+      "lon": "37.073"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0507021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iyogwe",
+      "en": "Iyogwe",
+      "slug": "iyogwe"
+    },
+    "code": {
+      "id": "TZ0507021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0507",
+      "level": 2,
+      "name": {
+        "local": "Gairo",
+        "en": "Gairo",
+        "slug": "gairo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0507",
+        "level": 2,
+        "name": {
+          "local": "Gairo",
+          "en": "Gairo",
+          "slug": "gairo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.092",
+      "lon": "37.244"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0507041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibedya",
+      "en": "Kibedya",
+      "slug": "kibedya"
+    },
+    "code": {
+      "id": "TZ0507041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0507",
+      "level": 2,
+      "name": {
+        "local": "Gairo",
+        "en": "Gairo",
+        "slug": "gairo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0507",
+        "level": 2,
+        "name": {
+          "local": "Gairo",
+          "en": "Gairo",
+          "slug": "gairo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.078",
+      "lon": "36.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0507081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mandege",
+      "en": "Mandege",
+      "slug": "mandege"
+    },
+    "code": {
+      "id": "TZ0507081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0507",
+      "level": 2,
+      "name": {
+        "local": "Gairo",
+        "en": "Gairo",
+        "slug": "gairo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0507",
+        "level": 2,
+        "name": {
+          "local": "Gairo",
+          "en": "Gairo",
+          "slug": "gairo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.351",
+      "lon": "36.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0507051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msingisi",
+      "en": "Msingisi",
+      "slug": "msingisi"
+    },
+    "code": {
+      "id": "TZ0507051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0507",
+      "level": 2,
+      "name": {
+        "local": "Gairo",
+        "en": "Gairo",
+        "slug": "gairo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0507",
+        "level": 2,
+        "name": {
+          "local": "Gairo",
+          "en": "Gairo",
+          "slug": "gairo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.172",
+      "lon": "36.873"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0507111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nongwe",
+      "en": "Nongwe",
+      "slug": "nongwe"
+    },
+    "code": {
+      "id": "TZ0507111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0507",
+      "level": 2,
+      "name": {
+        "local": "Gairo",
+        "en": "Gairo",
+        "slug": "gairo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0507",
+        "level": 2,
+        "name": {
+          "local": "Gairo",
+          "en": "Gairo",
+          "slug": "gairo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.474",
+      "lon": "36.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0507071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rubeho",
+      "en": "Rubeho",
+      "slug": "rubeho"
+    },
+    "code": {
+      "id": "TZ0507071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0507",
+      "level": 2,
+      "name": {
+        "local": "Gairo",
+        "en": "Gairo",
+        "slug": "gairo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0507",
+        "level": 2,
+        "name": {
+          "local": "Gairo",
+          "en": "Gairo",
+          "slug": "gairo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.297",
+      "lon": "36.903"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

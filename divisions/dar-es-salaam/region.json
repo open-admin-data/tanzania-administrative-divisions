@@ -1,0 +1,30 @@
+{
+  "id": "TZ07",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Dar-es-salaam",
+    "en": "Dar-es-salaam",
+    "slug": "dar-es-salaam"
+  },
+  "code": {
+    "id": "TZ07",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 3,
+    "ward": 90
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-6.872",
+    "lon": "39.28"
+  },
+  "metadata": {},
+  "source": {}
+}

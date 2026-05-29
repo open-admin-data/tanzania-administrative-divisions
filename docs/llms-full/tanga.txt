@@ -1,0 +1,919 @@
+# Tanga — Tanzania Administrative Divisions
+
+> 10 districts, 215 wards
+> Code: TZ04
+> Coordinates: -5.064, 38.12
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Handeni
+
+Code: TZ0406, Coordinates: -5.494, 38.213
+Wards: 20
+
+#### Kabuku
+
+Code: TZ0406131, Coordinates: -5.525, 38.46
+
+#### Kabuku ndani
+
+Code: TZ0406191, Coordinates: -5.579, 38.525
+
+#### Kang&#39;ata
+
+Code: TZ0406071, Coordinates: -5.737, 37.878
+
+#### Kiva
+
+Code: TZ0406121, Coordinates: -5.465, 38.151
+
+#### Komkonga
+
+Code: TZ0406171, Coordinates: -5.587, 38.451
+
+#### Kwachaga
+
+Code: TZ0406091, Coordinates: -5.643, 38.162
+
+#### Kwaluguru
+
+Code: TZ0406061, Coordinates: -5.576, 38.108
+
+#### Kwamatuku
+
+Code: TZ0406141, Coordinates: -5.313, 38.377
+
+#### Kwamgwe
+
+Code: TZ0406201, Coordinates: -5.397, 38.641
+
+#### Kwamkonje
+
+Code: TZ0406081, Coordinates: -5.551, 38.229
+
+#### Kwamsisi
+
+Code: TZ0406041, Coordinates: -5.886, 38.556
+
+#### Kwasunga
+
+Code: TZ0406051, Coordinates: -5.926, 38.424
+
+#### Kwedizinga
+
+Code: TZ0406151, Coordinates: -5.433, 38.491
+
+#### Mazingara
+
+Code: TZ0406031, Coordinates: -5.758, 38.183
+
+#### Mgambo
+
+Code: TZ0406161, Coordinates: -5.59, 38.636
+
+#### Misima
+
+Code: TZ0406111, Coordinates: -5.184, 38.054
+
+#### Mkata
+
+Code: TZ0406181, Coordinates: -5.787, 38.393
+
+#### Ndolwa
+
+Code: TZ0406021, Coordinates: -5.53, 38.351
+
+#### Segera
+
+Code: TZ0406011, Coordinates: -5.292, 38.511
+
+#### Sindeni
+
+Code: TZ0406101, Coordinates: -5.338, 38.275
+
+### Handeni Mji
+
+Code: TZ0410, Coordinates: -5.441, 37.924
+Wards: 12
+
+#### Chanika
+
+Code: TZ0410102, Coordinates: -5.439, 38.012
+
+#### Kideleko
+
+Code: TZ0410072, Coordinates: -5.49, 37.988
+
+#### Konje
+
+Code: TZ0410042, Coordinates: -5.417, 38.108
+
+#### Kwamagome
+
+Code: TZ0410082, Coordinates: -5.566, 37.868
+
+#### Kwediyamba
+
+Code: TZ0410122, Coordinates: -5.429, 37.974
+
+#### Kwenjugo
+
+Code: TZ0410022, Coordinates: -5.384, 38.029
+
+#### Mabanda
+
+Code: TZ0410032, Coordinates: -5.324, 38.095
+
+#### Malezi
+
+Code: TZ0410012, Coordinates: -5.333, 38
+
+#### Mdoe
+
+Code: TZ0410112, Coordinates: -5.43, 38.023
+
+#### Mlimani
+
+Code: TZ0410052, Coordinates: -5.446, 38.078
+
+#### Msasa
+
+Code: TZ0410062, Coordinates: -5.491, 38.059
+
+#### Vibaoni
+
+Code: TZ0410092, Coordinates: -5.444, 38.029
+
+### Kilindi
+
+Code: TZ0407, Coordinates: -5.503, 37.498
+Wards: 20
+
+#### Jaila
+
+Code: TZ0407131, Coordinates: -5.447, 37.906
+
+#### Kibirashi
+
+Code: TZ0407171, Coordinates: -5.341, 37.426
+
+#### Kikunde
+
+Code: TZ0407021, Coordinates: -5.947, 37.219
+
+#### Kilindi
+
+Code: TZ0407071, Coordinates: -5.641, 37.621
+
+#### Kilwa
+
+Code: TZ0407181, Coordinates: -5.572, 37.534
+
+#### Kimbe
+
+Code: TZ0407061, Coordinates: -5.821, 37.594
+
+#### Kisangasa
+
+Code: TZ0407151, Coordinates: -5.328, 37.622
+
+#### Kwediboma
+
+Code: TZ0407111, Coordinates: -5.45, 37.561
+
+#### Kwekivu
+
+Code: TZ0407201, Coordinates: -5.795, 37.321
+
+#### Lwande
+
+Code: TZ0407011, Coordinates: -5.7, 37.442
+
+#### Mabalanga
+
+Code: TZ0407161, Coordinates: -5.431, 37.837
+
+#### Masagalu
+
+Code: TZ0407051, Coordinates: -5.686, 37.266
+
+#### Mkindi
+
+Code: TZ0407091, Coordinates: -5.271, 37.829
+
+#### Msanja
+
+Code: TZ0407141, Coordinates: -5.465, 37.708
+
+#### Mvungwe
+
+Code: TZ0407101, Coordinates: -5.528, 37.378
+
+#### Negero
+
+Code: TZ0407081, Coordinates: -5.777, 37.796
+
+#### Pagwi
+
+Code: TZ0407041, Coordinates: -5.869, 37.127
+
+#### Saunyi
+
+Code: TZ0407121, Coordinates: -5.12, 37.621
+
+#### Songe
+
+Code: TZ0407031, Coordinates: -5.573, 37.284
+
+#### Tunguli
+
+Code: TZ0407191, Coordinates: -5.935, 37.321
+
+### Korogwe
+
+Code: TZ0402, Coordinates: -4.931, 38.335
+Wards: 20
+
+#### Bungu
+
+Code: TZ0402091, Coordinates: -5.022, 38.386
+
+#### Chekelei
+
+Code: TZ0402121, Coordinates: -4.985, 38.3
+
+#### Dindira
+
+Code: TZ0402081, Coordinates: -4.998, 38.42
+
+#### Kerenge
+
+Code: TZ0402041, Coordinates: -4.983, 38.581
+
+#### Kizara
+
+Code: TZ0402021, Coordinates: -4.859, 38.651
+
+#### Kwagunda
+
+Code: TZ0402051, Coordinates: -5.13, 38.555
+
+#### Kwashemshi
+
+Code: TZ0402171, Coordinates: -5.043, 38.48
+
+#### Lutindi
+
+Code: TZ0402101, Coordinates: -5.091, 38.385
+
+#### Magamba Kwalukonge
+
+Code: TZ0402201, Coordinates: -5.021, 38.201
+
+#### Magoma
+
+Code: TZ0402031, Coordinates: -4.922, 38.568
+
+#### Makuyuni
+
+Code: TZ0402111, Coordinates: -5.068, 38.353
+
+#### Mashewa
+
+Code: TZ0402011, Coordinates: -4.675, 38.668
+
+#### Mazinde
+
+Code: TZ0402153, Coordinates: -4.762, 38.199
+
+#### Mkalamo
+
+Code: TZ0402141, Coordinates: -4.962, 38.027
+
+#### Mkomazi
+
+Code: TZ0402161, Coordinates: -4.677, 38.067
+
+#### Mnyuzi
+
+Code: TZ0402063, Coordinates: -5.278, 38.594
+
+#### Mombo
+
+Code: TZ0402133, Coordinates: -4.903, 38.244
+
+#### Mpale
+
+Code: TZ0402181, Coordinates: -4.999, 38.454
+
+#### Mswaha
+
+Code: TZ0402191, Coordinates: -5.099, 38.293
+
+#### Vugiri
+
+Code: TZ0402071, Coordinates: -5.085, 38.425
+
+### Korogwe Township Authority
+
+Code: TZ0409, Coordinates: -5.145, 38.476
+Wards: 8
+
+#### Kilole
+
+Code: TZ0409072, Coordinates: -5.184, 38.471
+
+#### Kwamndolwa
+
+Code: TZ0409041, Coordinates: -5.087, 38.512
+
+#### Kwamsisi
+
+Code: TZ0409081, Coordinates: -5.213, 38.508
+
+#### Magunga
+
+Code: TZ0409032, Coordinates: -5.129, 38.464
+
+#### Manundu
+
+Code: TZ0409062, Coordinates: -5.154, 38.451
+
+#### Mtonga
+
+Code: TZ0409022, Coordinates: -5.138, 38.428
+
+#### Ngombezi
+
+Code: TZ0409013, Coordinates: -5.174, 38.413
+
+#### Old Korogwe
+
+Code: TZ0409052, Coordinates: -5.145, 38.495
+
+### Lushoto
+
+Code: TZ0401, Coordinates: -4.546, 38.438
+Wards: 44
+
+#### Baga
+
+Code: TZ0401141, Coordinates: -4.767, 38.423
+
+#### Bumbuli
+
+Code: TZ0401111, Coordinates: -4.861, 38.48
+
+#### Dule &#34;B&#34;
+
+Code: TZ0401401, Coordinates: -4.859, 38.44
+
+#### Dule &#34;M&#34;
+
+Code: TZ0401371, Coordinates: -4.566, 38.309
+
+#### Funta
+
+Code: TZ0401121, Coordinates: -4.915, 38.456
+
+#### Gare
+
+Code: TZ0401021, Coordinates: -4.786, 38.359
+
+#### Hemtoye
+
+Code: TZ0401281, Coordinates: -4.62, 38.356
+
+#### Kilole
+
+Code: TZ0401331, Coordinates: -4.638, 38.392
+
+#### Kwai
+
+Code: TZ0401031, Coordinates: -4.736, 38.349
+
+#### Kwekanga
+
+Code: TZ0401341, Coordinates: -4.671, 38.363
+
+#### Kwemashai
+
+Code: TZ0401441, Coordinates: -4.804, 38.331
+
+#### Kwemshasha
+
+Code: TZ0401383, Coordinates: -4.58, 38.369
+
+#### Lukozi
+
+Code: TZ0401351, Coordinates: -4.663, 38.3
+
+#### Lunguza
+
+Code: TZ0401211, Coordinates: -4.329, 38.55
+
+#### Lushoto
+
+Code: TZ0401012, Coordinates: -4.764, 38.281
+
+#### Maheza ngulu
+
+Code: TZ0401411, Coordinates: -4.926, 38.518
+
+#### Makanya
+
+Code: TZ0401311, Coordinates: -4.648, 38.488
+
+#### Malibwi
+
+Code: TZ0401291, Coordinates: -4.718, 38.4
+
+#### Malindi
+
+Code: TZ0401271, Coordinates: -4.626, 38.3
+
+#### Mamba
+
+Code: TZ0401081, Coordinates: -4.833, 38.42
+
+#### Manolo
+
+Code: TZ0401361, Coordinates: -4.661, 38.181
+
+#### Mayo
+
+Code: TZ0401131, Coordinates: -4.848, 38.534
+
+#### Mbaramo
+
+Code: TZ0401221, Coordinates: -4.468, 38.334
+
+#### Mbuzii
+
+Code: TZ0401091, Coordinates: -4.851, 38.342
+
+#### Mgwashi
+
+Code: TZ0401161, Coordinates: -4.764, 38.484
+
+#### Milingano
+
+Code: TZ0401151, Coordinates: -4.745, 38.612
+
+#### Mlalo
+
+Code: TZ0401243, Coordinates: -4.554, 38.353
+
+#### Mlola
+
+Code: TZ0401301, Coordinates: -4.63, 38.43
+
+#### Mnazi
+
+Code: TZ0401201, Coordinates: -4.365, 38.248
+
+#### Mng&#39;aro
+
+Code: TZ0401231, Coordinates: -4.589, 38.521
+
+#### Mponde
+
+Code: TZ0401071, Coordinates: -4.923, 38.417
+
+#### Mtae
+
+Code: TZ0401171, Coordinates: -4.475, 38.259
+
+#### Mwangoi
+
+Code: TZ0401251, Coordinates: -4.606, 38.312
+
+#### Ngulwi
+
+Code: TZ0401431, Coordinates: -4.838, 38.286
+
+#### Ngwelo
+
+Code: TZ0401321, Coordinates: -4.589, 38.401
+
+#### Nkongoi
+
+Code: TZ0401391, Coordinates: -4.748, 38.533
+
+#### Rangwi
+
+Code: TZ0401191, Coordinates: -4.584, 38.245
+
+#### Shume
+
+Code: TZ0401261, Coordinates: -4.697, 38.256
+
+#### Soni
+
+Code: TZ0401053, Coordinates: -4.849, 38.38
+
+#### Sunga
+
+Code: TZ0401181, Coordinates: -4.521, 38.206
+
+#### Tamota
+
+Code: TZ0401101, Coordinates: -4.943, 38.477
+
+#### Ubiri
+
+Code: TZ0401041, Coordinates: -4.848, 38.312
+
+#### Usambara
+
+Code: TZ0401421, Coordinates: -4.943, 38.353
+
+#### Vuga
+
+Code: TZ0401061, Coordinates: -4.897, 38.347
+
+### Mkinga
+
+Code: TZ0408, Coordinates: -4.697, 38.941
+Wards: 21
+
+#### Boma
+
+Code: TZ0408181, Coordinates: -4.861, 39.191
+
+#### Bosha
+
+Code: TZ0408131, Coordinates: -4.878, 38.708
+
+#### Bwiti
+
+Code: TZ0408151, Coordinates: -4.741, 38.852
+
+#### Daluni
+
+Code: TZ0408121, Coordinates: -4.703, 38.756
+
+#### Doda
+
+Code: TZ0408171, Coordinates: -4.847, 39.01
+
+#### Duga
+
+Code: TZ0408031, Coordinates: -4.626, 39.108
+
+#### Gombero
+
+Code: TZ0408081, Coordinates: -4.922, 38.94
+
+#### Kigongoi
+
+Code: TZ0408111, Coordinates: -4.801, 38.757
+
+#### Kwale
+
+Code: TZ0408061, Coordinates: -4.95, 39.122
+
+#### Manza
+
+Code: TZ0408051, Coordinates: -4.867, 39.137
+
+#### Mapatano
+
+Code: TZ0408141, Coordinates: -4.901, 38.847
+
+#### Maramba
+
+Code: TZ0408103, Coordinates: -4.862, 38.799
+
+#### Mayomboni
+
+Code: TZ0408201, Coordinates: -4.705, 39.162
+
+#### Mhinduro
+
+Code: TZ0408091, Coordinates: -4.961, 38.773
+
+#### Mkinga
+
+Code: TZ0408021, Coordinates: -4.851, 39.086
+
+#### Mnyenzani
+
+Code: TZ0408161, Coordinates: -4.975, 38.883
+
+#### Moa
+
+Code: TZ0408041, Coordinates: -4.787, 39.151
+
+#### Mtimbwani
+
+Code: TZ0408071, Coordinates: -4.945, 39.063
+
+#### Mwakijembe
+
+Code: TZ0408011, Coordinates: -4.544, 38.898
+
+#### Parungu Kasera
+
+Code: TZ0408191, Coordinates: -4.767, 39.027
+
+#### Sigaya
+
+Code: TZ0408211, Coordinates: -4.725, 39.104
+
+### Muheza
+
+Code: TZ0403, Coordinates: -5.179, 38.824
+Wards: 33
+
+#### Amani
+
+Code: TZ0403251, Coordinates: -5.129, 38.623
+
+#### Bwembwera
+
+Code: TZ0403181, Coordinates: -5.194, 38.711
+
+#### Genge
+
+Code: TZ0403301, Coordinates: -5.179, 38.803
+
+#### Kicheba
+
+Code: TZ0403061, Coordinates: -5.111, 38.801
+
+#### Kigombe
+
+Code: TZ0403041, Coordinates: -5.303, 38.979
+
+#### Kilulu
+
+Code: TZ0403131, Coordinates: -5.232, 38.794
+
+#### Kisiwani
+
+Code: TZ0403211, Coordinates: -5.1, 38.675
+
+#### Kwafungo
+
+Code: TZ0403161, Coordinates: -5.32, 38.687
+
+#### Kwakifua
+
+Code: TZ0403281, Coordinates: -5.225, 38.744
+
+#### Kwemkabala
+
+Code: TZ0403291, Coordinates: -5.184, 38.779
+
+#### Lusanga
+
+Code: TZ0403053, Coordinates: -5.168, 38.833
+
+#### Magila
+
+Code: TZ0403081, Coordinates: -5.147, 38.773
+
+#### Magoroto
+
+Code: TZ0403071, Coordinates: -5.099, 38.746
+
+#### Majengo
+
+Code: TZ0403102, Coordinates: -5.181, 38.79
+
+#### Masuguru
+
+Code: TZ0403113, Coordinates: -5.174, 38.785
+
+#### Mbaramo
+
+Code: TZ0403092, Coordinates: -5.167, 38.782
+
+#### Mbomole
+
+Code: TZ0403241, Coordinates: -5.068, 38.601
+
+#### Mhamba
+
+Code: TZ0403271, Coordinates: -5.36, 38.667
+
+#### Misalai
+
+Code: TZ0403221, Coordinates: -5.022, 38.624
+
+#### Misozwe
+
+Code: TZ0403011, Coordinates: -5.04, 38.761
+
+#### Mkuzi
+
+Code: TZ0403141, Coordinates: -5.262, 38.819
+
+#### Mlingano
+
+Code: TZ0403331, Coordinates: -5.103, 38.881
+
+#### Mpapayu
+
+Code: TZ0403321, Coordinates: -5.214, 38.861
+
+#### Mtindiro
+
+Code: TZ0403151, Coordinates: -5.321, 38.773
+
+#### Ngomeni
+
+Code: TZ0403031, Coordinates: -5.197, 38.909
+
+#### Nkumba
+
+Code: TZ0403201, Coordinates: -5.157, 38.725
+
+#### Pande Darajani
+
+Code: TZ0403021, Coordinates: -5.058, 38.858
+
+#### Potwe
+
+Code: TZ0403191, Coordinates: -5.196, 38.642
+
+#### Songa
+
+Code: TZ0403171, Coordinates: -5.306, 38.659
+
+#### Tanganyika
+
+Code: TZ0403311, Coordinates: -5.156, 38.8
+
+#### Tingeni
+
+Code: TZ0403121, Coordinates: -5.19, 38.761
+
+#### Tongwe
+
+Code: TZ0403261, Coordinates: -5.1, 38.715
+
+#### Zirai
+
+Code: TZ0403231, Coordinates: -4.976, 38.682
+
+### Pangani
+
+Code: TZ0405, Coordinates: -5.615, 38.843
+Wards: 13
+
+#### Bushiri
+
+Code: TZ0405061, Coordinates: -5.343, 38.834
+
+#### Bweni
+
+Code: TZ0405031, Coordinates: -5.452, 38.973
+
+#### Kimang&#39;a
+
+Code: TZ0405051, Coordinates: -5.376, 39.011
+
+#### Kipumbwi
+
+Code: TZ0405091, Coordinates: -5.638, 38.813
+
+#### Madanga
+
+Code: TZ0405041, Coordinates: -5.363, 38.976
+
+#### Mikunguni
+
+Code: TZ0405101, Coordinates: -5.555, 38.843
+
+#### Mkalamo
+
+Code: TZ0405131, Coordinates: -5.76, 38.703
+
+#### Mkwaja
+
+Code: TZ0405121, Coordinates: -5.805, 38.783
+
+#### Mwera
+
+Code: TZ0405071, Coordinates: -5.516, 38.956
+
+#### Pangani Magharibi
+
+Code: TZ0405022, Coordinates: -5.414, 38.96
+
+#### Pangani Mashariki
+
+Code: TZ0405013, Coordinates: -5.417, 38.996
+
+#### Tungamaa
+
+Code: TZ0405081, Coordinates: -5.496, 38.849
+
+#### Ubangaa
+
+Code: TZ0405111, Coordinates: -5.43, 38.833
+
+### Tanga Urban
+
+Code: TZ0404, Coordinates: -5.126, 39.017
+Wards: 24
+
+#### Central
+
+Code: TZ0404012, Coordinates: -5.062, 39.11
+
+#### Chongoleani
+
+Code: TZ0404241, Coordinates: -4.995, 39.095
+
+#### Chumbageni
+
+Code: TZ0404042, Coordinates: -5.068, 39.081
+
+#### Duga
+
+Code: TZ0404192, Coordinates: -5.103, 39.086
+
+#### Kiomoni
+
+Code: TZ0404231, Coordinates: -5.057, 38.983
+
+#### Kirare
+
+Code: TZ0404221, Coordinates: -5.26, 38.987
+
+#### Mabawa
+
+Code: TZ0404142, Coordinates: -5.101, 39.106
+
+#### Mabokweni
+
+Code: TZ0404211, Coordinates: -5, 39.027
+
+#### Majengo
+
+Code: TZ0404022, Coordinates: -5.077, 39.093
+
+#### Makorora
+
+Code: TZ0404092, Coordinates: -5.086, 39.109
+
+#### Marungu
+
+Code: TZ0404161, Coordinates: -5.213, 39.007
+
+#### Maweni
+
+Code: TZ0404181, Coordinates: -5.123, 39.022
+
+#### Msambweni
+
+Code: TZ0404112, Coordinates: -5.087, 39.1
+
+#### Mwanzange
+
+Code: TZ0404122, Coordinates: -5.09, 39.077
+
+#### Mzingani
+
+Code: TZ0404102, Coordinates: -5.096, 39.12
+
+#### Mzizima
+
+Code: TZ0404203, Coordinates: -5.029, 39.025
+
+#### Ngamiani Kaskazini
+
+Code: TZ0404052, Coordinates: -5.073, 39.101
+
+#### Ngamiani Kati
+
+Code: TZ0404062, Coordinates: -5.077, 39.101
+
+#### Ngamiani Kusini
+
+Code: TZ0404072, Coordinates: -5.081, 39.101
+
+#### Nguvumali
+
+Code: TZ0404032, Coordinates: -5.079, 39.071
+
+#### Pongwe
+
+Code: TZ0404173, Coordinates: -5.149, 38.974
+
+#### Tangasisi
+
+Code: TZ0404133, Coordinates: -5.139, 39.072
+
+#### Tongoni
+
+Code: TZ0404151, Coordinates: -5.213, 39.053
+
+#### Usagara
+
+Code: TZ0404082, Coordinates: -5.076, 39.11
+

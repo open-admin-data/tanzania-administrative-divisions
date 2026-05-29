@@ -1,0 +1,47 @@
+{
+  "id": "TZ1305",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ikungi",
+    "en": "Ikungi",
+    "slug": "ikungi"
+  },
+  "code": {
+    "id": "TZ1305",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ13",
+    "level": 1,
+    "name": {
+      "local": "Singida",
+      "en": "Singida",
+      "slug": "singida"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ13",
+      "level": 1,
+      "name": {
+        "local": "Singida",
+        "en": "Singida",
+        "slug": "singida"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 26
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.124",
+    "lon": "34.55"
+  },
+  "metadata": {},
+  "source": {}
+}

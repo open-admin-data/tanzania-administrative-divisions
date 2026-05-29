@@ -1,0 +1,30 @@
+{
+  "id": "TZ14",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Tabora",
+    "en": "Tabora",
+    "slug": "tabora"
+  },
+  "code": {
+    "id": "TZ14",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 7,
+    "ward": 166
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.427",
+    "lon": "32.64"
+  },
+  "metadata": {},
+  "source": {}
+}

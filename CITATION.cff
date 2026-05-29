@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite as below"
+type: dataset
+authors:
+  - name: "jakkrapongt"
+title: "Tanzania Administrative Divisions Dataset"
+version: "2026.05"
+date-released: "2026-05-29"
+url: "https://github.com/open-admin-data/tanzania-administrative-divisions"
+repository-code: "https://github.com/open-admin-data/tanzania-administrative-divisions"
+license: CC-BY-4.0
+keywords:
+  - tanzania
+  - administrative-divisions
+  - geography
+  - open-data
+  - dataset
+  - multilingual
+abstract: >
+  Open dataset of Tanzania's administrative hierarchy:
+  31 regions, 170 districts, 3,643 wards.
+  Bilingual with coordinates and postal codes where available.

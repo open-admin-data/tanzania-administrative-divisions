@@ -1,0 +1,30 @@
+{
+  "id": "TZ17",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Shinyanga",
+    "en": "Shinyanga",
+    "slug": "shinyanga"
+  },
+  "code": {
+    "id": "TZ17",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 5,
+    "ward": 118
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-3.76",
+    "lon": "32.958"
+  },
+  "metadata": {},
+  "source": {}
+}

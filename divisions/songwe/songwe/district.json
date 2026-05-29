@@ -1,0 +1,47 @@
+{
+  "id": "TZ2601",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Songwe",
+    "en": "Songwe",
+    "slug": "songwe"
+  },
+  "code": {
+    "id": "TZ2601",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ26",
+    "level": 1,
+    "name": {
+      "local": "Songwe",
+      "en": "Songwe",
+      "slug": "songwe"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ26",
+      "level": 1,
+      "name": {
+        "local": "Songwe",
+        "en": "Songwe",
+        "slug": "songwe"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.825",
+    "lon": "32.637"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,920 @@
+[
+  {
+    "id": "TZ1405021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chabutwa",
+      "en": "Chabutwa",
+      "slug": "chabutwa"
+    },
+    "code": {
+      "id": "TZ1405021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1405",
+      "level": 2,
+      "name": {
+        "local": "Sikonge",
+        "en": "Sikonge",
+        "slug": "sikonge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1405",
+        "level": 2,
+        "name": {
+          "local": "Sikonge",
+          "en": "Sikonge",
+          "slug": "sikonge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.739",
+      "lon": "32.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1405061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igigwa",
+      "en": "Igigwa",
+      "slug": "igigwa"
+    },
+    "code": {
+      "id": "TZ1405061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1405",
+      "level": 2,
+      "name": {
+        "local": "Sikonge",
+        "en": "Sikonge",
+        "slug": "sikonge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1405",
+        "level": 2,
+        "name": {
+          "local": "Sikonge",
+          "en": "Sikonge",
+          "slug": "sikonge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.396",
+      "lon": "33.087"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1405111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ipole",
+      "en": "Ipole",
+      "slug": "ipole"
+    },
+    "code": {
+      "id": "TZ1405111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1405",
+      "level": 2,
+      "name": {
+        "local": "Sikonge",
+        "en": "Sikonge",
+        "slug": "sikonge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1405",
+        "level": 2,
+        "name": {
+          "local": "Sikonge",
+          "en": "Sikonge",
+          "slug": "sikonge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.778",
+      "lon": "32.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1405031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaloleli",
+      "en": "Kaloleli",
+      "slug": "kaloleli"
+    },
+    "code": {
+      "id": "TZ1405031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1405",
+      "level": 2,
+      "name": {
+        "local": "Sikonge",
+        "en": "Sikonge",
+        "slug": "sikonge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1405",
+        "level": 2,
+        "name": {
+          "local": "Sikonge",
+          "en": "Sikonge",
+          "slug": "sikonge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.909",
+      "lon": "33.381"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1405081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiloli",
+      "en": "Kiloli",
+      "slug": "kiloli"
+    },
+    "code": {
+      "id": "TZ1405081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1405",
+      "level": 2,
+      "name": {
+        "local": "Sikonge",
+        "en": "Sikonge",
+        "slug": "sikonge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1405",
+        "level": 2,
+        "name": {
+          "local": "Sikonge",
+          "en": "Sikonge",
+          "slug": "sikonge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.462",
+      "lon": "33.443"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1405041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kipanga",
+      "en": "Kipanga",
+      "slug": "kipanga"
+    },
+    "code": {
+      "id": "TZ1405041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1405",
+      "level": 2,
+      "name": {
+        "local": "Sikonge",
+        "en": "Sikonge",
+        "slug": "sikonge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1405",
+        "level": 2,
+        "name": {
+          "local": "Sikonge",
+          "en": "Sikonge",
+          "slug": "sikonge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.81",
+      "lon": "33.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1405091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kipili",
+      "en": "Kipili",
+      "slug": "kipili"
+    },
+    "code": {
+      "id": "TZ1405091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1405",
+      "level": 2,
+      "name": {
+        "local": "Sikonge",
+        "en": "Sikonge",
+        "slug": "sikonge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1405",
+        "level": 2,
+        "name": {
+          "local": "Sikonge",
+          "en": "Sikonge",
+          "slug": "sikonge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.271",
+      "lon": "33.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1405131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisanga",
+      "en": "Kisanga",
+      "slug": "kisanga"
+    },
+    "code": {
+      "id": "TZ1405131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1405",
+      "level": 2,
+      "name": {
+        "local": "Sikonge",
+        "en": "Sikonge",
+        "slug": "sikonge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1405",
+        "level": 2,
+        "name": {
+          "local": "Sikonge",
+          "en": "Sikonge",
+          "slug": "sikonge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.572",
+      "lon": "33.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1405071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kitunda",
+      "en": "Kitunda",
+      "slug": "kitunda"
+    },
+    "code": {
+      "id": "TZ1405071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1405",
+      "level": 2,
+      "name": {
+        "local": "Sikonge",
+        "en": "Sikonge",
+        "slug": "sikonge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1405",
+        "level": 2,
+        "name": {
+          "local": "Sikonge",
+          "en": "Sikonge",
+          "slug": "sikonge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.456",
+      "lon": "32.83"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1405141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Misheni",
+      "en": "Misheni",
+      "slug": "misheni"
+    },
+    "code": {
+      "id": "TZ1405141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1405",
+      "level": 2,
+      "name": {
+        "local": "Sikonge",
+        "en": "Sikonge",
+        "slug": "sikonge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1405",
+        "level": 2,
+        "name": {
+          "local": "Sikonge",
+          "en": "Sikonge",
+          "slug": "sikonge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.646",
+      "lon": "32.515"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1405151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mole",
+      "en": "Mole",
+      "slug": "mole"
+    },
+    "code": {
+      "id": "TZ1405151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1405",
+      "level": 2,
+      "name": {
+        "local": "Sikonge",
+        "en": "Sikonge",
+        "slug": "sikonge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1405",
+        "level": 2,
+        "name": {
+          "local": "Sikonge",
+          "en": "Sikonge",
+          "slug": "sikonge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.396",
+      "lon": "32.583"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1405161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpombwe",
+      "en": "Mpombwe",
+      "slug": "mpombwe"
+    },
+    "code": {
+      "id": "TZ1405161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1405",
+      "level": 2,
+      "name": {
+        "local": "Sikonge",
+        "en": "Sikonge",
+        "slug": "sikonge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1405",
+        "level": 2,
+        "name": {
+          "local": "Sikonge",
+          "en": "Sikonge",
+          "slug": "sikonge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.376",
+      "lon": "32.713"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1405121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngoywa",
+      "en": "Ngoywa",
+      "slug": "ngoywa"
+    },
+    "code": {
+      "id": "TZ1405121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1405",
+      "level": 2,
+      "name": {
+        "local": "Sikonge",
+        "en": "Sikonge",
+        "slug": "sikonge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1405",
+        "level": 2,
+        "name": {
+          "local": "Sikonge",
+          "en": "Sikonge",
+          "slug": "sikonge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.021",
+      "lon": "32.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1405101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Pangale",
+      "en": "Pangale",
+      "slug": "pangale"
+    },
+    "code": {
+      "id": "TZ1405101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1405",
+      "level": 2,
+      "name": {
+        "local": "Sikonge",
+        "en": "Sikonge",
+        "slug": "sikonge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1405",
+        "level": 2,
+        "name": {
+          "local": "Sikonge",
+          "en": "Sikonge",
+          "slug": "sikonge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.28",
+      "lon": "32.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1405053",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sikonge",
+      "en": "Sikonge",
+      "slug": "sikonge"
+    },
+    "code": {
+      "id": "TZ1405053",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1405",
+      "level": 2,
+      "name": {
+        "local": "Sikonge",
+        "en": "Sikonge",
+        "slug": "sikonge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1405",
+        "level": 2,
+        "name": {
+          "local": "Sikonge",
+          "en": "Sikonge",
+          "slug": "sikonge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.591",
+      "lon": "32.509"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1405011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tutuo",
+      "en": "Tutuo",
+      "slug": "tutuo"
+    },
+    "code": {
+      "id": "TZ1405011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1405",
+      "level": 2,
+      "name": {
+        "local": "Sikonge",
+        "en": "Sikonge",
+        "slug": "sikonge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1405",
+        "level": 2,
+        "name": {
+          "local": "Sikonge",
+          "en": "Sikonge",
+          "slug": "sikonge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.486",
+      "lon": "32.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1405171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Usunga",
+      "en": "Usunga",
+      "slug": "usunga"
+    },
+    "code": {
+      "id": "TZ1405171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1405",
+      "level": 2,
+      "name": {
+        "local": "Sikonge",
+        "en": "Sikonge",
+        "slug": "sikonge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1405",
+        "level": 2,
+        "name": {
+          "local": "Sikonge",
+          "en": "Sikonge",
+          "slug": "sikonge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.699",
+      "lon": "33.458"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

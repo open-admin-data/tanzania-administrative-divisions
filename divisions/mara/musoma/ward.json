@@ -1,0 +1,758 @@
+[
+  {
+    "id": "TZ2003071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bugwema",
+      "en": "Bugwema",
+      "slug": "bugwema"
+    },
+    "code": {
+      "id": "TZ2003071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2003",
+      "level": 2,
+      "name": {
+        "local": "Musoma",
+        "en": "Musoma",
+        "slug": "musoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2003",
+        "level": 2,
+        "name": {
+          "local": "Musoma",
+          "en": "Musoma",
+          "slug": "musoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.958",
+      "lon": "33.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2003051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bukima",
+      "en": "Bukima",
+      "slug": "bukima"
+    },
+    "code": {
+      "id": "TZ2003051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2003",
+      "level": 2,
+      "name": {
+        "local": "Musoma",
+        "en": "Musoma",
+        "slug": "musoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2003",
+        "level": 2,
+        "name": {
+          "local": "Musoma",
+          "en": "Musoma",
+          "slug": "musoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.844",
+      "lon": "33.422"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2003011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bukumi",
+      "en": "Bukumi",
+      "slug": "bukumi"
+    },
+    "code": {
+      "id": "TZ2003011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2003",
+      "level": 2,
+      "name": {
+        "local": "Musoma",
+        "en": "Musoma",
+        "slug": "musoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2003",
+        "level": 2,
+        "name": {
+          "local": "Musoma",
+          "en": "Musoma",
+          "slug": "musoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.916",
+      "lon": "33.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2003041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bulinga",
+      "en": "Bulinga",
+      "slug": "bulinga"
+    },
+    "code": {
+      "id": "TZ2003041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2003",
+      "level": 2,
+      "name": {
+        "local": "Musoma",
+        "en": "Musoma",
+        "slug": "musoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2003",
+        "level": 2,
+        "name": {
+          "local": "Musoma",
+          "en": "Musoma",
+          "slug": "musoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.82",
+      "lon": "33.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2003131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Busambara",
+      "en": "Busambara",
+      "slug": "busambara"
+    },
+    "code": {
+      "id": "TZ2003131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2003",
+      "level": 2,
+      "name": {
+        "local": "Musoma",
+        "en": "Musoma",
+        "slug": "musoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2003",
+        "level": 2,
+        "name": {
+          "local": "Musoma",
+          "en": "Musoma",
+          "slug": "musoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.743",
+      "lon": "33.657"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2003031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bwasi",
+      "en": "Bwasi",
+      "slug": "bwasi"
+    },
+    "code": {
+      "id": "TZ2003031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2003",
+      "level": 2,
+      "name": {
+        "local": "Musoma",
+        "en": "Musoma",
+        "slug": "musoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2003",
+        "level": 2,
+        "name": {
+          "local": "Musoma",
+          "en": "Musoma",
+          "slug": "musoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.844",
+      "lon": "33.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2003121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiriba",
+      "en": "Kiriba",
+      "slug": "kiriba"
+    },
+    "code": {
+      "id": "TZ2003121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2003",
+      "level": 2,
+      "name": {
+        "local": "Musoma",
+        "en": "Musoma",
+        "slug": "musoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2003",
+        "level": 2,
+        "name": {
+          "local": "Musoma",
+          "en": "Musoma",
+          "slug": "musoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.674",
+      "lon": "33.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2003021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makojo",
+      "en": "Makojo",
+      "slug": "makojo"
+    },
+    "code": {
+      "id": "TZ2003021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2003",
+      "level": 2,
+      "name": {
+        "local": "Musoma",
+        "en": "Musoma",
+        "slug": "musoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2003",
+        "level": 2,
+        "name": {
+          "local": "Musoma",
+          "en": "Musoma",
+          "slug": "musoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.885",
+      "lon": "33.368"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2003143",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mugango",
+      "en": "Mugango",
+      "slug": "mugango"
+    },
+    "code": {
+      "id": "TZ2003143",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2003",
+      "level": 2,
+      "name": {
+        "local": "Musoma",
+        "en": "Musoma",
+        "slug": "musoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2003",
+        "level": 2,
+        "name": {
+          "local": "Musoma",
+          "en": "Musoma",
+          "slug": "musoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.69",
+      "lon": "33.702"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2003061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Murangi",
+      "en": "Murangi",
+      "slug": "murangi"
+    },
+    "code": {
+      "id": "TZ2003061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2003",
+      "level": 2,
+      "name": {
+        "local": "Musoma",
+        "en": "Musoma",
+        "slug": "musoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2003",
+        "level": 2,
+        "name": {
+          "local": "Musoma",
+          "en": "Musoma",
+          "slug": "musoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.879",
+      "lon": "33.512"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2003091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyambono",
+      "en": "Nyambono",
+      "slug": "nyambono"
+    },
+    "code": {
+      "id": "TZ2003091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2003",
+      "level": 2,
+      "name": {
+        "local": "Musoma",
+        "en": "Musoma",
+        "slug": "musoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2003",
+        "level": 2,
+        "name": {
+          "local": "Musoma",
+          "en": "Musoma",
+          "slug": "musoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.893",
+      "lon": "33.69"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2003081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamrandirira",
+      "en": "Nyamrandirira",
+      "slug": "nyamrandirira"
+    },
+    "code": {
+      "id": "TZ2003081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2003",
+      "level": 2,
+      "name": {
+        "local": "Musoma",
+        "en": "Musoma",
+        "slug": "musoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2003",
+        "level": 2,
+        "name": {
+          "local": "Musoma",
+          "en": "Musoma",
+          "slug": "musoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.82",
+      "lon": "33.571"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2003101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Suguti",
+      "en": "Suguti",
+      "slug": "suguti"
+    },
+    "code": {
+      "id": "TZ2003101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2003",
+      "level": 2,
+      "name": {
+        "local": "Musoma",
+        "en": "Musoma",
+        "slug": "musoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2003",
+        "level": 2,
+        "name": {
+          "local": "Musoma",
+          "en": "Musoma",
+          "slug": "musoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.828",
+      "lon": "33.687"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2003111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tegeruka",
+      "en": "Tegeruka",
+      "slug": "tegeruka"
+    },
+    "code": {
+      "id": "TZ2003111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2003",
+      "level": 2,
+      "name": {
+        "local": "Musoma",
+        "en": "Musoma",
+        "slug": "musoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2003",
+        "level": 2,
+        "name": {
+          "local": "Musoma",
+          "en": "Musoma",
+          "slug": "musoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.776",
+      "lon": "33.732"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

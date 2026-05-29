@@ -1,0 +1,1298 @@
+[
+  {
+    "id": "TZ0301051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Aleni",
+      "en": "Aleni",
+      "slug": "aleni"
+    },
+    "code": {
+      "id": "TZ0301051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.228",
+      "lon": "37.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0301243",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Holili",
+      "en": "Holili",
+      "slug": "holili"
+    },
+    "code": {
+      "id": "TZ0301243",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.364",
+      "lon": "37.637"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0301121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katangara Mrere",
+      "en": "Katangara Mrere",
+      "slug": "katangara-mrere"
+    },
+    "code": {
+      "id": "TZ0301121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.136",
+      "lon": "37.522"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0301083",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kelamfua Mokala",
+      "en": "Kelamfua Mokala",
+      "slug": "kelamfua-mokala"
+    },
+    "code": {
+      "id": "TZ0301083",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.194",
+      "lon": "37.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0301041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Keni Mengeni",
+      "en": "Keni Mengeni",
+      "slug": "keni-mengeni"
+    },
+    "code": {
+      "id": "TZ0301041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.25",
+      "lon": "37.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0301151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kirongo Samanga",
+      "en": "Kirongo Samanga",
+      "slug": "kirongo-samanga"
+    },
+    "code": {
+      "id": "TZ0301151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.099",
+      "lon": "37.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0301111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kirwa Keni",
+      "en": "Kirwa Keni",
+      "slug": "kirwa-keni"
+    },
+    "code": {
+      "id": "TZ0301111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.166",
+      "lon": "37.541"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0301131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisale Msaranga",
+      "en": "Kisale Msaranga",
+      "slug": "kisale-msaranga"
+    },
+    "code": {
+      "id": "TZ0301131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.147",
+      "lon": "37.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0301161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kitirima Kingachi",
+      "en": "Kitirima Kingachi",
+      "slug": "kitirima-kingachi"
+    },
+    "code": {
+      "id": "TZ0301161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.074",
+      "lon": "37.582"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0301023",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mahida",
+      "en": "Mahida",
+      "slug": "mahida"
+    },
+    "code": {
+      "id": "TZ0301023",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.31",
+      "lon": "37.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0301071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makiidi",
+      "en": "Makiidi",
+      "slug": "makiidi"
+    },
+    "code": {
+      "id": "TZ0301071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.205",
+      "lon": "37.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0301011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mamsera",
+      "en": "Mamsera",
+      "slug": "mamsera"
+    },
+    "code": {
+      "id": "TZ0301011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.3",
+      "lon": "37.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0301231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Manda",
+      "en": "Manda",
+      "slug": "manda"
+    },
+    "code": {
+      "id": "TZ0301231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.247",
+      "lon": "37.608"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0301211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Marangu Kitowo",
+      "en": "Marangu Kitowo",
+      "slug": "marangu-kitowo"
+    },
+    "code": {
+      "id": "TZ0301211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.123",
+      "lon": "37.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0301031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mengwe",
+      "en": "Mengwe",
+      "slug": "mengwe"
+    },
+    "code": {
+      "id": "TZ0301031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.259",
+      "lon": "37.615"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0301201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Motamburu Kitendeni",
+      "en": "Motamburu Kitendeni",
+      "slug": "motamburu-kitendeni"
+    },
+    "code": {
+      "id": "TZ0301201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.988",
+      "lon": "37.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0301101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mrao Keryo",
+      "en": "Mrao Keryo",
+      "slug": "mrao-keryo"
+    },
+    "code": {
+      "id": "TZ0301101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.166",
+      "lon": "37.592"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0301181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nanjara Reha",
+      "en": "Nanjara Reha",
+      "slug": "nanjara-reha"
+    },
+    "code": {
+      "id": "TZ0301181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.079",
+      "lon": "37.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0301221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngoyoni",
+      "en": "Ngoyoni",
+      "slug": "ngoyoni"
+    },
+    "code": {
+      "id": "TZ0301221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.273",
+      "lon": "37.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0301141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Olele",
+      "en": "Olele",
+      "slug": "olele"
+    },
+    "code": {
+      "id": "TZ0301141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.114",
+      "lon": "37.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0301061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shimbi",
+      "en": "Shimbi",
+      "slug": "shimbi"
+    },
+    "code": {
+      "id": "TZ0301061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.206",
+      "lon": "37.561"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0301193",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tarakea Motamburu",
+      "en": "Tarakea Motamburu",
+      "slug": "tarakea-motamburu"
+    },
+    "code": {
+      "id": "TZ0301193",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.053",
+      "lon": "37.464"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0301171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ubetu Kahe",
+      "en": "Ubetu Kahe",
+      "slug": "ubetu-kahe"
+    },
+    "code": {
+      "id": "TZ0301171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.077",
+      "lon": "37.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0301091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ushiri Ikuini",
+      "en": "Ushiri Ikuini",
+      "slug": "ushiri-ikuini"
+    },
+    "code": {
+      "id": "TZ0301091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0301",
+      "level": 2,
+      "name": {
+        "local": "Rombo",
+        "en": "Rombo",
+        "slug": "rombo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0301",
+        "level": 2,
+        "name": {
+          "local": "Rombo",
+          "en": "Rombo",
+          "slug": "rombo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.177",
+      "lon": "37.542"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

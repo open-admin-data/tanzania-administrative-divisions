@@ -1,0 +1,1190 @@
+[
+  {
+    "id": "TZ0903071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chigugu",
+      "en": "Chigugu",
+      "slug": "chigugu"
+    },
+    "code": {
+      "id": "TZ0903071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0903",
+      "level": 2,
+      "name": {
+        "local": "Masasi",
+        "en": "Masasi",
+        "slug": "masasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0903",
+        "level": 2,
+        "name": {
+          "local": "Masasi",
+          "en": "Masasi",
+          "slug": "masasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.572",
+      "lon": "38.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0903211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chikolopola",
+      "en": "Chikolopola",
+      "slug": "chikolopola"
+    },
+    "code": {
+      "id": "TZ0903211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0903",
+      "level": 2,
+      "name": {
+        "local": "Masasi",
+        "en": "Masasi",
+        "slug": "masasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0903",
+        "level": 2,
+        "name": {
+          "local": "Masasi",
+          "en": "Masasi",
+          "slug": "masasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.066",
+      "lon": "39.327"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0903143",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chiungutwa",
+      "en": "Chiungutwa",
+      "slug": "chiungutwa"
+    },
+    "code": {
+      "id": "TZ0903143",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0903",
+      "level": 2,
+      "name": {
+        "local": "Masasi",
+        "en": "Masasi",
+        "slug": "masasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0903",
+        "level": 2,
+        "name": {
+          "local": "Masasi",
+          "en": "Masasi",
+          "slug": "masasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.908",
+      "lon": "38.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0903041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chiwale",
+      "en": "Chiwale",
+      "slug": "chiwale"
+    },
+    "code": {
+      "id": "TZ0903041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0903",
+      "level": 2,
+      "name": {
+        "local": "Masasi",
+        "en": "Masasi",
+        "slug": "masasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0903",
+        "level": 2,
+        "name": {
+          "local": "Masasi",
+          "en": "Masasi",
+          "slug": "masasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.582",
+      "lon": "38.618"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0903101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chiwata",
+      "en": "Chiwata",
+      "slug": "chiwata"
+    },
+    "code": {
+      "id": "TZ0903101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0903",
+      "level": 2,
+      "name": {
+        "local": "Masasi",
+        "en": "Masasi",
+        "slug": "masasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0903",
+        "level": 2,
+        "name": {
+          "local": "Masasi",
+          "en": "Masasi",
+          "slug": "masasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.607",
+      "lon": "39.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0903161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lipumburu",
+      "en": "Lipumburu",
+      "slug": "lipumburu"
+    },
+    "code": {
+      "id": "TZ0903161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0903",
+      "level": 2,
+      "name": {
+        "local": "Masasi",
+        "en": "Masasi",
+        "slug": "masasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0903",
+        "level": 2,
+        "name": {
+          "local": "Masasi",
+          "en": "Masasi",
+          "slug": "masasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.042",
+      "lon": "38.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0903053",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukuledi",
+      "en": "Lukuledi",
+      "slug": "lukuledi"
+    },
+    "code": {
+      "id": "TZ0903053",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0903",
+      "level": 2,
+      "name": {
+        "local": "Masasi",
+        "en": "Masasi",
+        "slug": "masasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0903",
+        "level": 2,
+        "name": {
+          "local": "Masasi",
+          "en": "Masasi",
+          "slug": "masasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.605",
+      "lon": "38.795"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0903223",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lulindi",
+      "en": "Lulindi",
+      "slug": "lulindi"
+    },
+    "code": {
+      "id": "TZ0903223",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0903",
+      "level": 2,
+      "name": {
+        "local": "Masasi",
+        "en": "Masasi",
+        "slug": "masasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0903",
+        "level": 2,
+        "name": {
+          "local": "Masasi",
+          "en": "Masasi",
+          "slug": "masasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.849",
+      "lon": "39.124"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0903151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbuyuni",
+      "en": "Mbuyuni",
+      "slug": "mbuyuni"
+    },
+    "code": {
+      "id": "TZ0903151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0903",
+      "level": 2,
+      "name": {
+        "local": "Masasi",
+        "en": "Masasi",
+        "slug": "masasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0903",
+        "level": 2,
+        "name": {
+          "local": "Masasi",
+          "en": "Masasi",
+          "slug": "masasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.941",
+      "lon": "39.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0903191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mchauru",
+      "en": "Mchauru",
+      "slug": "mchauru"
+    },
+    "code": {
+      "id": "TZ0903191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0903",
+      "level": 2,
+      "name": {
+        "local": "Masasi",
+        "en": "Masasi",
+        "slug": "masasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0903",
+        "level": 2,
+        "name": {
+          "local": "Masasi",
+          "en": "Masasi",
+          "slug": "masasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.031",
+      "lon": "39.159"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0903121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkululu",
+      "en": "Mkululu",
+      "slug": "mkululu"
+    },
+    "code": {
+      "id": "TZ0903121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0903",
+      "level": 2,
+      "name": {
+        "local": "Masasi",
+        "en": "Masasi",
+        "slug": "masasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0903",
+        "level": 2,
+        "name": {
+          "local": "Masasi",
+          "en": "Masasi",
+          "slug": "masasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.802",
+      "lon": "39.104"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0903111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkundi",
+      "en": "Mkundi",
+      "slug": "mkundi"
+    },
+    "code": {
+      "id": "TZ0903111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0903",
+      "level": 2,
+      "name": {
+        "local": "Masasi",
+        "en": "Masasi",
+        "slug": "masasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0903",
+        "level": 2,
+        "name": {
+          "local": "Masasi",
+          "en": "Masasi",
+          "slug": "masasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.756",
+      "lon": "39.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0903031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mlingula",
+      "en": "Mlingula",
+      "slug": "mlingula"
+    },
+    "code": {
+      "id": "TZ0903031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0903",
+      "level": 2,
+      "name": {
+        "local": "Masasi",
+        "en": "Masasi",
+        "slug": "masasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0903",
+        "level": 2,
+        "name": {
+          "local": "Masasi",
+          "en": "Masasi",
+          "slug": "masasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.715",
+      "lon": "38.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0903201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mnavira",
+      "en": "Mnavira",
+      "slug": "mnavira"
+    },
+    "code": {
+      "id": "TZ0903201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0903",
+      "level": 2,
+      "name": {
+        "local": "Masasi",
+        "en": "Masasi",
+        "slug": "masasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0903",
+        "level": 2,
+        "name": {
+          "local": "Masasi",
+          "en": "Masasi",
+          "slug": "masasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.067",
+      "lon": "39.256"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0903061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpanyani",
+      "en": "Mpanyani",
+      "slug": "mpanyani"
+    },
+    "code": {
+      "id": "TZ0903061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0903",
+      "level": 2,
+      "name": {
+        "local": "Masasi",
+        "en": "Masasi",
+        "slug": "masasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0903",
+        "level": 2,
+        "name": {
+          "local": "Masasi",
+          "en": "Masasi",
+          "slug": "masasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.539",
+      "lon": "38.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0903083",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwena",
+      "en": "Mwena",
+      "slug": "mwena"
+    },
+    "code": {
+      "id": "TZ0903083",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0903",
+      "level": 2,
+      "name": {
+        "local": "Masasi",
+        "en": "Masasi",
+        "slug": "masasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0903",
+        "level": 2,
+        "name": {
+          "local": "Masasi",
+          "en": "Masasi",
+          "slug": "masasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.514",
+      "lon": "39.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0903021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namajani",
+      "en": "Namajani",
+      "slug": "namajani"
+    },
+    "code": {
+      "id": "TZ0903021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0903",
+      "level": 2,
+      "name": {
+        "local": "Masasi",
+        "en": "Masasi",
+        "slug": "masasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0903",
+        "level": 2,
+        "name": {
+          "local": "Masasi",
+          "en": "Masasi",
+          "slug": "masasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.751",
+      "lon": "38.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0903183",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namalenga",
+      "en": "Namalenga",
+      "slug": "namalenga"
+    },
+    "code": {
+      "id": "TZ0903183",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0903",
+      "level": 2,
+      "name": {
+        "local": "Masasi",
+        "en": "Masasi",
+        "slug": "masasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0903",
+        "level": 2,
+        "name": {
+          "local": "Masasi",
+          "en": "Masasi",
+          "slug": "masasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.9",
+      "lon": "39.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0903011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namatutwe",
+      "en": "Namatutwe",
+      "slug": "namatutwe"
+    },
+    "code": {
+      "id": "TZ0903011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0903",
+      "level": 2,
+      "name": {
+        "local": "Masasi",
+        "en": "Masasi",
+        "slug": "masasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0903",
+        "level": 2,
+        "name": {
+          "local": "Masasi",
+          "en": "Masasi",
+          "slug": "masasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.689",
+      "lon": "38.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0903093",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nanganga",
+      "en": "Nanganga",
+      "slug": "nanganga"
+    },
+    "code": {
+      "id": "TZ0903093",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0903",
+      "level": 2,
+      "name": {
+        "local": "Masasi",
+        "en": "Masasi",
+        "slug": "masasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0903",
+        "level": 2,
+        "name": {
+          "local": "Masasi",
+          "en": "Masasi",
+          "slug": "masasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.449",
+      "lon": "39.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0903131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nanjota",
+      "en": "Nanjota",
+      "slug": "nanjota"
+    },
+    "code": {
+      "id": "TZ0903131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0903",
+      "level": 2,
+      "name": {
+        "local": "Masasi",
+        "en": "Masasi",
+        "slug": "masasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0903",
+        "level": 2,
+        "name": {
+          "local": "Masasi",
+          "en": "Masasi",
+          "slug": "masasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.8",
+      "lon": "38.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0903171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sindano",
+      "en": "Sindano",
+      "slug": "sindano"
+    },
+    "code": {
+      "id": "TZ0903171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0903",
+      "level": 2,
+      "name": {
+        "local": "Masasi",
+        "en": "Masasi",
+        "slug": "masasi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0903",
+        "level": 2,
+        "name": {
+          "local": "Masasi",
+          "en": "Masasi",
+          "slug": "masasi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.063",
+      "lon": "39.051"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

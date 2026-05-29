@@ -1,0 +1,527 @@
+# Manyara — Tanzania Administrative Divisions
+
+> 6 districts, 122 wards
+> Code: TZ21
+> Coordinates: -4.7, 36.432
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Babati
+
+Code: TZ2101, Coordinates: -4.024, 35.75
+Wards: 21
+
+#### Arri
+
+Code: TZ2101111, Coordinates: -4.201, 35.571
+
+#### Ayasanda
+
+Code: TZ2101071, Coordinates: -4.36, 35.71
+
+#### Bashneti
+
+Code: TZ2101151, Coordinates: -4.243, 35.428
+
+#### Boay
+
+Code: TZ2101191, Coordinates: -4.42, 35.732
+
+#### Dabil
+
+Code: TZ2101131, Coordinates: -4.316, 35.414
+
+#### Dareda
+
+Code: TZ2101123, Coordinates: -4.228, 35.522
+
+#### Duru
+
+Code: TZ2101091, Coordinates: -4.332, 35.648
+
+#### Endokise
+
+Code: TZ2101041b, Coordinates: -4.183, 36.068
+
+#### Galapo
+
+Code: TZ2101053, Coordinates: -4.243, 36.068
+
+#### Gidas
+
+Code: TZ2101081, Coordinates: -4.427, 35.656
+
+#### Kiru
+
+Code: TZ2101171, Coordinates: -4.095, 35.628
+
+#### Madunga
+
+Code: TZ2101161, Coordinates: -4.148, 35.5
+
+#### Magara
+
+Code: TZ2101011, Coordinates: -3.719, 35.728
+
+#### Magugu
+
+Code: TZ2101183, Coordinates: -4.022, 35.924
+
+#### Mamire
+
+Code: TZ2101041a, Coordinates: -4.119, 36.045
+
+#### Mwada
+
+Code: TZ2101031, Coordinates: -3.896, 35.923
+
+#### Nar
+
+Code: TZ2101211, Coordinates: -4.194, 35.379
+
+#### Nkaiti
+
+Code: TZ2101021, Coordinates: -3.735, 35.933
+
+#### Qashi
+
+Code: TZ2101061, Coordinates: -4.35, 36.033
+
+#### Riroda
+
+Code: TZ2101101, Coordinates: -4.283, 35.648
+
+#### Ufana
+
+Code: TZ2101141, Coordinates: -4.266, 35.296
+
+### Babati Urban
+
+Code: TZ2106, Coordinates: -4.214, 35.727
+Wards: 8
+
+#### Babati
+
+Code: TZ2106012, Coordinates: -4.193, 35.771
+
+#### Bagara
+
+Code: TZ2106063, Coordinates: -4.242, 35.714
+
+#### Bonga
+
+Code: TZ2106053, Coordinates: -4.32, 35.753
+
+#### Maisaka
+
+Code: TZ2106083, Coordinates: -4.136, 35.739
+
+#### Mutuka
+
+Code: TZ2106021, Coordinates: -4.16, 35.81
+
+#### Nangara
+
+Code: TZ2106033, Coordinates: -4.251, 35.792
+
+#### Sigino
+
+Code: TZ2106071, Coordinates: -4.184, 35.662
+
+#### Singe
+
+Code: TZ2106043, Coordinates: -4.264, 35.761
+
+### Hanang
+
+Code: TZ2102, Coordinates: -4.56, 35.265
+Wards: 25
+
+#### Balagidalalu
+
+Code: TZ2102011, Coordinates: -4.657, 35.298
+
+#### Bassodesh
+
+Code: TZ2102061, Coordinates: -4.317, 35.138
+
+#### Bassotu
+
+Code: TZ2102073, Coordinates: -4.398, 35.121
+
+#### Dirma
+
+Code: TZ2102231, Coordinates: -4.641, 35.468
+
+#### Endasak
+
+Code: TZ2102133, Coordinates: -4.415, 35.539
+
+#### Endasiwold
+
+Code: TZ2102251, Coordinates: -4.395, 35.496
+
+#### Ganana
+
+Code: TZ2102222, Coordinates: -4.51, 35.383
+
+#### Gehandu
+
+Code: TZ2102021, Coordinates: -4.59, 35.163
+
+#### Gendabi
+
+Code: TZ2102081, Coordinates: -4.416, 35.303
+
+#### Getanuwas
+
+Code: TZ2102041, Coordinates: -4.381, 34.966
+
+#### Gidahababieg
+
+Code: TZ2102141, Coordinates: -4.449, 35.578
+
+#### Gisambalang
+
+Code: TZ2102191, Coordinates: -4.763, 35.49
+
+#### Giting
+
+Code: TZ2102101, Coordinates: -4.401, 35.416
+
+#### Hidet
+
+Code: TZ2102161, Coordinates: -4.499, 35.512
+
+#### Hirbadaw
+
+Code: TZ2102051, Coordinates: -4.343, 34.916
+
+#### Katesh
+
+Code: TZ2102212, Coordinates: -4.531, 35.38
+
+#### Laghanga
+
+Code: TZ2102031, Coordinates: -4.491, 35.103
+
+#### Lalaji
+
+Code: TZ2102241, Coordinates: -4.765, 35.269
+
+#### Masakta
+
+Code: TZ2102111, Coordinates: -4.302, 35.541
+
+#### Maskron
+
+Code: TZ2102151, Coordinates: -4.459, 35.482
+
+#### Masqaroda
+
+Code: TZ2102121, Coordinates: -4.369, 35.545
+
+#### Mogitu
+
+Code: TZ2102091, Coordinates: -4.523, 35.308
+
+#### Nangwa
+
+Code: TZ2102203, Coordinates: -4.51, 35.466
+
+#### Simbay
+
+Code: TZ2102171, Coordinates: -4.549, 35.586
+
+#### Sirop
+
+Code: TZ2102181, Coordinates: -4.608, 35.605
+
+### Kiteto
+
+Code: TZ2105, Coordinates: -5.194, 36.817
+Wards: 19
+
+#### Bwagamoyo
+
+Code: TZ2105153, Coordinates: -5.3, 36.577
+
+#### Chapakazi
+
+Code: TZ2105181, Coordinates: -5.448, 36.391
+
+#### Dongo
+
+Code: TZ2105101, Coordinates: -5.805, 36.809
+
+#### Dosidosi
+
+Code: TZ2105121, Coordinates: -5.576, 36.424
+
+#### Engusero
+
+Code: TZ2105131, Coordinates: -5.564, 36.562
+
+#### Kibaya
+
+Code: TZ2105012, Coordinates: -5.311, 36.565
+
+#### Kijungu
+
+Code: TZ2105071, Coordinates: -5.411, 37.056
+
+#### Lengatei
+
+Code: TZ2105081, Coordinates: -5.558, 37.02
+
+#### Loolera
+
+Code: TZ2105161, Coordinates: -5.291, 37.149
+
+#### Magungu
+
+Code: TZ2105171, Coordinates: -5.725, 36.606
+
+#### Makame
+
+Code: TZ2105051, Coordinates: -4.76, 36.614
+
+#### Matui
+
+Code: TZ2105143, Coordinates: -5.444, 36.348
+
+#### Namelock
+
+Code: TZ2105191, Coordinates: -5.466, 36.752
+
+#### Ndedo
+
+Code: TZ2105061, Coordinates: -4.97, 36.711
+
+#### Njoro
+
+Code: TZ2105031, Coordinates: -5.2, 36.572
+
+#### Olboroti
+
+Code: TZ2105043, Coordinates: -5.241, 36.352
+
+#### Partimbo
+
+Code: TZ2105021, Coordinates: -5.324, 36.63
+
+#### Songambele
+
+Code: TZ2105111, Coordinates: -5.674, 36.529
+
+#### Sunya
+
+Code: TZ2105091, Coordinates: -5.739, 36.939
+
+### Mbulu
+
+Code: TZ2103, Coordinates: -3.94, 35.295
+Wards: 32
+
+#### Ayamaami
+
+Code: TZ2103062, Coordinates: -3.882, 35.547
+
+#### Ayamohe
+
+Code: TZ2103252, Coordinates: -3.845, 35.57
+
+#### Bargish
+
+Code: TZ2103021, Coordinates: -3.799, 35.543
+
+#### Bashay
+
+Code: TZ2103091, Coordinates: -3.971, 35.285
+
+#### Daudi
+
+Code: TZ2103011, Coordinates: -3.748, 35.546
+
+#### Dinamu
+
+Code: TZ2103241, Coordinates: -4.053, 35.271
+
+#### Dongobesh
+
+Code: TZ2103103, Coordinates: -4.093, 35.357
+
+#### Endagikot
+
+Code: TZ2103282, Coordinates: -3.882, 35.517
+
+#### Endamilay
+
+Code: TZ2103201, Coordinates: -4.065, 35.137
+
+#### Eshkesh
+
+Code: TZ2103311, Coordinates: -3.971, 35.017
+
+#### Gehandu
+
+Code: TZ2103031, Coordinates: -3.815, 35.629
+
+#### Geterer
+
+Code: TZ2103291, Coordinates: -4.208, 35.041
+
+#### Gidihim
+
+Code: TZ2103321, Coordinates: -4.122, 35.33
+
+#### Gunyoda
+
+Code: TZ2103181, Coordinates: -3.81, 35.457
+
+#### Hayderer
+
+Code: TZ2103301, Coordinates: -4.211, 35.202
+
+#### Haydom
+
+Code: TZ2103143, Coordinates: -4.181, 35
+
+#### Imboru
+
+Code: TZ2103272, Coordinates: -3.847, 35.514
+
+#### Kainam
+
+Code: TZ2103041, Coordinates: -3.906, 35.586
+
+#### Maghang
+
+Code: TZ2103131, Coordinates: -4.118, 35.14
+
+#### Marang
+
+Code: TZ2103171, Coordinates: -3.714, 35.562
+
+#### Maretadu
+
+Code: TZ2103121, Coordinates: -4.137, 35.221
+
+#### Masieda
+
+Code: TZ2103161, Coordinates: -3.719, 35.387
+
+#### Masqaroda
+
+Code: TZ2103221, Coordinates: -3.881, 35.373
+
+#### Murray
+
+Code: TZ2103051, Coordinates: -4.017, 35.561
+
+#### Nahasey
+
+Code: TZ2103191, Coordinates: -3.89, 35.644
+
+#### Nambisi
+
+Code: TZ2103231, Coordinates: -3.939, 35.566
+
+#### Sanu Baray
+
+Code: TZ2103262, Coordinates: -3.859, 35.566
+
+#### Tlawi
+
+Code: TZ2103081, Coordinates: -3.924, 35.459
+
+#### Tumati
+
+Code: TZ2103111, Coordinates: -4.087, 35.453
+
+#### Uhuru
+
+Code: TZ2103072, Coordinates: -3.831, 35.561
+
+#### Yaeda Ampa
+
+Code: TZ2103211, Coordinates: -4.003, 35.421
+
+#### Yaeda Chini
+
+Code: TZ2103151, Coordinates: -3.865, 35.203
+
+### Simanjiro
+
+Code: TZ2104, Coordinates: -4.321, 37.145
+Wards: 17
+
+#### Emboreet
+
+Code: TZ2104041, Coordinates: -3.968, 36.407
+
+#### Endiantu
+
+Code: TZ2104162, Coordinates: -3.583, 36.981
+
+#### Endonyongijape
+
+Code: TZ2104171, Coordinates: -4.46, 37.307
+
+#### Kitwai
+
+Code: TZ2104131, Coordinates: -4.798, 37.293
+
+#### Komolo
+
+Code: TZ2104141, Coordinates: -3.984, 36.673
+
+#### Liborsoit
+
+Code: TZ2104111, Coordinates: -4.28, 37.429
+
+#### Loiborsiret
+
+Code: TZ2104031, Coordinates: -4.367, 36.553
+
+#### Mererani
+
+Code: TZ2104082, Coordinates: -3.581, 36.996
+
+#### Msitu wa Tembo
+
+Code: TZ2104091, Coordinates: -3.645, 37.322
+
+#### Naberera
+
+Code: TZ2104023, Coordinates: -4.228, 37.002
+
+#### Naisinyai
+
+Code: TZ2104151, Coordinates: -3.663, 37.133
+
+#### Ngorika
+
+Code: TZ2104101, Coordinates: -3.892, 37.367
+
+#### Oljoro  No. 5
+
+Code: TZ2104061, Coordinates: -3.72, 36.654
+
+#### Orkesmet
+
+Code: TZ2104012, Coordinates: -4.462, 37.18
+
+#### Ruvu Remiti
+
+Code: TZ2104121, Coordinates: -4.775, 37.715
+
+#### Shambarai
+
+Code: TZ2104071, Coordinates: -3.814, 36.909
+
+#### Terrat
+
+Code: TZ2104051, Coordinates: -3.875, 36.582
+

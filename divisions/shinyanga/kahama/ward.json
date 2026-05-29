@@ -1,0 +1,1892 @@
+[
+  {
+    "id": "TZ1704023",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bugarama",
+      "en": "Bugarama",
+      "slug": "bugarama"
+    },
+    "code": {
+      "id": "TZ1704023",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.278",
+      "lon": "32.426"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bukomela",
+      "en": "Bukomela",
+      "slug": "bukomela"
+    },
+    "code": {
+      "id": "TZ1704211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.091",
+      "lon": "32.323"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bulige",
+      "en": "Bulige",
+      "slug": "bulige"
+    },
+    "code": {
+      "id": "TZ1704111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.5",
+      "lon": "32.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704291",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bulungwa",
+      "en": "Bulungwa",
+      "slug": "bulungwa"
+    },
+    "code": {
+      "id": "TZ1704291",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.009",
+      "lon": "32.206"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bulyanhulu",
+      "en": "Bulyanhulu",
+      "slug": "bulyanhulu"
+    },
+    "code": {
+      "id": "TZ1704013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.255",
+      "lon": "32.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Busangi",
+      "en": "Busangi",
+      "slug": "busangi"
+    },
+    "code": {
+      "id": "TZ1704081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.649",
+      "lon": "32.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chambo",
+      "en": "Chambo",
+      "slug": "chambo"
+    },
+    "code": {
+      "id": "TZ1704181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.208",
+      "lon": "32.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chela",
+      "en": "Chela",
+      "slug": "chela"
+    },
+    "code": {
+      "id": "TZ1704071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.502",
+      "lon": "32.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chona",
+      "en": "Chona",
+      "slug": "chona"
+    },
+    "code": {
+      "id": "TZ1704171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.106",
+      "lon": "32.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704281",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Idahina",
+      "en": "Idahina",
+      "slug": "idahina"
+    },
+    "code": {
+      "id": "TZ1704281",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.845",
+      "lon": "32.073"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igunda",
+      "en": "Igunda",
+      "slug": "igunda"
+    },
+    "code": {
+      "id": "TZ1704231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.984",
+      "lon": "32.462"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igwamanoni",
+      "en": "Igwamanoni",
+      "slug": "igwamanoni"
+    },
+    "code": {
+      "id": "TZ1704251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.791",
+      "lon": "32.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704163",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isaka",
+      "en": "Isaka",
+      "slug": "isaka"
+    },
+    "code": {
+      "id": "TZ1704163",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.85",
+      "lon": "32.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Jana",
+      "en": "Jana",
+      "slug": "jana"
+    },
+    "code": {
+      "id": "TZ1704151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.762",
+      "lon": "32.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kashishi",
+      "en": "Kashishi",
+      "slug": "kashishi"
+    },
+    "code": {
+      "id": "TZ1704121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.498",
+      "lon": "32.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kinamapula",
+      "en": "Kinamapula",
+      "slug": "kinamapula"
+    },
+    "code": {
+      "id": "TZ1704241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.01",
+      "lon": "32.348"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisuke",
+      "en": "Kisuke",
+      "slug": "kisuke"
+    },
+    "code": {
+      "id": "TZ1704191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.09",
+      "lon": "32.404"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lunguya",
+      "en": "Lunguya",
+      "slug": "lunguya"
+    },
+    "code": {
+      "id": "TZ1704031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.382",
+      "lon": "32.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mapamba",
+      "en": "Mapamba",
+      "slug": "mapamba"
+    },
+    "code": {
+      "id": "TZ1704201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.146",
+      "lon": "32.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mega",
+      "en": "Mega",
+      "slug": "mega"
+    },
+    "code": {
+      "id": "TZ1704061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.57",
+      "lon": "32.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpunze",
+      "en": "Mpunze",
+      "slug": "mpunze"
+    },
+    "code": {
+      "id": "TZ1704261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.891",
+      "lon": "32.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwalugulu",
+      "en": "Mwalugulu",
+      "slug": "mwalugulu"
+    },
+    "code": {
+      "id": "TZ1704141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.801",
+      "lon": "32.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwanase",
+      "en": "Mwanase",
+      "slug": "mwanase"
+    },
+    "code": {
+      "id": "TZ1704131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.636",
+      "lon": "32.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngaya",
+      "en": "Ngaya",
+      "slug": "ngaya"
+    },
+    "code": {
+      "id": "TZ1704101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.613",
+      "lon": "32.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ntobo",
+      "en": "Ntobo",
+      "slug": "ntobo"
+    },
+    "code": {
+      "id": "TZ1704091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.656",
+      "lon": "32.462"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704301",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyankende",
+      "en": "Nyankende",
+      "slug": "nyankende"
+    },
+    "code": {
+      "id": "TZ1704301",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.915",
+      "lon": "31.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sabasabini",
+      "en": "Sabasabini",
+      "slug": "sabasabini"
+    },
+    "code": {
+      "id": "TZ1704271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.911",
+      "lon": "32.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704053",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Segese",
+      "en": "Segese",
+      "slug": "segese"
+    },
+    "code": {
+      "id": "TZ1704053",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.518",
+      "lon": "32.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shilela",
+      "en": "Shilela",
+      "slug": "shilela"
+    },
+    "code": {
+      "id": "TZ1704041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.461",
+      "lon": "32.409"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704351",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ubagwe",
+      "en": "Ubagwe",
+      "slug": "ubagwe"
+    },
+    "code": {
+      "id": "TZ1704351",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.117",
+      "lon": "31.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ukune",
+      "en": "Ukune",
+      "slug": "ukune"
+    },
+    "code": {
+      "id": "TZ1704221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.044",
+      "lon": "32.503"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704311",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ulewe",
+      "en": "Ulewe",
+      "slug": "ulewe"
+    },
+    "code": {
+      "id": "TZ1704311",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.03",
+      "lon": "31.926"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704343",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ulowa",
+      "en": "Ulowa",
+      "slug": "ulowa"
+    },
+    "code": {
+      "id": "TZ1704343",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.177",
+      "lon": "32.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704321",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ushetu",
+      "en": "Ushetu",
+      "slug": "ushetu"
+    },
+    "code": {
+      "id": "TZ1704321",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.181",
+      "lon": "32.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1704331",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uyogo",
+      "en": "Uyogo",
+      "slug": "uyogo"
+    },
+    "code": {
+      "id": "TZ1704331",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1704",
+      "level": 2,
+      "name": {
+        "local": "Kahama",
+        "en": "Kahama",
+        "slug": "kahama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1704",
+        "level": 2,
+        "name": {
+          "local": "Kahama",
+          "en": "Kahama",
+          "slug": "kahama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.227",
+      "lon": "32.389"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

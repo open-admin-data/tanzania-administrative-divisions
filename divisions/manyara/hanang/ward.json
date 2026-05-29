@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "TZ2102011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Balagidalalu",
+      "en": "Balagidalalu",
+      "slug": "balagidalalu"
+    },
+    "code": {
+      "id": "TZ2102011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.657",
+      "lon": "35.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bassodesh",
+      "en": "Bassodesh",
+      "slug": "bassodesh"
+    },
+    "code": {
+      "id": "TZ2102061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.317",
+      "lon": "35.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102073",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bassotu",
+      "en": "Bassotu",
+      "slug": "bassotu"
+    },
+    "code": {
+      "id": "TZ2102073",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.398",
+      "lon": "35.121"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dirma",
+      "en": "Dirma",
+      "slug": "dirma"
+    },
+    "code": {
+      "id": "TZ2102231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.641",
+      "lon": "35.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102133",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Endasak",
+      "en": "Endasak",
+      "slug": "endasak"
+    },
+    "code": {
+      "id": "TZ2102133",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.415",
+      "lon": "35.539"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Endasiwold",
+      "en": "Endasiwold",
+      "slug": "endasiwold"
+    },
+    "code": {
+      "id": "TZ2102251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.395",
+      "lon": "35.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102222",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ganana",
+      "en": "Ganana",
+      "slug": "ganana"
+    },
+    "code": {
+      "id": "TZ2102222",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.51",
+      "lon": "35.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gehandu",
+      "en": "Gehandu",
+      "slug": "gehandu"
+    },
+    "code": {
+      "id": "TZ2102021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.59",
+      "lon": "35.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gendabi",
+      "en": "Gendabi",
+      "slug": "gendabi"
+    },
+    "code": {
+      "id": "TZ2102081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.416",
+      "lon": "35.303"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Getanuwas",
+      "en": "Getanuwas",
+      "slug": "getanuwas"
+    },
+    "code": {
+      "id": "TZ2102041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.381",
+      "lon": "34.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gidahababieg",
+      "en": "Gidahababieg",
+      "slug": "gidahababieg"
+    },
+    "code": {
+      "id": "TZ2102141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.449",
+      "lon": "35.578"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gisambalang",
+      "en": "Gisambalang",
+      "slug": "gisambalang"
+    },
+    "code": {
+      "id": "TZ2102191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.763",
+      "lon": "35.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Giting",
+      "en": "Giting",
+      "slug": "giting"
+    },
+    "code": {
+      "id": "TZ2102101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.401",
+      "lon": "35.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Hidet",
+      "en": "Hidet",
+      "slug": "hidet"
+    },
+    "code": {
+      "id": "TZ2102161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.499",
+      "lon": "35.512"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Hirbadaw",
+      "en": "Hirbadaw",
+      "slug": "hirbadaw"
+    },
+    "code": {
+      "id": "TZ2102051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.343",
+      "lon": "34.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102212",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katesh",
+      "en": "Katesh",
+      "slug": "katesh"
+    },
+    "code": {
+      "id": "TZ2102212",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.531",
+      "lon": "35.38"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Laghanga",
+      "en": "Laghanga",
+      "slug": "laghanga"
+    },
+    "code": {
+      "id": "TZ2102031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.491",
+      "lon": "35.103"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lalaji",
+      "en": "Lalaji",
+      "slug": "lalaji"
+    },
+    "code": {
+      "id": "TZ2102241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.765",
+      "lon": "35.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masakta",
+      "en": "Masakta",
+      "slug": "masakta"
+    },
+    "code": {
+      "id": "TZ2102111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.302",
+      "lon": "35.541"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maskron",
+      "en": "Maskron",
+      "slug": "maskron"
+    },
+    "code": {
+      "id": "TZ2102151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.459",
+      "lon": "35.482"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masqaroda",
+      "en": "Masqaroda",
+      "slug": "masqaroda"
+    },
+    "code": {
+      "id": "TZ2102121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.369",
+      "lon": "35.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mogitu",
+      "en": "Mogitu",
+      "slug": "mogitu"
+    },
+    "code": {
+      "id": "TZ2102091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.523",
+      "lon": "35.308"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102203",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nangwa",
+      "en": "Nangwa",
+      "slug": "nangwa"
+    },
+    "code": {
+      "id": "TZ2102203",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.51",
+      "lon": "35.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Simbay",
+      "en": "Simbay",
+      "slug": "simbay"
+    },
+    "code": {
+      "id": "TZ2102171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.549",
+      "lon": "35.586"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2102181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sirop",
+      "en": "Sirop",
+      "slug": "sirop"
+    },
+    "code": {
+      "id": "TZ2102181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2102",
+      "level": 2,
+      "name": {
+        "local": "Hanang",
+        "en": "Hanang",
+        "slug": "hanang"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ21",
+        "level": 1,
+        "name": {
+          "local": "Manyara",
+          "en": "Manyara",
+          "slug": "manyara"
+        }
+      },
+      {
+        "id": "TZ2102",
+        "level": 2,
+        "name": {
+          "local": "Hanang",
+          "en": "Hanang",
+          "slug": "hanang"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.608",
+      "lon": "35.605"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

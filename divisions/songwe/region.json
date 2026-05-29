@@ -1,0 +1,30 @@
+{
+  "id": "TZ26",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Songwe",
+    "en": "Songwe",
+    "slug": "songwe"
+  },
+  "code": {
+    "id": "TZ26",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 5,
+    "ward": 64
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.275",
+    "lon": "32.855"
+  },
+  "metadata": {},
+  "source": {}
+}

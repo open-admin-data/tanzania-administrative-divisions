@@ -1,0 +1,202 @@
+id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.region,children_count.district,children_count.ward,zip_codes,geo.lat,geo.lon
+TZ01,1,Mkoa,Region,Dodoma,Dodoma,dodoma,TZ01,,,,,,7,189,,-5.845,36.008
+TZ0101,2,Wilaya,District,Kondoa,Kondoa,kondoa,TZ0101,,TZ01,Dodoma,Dodoma,,,28,,-4.78,35.887
+TZ0102,2,Wilaya,District,Mpwapwa,Mpwapwa,mpwapwa,TZ0102,,TZ01,Dodoma,Dodoma,,,30,,-6.763,36.262
+TZ0103,2,Wilaya,District,Kongwa,Kongwa,kongwa,TZ0103,,TZ01,Dodoma,Dodoma,,,22,,-5.974,36.607
+TZ0104,2,Wilaya,District,Chamwino,Chamwino,chamwino,TZ0104,,TZ01,Dodoma,Dodoma,,,32,,-6.232,35.678
+TZ0105,2,Wilaya,District,Dodoma Urban,Dodoma Urban,dodoma-urban,TZ0105,,TZ01,Dodoma,Dodoma,,,37,,-6.146,35.807
+TZ0106,2,Wilaya,District,Bahi,Bahi,bahi,TZ0106,,TZ01,Dodoma,Dodoma,,,20,,-6.167,35.567
+TZ0107,2,Wilaya,District,Chemba,Chemba,chemba,TZ0107,,TZ01,Dodoma,Dodoma,,,20,,-5.27,35.695
+TZ02,1,Mkoa,Region,Arusha,Arusha,arusha,TZ02,,,,,,7,123,,-2.918,36.089
+TZ0201,2,Wilaya,District,Monduli,Monduli,monduli,TZ0201,,TZ02,Arusha,Arusha,,,15,,-3.452,36.235
+TZ0202,2,Wilaya,District,Meru,Meru,meru,TZ0202,,TZ02,Arusha,Arusha,,,17,,-3.323,36.906
+TZ0203,2,Wilaya,District,Arusha Urban,Arusha Urban,arusha-urban,TZ0203,,TZ02,Arusha,Arusha,,,19,,-3.448,36.675
+TZ0204,2,Wilaya,District,Karatu,Karatu,karatu,TZ0204,,TZ02,Arusha,Arusha,,,14,,-3.487,35.362
+TZ0205,2,Wilaya,District,Ngorongoro,Ngorongoro,ngorongoro,TZ0205,,TZ02,Arusha,Arusha,,,21,,-2.654,35.505
+TZ0206,2,Wilaya,District,Arusha,Arusha,arusha,TZ0206,,TZ02,Arusha,Arusha,,,21,,-3.359,36.679
+TZ0207,2,Wilaya,District,Longido,Longido,longido,TZ0207,,TZ02,Arusha,Arusha,,,16,,-2.642,36.658
+TZ03,1,Mkoa,Region,Kilimanjaro,Kilimanjaro,kilimanjaro,TZ03,,,,,,7,153,,-3.732,37.647
+TZ0301,2,Wilaya,District,Rombo,Rombo,rombo,TZ0301,,TZ03,Kilimanjaro,Kilimanjaro,,,24,,-3.126,37.48
+TZ0302,2,Wilaya,District,Mwanga,Mwanga,mwanga,TZ0302,,TZ03,Kilimanjaro,Kilimanjaro,,,20,,-3.684,37.681
+TZ0303,2,Wilaya,District,Same,Same,same,TZ0303,,TZ03,Kilimanjaro,Kilimanjaro,,,31,,-4.203,37.932
+TZ0304,2,Wilaya,District,Moshi,Moshi,moshi,TZ0304,,TZ03,Kilimanjaro,Kilimanjaro,,,31,,-3.37,37.432
+TZ0305,2,Wilaya,District,Hai,Hai,hai,TZ0305,,TZ03,Kilimanjaro,Kilimanjaro,,,14,,-3.24,37.187
+TZ0306,2,Wilaya,District,Moshi Urban,Moshi Urban,moshi-urban,TZ0306,,TZ03,Kilimanjaro,Kilimanjaro,,,21,,-3.346,37.343
+TZ0307,2,Wilaya,District,Siha,Siha,siha,TZ0307,,TZ03,Kilimanjaro,Kilimanjaro,,,12,,-3.108,37.077
+TZ04,1,Mkoa,Region,Tanga,Tanga,tanga,TZ04,,,,,,10,215,,-5.064,38.12
+TZ0401,2,Wilaya,District,Lushoto,Lushoto,lushoto,TZ0401,,TZ04,Tanga,Tanga,,,44,,-4.546,38.438
+TZ0402,2,Wilaya,District,Korogwe,Korogwe,korogwe,TZ0402,,TZ04,Tanga,Tanga,,,20,,-4.931,38.335
+TZ0403,2,Wilaya,District,Muheza,Muheza,muheza,TZ0403,,TZ04,Tanga,Tanga,,,33,,-5.179,38.824
+TZ0404,2,Wilaya,District,Tanga Urban,Tanga Urban,tanga-urban,TZ0404,,TZ04,Tanga,Tanga,,,24,,-5.126,39.017
+TZ0405,2,Wilaya,District,Pangani,Pangani,pangani,TZ0405,,TZ04,Tanga,Tanga,,,13,,-5.615,38.843
+TZ0406,2,Wilaya,District,Handeni,Handeni,handeni,TZ0406,,TZ04,Tanga,Tanga,,,20,,-5.494,38.213
+TZ0407,2,Wilaya,District,Kilindi,Kilindi,kilindi,TZ0407,,TZ04,Tanga,Tanga,,,20,,-5.503,37.498
+TZ0408,2,Wilaya,District,Mkinga,Mkinga,mkinga,TZ0408,,TZ04,Tanga,Tanga,,,21,,-4.697,38.941
+TZ0409,2,Wilaya,District,Korogwe Township Authority,Korogwe Township Authority,korogwe-township-authority,TZ0409,,TZ04,Tanga,Tanga,,,8,,-5.145,38.476
+TZ0410,2,Wilaya,District,Handeni Mji,Handeni Mji,handeni-mji,TZ0410,,TZ04,Tanga,Tanga,,,12,,-5.441,37.924
+TZ05,1,Mkoa,Region,Morogoro,Morogoro,morogoro,TZ05,,,,,,7,154,,-7.861,36.92
+TZ0501,2,Wilaya,District,Kilosa,Kilosa,kilosa,TZ0501,,TZ05,Morogoro,Morogoro,,,35,,-6.957,36.988
+TZ0502,2,Wilaya,District,Morogoro,Morogoro,morogoro,TZ0502,,TZ05,Morogoro,Morogoro,,,29,,-7.052,37.826
+TZ0503,2,Wilaya,District,Kilombero,Kilombero,kilombero,TZ0503,,TZ05,Morogoro,Morogoro,,,19,,-8.562,36.562
+TZ0504,2,Wilaya,District,Ulanga,Ulanga,ulanga,TZ0504,,TZ05,Morogoro,Morogoro,,,24,,-9.043,36.555
+TZ0505,2,Wilaya,District,Morogoro Urban,Morogoro Urban,morogoro-urban,TZ0505,,TZ05,Morogoro,Morogoro,,,19,,-6.786,37.667
+TZ0506,2,Wilaya,District,Mvomero,Mvomero,mvomero,TZ0506,,TZ05,Morogoro,Morogoro,,,17,,-6.599,37.634
+TZ0507,2,Wilaya,District,Gairo,Gairo,gairo,TZ0507,,TZ05,Morogoro,Morogoro,,,11,,-6.228,37.055
+TZ06,1,Mkoa,Region,Pwani,Pwani,pwani,TZ06,,,,,,7,111,,-7.177,38.851
+TZ0601,2,Wilaya,District,Bagamoyo,Bagamoyo,bagamoyo,TZ0601,,TZ06,Pwani,Pwani,,,22,,-6.309,38.46
+TZ0602,2,Wilaya,District,Kibaha,Kibaha,kibaha,TZ0602,,TZ06,Pwani,Pwani,,,11,,-6.806,38.61
+TZ0603,2,Wilaya,District,Kisarawe,Kisarawe,kisarawe,TZ0603,,TZ06,Pwani,Pwani,,,15,,-7.182,38.692
+TZ0604,2,Wilaya,District,Mkuranga,Mkuranga,mkuranga,TZ0604,,TZ06,Pwani,Pwani,,,18,,-7.246,39.136
+TZ0605,2,Wilaya,District,Rufiji,Rufiji,rufiji,TZ0605,,TZ06,Pwani,Pwani,,,26,,-7.991,38.62
+TZ0606,2,Wilaya,District,Mafia,Mafia,mafia,TZ0606,,TZ06,Pwani,Pwani,,,8,,-7.86,39.706
+TZ0607,2,Wilaya,District,Kibaha Urban,Kibaha Urban,kibaha-urban,TZ0607,,TZ06,Pwani,Pwani,,,11,,-6.691,38.913
+TZ07,1,Mkoa,Region,Dar-es-salaam,Dar-es-salaam,dar-es-salaam,TZ07,,,,,,3,90,,-6.872,39.28
+TZ0701,2,Wilaya,District,Kinondoni,Kinondoni,kinondoni,TZ0701,,TZ07,Dar-es-salaam,Dar-es-salaam,,,34,,-6.719,39.148
+TZ0702,2,Wilaya,District,Ilala,Ilala,ilala,TZ0702,,TZ07,Dar-es-salaam,Dar-es-salaam,,,26,,-6.941,39.161
+TZ0703,2,Wilaya,District,Temeke,Temeke,temeke,TZ0703,,TZ07,Dar-es-salaam,Dar-es-salaam,,,30,,-6.996,39.372
+TZ08,1,Mkoa,Region,Lindi,Lindi,lindi,TZ08,,,,,,6,136,,-9.334,38.424
+TZ0801,2,Wilaya,District,Kilwa,Kilwa,kilwa,TZ0801,,TZ08,Lindi,Lindi,,,21,,-9.089,39.05
+TZ0802,2,Wilaya,District,Lindi,Lindi,lindi,TZ0802,,TZ08,Lindi,Lindi,,,30,,-10.037,39.499
+TZ0803,2,Wilaya,District,Nachingwea,Nachingwea,nachingwea,TZ0803,,TZ08,Lindi,Lindi,,,26,,-10.327,38.219
+TZ0804,2,Wilaya,District,Liwale,Liwale,liwale,TZ0804,,TZ08,Lindi,Lindi,,,20,,-9.186,37.793
+TZ0805,2,Wilaya,District,Ruangwa,Ruangwa,ruangwa,TZ0805,,TZ08,Lindi,Lindi,,,21,,-10.09,38.954
+TZ0806,2,Wilaya,District,Lindi Urban,Lindi Urban,lindi-urban,TZ0806,,TZ08,Lindi,Lindi,,,18,,-9.961,39.598
+TZ09,1,Mkoa,Region,Mtwara,Mtwara,mtwara,TZ09,,,,,,7,149,,-10.771,39.222
+TZ0901,2,Wilaya,District,Mtwara,Mtwara,mtwara,TZ0901,,TZ09,Mtwara,Mtwara,,,28,,-10.477,40.045
+TZ0902,2,Wilaya,District,Newala,Newala,newala,TZ0902,,TZ09,Mtwara,Mtwara,,,28,,-10.7,39.261
+TZ0903,2,Wilaya,District,Masasi,Masasi,masasi,TZ0903,,TZ09,Mtwara,Mtwara,,,22,,-10.762,38.821
+TZ0904,2,Wilaya,District,Tandahimba,Tandahimba,tandahimba,TZ0904,,TZ09,Mtwara,Mtwara,,,30,,-10.663,39.619
+TZ0905,2,Wilaya,District,Mtwara Urban,Mtwara Urban,mtwara-urban,TZ0905,,TZ09,Mtwara,Mtwara,,,15,,-10.316,40.148
+TZ0906,2,Wilaya,District,Nanyumbu,Nanyumbu,nanyumbu,TZ0906,,TZ09,Mtwara,Mtwara,,,14,,-11.051,38.443
+TZ0907,2,Wilaya,District,Masasi  Township Authority,Masasi  Township Authority,masasi-township-authority,TZ0907,,TZ09,Mtwara,Mtwara,,,12,,-10.751,38.879
+TZ10,1,Mkoa,Region,Ruvuma,Ruvuma,ruvuma,TZ10,,,,,,6,140,,-10.505,36.341
+TZ1001,2,Wilaya,District,Tunduru,Tunduru,tunduru,TZ1001,,TZ10,Ruvuma,Ruvuma,,,35,,-10.895,37.322
+TZ1002,2,Wilaya,District,Songea,Songea,songea,TZ1002,,TZ10,Ruvuma,Ruvuma,,,17,,-10.415,35.526
+TZ1003,2,Wilaya,District,Mbinga,Mbinga,mbinga,TZ1003,,TZ10,Ruvuma,Ruvuma,,,34,,-10.703,35.018
+TZ1004,2,Wilaya,District,Songea Urban,Songea Urban,songea-urban,TZ1004,,TZ10,Ruvuma,Ruvuma,,,21,,-10.637,35.583
+TZ1005,2,Wilaya,District,Namtumbo,Namtumbo,namtumbo,TZ1005,,TZ10,Ruvuma,Ruvuma,,,18,,-10.673,36.393
+TZ1006,2,Wilaya,District,Nyasa,Nyasa,nyasa,TZ1006,,TZ10,Ruvuma,Ruvuma,,,15,,-11.007,35
+TZ11,1,Mkoa,Region,Iringa,Iringa,iringa,TZ11,,,,,,5,93,,-7.964,35.519
+TZ1101,2,Wilaya,District,Iringa,Iringa,iringa,TZ1101,,TZ11,Iringa,Iringa,,,25,,-7.564,35.197
+TZ1102,2,Wilaya,District,Mufindi,Mufindi,mufindi,TZ1102,,TZ11,Iringa,Iringa,,,27,,-8.57,35.333
+TZ1103,2,Wilaya,District,Iringa Urban,Iringa Urban,iringa-urban,TZ1103,,TZ11,Iringa,Iringa,,,16,,-7.748,35.702
+TZ1104,2,Wilaya,District,Kilolo,Kilolo,kilolo,TZ1104,,TZ11,Iringa,Iringa,,,22,,-7.785,36.216
+TZ1105,2,Wilaya,District,Mafinga Township Authority,Mafinga Township Authority,mafinga-township-authority,TZ1105,,TZ11,Iringa,Iringa,,,3,,-8.362,35.273
+TZ12,1,Mkoa,Region,Mbeya,Mbeya,mbeya,TZ12,,,,,,6,154,,-8.292,33.931
+TZ1201,2,Wilaya,District,Chunya,Chunya,chunya,TZ1201,,TZ12,Mbeya,Mbeya,,,16,,-7.806,33.582
+TZ1202,2,Wilaya,District,Mbeya,Mbeya,mbeya,TZ1202,,TZ12,Mbeya,Mbeya,,,25,,-8.971,33.419
+TZ1203,2,Wilaya,District,Kyela,Kyela,kyela,TZ1203,,TZ12,Mbeya,Mbeya,,,20,,-9.544,33.879
+TZ1204,2,Wilaya,District,Rungwe,Rungwe,rungwe,TZ1204,,TZ12,Mbeya,Mbeya,,,37,,-9.236,33.706
+TZ1207,2,Wilaya,District,Mbarali,Mbarali,mbarali,TZ1207,,TZ12,Mbeya,Mbeya,,,20,,-8.278,34.259
+TZ1208,2,Wilaya,District,Mbeya Urban,Mbeya Urban,mbeya-urban,TZ1208,,TZ12,Mbeya,Mbeya,,,36,,-8.905,33.475
+TZ13,1,Mkoa,Region,Singida,Singida,singida,TZ13,,,,,,6,124,,-5.668,34.421
+TZ1301,2,Wilaya,District,Iramba,Iramba,iramba,TZ1301,,TZ13,Singida,Singida,,,17,,-4.386,34.243
+TZ1302,2,Wilaya,District,Singida,Singida,singida,TZ1302,,TZ13,Singida,Singida,,,21,,-4.722,34.97
+TZ1303,2,Wilaya,District,Manyoni,Manyoni,manyoni,TZ1303,,TZ13,Singida,Singida,,,30,,-6.406,34.421
+TZ1304,2,Wilaya,District,Singida Urban,Singida Urban,singida-urban,TZ1304,,TZ13,Singida,Singida,,,16,,-4.814,34.718
+TZ1305,2,Wilaya,District,Ikungi,Ikungi,ikungi,TZ1305,,TZ13,Singida,Singida,,,26,,-5.124,34.55
+TZ1306,2,Wilaya,District,Mkalama,Mkalama,mkalama,TZ1306,,TZ13,Singida,Singida,,,14,,-4.212,34.747
+TZ14,1,Mkoa,Region,Tabora,Tabora,tabora,TZ14,,,,,,7,166,,-5.427,32.64
+TZ1401,2,Wilaya,District,Nzega,Nzega,nzega,TZ1401,,TZ14,Tabora,Tabora,,,37,,-4.4,32.977
+TZ1402,2,Wilaya,District,Igunga,Igunga,igunga,TZ1402,,TZ14,Tabora,Tabora,,,26,,-4.378,33.758
+TZ1403,2,Wilaya,District,Uyui,Uyui,uyui,TZ1403,,TZ14,Tabora,Tabora,,,24,,-4.94,33.219
+TZ1404,2,Wilaya,District,Urambo,Urambo,urambo,TZ1404,,TZ14,Tabora,Tabora,,,16,,-5.233,32.167
+TZ1405,2,Wilaya,District,Sikonge,Sikonge,sikonge,TZ1405,,TZ14,Tabora,Tabora,,,17,,-6.086,33.069
+TZ1406,2,Wilaya,District,Tabora Urban,Tabora Urban,tabora-urban,TZ1406,,TZ14,Tabora,Tabora,,,25,,-4.941,32.813
+TZ1407,2,Wilaya,District,Kaliua,Kaliua,kaliua,TZ1407,,TZ14,Tabora,Tabora,,,21,,-4.945,31.766
+TZ15,1,Mkoa,Region,Rukwa,Rukwa,rukwa,TZ15,,,,,,4,64,,-7.979,31.477
+TZ1501,2,Wilaya,District,Kalambo,Kalambo,kalambo,TZ1501,,TZ15,Rukwa,Rukwa,,,17,,-8.538,31.581
+TZ1502,2,Wilaya,District,Sumbawanga,Sumbawanga,sumbawanga,TZ1502,,TZ15,Rukwa,Rukwa,,,15,,-8.085,31.915
+TZ1503,2,Wilaya,District,Nkasi,Nkasi,nkasi,TZ1503,,TZ15,Rukwa,Rukwa,,,17,,-7.587,31.011
+TZ1504,2,Wilaya,District,Sumbawanga Urban,Sumbawanga Urban,sumbawanga-urban,TZ1504,,TZ15,Rukwa,Rukwa,,,15,,-7.975,31.629
+TZ16,1,Mkoa,Region,Kigoma,Kigoma,kigoma,TZ16,,,,,,8,111,,-4.699,30.541
+TZ1601,2,Wilaya,District,Kibondo,Kibondo,kibondo,TZ1601,,TZ16,Kigoma,Kigoma,,,13,,-4.184,30.94
+TZ1602,2,Wilaya,District,Kasulu,Kasulu,kasulu,TZ1602,,TZ16,Kigoma,Kigoma,,,19,,-4.434,30.41
+TZ1603,2,Wilaya,District,Kigoma,Kigoma,kigoma,TZ1603,,TZ16,Kigoma,Kigoma,,,11,,-4.701,29.794
+TZ1604,2,Wilaya,District,Kigoma  Urban,Kigoma  Urban,kigoma-urban,TZ1604,,TZ16,Kigoma,Kigoma,,,19,,-4.894,29.66
+TZ1605,2,Wilaya,District,Uvinza,Uvinza,uvinza,TZ1605,,TZ16,Kigoma,Kigoma,,,14,,-5.704,30.48
+TZ1606,2,Wilaya,District,Buhigwe,Buhigwe,buhigwe,TZ1606,,TZ16,Kigoma,Kigoma,,,15,,-4.477,29.986
+TZ1607,2,Wilaya,District,Kakonko,Kakonko,kakonko,TZ1607,,TZ16,Kigoma,Kigoma,,,11,,-3.21,30.849
+TZ1608,2,Wilaya,District,Kasulu Township Authority,Kasulu Township Authority,kasulu-township-authority,TZ1608,,TZ16,Kigoma,Kigoma,,,9,,-4.582,30.09
+TZ17,1,Mkoa,Region,Shinyanga,Shinyanga,shinyanga,TZ17,,,,,,5,118,,-3.76,32.958
+TZ1701,2,Wilaya,District,Shinyanga Urban,Shinyanga Urban,shinyanga-urban,TZ1701,,TZ17,Shinyanga,Shinyanga,,,17,,-3.624,33.449
+TZ1702,2,Wilaya,District,Kishapu,Kishapu,kishapu,TZ1702,,TZ17,Shinyanga,Shinyanga,,,20,,-3.68,33.693
+TZ1703,2,Wilaya,District,Shinyanga,Shinyanga,shinyanga,TZ1703,,TZ17,Shinyanga,Shinyanga,,,26,,-3.598,33.107
+TZ1704,2,Wilaya,District,Kahama,Kahama,kahama,TZ1704,,TZ17,Shinyanga,Shinyanga,,,35,,-3.76,32.341
+TZ1705,2,Wilaya,District,Kahama Township Authority,Kahama Township Authority,kahama-township-authority,TZ1705,,TZ17,Shinyanga,Shinyanga,,,20,,-3.838,32.609
+TZ18,1,Mkoa,Region,Kagera,Kagera,kagera,TZ18,,,,,,8,181,,-2.172,31.514
+TZ1801,2,Wilaya,District,Karagwe,Karagwe,karagwe,TZ1801,,TZ18,Kagera,Kagera,,,22,,-1.721,31.084
+TZ1802,2,Wilaya,District,Bukoba,Bukoba,bukoba,TZ1802,,TZ18,Kagera,Kagera,,,29,,-1.353,31.604
+TZ1803,2,Wilaya,District,Muleba,Muleba,muleba,TZ1803,,TZ18,Kagera,Kagera,,,43,,-1.923,31.903
+TZ1804,2,Wilaya,District,Biharamulo,Biharamulo,biharamulo,TZ1804,,TZ18,Kagera,Kagera,,,15,,-2.772,31.26
+TZ1805,2,Wilaya,District,Ngara,Ngara,ngara,TZ1805,,TZ18,Kagera,Kagera,,,20,,-2.626,30.738
+TZ1806,2,Wilaya,District,Bukoba Urban,Bukoba Urban,bukoba-urban,TZ1806,,TZ18,Kagera,Kagera,,,14,,-1.321,31.817
+TZ1807,2,Wilaya,District,Missenyi,Missenyi,missenyi,TZ1807,,TZ18,Kagera,Kagera,,,20,,-1.204,31.305
+TZ1808,2,Wilaya,District,Kyerwa,Kyerwa,kyerwa,TZ1808,,TZ18,Kagera,Kagera,,,18,,-1.299,30.78
+TZ19,1,Mkoa,Region,Mwanza,Mwanza,mwanza,TZ19,,,,,,7,154,,-2.551,32.861
+TZ1901,2,Wilaya,District,Ukerewe,Ukerewe,ukerewe,TZ1901,,TZ19,Mwanza,Mwanza,,,24,,-1.921,33.104
+TZ1902,2,Wilaya,District,Magu,Magu,magu,TZ1902,,TZ19,Mwanza,Mwanza,,,18,,-2.609,33.401
+TZ1903,2,Wilaya,District,Nyamagana,Nyamagana,nyamagana,TZ1903,,TZ19,Mwanza,Mwanza,,,12,,-2.576,32.944
+TZ1904,2,Wilaya,District,Kwimba,Kwimba,kwimba,TZ1904,,TZ19,Mwanza,Mwanza,,,30,,-3.038,33.267
+TZ1905,2,Wilaya,District,Sengerema,Sengerema,sengerema,TZ1905,,TZ19,Mwanza,Mwanza,,,34,,-2.582,32.405
+TZ1906,2,Wilaya,District,Ilemela,Ilemela,ilemela,TZ1906,,TZ19,Mwanza,Mwanza,,,9,,-2.41,33.015
+TZ1907,2,Wilaya,District,Misungwi,Misungwi,misungwi,TZ1907,,TZ19,Mwanza,Mwanza,,,27,,-2.954,33.029
+TZ20,1,Mkoa,Region,Mara,Mara,mara,TZ20,,,,,,7,154,,-1.762,34.234
+TZ2001,2,Wilaya,District,Tarime,Tarime,tarime,TZ2001,,TZ20,Mara,Mara,,,30,,-1.396,34.474
+TZ2002,2,Wilaya,District,Serengeti,Serengeti,serengeti,TZ2002,,TZ20,Mara,Mara,,,28,,-1.957,34.741
+TZ2003,2,Wilaya,District,Musoma,Musoma,musoma,TZ2003,,TZ20,Mara,Mara,,,14,,-1.825,33.532
+TZ2004,2,Wilaya,District,Bunda,Bunda,bunda,TZ2004,,TZ20,Mara,Mara,,,28,,-2.036,33.763
+TZ2005,2,Wilaya,District,Musoma Urban,Musoma Urban,musoma-urban,TZ2005,,TZ20,Mara,Mara,,,13,,-1.521,33.796
+TZ2006,2,Wilaya,District,Rorya,Rorya,rorya,TZ2006,,TZ20,Mara,Mara,,,21,,-1.299,34.07
+TZ2007,2,Wilaya,District,Butiam,Butiam,butiam,TZ2007,,TZ20,Mara,Mara,,,20,,-1.67,33.96
+TZ21,1,Mkoa,Region,Manyara,Manyara,manyara,TZ21,,,,,,6,122,,-4.7,36.432
+TZ2101,2,Wilaya,District,Babati,Babati,babati,TZ2101,,TZ21,Manyara,Manyara,,,21,,-4.024,35.75
+TZ2102,2,Wilaya,District,Hanang,Hanang,hanang,TZ2102,,TZ21,Manyara,Manyara,,,25,,-4.56,35.265
+TZ2103,2,Wilaya,District,Mbulu,Mbulu,mbulu,TZ2103,,TZ21,Manyara,Manyara,,,32,,-3.94,35.295
+TZ2104,2,Wilaya,District,Simanjiro,Simanjiro,simanjiro,TZ2104,,TZ21,Manyara,Manyara,,,17,,-4.321,37.145
+TZ2105,2,Wilaya,District,Kiteto,Kiteto,kiteto,TZ2105,,TZ21,Manyara,Manyara,,,19,,-5.194,36.817
+TZ2106,2,Wilaya,District,Babati Urban,Babati Urban,babati-urban,TZ2106,,TZ21,Manyara,Manyara,,,8,,-4.214,35.727
+TZ22,1,Mkoa,Region,Njombe,Njombe,njombe,TZ22,,,,,,6,96,,-9.601,34.667
+TZ2201,2,Wilaya,District,Njombe Urban,Njombe Urban,njombe-urban,TZ2201,,TZ22,Njombe,Njombe,,,13,,-9.468,34.849
+TZ2202,2,Wilaya,District,Wanging'ombe,Wanging'ombe,wangingombe,TZ2202,,TZ22,Njombe,Njombe,,,17,,-9.053,34.584
+TZ2203,2,Wilaya,District,Makete,Makete,makete,TZ2203,,TZ22,Njombe,Njombe,,,22,,-9.274,34.147
+TZ2204,2,Wilaya,District,Njombe,Njombe,njombe,TZ2204,,TZ22,Njombe,Njombe,,,11,,-9.284,35.138
+TZ2205,2,Wilaya,District,Ludewa,Ludewa,ludewa,TZ2205,,TZ22,Njombe,Njombe,,,25,,-10.023,34.646
+TZ2206,2,Wilaya,District,Makambako Township Authority,Makambako Township Authority,makambako-township-authority,TZ2206,,TZ22,Njombe,Njombe,,,8,,-8.902,34.916
+TZ23,1,Mkoa,Region,Katavi,Katavi,katavi,TZ23,,,,,,3,42,,-6.373,31.331
+TZ2301,2,Wilaya,District,Mpanda Urban,Mpanda Urban,mpanda-urban,TZ2301,,TZ23,Katavi,Katavi,,,9,,-6.409,30.989
+TZ2302,2,Wilaya,District,Mpanda,Mpanda,mpanda,TZ2302,,TZ23,Katavi,Katavi,,,9,,-6.035,30.545
+TZ2303,2,Wilaya,District,Mlele,Mlele,mlele,TZ2303,,TZ23,Katavi,Katavi,,,24,,-6.61,31.843
+TZ24,1,Mkoa,Region,Simiyu,Simiyu,simiyu,TZ24,,,,,,5,111,,-3.132,34.323
+TZ2401,2,Wilaya,District,Bariadi,Bariadi,bariadi,TZ2401,,TZ24,Simiyu,Simiyu,,,25,,-2.601,34.423
+TZ2402,2,Wilaya,District,Itilima,Itilima,itilima,TZ2402,,TZ24,Simiyu,Simiyu,,,22,,-2.888,34.423
+TZ2403,2,Wilaya,District,Meatu,Meatu,meatu,TZ2403,,TZ24,Simiyu,Simiyu,,,25,,-3.507,34.468
+TZ2404,2,Wilaya,District,Maswa,Maswa,maswa,TZ2404,,TZ24,Simiyu,Simiyu,,,26,,-3.202,33.786
+TZ2405,2,Wilaya,District,Busega,Busega,busega,TZ2405,,TZ24,Simiyu,Simiyu,,,13,,-2.377,33.761
+TZ25,1,Mkoa,Region,Geita,Geita,geita,TZ25,,,,,,5,98,,-3.353,31.971
+TZ2501,2,Wilaya,District,Geita,Geita,geita,TZ2501,,TZ25,Geita,Geita,,,35,,-2.782,32.179
+TZ2502,2,Wilaya,District,Nyang'hwale,Nyang'hwale,nyanghwale,TZ2502,,TZ25,Geita,Geita,,,12,,-3.178,32.588
+TZ2503,2,Wilaya,District,Mbogwe,Mbogwe,mbogwe,TZ2503,,TZ25,Geita,Geita,,,16,,-3.47,32.127
+TZ2504,2,Wilaya,District,Bukombe,Bukombe,bukombe,TZ2504,,TZ25,Geita,Geita,,,13,,-3.788,31.654
+TZ2505,2,Wilaya,District,Chato,Chato,chato,TZ2505,,TZ25,Geita,Geita,,,22,,-2.845,31.667
+TZ26,1,Mkoa,Region,Songwe,Songwe,songwe,TZ26,,,,,,5,64,,-8.275,32.855
+TZ2601,2,Wilaya,District,Songwe,Songwe,songwe,TZ2601,,TZ26,Songwe,Songwe,,,14,,-7.825,32.637
+TZ2605,2,Wilaya,District,Ileje,Ileje,ileje,TZ2605,,TZ26,Songwe,Songwe,,,18,,-9.39,33.282
+TZ2606,2,Wilaya,District,Mbozi,Mbozi,mbozi,TZ2606,,TZ26,Songwe,Songwe,,,18,,-8.972,32.884
+TZ2609,2,Wilaya,District,Momba,Momba,momba,TZ2609,,TZ26,Songwe,Songwe,,,13,,-8.789,32.466
+TZ2610,2,Wilaya,District,Tunduma,Tunduma,tunduma,TZ2610,,TZ26,Songwe,Songwe,,,1,,-9.303,32.802
+TZ51,1,Mkoa,Region,Kaskazini Unguja,Kaskazini Unguja,kaskazini-unguja,TZ51,,,,,,2,65,,-5.881,39.291
+TZ5101,2,Wilaya,District,Kaskazini A,Kaskazini A,kaskazini-a,TZ5101,,TZ51,Kaskazini Unguja,Kaskazini Unguja,,,36,,-5.856,39.299
+TZ5102,2,Wilaya,District,Kaskazini B,Kaskazini B,kaskazini-b,TZ5102,,TZ51,Kaskazini Unguja,Kaskazini Unguja,,,29,,-5.966,39.291
+TZ52,1,Mkoa,Region,Kusini Unguja,Kusini Unguja,kusini-unguja,TZ52,,,,,,2,61,,-6.25,39.425
+TZ5201,2,Wilaya,District,Kati,Kati,kati,TZ5201,,TZ52,Kusini Unguja,Kusini Unguja,,,40,,-6.207,39.399
+TZ5202,2,Wilaya,District,Kusini,Kusini,kusini,TZ5202,,TZ52,Kusini Unguja,Kusini Unguja,,,21,,-6.327,39.484
+TZ53,1,Mkoa,Region,Mjini Magharibi,Mjini Magharibi,mjini-magharibi,TZ53,,,,,,2,84,,-6.174,39.248
+TZ5301,2,Wilaya,District,Magharibi,Magharibi,magharibi,TZ5301,,TZ53,Mjini Magharibi,Mjini Magharibi,,,39,,-6.174,39.255
+TZ5302,2,Wilaya,District,Mjini,Mjini,mjini,TZ5302,,TZ53,Mjini Magharibi,Mjini Magharibi,,,45,,-6.167,39.206
+TZ54,1,Mkoa,Region,Kaskazini Pemba,Kaskazini Pemba,kaskazini-pemba,TZ54,,,,,,2,59,,-5.036,39.753
+TZ5401,2,Wilaya,District,Wete,Wete,wete,TZ5401,,TZ54,Kaskazini Pemba,Kaskazini Pemba,,,32,,-5.092,39.752
+TZ5402,2,Wilaya,District,Micheweni,Micheweni,micheweni,TZ5402,,TZ54,Kaskazini Pemba,Kaskazini Pemba,,,27,,-4.957,39.775
+TZ55,1,Mkoa,Region,Kusini Pemba,Kusini Pemba,kusini-pemba,TZ55,,,,,,2,62,,-5.323,39.709
+TZ5501,2,Wilaya,District,Chake Chake,Chake Chake,chake-chake,TZ5501,,TZ55,Kusini Pemba,Kusini Pemba,,,29,,-5.247,39.752
+TZ5502,2,Wilaya,District,Mkoani,Mkoani,mkoani,TZ5502,,TZ55,Kusini Pemba,Kusini Pemba,,,33,,-5.384,39.686

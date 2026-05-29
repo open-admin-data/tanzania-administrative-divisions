@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "TZ1407161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ichemba",
+      "en": "Ichemba",
+      "slug": "ichemba"
+    },
+    "code": {
+      "id": "TZ1407161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1407",
+      "level": 2,
+      "name": {
+        "local": "Kaliua",
+        "en": "Kaliua",
+        "slug": "kaliua"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1407",
+        "level": 2,
+        "name": {
+          "local": "Kaliua",
+          "en": "Kaliua",
+          "slug": "kaliua"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.656",
+      "lon": "32.348"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1407071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igagala",
+      "en": "Igagala",
+      "slug": "igagala"
+    },
+    "code": {
+      "id": "TZ1407071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1407",
+      "level": 2,
+      "name": {
+        "local": "Kaliua",
+        "en": "Kaliua",
+        "slug": "kaliua"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1407",
+        "level": 2,
+        "name": {
+          "local": "Kaliua",
+          "en": "Kaliua",
+          "slug": "kaliua"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.838",
+      "lon": "31.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1407211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igombe Mkulu",
+      "en": "Igombe Mkulu",
+      "slug": "igombe-mkulu"
+    },
+    "code": {
+      "id": "TZ1407211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1407",
+      "level": 2,
+      "name": {
+        "local": "Kaliua",
+        "en": "Kaliua",
+        "slug": "kaliua"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1407",
+        "level": 2,
+        "name": {
+          "local": "Kaliua",
+          "en": "Kaliua",
+          "slug": "kaliua"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.551",
+      "lon": "32.232"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1407101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igwisi",
+      "en": "Igwisi",
+      "slug": "igwisi"
+    },
+    "code": {
+      "id": "TZ1407101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1407",
+      "level": 2,
+      "name": {
+        "local": "Kaliua",
+        "en": "Kaliua",
+        "slug": "kaliua"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1407",
+        "level": 2,
+        "name": {
+          "local": "Kaliua",
+          "en": "Kaliua",
+          "slug": "kaliua"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.759",
+      "lon": "31.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1407053",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaliua",
+      "en": "Kaliua",
+      "slug": "kaliua"
+    },
+    "code": {
+      "id": "TZ1407053",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1407",
+      "level": 2,
+      "name": {
+        "local": "Kaliua",
+        "en": "Kaliua",
+        "slug": "kaliua"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1407",
+        "level": 2,
+        "name": {
+          "local": "Kaliua",
+          "en": "Kaliua",
+          "slug": "kaliua"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.023",
+      "lon": "31.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1407081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamsekwa",
+      "en": "Kamsekwa",
+      "slug": "kamsekwa"
+    },
+    "code": {
+      "id": "TZ1407081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1407",
+      "level": 2,
+      "name": {
+        "local": "Kaliua",
+        "en": "Kaliua",
+        "slug": "kaliua"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1407",
+        "level": 2,
+        "name": {
+          "local": "Kaliua",
+          "en": "Kaliua",
+          "slug": "kaliua"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.853",
+      "lon": "31.722"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1407191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanindo",
+      "en": "Kanindo",
+      "slug": "kanindo"
+    },
+    "code": {
+      "id": "TZ1407191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1407",
+      "level": 2,
+      "name": {
+        "local": "Kaliua",
+        "en": "Kaliua",
+        "slug": "kaliua"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1407",
+        "level": 2,
+        "name": {
+          "local": "Kaliua",
+          "en": "Kaliua",
+          "slug": "kaliua"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.687",
+      "lon": "32.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1407181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanoge",
+      "en": "Kanoge",
+      "slug": "kanoge"
+    },
+    "code": {
+      "id": "TZ1407181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1407",
+      "level": 2,
+      "name": {
+        "local": "Kaliua",
+        "en": "Kaliua",
+        "slug": "kaliua"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1407",
+        "level": 2,
+        "name": {
+          "local": "Kaliua",
+          "en": "Kaliua",
+          "slug": "kaliua"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.804",
+      "lon": "32.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1407131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kashishi",
+      "en": "Kashishi",
+      "slug": "kashishi"
+    },
+    "code": {
+      "id": "TZ1407131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1407",
+      "level": 2,
+      "name": {
+        "local": "Kaliua",
+        "en": "Kaliua",
+        "slug": "kaliua"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1407",
+        "level": 2,
+        "name": {
+          "local": "Kaliua",
+          "en": "Kaliua",
+          "slug": "kaliua"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.386",
+      "lon": "32.373"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1407091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kazaroho",
+      "en": "Kazaroho",
+      "slug": "kazaroho"
+    },
+    "code": {
+      "id": "TZ1407091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1407",
+      "level": 2,
+      "name": {
+        "local": "Kaliua",
+        "en": "Kaliua",
+        "slug": "kaliua"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1407",
+        "level": 2,
+        "name": {
+          "local": "Kaliua",
+          "en": "Kaliua",
+          "slug": "kaliua"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.964",
+      "lon": "31.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1407201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Milambo",
+      "en": "Milambo",
+      "slug": "milambo"
+    },
+    "code": {
+      "id": "TZ1407201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1407",
+      "level": 2,
+      "name": {
+        "local": "Kaliua",
+        "en": "Kaliua",
+        "slug": "kaliua"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1407",
+        "level": 2,
+        "name": {
+          "local": "Kaliua",
+          "en": "Kaliua",
+          "slug": "kaliua"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.648",
+      "lon": "32.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1407171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwongozo",
+      "en": "Mwongozo",
+      "slug": "mwongozo"
+    },
+    "code": {
+      "id": "TZ1407171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1407",
+      "level": 2,
+      "name": {
+        "local": "Kaliua",
+        "en": "Kaliua",
+        "slug": "kaliua"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1407",
+        "level": 2,
+        "name": {
+          "local": "Kaliua",
+          "en": "Kaliua",
+          "slug": "kaliua"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.78",
+      "lon": "32.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1407141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sasu",
+      "en": "Sasu",
+      "slug": "sasu"
+    },
+    "code": {
+      "id": "TZ1407141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1407",
+      "level": 2,
+      "name": {
+        "local": "Kaliua",
+        "en": "Kaliua",
+        "slug": "kaliua"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1407",
+        "level": 2,
+        "name": {
+          "local": "Kaliua",
+          "en": "Kaliua",
+          "slug": "kaliua"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.446",
+      "lon": "32.3"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1407151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Seleli",
+      "en": "Seleli",
+      "slug": "seleli"
+    },
+    "code": {
+      "id": "TZ1407151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1407",
+      "level": 2,
+      "name": {
+        "local": "Kaliua",
+        "en": "Kaliua",
+        "slug": "kaliua"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1407",
+        "level": 2,
+        "name": {
+          "local": "Kaliua",
+          "en": "Kaliua",
+          "slug": "kaliua"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.317",
+      "lon": "32.245"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1407121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Silambo",
+      "en": "Silambo",
+      "slug": "silambo"
+    },
+    "code": {
+      "id": "TZ1407121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1407",
+      "level": 2,
+      "name": {
+        "local": "Kaliua",
+        "en": "Kaliua",
+        "slug": "kaliua"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1407",
+        "level": 2,
+        "name": {
+          "local": "Kaliua",
+          "en": "Kaliua",
+          "slug": "kaliua"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.373",
+      "lon": "31.796"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1407041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ugunga",
+      "en": "Ugunga",
+      "slug": "ugunga"
+    },
+    "code": {
+      "id": "TZ1407041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1407",
+      "level": 2,
+      "name": {
+        "local": "Kaliua",
+        "en": "Kaliua",
+        "slug": "kaliua"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1407",
+        "level": 2,
+        "name": {
+          "local": "Kaliua",
+          "en": "Kaliua",
+          "slug": "kaliua"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.131",
+      "lon": "31.69"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1407011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ukumbi Siganga",
+      "en": "Ukumbi Siganga",
+      "slug": "ukumbi-siganga"
+    },
+    "code": {
+      "id": "TZ1407011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1407",
+      "level": 2,
+      "name": {
+        "local": "Kaliua",
+        "en": "Kaliua",
+        "slug": "kaliua"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1407",
+        "level": 2,
+        "name": {
+          "local": "Kaliua",
+          "en": "Kaliua",
+          "slug": "kaliua"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.539",
+      "lon": "31.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1407031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ushokola",
+      "en": "Ushokola",
+      "slug": "ushokola"
+    },
+    "code": {
+      "id": "TZ1407031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1407",
+      "level": 2,
+      "name": {
+        "local": "Kaliua",
+        "en": "Kaliua",
+        "slug": "kaliua"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1407",
+        "level": 2,
+        "name": {
+          "local": "Kaliua",
+          "en": "Kaliua",
+          "slug": "kaliua"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.15",
+      "lon": "31.795"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1407061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Usinge",
+      "en": "Usinge",
+      "slug": "usinge"
+    },
+    "code": {
+      "id": "TZ1407061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1407",
+      "level": 2,
+      "name": {
+        "local": "Kaliua",
+        "en": "Kaliua",
+        "slug": "kaliua"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1407",
+        "level": 2,
+        "name": {
+          "local": "Kaliua",
+          "en": "Kaliua",
+          "slug": "kaliua"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.048",
+      "lon": "31.403"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1407111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uyowa",
+      "en": "Uyowa",
+      "slug": "uyowa"
+    },
+    "code": {
+      "id": "TZ1407111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1407",
+      "level": 2,
+      "name": {
+        "local": "Kaliua",
+        "en": "Kaliua",
+        "slug": "kaliua"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1407",
+        "level": 2,
+        "name": {
+          "local": "Kaliua",
+          "en": "Kaliua",
+          "slug": "kaliua"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.63",
+      "lon": "31.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1407021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Zugimlole",
+      "en": "Zugimlole",
+      "slug": "zugimlole"
+    },
+    "code": {
+      "id": "TZ1407021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1407",
+      "level": 2,
+      "name": {
+        "local": "Kaliua",
+        "en": "Kaliua",
+        "slug": "kaliua"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1407",
+        "level": 2,
+        "name": {
+          "local": "Kaliua",
+          "en": "Kaliua",
+          "slug": "kaliua"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.467",
+      "lon": "31.629"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

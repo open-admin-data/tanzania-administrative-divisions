@@ -1,0 +1,7 @@
+id,name.local,name.en,name.slug,code.id,children_count.ward,geo.lat,geo.lon
+TZ1003,Mbinga,Mbinga,mbinga,TZ1003,34,-10.703,35.018
+TZ1005,Namtumbo,Namtumbo,namtumbo,TZ1005,18,-10.673,36.393
+TZ1006,Nyasa,Nyasa,nyasa,TZ1006,15,-11.007,35
+TZ1002,Songea,Songea,songea,TZ1002,17,-10.415,35.526
+TZ1004,Songea Urban,Songea Urban,songea-urban,TZ1004,21,-10.637,35.583
+TZ1001,Tunduru,Tunduru,tunduru,TZ1001,35,-10.895,37.322

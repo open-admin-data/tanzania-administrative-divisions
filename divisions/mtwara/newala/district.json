@@ -1,0 +1,47 @@
+{
+  "id": "TZ0902",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Newala",
+    "en": "Newala",
+    "slug": "newala"
+  },
+  "code": {
+    "id": "TZ0902",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ09",
+    "level": 1,
+    "name": {
+      "local": "Mtwara",
+      "en": "Mtwara",
+      "slug": "mtwara"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ09",
+      "level": 1,
+      "name": {
+        "local": "Mtwara",
+        "en": "Mtwara",
+        "slug": "mtwara"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 28
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-10.7",
+    "lon": "39.261"
+  },
+  "metadata": {},
+  "source": {}
+}

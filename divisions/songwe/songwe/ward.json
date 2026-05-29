@@ -1,0 +1,758 @@
+[
+  {
+    "id": "TZ2601141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Galula",
+      "en": "Galula",
+      "slug": "galula"
+    },
+    "code": {
+      "id": "TZ2601141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2601",
+      "level": 2,
+      "name": {
+        "local": "Songwe",
+        "en": "Songwe",
+        "slug": "songwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2601",
+        "level": 2,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.652",
+      "lon": "33.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2601211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gua",
+      "en": "Gua",
+      "slug": "gua"
+    },
+    "code": {
+      "id": "TZ2601211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2601",
+      "level": 2,
+      "name": {
+        "local": "Songwe",
+        "en": "Songwe",
+        "slug": "songwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2601",
+        "level": 2,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.484",
+      "lon": "32.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2601241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ifyenkenya",
+      "en": "Ifyenkenya",
+      "slug": "ifyenkenya"
+    },
+    "code": {
+      "id": "TZ2601241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2601",
+      "level": 2,
+      "name": {
+        "local": "Songwe",
+        "en": "Songwe",
+        "slug": "songwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2601",
+        "level": 2,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.669",
+      "lon": "33.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2601131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanga",
+      "en": "Kanga",
+      "slug": "kanga"
+    },
+    "code": {
+      "id": "TZ2601131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2601",
+      "level": 2,
+      "name": {
+        "local": "Songwe",
+        "en": "Songwe",
+        "slug": "songwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2601",
+        "level": 2,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.569",
+      "lon": "33.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2601201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapalala",
+      "en": "Kapalala",
+      "slug": "kapalala"
+    },
+    "code": {
+      "id": "TZ2601201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2601",
+      "level": 2,
+      "name": {
+        "local": "Songwe",
+        "en": "Songwe",
+        "slug": "songwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2601",
+        "level": 2,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.071",
+      "lon": "32.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2601251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magamba",
+      "en": "Magamba",
+      "slug": "magamba"
+    },
+    "code": {
+      "id": "TZ2601251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2601",
+      "level": 2,
+      "name": {
+        "local": "Songwe",
+        "en": "Songwe",
+        "slug": "songwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2601",
+        "level": 2,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.624",
+      "lon": "32.913"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2601191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbangala",
+      "en": "Mbangala",
+      "slug": "mbangala"
+    },
+    "code": {
+      "id": "TZ2601191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2601",
+      "level": 2,
+      "name": {
+        "local": "Songwe",
+        "en": "Songwe",
+        "slug": "songwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2601",
+        "level": 2,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.296",
+      "lon": "32.877"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2601151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbuyuni",
+      "en": "Mbuyuni",
+      "slug": "mbuyuni"
+    },
+    "code": {
+      "id": "TZ2601151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2601",
+      "level": 2,
+      "name": {
+        "local": "Songwe",
+        "en": "Songwe",
+        "slug": "songwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2601",
+        "level": 2,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.517",
+      "lon": "32.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2601183",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkwajuni",
+      "en": "Mkwajuni",
+      "slug": "mkwajuni"
+    },
+    "code": {
+      "id": "TZ2601183",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2601",
+      "level": 2,
+      "name": {
+        "local": "Songwe",
+        "en": "Songwe",
+        "slug": "songwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2601",
+        "level": 2,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.428",
+      "lon": "33.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2601271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwambani",
+      "en": "Mwambani",
+      "slug": "mwambani"
+    },
+    "code": {
+      "id": "TZ2601271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2601",
+      "level": 2,
+      "name": {
+        "local": "Songwe",
+        "en": "Songwe",
+        "slug": "songwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2601",
+        "level": 2,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.503",
+      "lon": "33.043"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2601171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namkukwe",
+      "en": "Namkukwe",
+      "slug": "namkukwe"
+    },
+    "code": {
+      "id": "TZ2601171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2601",
+      "level": 2,
+      "name": {
+        "local": "Songwe",
+        "en": "Songwe",
+        "slug": "songwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2601",
+        "level": 2,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.578",
+      "lon": "32.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2601221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngwala",
+      "en": "Ngwala",
+      "slug": "ngwala"
+    },
+    "code": {
+      "id": "TZ2601221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2601",
+      "level": 2,
+      "name": {
+        "local": "Songwe",
+        "en": "Songwe",
+        "slug": "songwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2601",
+        "level": 2,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.451",
+      "lon": "32.82"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2601261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Saza",
+      "en": "Saza",
+      "slug": "saza"
+    },
+    "code": {
+      "id": "TZ2601261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2601",
+      "level": 2,
+      "name": {
+        "local": "Songwe",
+        "en": "Songwe",
+        "slug": "songwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2601",
+        "level": 2,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.33",
+      "lon": "33.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2601161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Totowe",
+      "en": "Totowe",
+      "slug": "totowe"
+    },
+    "code": {
+      "id": "TZ2601161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2601",
+      "level": 2,
+      "name": {
+        "local": "Songwe",
+        "en": "Songwe",
+        "slug": "songwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2601",
+        "level": 2,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.56",
+      "lon": "32.883"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

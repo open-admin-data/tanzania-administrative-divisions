@@ -1,0 +1,650 @@
+[
+  {
+    "id": "TZ0307051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Biriri",
+      "en": "Biriri",
+      "slug": "biriri"
+    },
+    "code": {
+      "id": "TZ0307051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0307",
+      "level": 2,
+      "name": {
+        "local": "Siha",
+        "en": "Siha",
+        "slug": "siha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0307",
+        "level": 2,
+        "name": {
+          "local": "Siha",
+          "en": "Siha",
+          "slug": "siha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.215",
+      "lon": "37.048"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0307031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gararagua",
+      "en": "Gararagua",
+      "slug": "gararagua"
+    },
+    "code": {
+      "id": "TZ0307031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0307",
+      "level": 2,
+      "name": {
+        "local": "Siha",
+        "en": "Siha",
+        "slug": "siha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0307",
+        "level": 2,
+        "name": {
+          "local": "Siha",
+          "en": "Siha",
+          "slug": "siha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.121",
+      "lon": "37.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0307091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ivaeny",
+      "en": "Ivaeny",
+      "slug": "ivaeny"
+    },
+    "code": {
+      "id": "TZ0307091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0307",
+      "level": 2,
+      "name": {
+        "local": "Siha",
+        "en": "Siha",
+        "slug": "siha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0307",
+        "level": 2,
+        "name": {
+          "local": "Siha",
+          "en": "Siha",
+          "slug": "siha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.159",
+      "lon": "37.143"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0307111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Karansi",
+      "en": "Karansi",
+      "slug": "karansi"
+    },
+    "code": {
+      "id": "TZ0307111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0307",
+      "level": 2,
+      "name": {
+        "local": "Siha",
+        "en": "Siha",
+        "slug": "siha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0307",
+        "level": 2,
+        "name": {
+          "local": "Siha",
+          "en": "Siha",
+          "slug": "siha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.165",
+      "lon": "36.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0307101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kashisha",
+      "en": "Kashisha",
+      "slug": "kashisha"
+    },
+    "code": {
+      "id": "TZ0307101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0307",
+      "level": 2,
+      "name": {
+        "local": "Siha",
+        "en": "Siha",
+        "slug": "siha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0307",
+        "level": 2,
+        "name": {
+          "local": "Siha",
+          "en": "Siha",
+          "slug": "siha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.16",
+      "lon": "37.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0307081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Livishi",
+      "en": "Livishi",
+      "slug": "livishi"
+    },
+    "code": {
+      "id": "TZ0307081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0307",
+      "level": 2,
+      "name": {
+        "local": "Siha",
+        "en": "Siha",
+        "slug": "siha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0307",
+        "level": 2,
+        "name": {
+          "local": "Siha",
+          "en": "Siha",
+          "slug": "siha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.122",
+      "lon": "37.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0307061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makiwaru",
+      "en": "Makiwaru",
+      "slug": "makiwaru"
+    },
+    "code": {
+      "id": "TZ0307061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0307",
+      "level": 2,
+      "name": {
+        "local": "Siha",
+        "en": "Siha",
+        "slug": "siha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0307",
+        "level": 2,
+        "name": {
+          "local": "Siha",
+          "en": "Siha",
+          "slug": "siha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.238",
+      "lon": "37.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0307071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nasai",
+      "en": "Nasai",
+      "slug": "nasai"
+    },
+    "code": {
+      "id": "TZ0307071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0307",
+      "level": 2,
+      "name": {
+        "local": "Siha",
+        "en": "Siha",
+        "slug": "siha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0307",
+        "level": 2,
+        "name": {
+          "local": "Siha",
+          "en": "Siha",
+          "slug": "siha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.187",
+      "lon": "37.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0307011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndumeti",
+      "en": "Ndumeti",
+      "slug": "ndumeti"
+    },
+    "code": {
+      "id": "TZ0307011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0307",
+      "level": 2,
+      "name": {
+        "local": "Siha",
+        "en": "Siha",
+        "slug": "siha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0307",
+        "level": 2,
+        "name": {
+          "local": "Siha",
+          "en": "Siha",
+          "slug": "siha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.988",
+      "lon": "37.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0307023",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngarenairobi",
+      "en": "Ngarenairobi",
+      "slug": "ngarenairobi"
+    },
+    "code": {
+      "id": "TZ0307023",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0307",
+      "level": 2,
+      "name": {
+        "local": "Siha",
+        "en": "Siha",
+        "slug": "siha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0307",
+        "level": 2,
+        "name": {
+          "local": "Siha",
+          "en": "Siha",
+          "slug": "siha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.075",
+      "lon": "37.104"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0307121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Olkolili",
+      "en": "Olkolili",
+      "slug": "olkolili"
+    },
+    "code": {
+      "id": "TZ0307121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0307",
+      "level": 2,
+      "name": {
+        "local": "Siha",
+        "en": "Siha",
+        "slug": "siha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0307",
+        "level": 2,
+        "name": {
+          "local": "Siha",
+          "en": "Siha",
+          "slug": "siha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.306",
+      "lon": "37.087"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0307042",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sanya Juu",
+      "en": "Sanya Juu",
+      "slug": "sanya-juu"
+    },
+    "code": {
+      "id": "TZ0307042",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0307",
+      "level": 2,
+      "name": {
+        "local": "Siha",
+        "en": "Siha",
+        "slug": "siha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0307",
+        "level": 2,
+        "name": {
+          "local": "Siha",
+          "en": "Siha",
+          "slug": "siha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.188",
+      "lon": "37.048"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

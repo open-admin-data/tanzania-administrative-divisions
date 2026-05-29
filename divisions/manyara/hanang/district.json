@@ -1,0 +1,47 @@
+{
+  "id": "TZ2102",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Hanang",
+    "en": "Hanang",
+    "slug": "hanang"
+  },
+  "code": {
+    "id": "TZ2102",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ21",
+    "level": 1,
+    "name": {
+      "local": "Manyara",
+      "en": "Manyara",
+      "slug": "manyara"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ21",
+      "level": 1,
+      "name": {
+        "local": "Manyara",
+        "en": "Manyara",
+        "slug": "manyara"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 25
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-4.56",
+    "lon": "35.265"
+  },
+  "metadata": {},
+  "source": {}
+}

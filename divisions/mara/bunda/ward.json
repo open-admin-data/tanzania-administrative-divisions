@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "TZ2004243",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Balili",
+      "en": "Balili",
+      "slug": "balili"
+    },
+    "code": {
+      "id": "TZ2004243",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.056",
+      "lon": "33.878"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004093",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bunda Mjini",
+      "en": "Bunda Mjini",
+      "slug": "bunda-mjini"
+    },
+    "code": {
+      "id": "TZ2004093",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.014",
+      "lon": "33.878"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004253",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bunda Stoo",
+      "en": "Bunda Stoo",
+      "slug": "bunda-stoo"
+    },
+    "code": {
+      "id": "TZ2004253",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.056",
+      "lon": "33.835"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Butimba",
+      "en": "Butimba",
+      "slug": "butimba"
+    },
+    "code": {
+      "id": "TZ2004111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.124",
+      "lon": "33.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chitengule",
+      "en": "Chitengule",
+      "slug": "chitengule"
+    },
+    "code": {
+      "id": "TZ2004221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.105",
+      "lon": "33.423"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Guta",
+      "en": "Guta",
+      "slug": "guta"
+    },
+    "code": {
+      "id": "TZ2004101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.044",
+      "lon": "33.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Hunyari",
+      "en": "Hunyari",
+      "slug": "hunyari"
+    },
+    "code": {
+      "id": "TZ2004051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.114",
+      "lon": "34.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igundu",
+      "en": "Igundu",
+      "slug": "igundu"
+    },
+    "code": {
+      "id": "TZ2004161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.057",
+      "lon": "33.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iramba",
+      "en": "Iramba",
+      "slug": "iramba"
+    },
+    "code": {
+      "id": "TZ2004171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.008",
+      "lon": "33.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabasa",
+      "en": "Kabasa",
+      "slug": "kabasa"
+    },
+    "code": {
+      "id": "TZ2004201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.948",
+      "lon": "33.829"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasuguti",
+      "en": "Kasuguti",
+      "slug": "kasuguti"
+    },
+    "code": {
+      "id": "TZ2004231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.107",
+      "lon": "33.608"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004281",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ketare",
+      "en": "Ketare",
+      "slug": "ketare"
+    },
+    "code": {
+      "id": "TZ2004281",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.872",
+      "lon": "34.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004133",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibara",
+      "en": "Kibara",
+      "slug": "kibara"
+    },
+    "code": {
+      "id": "TZ2004133",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.174",
+      "lon": "33.445"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisorya",
+      "en": "Kisorya",
+      "slug": "kisorya"
+    },
+    "code": {
+      "id": "TZ2004151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.113",
+      "lon": "33.23"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kunzugu",
+      "en": "Kunzugu",
+      "slug": "kunzugu"
+    },
+    "code": {
+      "id": "TZ2004081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.115",
+      "lon": "33.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mcharo",
+      "en": "Mcharo",
+      "slug": "mcharo"
+    },
+    "code": {
+      "id": "TZ2004061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.085",
+      "lon": "33.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mihingo",
+      "en": "Mihingo",
+      "slug": "mihingo"
+    },
+    "code": {
+      "id": "TZ2004031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.841",
+      "lon": "34.235"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mugeta",
+      "en": "Mugeta",
+      "slug": "mugeta"
+    },
+    "code": {
+      "id": "TZ2004041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.948",
+      "lon": "34.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namhula",
+      "en": "Namhula",
+      "slug": "namhula"
+    },
+    "code": {
+      "id": "TZ2004181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.055",
+      "lon": "33.498"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nampindi",
+      "en": "Nampindi",
+      "slug": "nampindi"
+    },
+    "code": {
+      "id": "TZ2004211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.072",
+      "lon": "33.256"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nansimo",
+      "en": "Nansimo",
+      "slug": "nansimo"
+    },
+    "code": {
+      "id": "TZ2004141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.174",
+      "lon": "33.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Neruma",
+      "en": "Neruma",
+      "slug": "neruma"
+    },
+    "code": {
+      "id": "TZ2004121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.125",
+      "lon": "33.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamang'uta",
+      "en": "Nyamang'uta",
+      "slug": "nyamanguta"
+    },
+    "code": {
+      "id": "TZ2004271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.958",
+      "lon": "34.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamuswa",
+      "en": "Nyamuswa",
+      "slug": "nyamuswa"
+    },
+    "code": {
+      "id": "TZ2004013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.894",
+      "lon": "34.034"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004263",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyasura",
+      "en": "Nyasura",
+      "slug": "nyasura"
+    },
+    "code": {
+      "id": "TZ2004263",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.988",
+      "lon": "33.862"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Salama",
+      "en": "Salama",
+      "slug": "salama"
+    },
+    "code": {
+      "id": "TZ2004021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.868",
+      "lon": "34.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sazira",
+      "en": "Sazira",
+      "slug": "sazira"
+    },
+    "code": {
+      "id": "TZ2004071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.987",
+      "lon": "33.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2004191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Wariku",
+      "en": "Wariku",
+      "slug": "wariku"
+    },
+    "code": {
+      "id": "TZ2004191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2004",
+      "level": 2,
+      "name": {
+        "local": "Bunda",
+        "en": "Bunda",
+        "slug": "bunda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2004",
+        "level": 2,
+        "name": {
+          "local": "Bunda",
+          "en": "Bunda",
+          "slug": "bunda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.93",
+      "lon": "33.787"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

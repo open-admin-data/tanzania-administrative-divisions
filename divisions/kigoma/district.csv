@@ -1,0 +1,9 @@
+id,name.local,name.en,name.slug,code.id,children_count.ward,geo.lat,geo.lon
+TZ1606,Buhigwe,Buhigwe,buhigwe,TZ1606,15,-4.477,29.986
+TZ1607,Kakonko,Kakonko,kakonko,TZ1607,11,-3.21,30.849
+TZ1602,Kasulu,Kasulu,kasulu,TZ1602,19,-4.434,30.41
+TZ1608,Kasulu Township Authority,Kasulu Township Authority,kasulu-township-authority,TZ1608,9,-4.582,30.09
+TZ1601,Kibondo,Kibondo,kibondo,TZ1601,13,-4.184,30.94
+TZ1603,Kigoma,Kigoma,kigoma,TZ1603,11,-4.701,29.794
+TZ1604,Kigoma  Urban,Kigoma  Urban,kigoma-urban,TZ1604,19,-4.894,29.66
+TZ1605,Uvinza,Uvinza,uvinza,TZ1605,14,-5.704,30.48

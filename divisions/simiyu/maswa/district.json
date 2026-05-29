@@ -1,0 +1,47 @@
+{
+  "id": "TZ2404",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Maswa",
+    "en": "Maswa",
+    "slug": "maswa"
+  },
+  "code": {
+    "id": "TZ2404",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ24",
+    "level": 1,
+    "name": {
+      "local": "Simiyu",
+      "en": "Simiyu",
+      "slug": "simiyu"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ24",
+      "level": 1,
+      "name": {
+        "local": "Simiyu",
+        "en": "Simiyu",
+        "slug": "simiyu"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 26
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-3.202",
+    "lon": "33.786"
+  },
+  "metadata": {},
+  "source": {}
+}

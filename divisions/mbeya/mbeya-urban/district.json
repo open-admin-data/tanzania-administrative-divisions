@@ -1,0 +1,47 @@
+{
+  "id": "TZ1208",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mbeya Urban",
+    "en": "Mbeya Urban",
+    "slug": "mbeya-urban"
+  },
+  "code": {
+    "id": "TZ1208",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ12",
+    "level": 1,
+    "name": {
+      "local": "Mbeya",
+      "en": "Mbeya",
+      "slug": "mbeya"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ12",
+      "level": 1,
+      "name": {
+        "local": "Mbeya",
+        "en": "Mbeya",
+        "slug": "mbeya"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 36
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.905",
+    "lon": "33.475"
+  },
+  "metadata": {},
+  "source": {}
+}

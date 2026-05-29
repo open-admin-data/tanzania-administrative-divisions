@@ -1,0 +1,1298 @@
+[
+  {
+    "id": "TZ2303201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikuba",
+      "en": "Ikuba",
+      "slug": "ikuba"
+    },
+    "code": {
+      "id": "TZ2303201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.065",
+      "lon": "31.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2303071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilela",
+      "en": "Ilela",
+      "slug": "ilela"
+    },
+    "code": {
+      "id": "TZ2303071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.871",
+      "lon": "32.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2303061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilunde",
+      "en": "Ilunde",
+      "slug": "ilunde"
+    },
+    "code": {
+      "id": "TZ2303061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.756",
+      "lon": "32.487"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2303053",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Inyonga",
+      "en": "Inyonga",
+      "slug": "inyonga"
+    },
+    "code": {
+      "id": "TZ2303053",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.284",
+      "lon": "32.252"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2303191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itenka",
+      "en": "Itenka",
+      "slug": "itenka"
+    },
+    "code": {
+      "id": "TZ2303191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.732",
+      "lon": "30.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2303181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapalala",
+      "en": "Kapalala",
+      "slug": "kapalala"
+    },
+    "code": {
+      "id": "TZ2303181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.407",
+      "lon": "31.143"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2303231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasansa",
+      "en": "Kasansa",
+      "slug": "kasansa"
+    },
+    "code": {
+      "id": "TZ2303231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.43",
+      "lon": "31.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2303011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasokola",
+      "en": "Kasokola",
+      "slug": "kasokola"
+    },
+    "code": {
+      "id": "TZ2303011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.262",
+      "lon": "31.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2303161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibaoni",
+      "en": "Kibaoni",
+      "slug": "kibaoni"
+    },
+    "code": {
+      "id": "TZ2303161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.118",
+      "lon": "31.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2303031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Litapunga",
+      "en": "Litapunga",
+      "slug": "litapunga"
+    },
+    "code": {
+      "id": "TZ2303031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.198",
+      "lon": "31.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2303171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Machimboni",
+      "en": "Machimboni",
+      "slug": "machimboni"
+    },
+    "code": {
+      "id": "TZ2303171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.724",
+      "lon": "31.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2303131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magamba",
+      "en": "Magamba",
+      "slug": "magamba"
+    },
+    "code": {
+      "id": "TZ2303131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.426",
+      "lon": "31.104"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2303221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Majimoto",
+      "en": "Majimoto",
+      "slug": "majimoto"
+    },
+    "code": {
+      "id": "TZ2303221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.244",
+      "lon": "31.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2303091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mamba",
+      "en": "Mamba",
+      "slug": "mamba"
+    },
+    "code": {
+      "id": "TZ2303091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.417",
+      "lon": "31.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2303101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbede",
+      "en": "Mbede",
+      "slug": "mbede"
+    },
+    "code": {
+      "id": "TZ2303101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.192",
+      "lon": "31.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2303041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtapenda",
+      "en": "Mtapenda",
+      "slug": "mtapenda"
+    },
+    "code": {
+      "id": "TZ2303041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.322",
+      "lon": "31.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2303211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwamapuli",
+      "en": "Mwamapuli",
+      "slug": "mwamapuli"
+    },
+    "code": {
+      "id": "TZ2303211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.147",
+      "lon": "31.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2303241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nsenkwa",
+      "en": "Nsenkwa",
+      "slug": "nsenkwa"
+    },
+    "code": {
+      "id": "TZ2303241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.806",
+      "lon": "32.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2303121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nsimbo",
+      "en": "Nsimbo",
+      "slug": "nsimbo"
+    },
+    "code": {
+      "id": "TZ2303121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.409",
+      "lon": "31.241"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2303141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sitalike",
+      "en": "Sitalike",
+      "slug": "sitalike"
+    },
+    "code": {
+      "id": "TZ2303141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.735",
+      "lon": "31.201"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2303021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ugala",
+      "en": "Ugala",
+      "slug": "ugala"
+    },
+    "code": {
+      "id": "TZ2303021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.845",
+      "lon": "31.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2303111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Urwira",
+      "en": "Urwira",
+      "slug": "urwira"
+    },
+    "code": {
+      "id": "TZ2303111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.7",
+      "lon": "31.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2303153",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Usevya",
+      "en": "Usevya",
+      "slug": "usevya"
+    },
+    "code": {
+      "id": "TZ2303153",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.154",
+      "lon": "31.266"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2303081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Utende",
+      "en": "Utende",
+      "slug": "utende"
+    },
+    "code": {
+      "id": "TZ2303081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2303",
+      "level": 2,
+      "name": {
+        "local": "Mlele",
+        "en": "Mlele",
+        "slug": "mlele"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2303",
+        "level": 2,
+        "name": {
+          "local": "Mlele",
+          "en": "Mlele",
+          "slug": "mlele"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.457",
+      "lon": "31.73"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

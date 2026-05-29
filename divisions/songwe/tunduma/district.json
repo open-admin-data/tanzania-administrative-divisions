@@ -1,0 +1,47 @@
+{
+  "id": "TZ2610",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tunduma",
+    "en": "Tunduma",
+    "slug": "tunduma"
+  },
+  "code": {
+    "id": "TZ2610",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ26",
+    "level": 1,
+    "name": {
+      "local": "Songwe",
+      "en": "Songwe",
+      "slug": "songwe"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ26",
+      "level": 1,
+      "name": {
+        "local": "Songwe",
+        "en": "Songwe",
+        "slug": "songwe"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-9.303",
+    "lon": "32.802"
+  },
+  "metadata": {},
+  "source": {}
+}

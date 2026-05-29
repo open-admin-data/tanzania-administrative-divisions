@@ -1,0 +1,488 @@
+[
+  {
+    "id": "TZ2302071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikola",
+      "en": "Ikola",
+      "slug": "ikola"
+    },
+    "code": {
+      "id": "TZ2302071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2302",
+      "level": 2,
+      "name": {
+        "local": "Mpanda",
+        "en": "Mpanda",
+        "slug": "mpanda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2302",
+        "level": 2,
+        "name": {
+          "local": "Mpanda",
+          "en": "Mpanda",
+          "slug": "mpanda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.626",
+      "lon": "30.447"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2302051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabungu",
+      "en": "Kabungu",
+      "slug": "kabungu"
+    },
+    "code": {
+      "id": "TZ2302051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2302",
+      "level": 2,
+      "name": {
+        "local": "Mpanda",
+        "en": "Mpanda",
+        "slug": "mpanda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2302",
+        "level": 2,
+        "name": {
+          "local": "Mpanda",
+          "en": "Mpanda",
+          "slug": "mpanda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.367",
+      "lon": "30.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2302091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapalamsenga",
+      "en": "Kapalamsenga",
+      "slug": "kapalamsenga"
+    },
+    "code": {
+      "id": "TZ2302091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2302",
+      "level": 2,
+      "name": {
+        "local": "Mpanda",
+        "en": "Mpanda",
+        "slug": "mpanda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2302",
+        "level": 2,
+        "name": {
+          "local": "Mpanda",
+          "en": "Mpanda",
+          "slug": "mpanda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.829",
+      "lon": "30.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2302083",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Karema",
+      "en": "Karema",
+      "slug": "karema"
+    },
+    "code": {
+      "id": "TZ2302083",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2302",
+      "level": 2,
+      "name": {
+        "local": "Mpanda",
+        "en": "Mpanda",
+        "slug": "mpanda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2302",
+        "level": 2,
+        "name": {
+          "local": "Mpanda",
+          "en": "Mpanda",
+          "slug": "mpanda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.84",
+      "lon": "30.453"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2302041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katuma",
+      "en": "Katuma",
+      "slug": "katuma"
+    },
+    "code": {
+      "id": "TZ2302041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2302",
+      "level": 2,
+      "name": {
+        "local": "Mpanda",
+        "en": "Mpanda",
+        "slug": "mpanda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2302",
+        "level": 2,
+        "name": {
+          "local": "Mpanda",
+          "en": "Mpanda",
+          "slug": "mpanda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.293",
+      "lon": "30.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2302013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mishamo",
+      "en": "Mishamo",
+      "slug": "mishamo"
+    },
+    "code": {
+      "id": "TZ2302013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2302",
+      "level": 2,
+      "name": {
+        "local": "Mpanda",
+        "en": "Mpanda",
+        "slug": "mpanda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2302",
+        "level": 2,
+        "name": {
+          "local": "Mpanda",
+          "en": "Mpanda",
+          "slug": "mpanda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.611",
+      "lon": "30.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2302021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpanda Ndogo",
+      "en": "Mpanda Ndogo",
+      "slug": "mpanda-ndogo"
+    },
+    "code": {
+      "id": "TZ2302021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2302",
+      "level": 2,
+      "name": {
+        "local": "Mpanda",
+        "en": "Mpanda",
+        "slug": "mpanda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2302",
+        "level": 2,
+        "name": {
+          "local": "Mpanda",
+          "en": "Mpanda",
+          "slug": "mpanda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.969",
+      "lon": "30.794"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2302031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwese",
+      "en": "Mwese",
+      "slug": "mwese"
+    },
+    "code": {
+      "id": "TZ2302031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2302",
+      "level": 2,
+      "name": {
+        "local": "Mpanda",
+        "en": "Mpanda",
+        "slug": "mpanda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2302",
+        "level": 2,
+        "name": {
+          "local": "Mpanda",
+          "en": "Mpanda",
+          "slug": "mpanda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.09",
+      "lon": "30.337"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2302061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sibwesa",
+      "en": "Sibwesa",
+      "slug": "sibwesa"
+    },
+    "code": {
+      "id": "TZ2302061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2302",
+      "level": 2,
+      "name": {
+        "local": "Mpanda",
+        "en": "Mpanda",
+        "slug": "mpanda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ23",
+        "level": 1,
+        "name": {
+          "local": "Katavi",
+          "en": "Katavi",
+          "slug": "katavi"
+        }
+      },
+      {
+        "id": "TZ2302",
+        "level": 2,
+        "name": {
+          "local": "Mpanda",
+          "en": "Mpanda",
+          "slug": "mpanda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.679",
+      "lon": "30.768"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

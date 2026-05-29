@@ -1,0 +1,192 @@
+# Katavi — Tanzania Administrative Divisions
+
+> 3 districts, 42 wards
+> Code: TZ23
+> Coordinates: -6.373, 31.331
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Mlele
+
+Code: TZ2303, Coordinates: -6.61, 31.843
+Wards: 24
+
+#### Ikuba
+
+Code: TZ2303201, Coordinates: -7.065, 31.272
+
+#### Ilela
+
+Code: TZ2303071, Coordinates: -6.871, 32.116
+
+#### Ilunde
+
+Code: TZ2303061, Coordinates: -6.756, 32.487
+
+#### Inyonga
+
+Code: TZ2303053, Coordinates: -6.284, 32.252
+
+#### Itenka
+
+Code: TZ2303191, Coordinates: -6.732, 30.999
+
+#### Kapalala
+
+Code: TZ2303181, Coordinates: -6.407, 31.143
+
+#### Kasansa
+
+Code: TZ2303231, Coordinates: -7.43, 31.42
+
+#### Kasokola
+
+Code: TZ2303011, Coordinates: -6.262, 31.091
+
+#### Kibaoni
+
+Code: TZ2303161, Coordinates: -7.118, 31.099
+
+#### Litapunga
+
+Code: TZ2303031, Coordinates: -6.198, 31.239
+
+#### Machimboni
+
+Code: TZ2303171, Coordinates: -6.724, 31.077
+
+#### Magamba
+
+Code: TZ2303131, Coordinates: -6.426, 31.104
+
+#### Majimoto
+
+Code: TZ2303221, Coordinates: -7.244, 31.852
+
+#### Mamba
+
+Code: TZ2303091, Coordinates: -7.417, 31.569
+
+#### Mbede
+
+Code: TZ2303101, Coordinates: -7.192, 31.353
+
+#### Mtapenda
+
+Code: TZ2303041, Coordinates: -6.322, 31.162
+
+#### Mwamapuli
+
+Code: TZ2303211, Coordinates: -7.147, 31.431
+
+#### Nsenkwa
+
+Code: TZ2303241, Coordinates: -6.806, 32.02
+
+#### Nsimbo
+
+Code: TZ2303121, Coordinates: -6.409, 31.241
+
+#### Sitalike
+
+Code: TZ2303141, Coordinates: -6.735, 31.201
+
+#### Ugala
+
+Code: TZ2303021, Coordinates: -5.845, 31.228
+
+#### Urwira
+
+Code: TZ2303111, Coordinates: -6.7, 31.438
+
+#### Usevya
+
+Code: TZ2303153, Coordinates: -7.154, 31.266
+
+#### Utende
+
+Code: TZ2303081, Coordinates: -6.457, 31.73
+
+### Mpanda
+
+Code: TZ2302, Coordinates: -6.035, 30.545
+Wards: 9
+
+#### Ikola
+
+Code: TZ2302071, Coordinates: -6.626, 30.447
+
+#### Kabungu
+
+Code: TZ2302051, Coordinates: -6.367, 30.883
+
+#### Kapalamsenga
+
+Code: TZ2302091, Coordinates: -6.829, 30.567
+
+#### Karema
+
+Code: TZ2302083, Coordinates: -6.84, 30.453
+
+#### Katuma
+
+Code: TZ2302041, Coordinates: -6.293, 30.672
+
+#### Mishamo
+
+Code: TZ2302013, Coordinates: -5.611, 30.545
+
+#### Mpanda Ndogo
+
+Code: TZ2302021, Coordinates: -5.969, 30.794
+
+#### Mwese
+
+Code: TZ2302031, Coordinates: -6.09, 30.337
+
+#### Sibwesa
+
+Code: TZ2302061, Coordinates: -6.679, 30.768
+
+### Mpanda Urban
+
+Code: TZ2301, Coordinates: -6.409, 30.989
+Wards: 9
+
+#### Ilembo
+
+Code: TZ2301092, Coordinates: -6.384, 31.075
+
+#### Kakese
+
+Code: TZ2301011, Coordinates: -6.437, 30.942
+
+#### Kashaulili
+
+Code: TZ2301052, Coordinates: -6.343, 31.071
+
+#### Kawajense
+
+Code: TZ2301072, Coordinates: -6.308, 31.098
+
+#### Makanyagio
+
+Code: TZ2301042, Coordinates: -6.34, 31.064
+
+#### Misunkumilo
+
+Code: TZ2301022, Coordinates: -6.353, 31.033
+
+#### Mpanda Hotel
+
+Code: TZ2301062, Coordinates: -6.352, 31.061
+
+#### Nsemulwa
+
+Code: TZ2301082, Coordinates: -6.347, 31.1
+
+#### Shanwe
+
+Code: TZ2301032, Coordinates: -6.317, 31.065
+

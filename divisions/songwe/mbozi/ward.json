@@ -1,0 +1,974 @@
+[
+  {
+    "id": "TZ2606021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bara",
+      "en": "Bara",
+      "slug": "bara"
+    },
+    "code": {
+      "id": "TZ2606021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2606",
+      "level": 2,
+      "name": {
+        "local": "Mbozi",
+        "en": "Mbozi",
+        "slug": "mbozi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2606",
+        "level": 2,
+        "name": {
+          "local": "Mbozi",
+          "en": "Mbozi",
+          "slug": "mbozi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.754",
+      "lon": "32.803"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2606131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Halungu",
+      "en": "Halungu",
+      "slug": "halungu"
+    },
+    "code": {
+      "id": "TZ2606131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2606",
+      "level": 2,
+      "name": {
+        "local": "Mbozi",
+        "en": "Mbozi",
+        "slug": "mbozi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2606",
+        "level": 2,
+        "name": {
+          "local": "Mbozi",
+          "en": "Mbozi",
+          "slug": "mbozi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.93",
+      "lon": "32.797"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2606121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igamba",
+      "en": "Igamba",
+      "slug": "igamba"
+    },
+    "code": {
+      "id": "TZ2606121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2606",
+      "level": 2,
+      "name": {
+        "local": "Mbozi",
+        "en": "Mbozi",
+        "slug": "mbozi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2606",
+        "level": 2,
+        "name": {
+          "local": "Mbozi",
+          "en": "Mbozi",
+          "slug": "mbozi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.96",
+      "lon": "32.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2606011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ihanda",
+      "en": "Ihanda",
+      "slug": "ihanda"
+    },
+    "code": {
+      "id": "TZ2606011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2606",
+      "level": 2,
+      "name": {
+        "local": "Mbozi",
+        "en": "Mbozi",
+        "slug": "mbozi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2606",
+        "level": 2,
+        "name": {
+          "local": "Mbozi",
+          "en": "Mbozi",
+          "slug": "mbozi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.134",
+      "lon": "32.835"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2606161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ipunga",
+      "en": "Ipunga",
+      "slug": "ipunga"
+    },
+    "code": {
+      "id": "TZ2606161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2606",
+      "level": 2,
+      "name": {
+        "local": "Mbozi",
+        "en": "Mbozi",
+        "slug": "mbozi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2606",
+        "level": 2,
+        "name": {
+          "local": "Mbozi",
+          "en": "Mbozi",
+          "slug": "mbozi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.109",
+      "lon": "32.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2606171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isandula",
+      "en": "Isandula",
+      "slug": "isandula"
+    },
+    "code": {
+      "id": "TZ2606171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2606",
+      "level": 2,
+      "name": {
+        "local": "Mbozi",
+        "en": "Mbozi",
+        "slug": "mbozi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2606",
+        "level": 2,
+        "name": {
+          "local": "Mbozi",
+          "en": "Mbozi",
+          "slug": "mbozi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.211",
+      "lon": "32.879"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2606061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isansa",
+      "en": "Isansa",
+      "slug": "isansa"
+    },
+    "code": {
+      "id": "TZ2606061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2606",
+      "level": 2,
+      "name": {
+        "local": "Mbozi",
+        "en": "Mbozi",
+        "slug": "mbozi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2606",
+        "level": 2,
+        "name": {
+          "local": "Mbozi",
+          "en": "Mbozi",
+          "slug": "mbozi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.819",
+      "lon": "32.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2606051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itaka",
+      "en": "Itaka",
+      "slug": "itaka"
+    },
+    "code": {
+      "id": "TZ2606051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2606",
+      "level": 2,
+      "name": {
+        "local": "Mbozi",
+        "en": "Mbozi",
+        "slug": "mbozi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2606",
+        "level": 2,
+        "name": {
+          "local": "Mbozi",
+          "en": "Mbozi",
+          "slug": "mbozi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.892",
+      "lon": "32.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2606081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iyula",
+      "en": "Iyula",
+      "slug": "iyula"
+    },
+    "code": {
+      "id": "TZ2606081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2606",
+      "level": 2,
+      "name": {
+        "local": "Mbozi",
+        "en": "Mbozi",
+        "slug": "mbozi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2606",
+        "level": 2,
+        "name": {
+          "local": "Mbozi",
+          "en": "Mbozi",
+          "slug": "mbozi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.082",
+      "lon": "33.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2606101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mlangali",
+      "en": "Mlangali",
+      "slug": "mlangali"
+    },
+    "code": {
+      "id": "TZ2606101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2606",
+      "level": 2,
+      "name": {
+        "local": "Mbozi",
+        "en": "Mbozi",
+        "slug": "mbozi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2606",
+        "level": 2,
+        "name": {
+          "local": "Mbozi",
+          "en": "Mbozi",
+          "slug": "mbozi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.107",
+      "lon": "33.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2606153",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mlowo",
+      "en": "Mlowo",
+      "slug": "mlowo"
+    },
+    "code": {
+      "id": "TZ2606153",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2606",
+      "level": 2,
+      "name": {
+        "local": "Mbozi",
+        "en": "Mbozi",
+        "slug": "mbozi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2606",
+        "level": 2,
+        "name": {
+          "local": "Mbozi",
+          "en": "Mbozi",
+          "slug": "mbozi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.052",
+      "lon": "32.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2606141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msia",
+      "en": "Msia",
+      "slug": "msia"
+    },
+    "code": {
+      "id": "TZ2606141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2606",
+      "level": 2,
+      "name": {
+        "local": "Mbozi",
+        "en": "Mbozi",
+        "slug": "mbozi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2606",
+        "level": 2,
+        "name": {
+          "local": "Mbozi",
+          "en": "Mbozi",
+          "slug": "mbozi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.019",
+      "lon": "32.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2606111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Myovizi",
+      "en": "Myovizi",
+      "slug": "myovizi"
+    },
+    "code": {
+      "id": "TZ2606111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2606",
+      "level": 2,
+      "name": {
+        "local": "Mbozi",
+        "en": "Mbozi",
+        "slug": "mbozi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2606",
+        "level": 2,
+        "name": {
+          "local": "Mbozi",
+          "en": "Mbozi",
+          "slug": "mbozi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.98",
+      "lon": "33.056"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2606041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nambinzo",
+      "en": "Nambinzo",
+      "slug": "nambinzo"
+    },
+    "code": {
+      "id": "TZ2606041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2606",
+      "level": 2,
+      "name": {
+        "local": "Mbozi",
+        "en": "Mbozi",
+        "slug": "mbozi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2606",
+        "level": 2,
+        "name": {
+          "local": "Mbozi",
+          "en": "Mbozi",
+          "slug": "mbozi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.732",
+      "lon": "32.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2606031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nanyala",
+      "en": "Nanyala",
+      "slug": "nanyala"
+    },
+    "code": {
+      "id": "TZ2606031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2606",
+      "level": 2,
+      "name": {
+        "local": "Mbozi",
+        "en": "Mbozi",
+        "slug": "mbozi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2606",
+        "level": 2,
+        "name": {
+          "local": "Mbozi",
+          "en": "Mbozi",
+          "slug": "mbozi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.895",
+      "lon": "33.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2606091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyambili",
+      "en": "Nyambili",
+      "slug": "nyambili"
+    },
+    "code": {
+      "id": "TZ2606091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2606",
+      "level": 2,
+      "name": {
+        "local": "Mbozi",
+        "en": "Mbozi",
+        "slug": "mbozi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2606",
+        "level": 2,
+        "name": {
+          "local": "Mbozi",
+          "en": "Mbozi",
+          "slug": "mbozi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.229",
+      "lon": "33.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2606071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ruanda",
+      "en": "Ruanda",
+      "slug": "ruanda"
+    },
+    "code": {
+      "id": "TZ2606071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2606",
+      "level": 2,
+      "name": {
+        "local": "Mbozi",
+        "en": "Mbozi",
+        "slug": "mbozi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2606",
+        "level": 2,
+        "name": {
+          "local": "Mbozi",
+          "en": "Mbozi",
+          "slug": "mbozi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.991",
+      "lon": "33.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2606182",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Vwawa",
+      "en": "Vwawa",
+      "slug": "vwawa"
+    },
+    "code": {
+      "id": "TZ2606182",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2606",
+      "level": 2,
+      "name": {
+        "local": "Mbozi",
+        "en": "Mbozi",
+        "slug": "mbozi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2606",
+        "level": 2,
+        "name": {
+          "local": "Mbozi",
+          "en": "Mbozi",
+          "slug": "mbozi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.118",
+      "lon": "32.946"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

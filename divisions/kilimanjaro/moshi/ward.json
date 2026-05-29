@@ -1,0 +1,1676 @@
+[
+  {
+    "id": "TZ0304221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Arusha Chini",
+      "en": "Arusha Chini",
+      "slug": "arusha-chini"
+    },
+    "code": {
+      "id": "TZ0304221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.513",
+      "lon": "37.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kahe",
+      "en": "Kahe",
+      "slug": "kahe"
+    },
+    "code": {
+      "id": "TZ0304121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.51",
+      "lon": "37.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kahe Mashariki",
+      "en": "Kahe Mashariki",
+      "slug": "kahe-mashariki"
+    },
+    "code": {
+      "id": "TZ0304131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.482",
+      "lon": "37.509"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibosho Kati",
+      "en": "Kibosho Kati",
+      "slug": "kibosho-kati"
+    },
+    "code": {
+      "id": "TZ0304241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.186",
+      "lon": "37.322"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibosho Magharibi",
+      "en": "Kibosho Magharibi",
+      "slug": "kibosho-magharibi"
+    },
+    "code": {
+      "id": "TZ0304251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.196",
+      "lon": "37.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibosho Mashariki",
+      "en": "Kibosho Mashariki",
+      "slug": "kibosho-mashariki"
+    },
+    "code": {
+      "id": "TZ0304231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.208",
+      "lon": "37.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilema Kaskazini",
+      "en": "Kilema Kaskazini",
+      "slug": "kilema-kaskazini"
+    },
+    "code": {
+      "id": "TZ0304081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.264",
+      "lon": "37.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304311",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilema Kati",
+      "en": "Kilema Kati",
+      "slug": "kilema-kati"
+    },
+    "code": {
+      "id": "TZ0304311",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.293",
+      "lon": "37.492"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilema Kusini",
+      "en": "Kilema Kusini",
+      "slug": "kilema-kusini"
+    },
+    "code": {
+      "id": "TZ0304091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.366",
+      "lon": "37.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304301",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kimochi",
+      "en": "Kimochi",
+      "slug": "kimochi"
+    },
+    "code": {
+      "id": "TZ0304301",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.316",
+      "lon": "37.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kindi",
+      "en": "Kindi",
+      "slug": "kindi"
+    },
+    "code": {
+      "id": "TZ0304261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.321",
+      "lon": "37.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304281",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kirima",
+      "en": "Kirima",
+      "slug": "kirima"
+    },
+    "code": {
+      "id": "TZ0304281",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.28",
+      "lon": "37.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "KiruaVunjo Kusini",
+      "en": "KiruaVunjo Kusini",
+      "slug": "kiruavunjo-kusini"
+    },
+    "code": {
+      "id": "TZ0304271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.376",
+      "lon": "37.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "KiruaVunjo Magharibi",
+      "en": "KiruaVunjo Magharibi",
+      "slug": "kiruavunjo-magharibi"
+    },
+    "code": {
+      "id": "TZ0304111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.286",
+      "lon": "37.456"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "KiruaVunjo Mashariki",
+      "en": "KiruaVunjo Mashariki",
+      "slug": "kiruavunjo-mashariki"
+    },
+    "code": {
+      "id": "TZ0304101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.34",
+      "lon": "37.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mabogini",
+      "en": "Mabogini",
+      "slug": "mabogini"
+    },
+    "code": {
+      "id": "TZ0304211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.451",
+      "lon": "37.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304073",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makuyuni",
+      "en": "Makuyuni",
+      "slug": "makuyuni"
+    },
+    "code": {
+      "id": "TZ0304073",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.398",
+      "lon": "37.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mamba Kaskazini",
+      "en": "Mamba Kaskazini",
+      "slug": "mamba-kaskazini"
+    },
+    "code": {
+      "id": "TZ0304031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.263",
+      "lon": "37.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mamba Kusini",
+      "en": "Mamba Kusini",
+      "slug": "mamba-kusini"
+    },
+    "code": {
+      "id": "TZ0304041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.306",
+      "lon": "37.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Marangu Magharibi",
+      "en": "Marangu Magharibi",
+      "slug": "marangu-magharibi"
+    },
+    "code": {
+      "id": "TZ0304061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.262",
+      "lon": "37.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Marangu Mashariki",
+      "en": "Marangu Mashariki",
+      "slug": "marangu-mashariki"
+    },
+    "code": {
+      "id": "TZ0304051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.29",
+      "lon": "37.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbokomu",
+      "en": "Mbokomu",
+      "slug": "mbokomu"
+    },
+    "code": {
+      "id": "TZ0304161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.278",
+      "lon": "37.394"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwika Kusini",
+      "en": "Mwika Kusini",
+      "slug": "mwika-kusini"
+    },
+    "code": {
+      "id": "TZ0304011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.327",
+      "lon": "37.579"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "MwikaKaskazini",
+      "en": "MwikaKaskazini",
+      "slug": "mwikakaskazini"
+    },
+    "code": {
+      "id": "TZ0304021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.262",
+      "lon": "37.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304291",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Okaoni",
+      "en": "Okaoni",
+      "slug": "okaoni"
+    },
+    "code": {
+      "id": "TZ0304291",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.183",
+      "lon": "37.308"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Old Moshi Magharibi",
+      "en": "Old Moshi Magharibi",
+      "slug": "old-moshi-magharibi"
+    },
+    "code": {
+      "id": "TZ0304151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.355",
+      "lon": "37.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Old Moshi Mashariki",
+      "en": "Old Moshi Mashariki",
+      "slug": "old-moshi-mashariki"
+    },
+    "code": {
+      "id": "TZ0304141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.282",
+      "lon": "37.409"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uru Kaskazini",
+      "en": "Uru Kaskazini",
+      "slug": "uru-kaskazini"
+    },
+    "code": {
+      "id": "TZ0304201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.212",
+      "lon": "37.369"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uru Kusini",
+      "en": "Uru Kusini",
+      "slug": "uru-kusini"
+    },
+    "code": {
+      "id": "TZ0304191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.285",
+      "lon": "37.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uru Mashariki",
+      "en": "Uru Mashariki",
+      "slug": "uru-mashariki"
+    },
+    "code": {
+      "id": "TZ0304171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.263",
+      "lon": "37.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0304181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uru Shimbwe",
+      "en": "Uru Shimbwe",
+      "slug": "uru-shimbwe"
+    },
+    "code": {
+      "id": "TZ0304181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0304",
+      "level": 2,
+      "name": {
+        "local": "Moshi",
+        "en": "Moshi",
+        "slug": "moshi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0304",
+        "level": 2,
+        "name": {
+          "local": "Moshi",
+          "en": "Moshi",
+          "slug": "moshi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.237",
+      "lon": "37.385"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

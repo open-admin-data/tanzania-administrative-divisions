@@ -1,0 +1,704 @@
+[
+  {
+    "id": "TZ2609011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilulumo",
+      "en": "Chilulumo",
+      "slug": "chilulumo"
+    },
+    "code": {
+      "id": "TZ2609011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2609",
+      "level": 2,
+      "name": {
+        "local": "Momba",
+        "en": "Momba",
+        "slug": "momba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2609",
+        "level": 2,
+        "name": {
+          "local": "Momba",
+          "en": "Momba",
+          "slug": "momba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.686",
+      "lon": "32.384"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2609061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chitete",
+      "en": "Chitete",
+      "slug": "chitete"
+    },
+    "code": {
+      "id": "TZ2609061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2609",
+      "level": 2,
+      "name": {
+        "local": "Momba",
+        "en": "Momba",
+        "slug": "momba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2609",
+        "level": 2,
+        "name": {
+          "local": "Momba",
+          "en": "Momba",
+          "slug": "momba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.793",
+      "lon": "32.501"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2609083",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chiwezi",
+      "en": "Chiwezi",
+      "slug": "chiwezi"
+    },
+    "code": {
+      "id": "TZ2609083",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2609",
+      "level": 2,
+      "name": {
+        "local": "Momba",
+        "en": "Momba",
+        "slug": "momba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2609",
+        "level": 2,
+        "name": {
+          "local": "Momba",
+          "en": "Momba",
+          "slug": "momba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.183",
+      "lon": "32.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2609031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ivuna",
+      "en": "Ivuna",
+      "slug": "ivuna"
+    },
+    "code": {
+      "id": "TZ2609031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2609",
+      "level": 2,
+      "name": {
+        "local": "Momba",
+        "en": "Momba",
+        "slug": "momba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2609",
+        "level": 2,
+        "name": {
+          "local": "Momba",
+          "en": "Momba",
+          "slug": "momba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.458",
+      "lon": "32.528"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2609021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamsamba",
+      "en": "Kamsamba",
+      "slug": "kamsamba"
+    },
+    "code": {
+      "id": "TZ2609021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2609",
+      "level": 2,
+      "name": {
+        "local": "Momba",
+        "en": "Momba",
+        "slug": "momba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2609",
+        "level": 2,
+        "name": {
+          "local": "Momba",
+          "en": "Momba",
+          "slug": "momba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.368",
+      "lon": "32.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2609111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapele",
+      "en": "Kapele",
+      "slug": "kapele"
+    },
+    "code": {
+      "id": "TZ2609111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2609",
+      "level": 2,
+      "name": {
+        "local": "Momba",
+        "en": "Momba",
+        "slug": "momba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2609",
+        "level": 2,
+        "name": {
+          "local": "Momba",
+          "en": "Momba",
+          "slug": "momba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.97",
+      "lon": "32.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2609051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkulwe",
+      "en": "Mkulwe",
+      "slug": "mkulwe"
+    },
+    "code": {
+      "id": "TZ2609051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2609",
+      "level": 2,
+      "name": {
+        "local": "Momba",
+        "en": "Momba",
+        "slug": "momba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2609",
+        "level": 2,
+        "name": {
+          "local": "Momba",
+          "en": "Momba",
+          "slug": "momba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.572",
+      "lon": "32.344"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2609041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpapa",
+      "en": "Mpapa",
+      "slug": "mpapa"
+    },
+    "code": {
+      "id": "TZ2609041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2609",
+      "level": 2,
+      "name": {
+        "local": "Momba",
+        "en": "Momba",
+        "slug": "momba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2609",
+        "level": 2,
+        "name": {
+          "local": "Momba",
+          "en": "Momba",
+          "slug": "momba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.416",
+      "lon": "32.391"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2609071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msangano",
+      "en": "Msangano",
+      "slug": "msangano"
+    },
+    "code": {
+      "id": "TZ2609071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2609",
+      "level": 2,
+      "name": {
+        "local": "Momba",
+        "en": "Momba",
+        "slug": "momba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2609",
+        "level": 2,
+        "name": {
+          "local": "Momba",
+          "en": "Momba",
+          "slug": "momba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.978",
+      "lon": "32.578"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2609131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Myunga",
+      "en": "Myunga",
+      "slug": "myunga"
+    },
+    "code": {
+      "id": "TZ2609131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2609",
+      "level": 2,
+      "name": {
+        "local": "Momba",
+        "en": "Momba",
+        "slug": "momba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2609",
+        "level": 2,
+        "name": {
+          "local": "Momba",
+          "en": "Momba",
+          "slug": "momba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.86",
+      "lon": "32.285"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2609101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndalembo",
+      "en": "Ndalembo",
+      "slug": "ndalembo"
+    },
+    "code": {
+      "id": "TZ2609101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2609",
+      "level": 2,
+      "name": {
+        "local": "Momba",
+        "en": "Momba",
+        "slug": "momba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2609",
+        "level": 2,
+        "name": {
+          "local": "Momba",
+          "en": "Momba",
+          "slug": "momba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.964",
+      "lon": "32.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2609091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkangamo",
+      "en": "Nkangamo",
+      "slug": "nkangamo"
+    },
+    "code": {
+      "id": "TZ2609091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2609",
+      "level": 2,
+      "name": {
+        "local": "Momba",
+        "en": "Momba",
+        "slug": "momba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2609",
+        "level": 2,
+        "name": {
+          "local": "Momba",
+          "en": "Momba",
+          "slug": "momba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.188",
+      "lon": "32.605"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2609121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nzoka",
+      "en": "Nzoka",
+      "slug": "nzoka"
+    },
+    "code": {
+      "id": "TZ2609121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2609",
+      "level": 2,
+      "name": {
+        "local": "Momba",
+        "en": "Momba",
+        "slug": "momba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      },
+      {
+        "id": "TZ2609",
+        "level": 2,
+        "name": {
+          "local": "Momba",
+          "en": "Momba",
+          "slug": "momba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.753",
+      "lon": "32.167"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

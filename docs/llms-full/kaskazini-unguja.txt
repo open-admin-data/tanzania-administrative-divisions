@@ -1,0 +1,279 @@
+# Kaskazini Unguja — Tanzania Administrative Divisions
+
+> 2 districts, 65 wards
+> Code: TZ51
+> Coordinates: -5.881, 39.291
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Kaskazini A
+
+Code: TZ5101, Coordinates: -5.856, 39.299
+Wards: 36
+
+#### Bandamaji
+
+Code: TZ5101261, Coordinates: -5.955, 39.296
+
+#### Bwereu
+
+Code: TZ5101351, Coordinates: -5.813, 39.305
+
+#### Chaani Kubwa
+
+Code: TZ5101241, Coordinates: -5.942, 39.31
+
+#### Chaani Masingini
+
+Code: TZ5101221, Coordinates: -5.925, 39.299
+
+#### Chutama
+
+Code: TZ5101291, Coordinates: -5.896, 39.294
+
+#### Fukuchani
+
+Code: TZ5101121, Coordinates: -5.828, 39.301
+
+#### Gamba
+
+Code: TZ5101203, Coordinates: -5.906, 39.304
+
+#### Jongowe
+
+Code: TZ5101061, Coordinates: -5.85, 39.225
+
+#### Kandwi
+
+Code: TZ5101281, Coordinates: -5.933, 39.335
+
+#### Kibeni
+
+Code: TZ5101081, Coordinates: -5.872, 39.298
+
+#### Kidombo
+
+Code: TZ5101341, Coordinates: -5.883, 39.302
+
+#### Kidoti
+
+Code: TZ5101131, Coordinates: -5.801, 39.325
+
+#### Kigomani
+
+Code: TZ5101361, Coordinates: -5.849, 39.34
+
+#### Kigunda
+
+Code: TZ5101151, Coordinates: -5.775, 39.298
+
+#### Kijini
+
+Code: TZ5101181, Coordinates: -5.842, 39.342
+
+#### Kikobweni
+
+Code: TZ5101251, Coordinates: -5.951, 39.315
+
+#### Kilimani
+
+Code: TZ5101321, Coordinates: -5.789, 39.324
+
+#### Kilindi
+
+Code: TZ5101311, Coordinates: -5.759, 39.316
+
+#### Kinyasini
+
+Code: TZ5101271, Coordinates: -5.966, 39.315
+
+#### Kisongoni
+
+Code: TZ5101301, Coordinates: -5.982, 39.309
+
+#### Kivunge
+
+Code: TZ5101041, Coordinates: -5.879, 39.282
+
+#### Matemwe
+
+Code: TZ5101171, Coordinates: -5.888, 39.331
+
+#### Mcheza Shauri
+
+Code: TZ5101231, Coordinates: -5.933, 39.307
+
+#### Mkokotoni
+
+Code: TZ5101013, Coordinates: -5.881, 39.263
+
+#### Mkwajuni
+
+Code: TZ5101071, Coordinates: -5.885, 39.286
+
+#### Moga
+
+Code: TZ5101211, Coordinates: -5.907, 39.289
+
+#### Mto wa Pwani
+
+Code: TZ5101021, Coordinates: -5.886, 39.244
+
+#### Muwange
+
+Code: TZ5101091, Coordinates: -5.865, 39.286
+
+#### Nungwi
+
+Code: TZ5101162, Coordinates: -5.734, 39.306
+
+#### Pale
+
+Code: TZ5101031, Coordinates: -5.896, 39.254
+
+#### Pitanazako
+
+Code: TZ5101101, Coordinates: -5.871, 39.278
+
+#### Potowa
+
+Code: TZ5101111, Coordinates: -5.85, 39.287
+
+#### Pwani Mchangani
+
+Code: TZ5101191, Coordinates: -5.928, 39.355
+
+#### Tazari
+
+Code: TZ5101141, Coordinates: -5.78, 39.322
+
+#### Tumbatu Gomani
+
+Code: TZ5101051, Coordinates: -5.789, 39.229
+
+#### Uvivini
+
+Code: TZ5101331, Coordinates: -5.83, 39.224
+
+### Kaskazini B
+
+Code: TZ5102, Coordinates: -5.966, 39.291
+Wards: 29
+
+#### Donge  Mchangani
+
+Code: TZ5102061, Coordinates: -5.926, 39.228
+
+#### Donge Karange
+
+Code: TZ5102141, Coordinates: -5.961, 39.275
+
+#### Donge Kipange
+
+Code: TZ5102161, Coordinates: -5.911, 39.26
+
+#### Donge Mbiji
+
+Code: TZ5102151, Coordinates: -5.954, 39.246
+
+#### Donge Mtambile
+
+Code: TZ5102121, Coordinates: -5.927, 39.253
+
+#### Donge Vijibweni
+
+Code: TZ5102171, Coordinates: -5.941, 39.266
+
+#### Fujoni
+
+Code: TZ5102041, Coordinates: -6.011, 39.203
+
+#### Kidanzini
+
+Code: TZ5102251, Coordinates: -5.981, 39.206
+
+#### Kilombero
+
+Code: TZ5102211, Coordinates: -6.022, 39.33
+
+#### Kinduni
+
+Code: TZ5102131, Coordinates: -5.987, 39.27
+
+#### Kiomba Mvua
+
+Code: TZ5102051, Coordinates: -6.026, 39.208
+
+#### Kitope
+
+Code: TZ5102091, Coordinates: -6.02, 39.26
+
+#### Kiwengwa
+
+Code: TZ5102191, Coordinates: -5.988, 39.375
+
+#### Mafufuni
+
+Code: TZ5102271, Coordinates: -5.923, 39.215
+
+#### Mahonda
+
+Code: TZ5102103, Coordinates: -5.998, 39.243
+
+#### Makoba
+
+Code: TZ5102021, Coordinates: -5.953, 39.21
+
+#### Mangapwani
+
+Code: TZ5102031, Coordinates: -5.993, 39.2
+
+#### Matetema
+
+Code: TZ5102241, Coordinates: -6.018, 39.235
+
+#### Mbaleni
+
+Code: TZ5102261, Coordinates: -6.02, 39.279
+
+#### Mgambo
+
+Code: TZ5102221, Coordinates: -5.988, 39.29
+
+#### Misufini
+
+Code: TZ5102011, Coordinates: -5.964, 39.209
+
+#### Mkadini
+
+Code: TZ5102071, Coordinates: -6.032, 39.228
+
+#### Mkataleni
+
+Code: TZ5102283, Coordinates: -5.981, 39.24
+
+#### Mnyimbi
+
+Code: TZ5102111, Coordinates: -5.97, 39.245
+
+#### Muwanda
+
+Code: TZ5102231, Coordinates: -5.906, 39.226
+
+#### Njia ya Mtoni
+
+Code: TZ5102291, Coordinates: -5.928, 39.271
+
+#### Pangeni
+
+Code: TZ5102201, Coordinates: -6.002, 39.318
+
+#### Upenja
+
+Code: TZ5102181, Coordinates: -5.981, 39.335
+
+#### Zingwe Zingwe
+
+Code: TZ5102081, Coordinates: -6.007, 39.224
+

@@ -1,0 +1,331 @@
+[
+  {
+    "id": "TZ1402",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Igunga",
+      "en": "Igunga",
+      "slug": "igunga"
+    },
+    "code": {
+      "id": "TZ1402",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ14",
+      "level": 1,
+      "name": {
+        "local": "Tabora",
+        "en": "Tabora",
+        "slug": "tabora"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 26
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.378",
+      "lon": "33.758"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1407",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kaliua",
+      "en": "Kaliua",
+      "slug": "kaliua"
+    },
+    "code": {
+      "id": "TZ1407",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ14",
+      "level": 1,
+      "name": {
+        "local": "Tabora",
+        "en": "Tabora",
+        "slug": "tabora"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.945",
+      "lon": "31.766"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1401",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nzega",
+      "en": "Nzega",
+      "slug": "nzega"
+    },
+    "code": {
+      "id": "TZ1401",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ14",
+      "level": 1,
+      "name": {
+        "local": "Tabora",
+        "en": "Tabora",
+        "slug": "tabora"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 37
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.4",
+      "lon": "32.977"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1405",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sikonge",
+      "en": "Sikonge",
+      "slug": "sikonge"
+    },
+    "code": {
+      "id": "TZ1405",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ14",
+      "level": 1,
+      "name": {
+        "local": "Tabora",
+        "en": "Tabora",
+        "slug": "tabora"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.086",
+      "lon": "33.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1406",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tabora Urban",
+      "en": "Tabora Urban",
+      "slug": "tabora-urban"
+    },
+    "code": {
+      "id": "TZ1406",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ14",
+      "level": 1,
+      "name": {
+        "local": "Tabora",
+        "en": "Tabora",
+        "slug": "tabora"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 25
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.941",
+      "lon": "32.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1404",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Urambo",
+      "en": "Urambo",
+      "slug": "urambo"
+    },
+    "code": {
+      "id": "TZ1404",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ14",
+      "level": 1,
+      "name": {
+        "local": "Tabora",
+        "en": "Tabora",
+        "slug": "tabora"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.233",
+      "lon": "32.167"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uyui",
+      "en": "Uyui",
+      "slug": "uyui"
+    },
+    "code": {
+      "id": "TZ1403",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ14",
+      "level": 1,
+      "name": {
+        "local": "Tabora",
+        "en": "Tabora",
+        "slug": "tabora"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 24
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.94",
+      "lon": "33.219"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

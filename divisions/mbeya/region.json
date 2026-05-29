@@ -1,0 +1,30 @@
+{
+  "id": "TZ12",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Mbeya",
+    "en": "Mbeya",
+    "slug": "mbeya"
+  },
+  "code": {
+    "id": "TZ12",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 6,
+    "ward": 154
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.292",
+    "lon": "33.931"
+  },
+  "metadata": {},
+  "source": {}
+}

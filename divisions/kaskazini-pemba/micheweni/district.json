@@ -1,0 +1,47 @@
+{
+  "id": "TZ5402",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Micheweni",
+    "en": "Micheweni",
+    "slug": "micheweni"
+  },
+  "code": {
+    "id": "TZ5402",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ54",
+    "level": 1,
+    "name": {
+      "local": "Kaskazini Pemba",
+      "en": "Kaskazini Pemba",
+      "slug": "kaskazini-pemba"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ54",
+      "level": 1,
+      "name": {
+        "local": "Kaskazini Pemba",
+        "en": "Kaskazini Pemba",
+        "slug": "kaskazini-pemba"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 27
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-4.957",
+    "lon": "39.775"
+  },
+  "metadata": {},
+  "source": {}
+}

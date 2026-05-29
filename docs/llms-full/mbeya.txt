@@ -1,0 +1,655 @@
+# Mbeya — Tanzania Administrative Divisions
+
+> 6 districts, 154 wards
+> Code: TZ12
+> Coordinates: -8.292, 33.931
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Chunya
+
+Code: TZ1201, Coordinates: -7.806, 33.582
+Wards: 16
+
+#### Chalangwa
+
+Code: TZ1201111, Coordinates: -8.638, 33.569
+
+#### Chokaa
+
+Code: TZ1201093, Coordinates: -8.396, 33.454
+
+#### Ifumbo
+
+Code: TZ1201121, Coordinates: -8.672, 33.295
+
+#### Itewe
+
+Code: TZ1201083, Coordinates: -8.548, 33.353
+
+#### Kambikatoto
+
+Code: TZ1201011, Coordinates: -7.112, 33.351
+
+#### Lupatingatinga
+
+Code: TZ1201051, Coordinates: -8.002, 33.225
+
+#### Luwalaje
+
+Code: TZ1201061, Coordinates: -7.898, 33.807
+
+#### Mafyeko
+
+Code: TZ1201021, Coordinates: -7.509, 33.567
+
+#### Makongorosi
+
+Code: TZ1201292, Coordinates: -8.505, 33.137
+
+#### Mamba
+
+Code: TZ1201231, Coordinates: -8.177, 33.169
+
+#### Matundasi
+
+Code: TZ1201302, Coordinates: -8.473, 33.287
+
+#### Matwiga
+
+Code: TZ1201031, Coordinates: -7.702, 33.273
+
+#### Mbugani
+
+Code: TZ1201101, Coordinates: -8.605, 33.434
+
+#### Mkola
+
+Code: TZ1201282, Coordinates: -8.337, 33.194
+
+#### Mtanila
+
+Code: TZ1201041, Coordinates: -7.889, 33.183
+
+#### Sangambi
+
+Code: TZ1201071, Coordinates: -8.405, 33.615
+
+### Kyela
+
+Code: TZ1203, Coordinates: -9.544, 33.879
+Wards: 20
+
+#### Bujonde
+
+Code: TZ1203071, Coordinates: -9.628, 33.921
+
+#### Busale
+
+Code: TZ1203111, Coordinates: -9.501, 33.72
+
+#### Ikama
+
+Code: TZ1203131, Coordinates: -9.53, 33.889
+
+#### Ikimba
+
+Code: TZ1203161, Coordinates: -9.595, 33.816
+
+#### Ikolo
+
+Code: TZ1203081, Coordinates: -9.635, 33.872
+
+#### Ipande
+
+Code: TZ1203121, Coordinates: -9.501, 33.799
+
+#### Ipinda
+
+Code: TZ1203143, Coordinates: -9.456, 33.889
+
+#### Itope
+
+Code: TZ1203171, Coordinates: -9.554, 33.8
+
+#### Kajunjumele
+
+Code: TZ1203061, Coordinates: -9.599, 33.923
+
+#### Katumbasongwe
+
+Code: TZ1203091, Coordinates: -9.648, 33.851
+
+#### Kyela
+
+Code: TZ1203202, Coordinates: -9.593, 33.872
+
+#### Lusungo
+
+Code: TZ1203011, Coordinates: -9.505, 33.953
+
+#### Makwale
+
+Code: TZ1203021, Coordinates: -9.42, 33.94
+
+#### Matema
+
+Code: TZ1203031, Coordinates: -9.452, 34.02
+
+#### Muungano
+
+Code: TZ1203181, Coordinates: -9.47, 33.841
+
+#### Mwaya
+
+Code: TZ1203041, Coordinates: -9.55, 33.893
+
+#### Ndobo
+
+Code: TZ1203051, Coordinates: -9.472, 33.94
+
+#### Ngana
+
+Code: TZ1203101, Coordinates: -9.559, 33.716
+
+#### Ngonga
+
+Code: TZ1203151, Coordinates: -9.666, 33.92
+
+#### Talatala
+
+Code: TZ1203191, Coordinates: -9.506, 33.878
+
+### Mbarali
+
+Code: TZ1207, Coordinates: -8.278, 34.259
+Wards: 20
+
+#### Chimala
+
+Code: TZ1207063, Coordinates: -8.842, 34.021
+
+#### Igava
+
+Code: TZ1207151, Coordinates: -8.163, 34.482
+
+#### Igurusi
+
+Code: TZ1207113, Coordinates: -8.786, 33.859
+
+#### Ihahi
+
+Code: TZ1207043, Coordinates: -8.796, 34.072
+
+#### Imalilosongwe
+
+Code: TZ1207141, Coordinates: -8.164, 34.235
+
+#### Ipwani
+
+Code: TZ1207161, Coordinates: -8.592, 34.614
+
+#### Itambaleo
+
+Code: TZ1207171, Coordinates: -8.745, 34.001
+
+#### Kongolo
+
+Code: TZ1207121, Coordinates: -8.794, 33.798
+
+#### Lugelele
+
+Code: TZ1207202, Coordinates: -8.757, 34.393
+
+#### Luhanga
+
+Code: TZ1207011, Coordinates: -8.216, 33.904
+
+#### Madibira
+
+Code: TZ1207023, Coordinates: -8.008, 34.804
+
+#### Mahongole
+
+Code: TZ1207091, Coordinates: -8.757, 33.727
+
+#### Mapogoro
+
+Code: TZ1207051, Coordinates: -8.775, 34.186
+
+#### Mawindi
+
+Code: TZ1207031, Coordinates: -8.718, 34.507
+
+#### Miyombweni
+
+Code: TZ1207181, Coordinates: -8.36, 34.7
+
+#### Mwatenga
+
+Code: TZ1207131, Coordinates: -8.643, 33.761
+
+#### Ruiwa
+
+Code: TZ1207081, Coordinates: -8.638, 33.675
+
+#### Rujewa
+
+Code: TZ1207192, Coordinates: -8.633, 34.378
+
+#### Ubaruku
+
+Code: TZ1207103, Coordinates: -8.678, 34.303
+
+#### Utengule Usangu
+
+Code: TZ1207071, Coordinates: -8.722, 33.893
+
+### Mbeya
+
+Code: TZ1202, Coordinates: -8.971, 33.419
+Wards: 25
+
+#### Bonde la Songwe
+
+Code: TZ1202153, Coordinates: -8.959, 33.262
+
+#### Igale
+
+Code: TZ1202091, Coordinates: -9.007, 33.416
+
+#### Igoma
+
+Code: TZ1202253, Coordinates: -9.006, 33.693
+
+#### Ihango
+
+Code: TZ1202011, Coordinates: -8.804, 33.433
+
+#### Ijombe
+
+Code: TZ1202041, Coordinates: -8.914, 33.559
+
+#### Ikukwa
+
+Code: TZ1202131, Coordinates: -8.79, 33.297
+
+#### Ilembo
+
+Code: TZ1202061, Coordinates: -9.247, 33.371
+
+#### Ilungu
+
+Code: TZ1202171, Coordinates: -8.92, 33.763
+
+#### Inyala
+
+Code: TZ1202161, Coordinates: -8.843, 33.652
+
+#### Isuto
+
+Code: TZ1202081, Coordinates: -9.068, 33.26
+
+#### Itawa
+
+Code: TZ1202211, Coordinates: -9.108, 33.305
+
+#### Itewe
+
+Code: TZ1202241, Coordinates: -8.911, 33.617
+
+#### Iwiji
+
+Code: TZ1202071, Coordinates: -9.243, 33.208
+
+#### Iwindi
+
+Code: TZ1202101, Coordinates: -8.989, 33.35
+
+#### Iyunga Mapinduzi
+
+Code: TZ1202141, Coordinates: -9.067, 33.388
+
+#### Lwanjiro
+
+Code: TZ1202231, Coordinates: -8.745, 33.484
+
+#### Maendeleo
+
+Code: TZ1202181, Coordinates: -8.93, 33.656
+
+#### Masoko
+
+Code: TZ1202201, Coordinates: -9.232, 33.355
+
+#### Mshewe
+
+Code: TZ1202121, Coordinates: -8.752, 33.163
+
+#### Nsalala
+
+Code: TZ1202223, Coordinates: -8.912, 33.329
+
+#### Santilya
+
+Code: TZ1202051, Coordinates: -9.144, 33.393
+
+#### Swaya
+
+Code: TZ1202191, Coordinates: -8.967, 33.454
+
+#### Tembela
+
+Code: TZ1202033, Coordinates: -8.97, 33.629
+
+#### Ulenje
+
+Code: TZ1202021, Coordinates: -8.887, 33.707
+
+#### Utengule Usongwe
+
+Code: TZ1202113, Coordinates: -8.894, 33.326
+
+### Mbeya Urban
+
+Code: TZ1208, Coordinates: -8.905, 33.475
+Wards: 36
+
+#### Forest
+
+Code: TZ1208232, Coordinates: -8.908, 33.444
+
+#### Ghana
+
+Code: TZ1208332, Coordinates: -8.89, 33.432
+
+#### Iduda
+
+Code: TZ1208112, Coordinates: -8.951, 33.567
+
+#### Iganjo
+
+Code: TZ1208092, Coordinates: -8.919, 33.565
+
+#### Iganzo
+
+Code: TZ1208032, Coordinates: -8.879, 33.461
+
+#### Igawilo
+
+Code: TZ1208082, Coordinates: -8.9, 33.559
+
+#### Ilemi
+
+Code: TZ1208162, Coordinates: -8.894, 33.478
+
+#### Ilomba
+
+Code: TZ1208142, Coordinates: -8.933, 33.5
+
+#### Isanga
+
+Code: TZ1208022, Coordinates: -8.897, 33.456
+
+#### Isyesye
+
+Code: TZ1208172, Coordinates: -8.889, 33.502
+
+#### Itagano
+
+Code: TZ1208052, Coordinates: -8.857, 33.455
+
+#### Itende
+
+Code: TZ1208292, Coordinates: -8.897, 33.399
+
+#### Itezi
+
+Code: TZ1208062, Coordinates: -8.883, 33.529
+
+#### Itiji
+
+Code: TZ1208352, Coordinates: -8.903, 33.428
+
+#### Iwambi
+
+Code: TZ1208282, Coordinates: -8.921, 33.39
+
+#### Iyela
+
+Code: TZ1208192, Coordinates: -8.927, 33.46
+
+#### Iyunga
+
+Code: TZ1208272, Coordinates: -8.939, 33.406
+
+#### Iziwa
+
+Code: TZ1208302, Coordinates: -8.866, 33.398
+
+#### Kalobe
+
+Code: TZ1208262, Coordinates: -8.916, 33.409
+
+#### Maanga
+
+Code: TZ1208212, Coordinates: -8.907, 33.457
+
+#### Mabatini
+
+Code: TZ1208242, Coordinates: -8.909, 33.43
+
+#### Maendeleo
+
+Code: TZ1208362, Coordinates: -8.895, 33.436
+
+#### Majengo
+
+Code: TZ1208322, Coordinates: -8.895, 33.432
+
+#### Mbalizi RD
+
+Code: TZ1208222, Coordinates: -8.903, 33.443
+
+#### Mwakibete
+
+Code: TZ1208152, Coordinates: -8.932, 33.491
+
+#### Mwansekwa
+
+Code: TZ1208042, Coordinates: -8.86, 33.49
+
+#### Mwasanga
+
+Code: TZ1208122, Coordinates: -8.956, 33.509
+
+#### Nonde
+
+Code: TZ1208342, Coordinates: -8.891, 33.425
+
+#### Nsalaga
+
+Code: TZ1208072, Coordinates: -8.867, 33.562
+
+#### Nsoho
+
+Code: TZ1208312, Coordinates: -8.878, 33.425
+
+#### Nzovwe
+
+Code: TZ1208252, Coordinates: -8.924, 33.436
+
+#### Ruanda
+
+Code: TZ1208182, Coordinates: -8.908, 33.467
+
+#### Sinde
+
+Code: TZ1208202, Coordinates: -8.901, 33.455
+
+#### Sisimba
+
+Code: TZ1208012, Coordinates: -8.89, 33.445
+
+#### Tembela
+
+Code: TZ1208132, Coordinates: -8.941, 33.488
+
+#### Uyole
+
+Code: TZ1208102, Coordinates: -8.917, 33.531
+
+### Rungwe
+
+Code: TZ1204, Coordinates: -9.236, 33.706
+Wards: 37
+
+#### Bagamoyo
+
+Code: TZ1204332, Coordinates: -9.249, 33.637
+
+#### Bujela
+
+Code: TZ1204181, Coordinates: -9.348, 33.703
+
+#### Bulyaga
+
+Code: TZ1204352, Coordinates: -9.252, 33.654
+
+#### Ibighi
+
+Code: TZ1204322, Coordinates: -9.198, 33.632
+
+#### Ikama
+
+Code: TZ1204312, Coordinates: -9.202, 33.675
+
+#### Ikuti
+
+Code: TZ1204211, Coordinates: -9.298, 33.522
+
+#### Ilima
+
+Code: TZ1204191, Coordinates: -9.401, 33.685
+
+#### Isange
+
+Code: TZ1204071, Coordinates: -9.17, 33.834
+
+#### Isongole
+
+Code: TZ1204301, Coordinates: -9.069, 33.638
+
+#### Itete
+
+Code: TZ1204111, Coordinates: -9.332, 33.88
+
+#### Kabula
+
+Code: TZ1204081, Coordinates: -9.269, 33.768
+
+#### Kambasegela
+
+Code: TZ1204141, Coordinates: -9.394, 33.823
+
+#### Kandete
+
+Code: TZ1204043, Coordinates: -9.141, 33.75
+
+#### Kawetele
+
+Code: TZ1204342, Coordinates: -9.259, 33.638
+
+#### Kikole
+
+Code: TZ1204241, Coordinates: -9.433, 33.765
+
+#### Kinyala
+
+Code: TZ1204281, Coordinates: -9.081, 33.479
+
+#### Kisegese
+
+Code: TZ1204121, Coordinates: -9.368, 33.914
+
+#### Kisiba
+
+Code: TZ1204161, Coordinates: -9.341, 33.763
+
+#### Kisondela
+
+Code: TZ1204201, Coordinates: -9.395, 33.634
+
+#### Kiwira
+
+Code: TZ1204293, Coordinates: -9.15, 33.566
+
+#### Kyimo
+
+Code: TZ1204271, Coordinates: -9.165, 33.598
+
+#### Lufilyo
+
+Code: TZ1204101, Coordinates: -9.281, 33.912
+
+#### Lufingo
+
+Code: TZ1204251, Coordinates: -9.273, 33.58
+
+#### Lupata
+
+Code: TZ1204131, Coordinates: -9.332, 33.823
+
+#### Luteba
+
+Code: TZ1204051, Coordinates: -9.092, 33.793
+
+#### Lwangwa
+
+Code: TZ1204091, Coordinates: -9.239, 33.836
+
+#### Makandana
+
+Code: TZ1204372, Coordinates: -9.28, 33.625
+
+#### Malindo
+
+Code: TZ1204221, Coordinates: -9.324, 33.601
+
+#### Masebe
+
+Code: TZ1204021, Coordinates: -9.199, 33.715
+
+#### Masoko
+
+Code: TZ1204171, Coordinates: -9.301, 33.706
+
+#### Masukulu
+
+Code: TZ1204151, Coordinates: -9.397, 33.745
+
+#### Mpombo
+
+Code: TZ1204061, Coordinates: -9.199, 33.781
+
+#### Mpuguso
+
+Code: TZ1204231, Coordinates: -9.309, 33.652
+
+#### Msasani
+
+Code: TZ1204362, Coordinates: -9.276, 33.67
+
+#### Nkunga
+
+Code: TZ1204261, Coordinates: -9.204, 33.497
+
+#### Suma
+
+Code: TZ1204031, Coordinates: -9.216, 33.697
+
+#### Swaya
+
+Code: TZ1204011, Coordinates: -9.043, 33.519
+

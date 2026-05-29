@@ -1,0 +1,47 @@
+{
+  "id": "TZ1103",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Iringa Urban",
+    "en": "Iringa Urban",
+    "slug": "iringa-urban"
+  },
+  "code": {
+    "id": "TZ1103",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ11",
+    "level": 1,
+    "name": {
+      "local": "Iringa",
+      "en": "Iringa",
+      "slug": "iringa"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ11",
+      "level": 1,
+      "name": {
+        "local": "Iringa",
+        "en": "Iringa",
+        "slug": "iringa"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 16
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.748",
+    "lon": "35.702"
+  },
+  "metadata": {},
+  "source": {}
+}

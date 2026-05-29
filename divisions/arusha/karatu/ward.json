@@ -1,0 +1,758 @@
+[
+  {
+    "id": "TZ0204061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Baray",
+      "en": "Baray",
+      "slug": "baray"
+    },
+    "code": {
+      "id": "TZ0204061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0204",
+      "level": 2,
+      "name": {
+        "local": "Karatu",
+        "en": "Karatu",
+        "slug": "karatu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0204",
+        "level": 2,
+        "name": {
+          "local": "Karatu",
+          "en": "Karatu",
+          "slug": "karatu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.702",
+      "lon": "35.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0204031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Buger",
+      "en": "Buger",
+      "slug": "buger"
+    },
+    "code": {
+      "id": "TZ0204031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0204",
+      "level": 2,
+      "name": {
+        "local": "Karatu",
+        "en": "Karatu",
+        "slug": "karatu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0204",
+        "level": 2,
+        "name": {
+          "local": "Karatu",
+          "en": "Karatu",
+          "slug": "karatu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.661",
+      "lon": "35.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0204081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Daa",
+      "en": "Daa",
+      "slug": "daa"
+    },
+    "code": {
+      "id": "TZ0204081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0204",
+      "level": 2,
+      "name": {
+        "local": "Karatu",
+        "en": "Karatu",
+        "slug": "karatu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0204",
+        "level": 2,
+        "name": {
+          "local": "Karatu",
+          "en": "Karatu",
+          "slug": "karatu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.4",
+      "lon": "35.486"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0204041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Endabash",
+      "en": "Endabash",
+      "slug": "endabash"
+    },
+    "code": {
+      "id": "TZ0204041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0204",
+      "level": 2,
+      "name": {
+        "local": "Karatu",
+        "en": "Karatu",
+        "slug": "karatu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0204",
+        "level": 2,
+        "name": {
+          "local": "Karatu",
+          "en": "Karatu",
+          "slug": "karatu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.53",
+      "lon": "35.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0204141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Endamaghang",
+      "en": "Endamaghang",
+      "slug": "endamaghang"
+    },
+    "code": {
+      "id": "TZ0204141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0204",
+      "level": 2,
+      "name": {
+        "local": "Karatu",
+        "en": "Karatu",
+        "slug": "karatu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0204",
+        "level": 2,
+        "name": {
+          "local": "Karatu",
+          "en": "Karatu",
+          "slug": "karatu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.432",
+      "lon": "35.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0204021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Endamarariek",
+      "en": "Endamarariek",
+      "slug": "endamarariek"
+    },
+    "code": {
+      "id": "TZ0204021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0204",
+      "level": 2,
+      "name": {
+        "local": "Karatu",
+        "en": "Karatu",
+        "slug": "karatu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0204",
+        "level": 2,
+        "name": {
+          "local": "Karatu",
+          "en": "Karatu",
+          "slug": "karatu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.494",
+      "lon": "35.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0204111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ganako",
+      "en": "Ganako",
+      "slug": "ganako"
+    },
+    "code": {
+      "id": "TZ0204111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0204",
+      "level": 2,
+      "name": {
+        "local": "Karatu",
+        "en": "Karatu",
+        "slug": "karatu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0204",
+        "level": 2,
+        "name": {
+          "local": "Karatu",
+          "en": "Karatu",
+          "slug": "karatu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.332",
+      "lon": "35.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0204051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kansay",
+      "en": "Kansay",
+      "slug": "kansay"
+    },
+    "code": {
+      "id": "TZ0204051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0204",
+      "level": 2,
+      "name": {
+        "local": "Karatu",
+        "en": "Karatu",
+        "slug": "karatu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0204",
+        "level": 2,
+        "name": {
+          "local": "Karatu",
+          "en": "Karatu",
+          "slug": "karatu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.636",
+      "lon": "35.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0204013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Karatu",
+      "en": "Karatu",
+      "slug": "karatu"
+    },
+    "code": {
+      "id": "TZ0204013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0204",
+      "level": 2,
+      "name": {
+        "local": "Karatu",
+        "en": "Karatu",
+        "slug": "karatu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0204",
+        "level": 2,
+        "name": {
+          "local": "Karatu",
+          "en": "Karatu",
+          "slug": "karatu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.377",
+      "lon": "35.692"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0204071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mang'ola",
+      "en": "Mang'ola",
+      "slug": "mangola"
+    },
+    "code": {
+      "id": "TZ0204071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0204",
+      "level": 2,
+      "name": {
+        "local": "Karatu",
+        "en": "Karatu",
+        "slug": "karatu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0204",
+        "level": 2,
+        "name": {
+          "local": "Karatu",
+          "en": "Karatu",
+          "slug": "karatu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.499",
+      "lon": "35.338"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0204131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbulumbulu",
+      "en": "Mbulumbulu",
+      "slug": "mbulumbulu"
+    },
+    "code": {
+      "id": "TZ0204131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0204",
+      "level": 2,
+      "name": {
+        "local": "Karatu",
+        "en": "Karatu",
+        "slug": "karatu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0204",
+        "level": 2,
+        "name": {
+          "local": "Karatu",
+          "en": "Karatu",
+          "slug": "karatu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.179",
+      "lon": "35.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0204091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Oldean",
+      "en": "Oldean",
+      "slug": "oldean"
+    },
+    "code": {
+      "id": "TZ0204091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0204",
+      "level": 2,
+      "name": {
+        "local": "Karatu",
+        "en": "Karatu",
+        "slug": "karatu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0204",
+        "level": 2,
+        "name": {
+          "local": "Karatu",
+          "en": "Karatu",
+          "slug": "karatu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.34",
+      "lon": "35.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0204101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Qurus",
+      "en": "Qurus",
+      "slug": "qurus"
+    },
+    "code": {
+      "id": "TZ0204101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0204",
+      "level": 2,
+      "name": {
+        "local": "Karatu",
+        "en": "Karatu",
+        "slug": "karatu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0204",
+        "level": 2,
+        "name": {
+          "local": "Karatu",
+          "en": "Karatu",
+          "slug": "karatu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.403",
+      "lon": "35.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0204121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rhotia",
+      "en": "Rhotia",
+      "slug": "rhotia"
+    },
+    "code": {
+      "id": "TZ0204121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0204",
+      "level": 2,
+      "name": {
+        "local": "Karatu",
+        "en": "Karatu",
+        "slug": "karatu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0204",
+        "level": 2,
+        "name": {
+          "local": "Karatu",
+          "en": "Karatu",
+          "slug": "karatu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.355",
+      "lon": "35.774"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

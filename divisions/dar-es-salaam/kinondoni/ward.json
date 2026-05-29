@@ -1,0 +1,1838 @@
+[
+  {
+    "id": "TZ0701182",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bunju",
+      "en": "Bunju",
+      "slug": "bunju"
+    },
+    "code": {
+      "id": "TZ0701182",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.623",
+      "lon": "39.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701142",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Goba",
+      "en": "Goba",
+      "slug": "goba"
+    },
+    "code": {
+      "id": "TZ0701142",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.726",
+      "lon": "39.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701272",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Hananasifu",
+      "en": "Hananasifu",
+      "slug": "hananasifu"
+    },
+    "code": {
+      "id": "TZ0701272",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.795",
+      "lon": "39.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701152",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kawe",
+      "en": "Kawe",
+      "slug": "kawe"
+    },
+    "code": {
+      "id": "TZ0701152",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.723",
+      "lon": "39.238"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701132",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibamba",
+      "en": "Kibamba",
+      "slug": "kibamba"
+    },
+    "code": {
+      "id": "TZ0701132",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.764",
+      "lon": "39.034"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701092",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kigogo",
+      "en": "Kigogo",
+      "slug": "kigogo"
+    },
+    "code": {
+      "id": "TZ0701092",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.817",
+      "lon": "39.244"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701232",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kijitonyama",
+      "en": "Kijitonyama",
+      "slug": "kijitonyama"
+    },
+    "code": {
+      "id": "TZ0701232",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.775",
+      "lon": "39.235"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701242",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kimara",
+      "en": "Kimara",
+      "slug": "kimara"
+    },
+    "code": {
+      "id": "TZ0701242",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.8",
+      "lon": "39.166"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701072",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kinondoni",
+      "en": "Kinondoni",
+      "slug": "kinondoni"
+    },
+    "code": {
+      "id": "TZ0701072",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.782",
+      "lon": "39.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701162",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kunduchi",
+      "en": "Kunduchi",
+      "slug": "kunduchi"
+    },
+    "code": {
+      "id": "TZ0701162",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.659",
+      "lon": "39.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701292",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwembe",
+      "en": "Kwembe",
+      "slug": "kwembe"
+    },
+    "code": {
+      "id": "TZ0701292",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.809",
+      "lon": "39.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701102",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mabibo",
+      "en": "Mabibo",
+      "slug": "mabibo"
+    },
+    "code": {
+      "id": "TZ0701102",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.807",
+      "lon": "39.226"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701332",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mabwepande",
+      "en": "Mabwepande",
+      "slug": "mabwepande"
+    },
+    "code": {
+      "id": "TZ0701332",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.647",
+      "lon": "39.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701012",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magomeni",
+      "en": "Magomeni",
+      "slug": "magomeni"
+    },
+    "code": {
+      "id": "TZ0701012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.801",
+      "lon": "39.261"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701322",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makongo",
+      "en": "Makongo",
+      "slug": "makongo"
+    },
+    "code": {
+      "id": "TZ0701322",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.755",
+      "lon": "39.195"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701192",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makuburi",
+      "en": "Makuburi",
+      "slug": "makuburi"
+    },
+    "code": {
+      "id": "TZ0701192",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.805",
+      "lon": "39.201"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701212",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makumbusho",
+      "en": "Makumbusho",
+      "slug": "makumbusho"
+    },
+    "code": {
+      "id": "TZ0701212",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.786",
+      "lon": "39.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701022",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makurumla",
+      "en": "Makurumla",
+      "slug": "makurumla"
+    },
+    "code": {
+      "id": "TZ0701022",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.804",
+      "lon": "39.241"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701112",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Manzese",
+      "en": "Manzese",
+      "slug": "manzese"
+    },
+    "code": {
+      "id": "TZ0701112",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.794",
+      "lon": "39.23"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701262",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbezi",
+      "en": "Mbezi",
+      "slug": "mbezi"
+    },
+    "code": {
+      "id": "TZ0701262",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.741",
+      "lon": "39.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701312",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbezi Juu",
+      "en": "Mbezi Juu",
+      "slug": "mbezi-juu"
+    },
+    "code": {
+      "id": "TZ0701312",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.722",
+      "lon": "39.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701202",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mburahati",
+      "en": "Mburahati",
+      "slug": "mburahati"
+    },
+    "code": {
+      "id": "TZ0701202",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.81",
+      "lon": "39.243"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701172",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbweni",
+      "en": "Mbweni",
+      "slug": "mbweni"
+    },
+    "code": {
+      "id": "TZ0701172",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.592",
+      "lon": "39.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701252",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mikocheni",
+      "en": "Mikocheni",
+      "slug": "mikocheni"
+    },
+    "code": {
+      "id": "TZ0701252",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.761",
+      "lon": "39.244"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701062",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msasani",
+      "en": "Msasani",
+      "slug": "msasani"
+    },
+    "code": {
+      "id": "TZ0701062",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.759",
+      "lon": "39.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701302",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msigani",
+      "en": "Msigani",
+      "slug": "msigani"
+    },
+    "code": {
+      "id": "TZ0701302",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.805",
+      "lon": "39.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701052",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwananyamala",
+      "en": "Mwananyamala",
+      "slug": "mwananyamala"
+    },
+    "code": {
+      "id": "TZ0701052",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.787",
+      "lon": "39.256"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701082",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mzimuni",
+      "en": "Mzimuni",
+      "slug": "mzimuni"
+    },
+    "code": {
+      "id": "TZ0701082",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.808",
+      "lon": "39.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701032",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndugumbi",
+      "en": "Ndugumbi",
+      "slug": "ndugumbi"
+    },
+    "code": {
+      "id": "TZ0701032",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.8",
+      "lon": "39.246"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701282",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Saranga",
+      "en": "Saranga",
+      "slug": "saranga"
+    },
+    "code": {
+      "id": "TZ0701282",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.792",
+      "lon": "39.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701222",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sinza",
+      "en": "Sinza",
+      "slug": "sinza"
+    },
+    "code": {
+      "id": "TZ0701222",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.779",
+      "lon": "39.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701042",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tandale",
+      "en": "Tandale",
+      "slug": "tandale"
+    },
+    "code": {
+      "id": "TZ0701042",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.791",
+      "lon": "39.242"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701122",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ubungo",
+      "en": "Ubungo",
+      "slug": "ubungo"
+    },
+    "code": {
+      "id": "TZ0701122",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.784",
+      "lon": "39.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0701342",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Wazo",
+      "en": "Wazo",
+      "slug": "wazo"
+    },
+    "code": {
+      "id": "TZ0701342",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0701",
+      "level": 2,
+      "name": {
+        "local": "Kinondoni",
+        "en": "Kinondoni",
+        "slug": "kinondoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ07",
+        "level": 1,
+        "name": {
+          "local": "Dar-es-salaam",
+          "en": "Dar-es-salaam",
+          "slug": "dar-es-salaam"
+        }
+      },
+      {
+        "id": "TZ0701",
+        "level": 2,
+        "name": {
+          "local": "Kinondoni",
+          "en": "Kinondoni",
+          "slug": "kinondoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.671",
+      "lon": "39.161"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

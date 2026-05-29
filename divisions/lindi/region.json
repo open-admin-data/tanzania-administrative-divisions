@@ -1,0 +1,30 @@
+{
+  "id": "TZ08",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Lindi",
+    "en": "Lindi",
+    "slug": "lindi"
+  },
+  "code": {
+    "id": "TZ08",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 6,
+    "ward": 136
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-9.334",
+    "lon": "38.424"
+  },
+  "metadata": {},
+  "source": {}
+}

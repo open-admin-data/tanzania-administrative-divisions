@@ -1,0 +1,331 @@
+[
+  {
+    "id": "TZ2004",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bunda",
+      "en": "Bunda",
+      "slug": "bunda"
+    },
+    "code": {
+      "id": "TZ2004",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ20",
+      "level": 1,
+      "name": {
+        "local": "Mara",
+        "en": "Mara",
+        "slug": "mara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 28
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.036",
+      "lon": "33.763"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2007",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Butiam",
+      "en": "Butiam",
+      "slug": "butiam"
+    },
+    "code": {
+      "id": "TZ2007",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ20",
+      "level": 1,
+      "name": {
+        "local": "Mara",
+        "en": "Mara",
+        "slug": "mara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.67",
+      "lon": "33.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2003",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Musoma",
+      "en": "Musoma",
+      "slug": "musoma"
+    },
+    "code": {
+      "id": "TZ2003",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ20",
+      "level": 1,
+      "name": {
+        "local": "Mara",
+        "en": "Mara",
+        "slug": "mara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.825",
+      "lon": "33.532"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2005",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Musoma Urban",
+      "en": "Musoma Urban",
+      "slug": "musoma-urban"
+    },
+    "code": {
+      "id": "TZ2005",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ20",
+      "level": 1,
+      "name": {
+        "local": "Mara",
+        "en": "Mara",
+        "slug": "mara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.521",
+      "lon": "33.796"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2006",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rorya",
+      "en": "Rorya",
+      "slug": "rorya"
+    },
+    "code": {
+      "id": "TZ2006",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ20",
+      "level": 1,
+      "name": {
+        "local": "Mara",
+        "en": "Mara",
+        "slug": "mara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.299",
+      "lon": "34.07"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Serengeti",
+      "en": "Serengeti",
+      "slug": "serengeti"
+    },
+    "code": {
+      "id": "TZ2002",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ20",
+      "level": 1,
+      "name": {
+        "local": "Mara",
+        "en": "Mara",
+        "slug": "mara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 28
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.957",
+      "lon": "34.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tarime",
+      "en": "Tarime",
+      "slug": "tarime"
+    },
+    "code": {
+      "id": "TZ2001",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ20",
+      "level": 1,
+      "name": {
+        "local": "Mara",
+        "en": "Mara",
+        "slug": "mara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 30
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.396",
+      "lon": "34.474"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

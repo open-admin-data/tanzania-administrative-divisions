@@ -1,0 +1,267 @@
+# Kusini Pemba — Tanzania Administrative Divisions
+
+> 2 districts, 62 wards
+> Code: TZ55
+> Coordinates: -5.323, 39.709
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Chake Chake
+
+Code: TZ5501, Coordinates: -5.247, 39.752
+Wards: 29
+
+#### Chachani
+
+Code: TZ5501142, Coordinates: -5.243, 39.769
+
+#### Chanjaani
+
+Code: TZ5501013, Coordinates: -5.265, 39.768
+
+#### Chonga
+
+Code: TZ5501101, Coordinates: -5.304, 39.739
+
+#### Dodo
+
+Code: TZ5501221, Coordinates: -5.304, 39.795
+
+#### Kibokoni
+
+Code: TZ5501251, Coordinates: -5.248, 39.83
+
+#### Kichungwani
+
+Code: TZ5501262, Coordinates: -5.25, 39.76
+
+#### Kilindi
+
+Code: TZ5501121, Coordinates: -5.265, 39.718
+
+#### Kwale
+
+Code: TZ5501061, Coordinates: -5.201, 39.763
+
+#### Madungu
+
+Code: TZ5501202, Coordinates: -5.25, 39.77
+
+#### Matale
+
+Code: TZ5501171, Coordinates: -5.299, 39.772
+
+#### Mbuzini
+
+Code: TZ5501231, Coordinates: -5.191, 39.782
+
+#### Mfikiwa
+
+Code: TZ5501291, Coordinates: -5.274, 39.795
+
+#### Mgelema
+
+Code: TZ5501111, Coordinates: -5.302, 39.711
+
+#### Mgogoni
+
+Code: TZ5501211, Coordinates: -5.256, 39.788
+
+#### Michungwani
+
+Code: TZ5501241, Coordinates: -5.21, 39.754
+
+#### Mkoroshoni
+
+Code: TZ5501282, Coordinates: -5.231, 39.777
+
+#### Msingini
+
+Code: TZ5501272, Coordinates: -5.243, 39.772
+
+#### Mvumoni
+
+Code: TZ5501161, Coordinates: -5.26, 39.815
+
+#### Ndagoni
+
+Code: TZ5501051, Coordinates: -5.208, 39.686
+
+#### Ng&#39;ambwa
+
+Code: TZ5501083, Coordinates: -5.214, 39.791
+
+#### Pujini
+
+Code: TZ5501031, Coordinates: -5.295, 39.813
+
+#### Shungi
+
+Code: TZ5501091, Coordinates: -5.274, 39.749
+
+#### Tibirinzi
+
+Code: TZ5501132, Coordinates: -5.231, 39.759
+
+#### Uwandani
+
+Code: TZ5501191, Coordinates: -5.2, 39.833
+
+#### Vitongoji
+
+Code: TZ5501071, Coordinates: -5.221, 39.832
+
+#### Wara
+
+Code: TZ5501152, Coordinates: -5.235, 39.783
+
+#### Wawi
+
+Code: TZ5501021, Coordinates: -5.24, 39.797
+
+#### Wesha
+
+Code: TZ5501181, Coordinates: -5.219, 39.736
+
+#### Ziwani
+
+Code: TZ5501041, Coordinates: -5.178, 39.762
+
+### Mkoani
+
+Code: TZ5502, Coordinates: -5.384, 39.686
+Wards: 33
+
+#### Chambani
+
+Code: TZ5502161, Coordinates: -5.346, 39.781
+
+#### Changaweni
+
+Code: TZ5502333, Coordinates: -5.368, 39.671
+
+#### Chokocho
+
+Code: TZ5502071, Coordinates: -5.423, 39.652
+
+#### Chumbageni
+
+Code: TZ5502221, Coordinates: -5.324, 39.695
+
+#### Jombwe
+
+Code: TZ5502281, Coordinates: -5.419, 39.758
+
+#### Kangani
+
+Code: TZ5502091, Coordinates: -5.424, 39.693
+
+#### Kendwa
+
+Code: TZ5502291, Coordinates: -5.385, 39.741
+
+#### Kengeja
+
+Code: TZ5502103, Coordinates: -5.424, 39.723
+
+#### Kisiwa Panza
+
+Code: TZ5502081, Coordinates: -5.443, 39.616
+
+#### Kiwani
+
+Code: TZ5502121, Coordinates: -5.4, 39.773
+
+#### Kuukuu
+
+Code: TZ5502251, Coordinates: -5.442, 39.701
+
+#### Makombeni
+
+Code: TZ5502021, Coordinates: -5.334, 39.654
+
+#### Makoongwe
+
+Code: TZ5502031, Coordinates: -5.379, 39.618
+
+#### Mbuguani
+
+Code: TZ5502183, Coordinates: -5.35, 39.67
+
+#### Mbuyuni
+
+Code: TZ5502232, Coordinates: -5.367, 39.645
+
+#### Mgagadu
+
+Code: TZ5502311, Coordinates: -5.34, 39.727
+
+#### Michenzani
+
+Code: TZ5502061, Coordinates: -5.4, 39.641
+
+#### Minazini
+
+Code: TZ5502301, Coordinates: -5.373, 39.727
+
+#### Mizingani
+
+Code: TZ5502141, Coordinates: -5.355, 39.699
+
+#### Mjimbini
+
+Code: TZ5502261, Coordinates: -5.404, 39.693
+
+#### Mkanyageni
+
+Code: TZ5502051, Coordinates: -5.409, 39.665
+
+#### Mkungu
+
+Code: TZ5502321, Coordinates: -5.401, 39.721
+
+#### Mtambile
+
+Code: TZ5502133, Coordinates: -5.376, 39.699
+
+#### Mtangani
+
+Code: TZ5502201, Coordinates: -5.377, 39.77
+
+#### Muambe
+
+Code: TZ5502111, Coordinates: -5.427, 39.75
+
+#### Ng&#39;ombeni
+
+Code: TZ5502012, Coordinates: -5.352, 39.647
+
+#### Ngwachani
+
+Code: TZ5502151, Coordinates: -5.329, 39.741
+
+#### Shamiani
+
+Code: TZ5502271, Coordinates: -5.453, 39.733
+
+#### Shidi
+
+Code: TZ5502041, Coordinates: -5.383, 39.654
+
+#### Stahabu
+
+Code: TZ5502241, Coordinates: -5.411, 39.643
+
+#### Ukutini
+
+Code: TZ5502211, Coordinates: -5.348, 39.755
+
+#### Uweleni
+
+Code: TZ5502192, Coordinates: -5.362, 39.653
+
+#### Wambaa
+
+Code: TZ5502171, Coordinates: -5.298, 39.679
+

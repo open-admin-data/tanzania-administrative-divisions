@@ -1,0 +1,30 @@
+{
+  "id": "TZ21",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Manyara",
+    "en": "Manyara",
+    "slug": "manyara"
+  },
+  "code": {
+    "id": "TZ21",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 6,
+    "ward": 122
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-4.7",
+    "lon": "36.432"
+  },
+  "metadata": {},
+  "source": {}
+}

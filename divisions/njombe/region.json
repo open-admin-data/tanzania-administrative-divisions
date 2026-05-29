@@ -1,0 +1,30 @@
+{
+  "id": "TZ22",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Njombe",
+    "en": "Njombe",
+    "slug": "njombe"
+  },
+  "code": {
+    "id": "TZ22",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 6,
+    "ward": 96
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-9.601",
+    "lon": "34.667"
+  },
+  "metadata": {},
+  "source": {}
+}

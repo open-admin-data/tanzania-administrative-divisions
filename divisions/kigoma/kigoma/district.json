@@ -1,0 +1,47 @@
+{
+  "id": "TZ1603",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kigoma",
+    "en": "Kigoma",
+    "slug": "kigoma"
+  },
+  "code": {
+    "id": "TZ1603",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ16",
+    "level": 1,
+    "name": {
+      "local": "Kigoma",
+      "en": "Kigoma",
+      "slug": "kigoma"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ16",
+      "level": 1,
+      "name": {
+        "local": "Kigoma",
+        "en": "Kigoma",
+        "slug": "kigoma"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-4.701",
+    "lon": "29.794"
+  },
+  "metadata": {},
+  "source": {}
+}

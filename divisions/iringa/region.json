@@ -1,0 +1,30 @@
+{
+  "id": "TZ11",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Iringa",
+    "en": "Iringa",
+    "slug": "iringa"
+  },
+  "code": {
+    "id": "TZ11",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 5,
+    "ward": 93
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.964",
+    "lon": "35.519"
+  },
+  "metadata": {},
+  "source": {}
+}

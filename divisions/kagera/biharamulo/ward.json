@@ -1,0 +1,812 @@
+[
+  {
+    "id": "TZ1804033",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Biharamulo Mjini",
+      "en": "Biharamulo Mjini",
+      "slug": "biharamulo-mjini"
+    },
+    "code": {
+      "id": "TZ1804033",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1804",
+      "level": 2,
+      "name": {
+        "local": "Biharamulo",
+        "en": "Biharamulo",
+        "slug": "biharamulo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1804",
+        "level": 2,
+        "name": {
+          "local": "Biharamulo",
+          "en": "Biharamulo",
+          "slug": "biharamulo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.66",
+      "lon": "31.31"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1804041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bisibo",
+      "en": "Bisibo",
+      "slug": "bisibo"
+    },
+    "code": {
+      "id": "TZ1804041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1804",
+      "level": 2,
+      "name": {
+        "local": "Biharamulo",
+        "en": "Biharamulo",
+        "slug": "biharamulo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1804",
+        "level": 2,
+        "name": {
+          "local": "Biharamulo",
+          "en": "Biharamulo",
+          "slug": "biharamulo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.688",
+      "lon": "31.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1804081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabindi",
+      "en": "Kabindi",
+      "slug": "kabindi"
+    },
+    "code": {
+      "id": "TZ1804081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1804",
+      "level": 2,
+      "name": {
+        "local": "Biharamulo",
+        "en": "Biharamulo",
+        "slug": "biharamulo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1804",
+        "level": 2,
+        "name": {
+          "local": "Biharamulo",
+          "en": "Biharamulo",
+          "slug": "biharamulo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.788",
+      "lon": "31.501"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1804151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalenge",
+      "en": "Kalenge",
+      "slug": "kalenge"
+    },
+    "code": {
+      "id": "TZ1804151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1804",
+      "level": 2,
+      "name": {
+        "local": "Biharamulo",
+        "en": "Biharamulo",
+        "slug": "biharamulo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1804",
+        "level": 2,
+        "name": {
+          "local": "Biharamulo",
+          "en": "Biharamulo",
+          "slug": "biharamulo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.183",
+      "lon": "31.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1804131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaniha",
+      "en": "Kaniha",
+      "slug": "kaniha"
+    },
+    "code": {
+      "id": "TZ1804131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1804",
+      "level": 2,
+      "name": {
+        "local": "Biharamulo",
+        "en": "Biharamulo",
+        "slug": "biharamulo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1804",
+        "level": 2,
+        "name": {
+          "local": "Biharamulo",
+          "en": "Biharamulo",
+          "slug": "biharamulo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.22",
+      "lon": "31.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1804121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lusahunga",
+      "en": "Lusahunga",
+      "slug": "lusahunga"
+    },
+    "code": {
+      "id": "TZ1804121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1804",
+      "level": 2,
+      "name": {
+        "local": "Biharamulo",
+        "en": "Biharamulo",
+        "slug": "biharamulo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1804",
+        "level": 2,
+        "name": {
+          "local": "Biharamulo",
+          "en": "Biharamulo",
+          "slug": "biharamulo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.928",
+      "lon": "31.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1804111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nemba",
+      "en": "Nemba",
+      "slug": "nemba"
+    },
+    "code": {
+      "id": "TZ1804111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1804",
+      "level": 2,
+      "name": {
+        "local": "Biharamulo",
+        "en": "Biharamulo",
+        "slug": "biharamulo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1804",
+        "level": 2,
+        "name": {
+          "local": "Biharamulo",
+          "en": "Biharamulo",
+          "slug": "biharamulo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.028",
+      "lon": "31.412"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1804101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyabusozi",
+      "en": "Nyabusozi",
+      "slug": "nyabusozi"
+    },
+    "code": {
+      "id": "TZ1804101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1804",
+      "level": 2,
+      "name": {
+        "local": "Biharamulo",
+        "en": "Biharamulo",
+        "slug": "biharamulo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1804",
+        "level": 2,
+        "name": {
+          "local": "Biharamulo",
+          "en": "Biharamulo",
+          "slug": "biharamulo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.881",
+      "lon": "31.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1804011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyakahura",
+      "en": "Nyakahura",
+      "slug": "nyakahura"
+    },
+    "code": {
+      "id": "TZ1804011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1804",
+      "level": 2,
+      "name": {
+        "local": "Biharamulo",
+        "en": "Biharamulo",
+        "slug": "biharamulo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1804",
+        "level": 2,
+        "name": {
+          "local": "Biharamulo",
+          "en": "Biharamulo",
+          "slug": "biharamulo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.602",
+      "lon": "30.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1804061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamahanga",
+      "en": "Nyamahanga",
+      "slug": "nyamahanga"
+    },
+    "code": {
+      "id": "TZ1804061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1804",
+      "level": 2,
+      "name": {
+        "local": "Biharamulo",
+        "en": "Biharamulo",
+        "slug": "biharamulo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1804",
+        "level": 2,
+        "name": {
+          "local": "Biharamulo",
+          "en": "Biharamulo",
+          "slug": "biharamulo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.755",
+      "lon": "31.311"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1804091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamigogo",
+      "en": "Nyamigogo",
+      "slug": "nyamigogo"
+    },
+    "code": {
+      "id": "TZ1804091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1804",
+      "level": 2,
+      "name": {
+        "local": "Biharamulo",
+        "en": "Biharamulo",
+        "slug": "biharamulo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1804",
+        "level": 2,
+        "name": {
+          "local": "Biharamulo",
+          "en": "Biharamulo",
+          "slug": "biharamulo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.803",
+      "lon": "31.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1804141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyantakara",
+      "en": "Nyantakara",
+      "slug": "nyantakara"
+    },
+    "code": {
+      "id": "TZ1804141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1804",
+      "level": 2,
+      "name": {
+        "local": "Biharamulo",
+        "en": "Biharamulo",
+        "slug": "biharamulo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1804",
+        "level": 2,
+        "name": {
+          "local": "Biharamulo",
+          "en": "Biharamulo",
+          "slug": "biharamulo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.169",
+      "lon": "31.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1804051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyarubungo",
+      "en": "Nyarubungo",
+      "slug": "nyarubungo"
+    },
+    "code": {
+      "id": "TZ1804051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1804",
+      "level": 2,
+      "name": {
+        "local": "Biharamulo",
+        "en": "Biharamulo",
+        "slug": "biharamulo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1804",
+        "level": 2,
+        "name": {
+          "local": "Biharamulo",
+          "en": "Biharamulo",
+          "slug": "biharamulo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.61",
+      "lon": "31.449"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1804071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Runazi",
+      "en": "Runazi",
+      "slug": "runazi"
+    },
+    "code": {
+      "id": "TZ1804071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1804",
+      "level": 2,
+      "name": {
+        "local": "Biharamulo",
+        "en": "Biharamulo",
+        "slug": "biharamulo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1804",
+        "level": 2,
+        "name": {
+          "local": "Biharamulo",
+          "en": "Biharamulo",
+          "slug": "biharamulo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.83",
+      "lon": "31.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1804021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ruziba",
+      "en": "Ruziba",
+      "slug": "ruziba"
+    },
+    "code": {
+      "id": "TZ1804021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1804",
+      "level": 2,
+      "name": {
+        "local": "Biharamulo",
+        "en": "Biharamulo",
+        "slug": "biharamulo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1804",
+        "level": 2,
+        "name": {
+          "local": "Biharamulo",
+          "en": "Biharamulo",
+          "slug": "biharamulo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.405",
+      "lon": "31.221"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

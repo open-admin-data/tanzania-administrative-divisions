@@ -1,0 +1,237 @@
+[
+  {
+    "id": "TZ1101",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Iringa",
+      "en": "Iringa",
+      "slug": "iringa"
+    },
+    "code": {
+      "id": "TZ1101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ11",
+      "level": 1,
+      "name": {
+        "local": "Iringa",
+        "en": "Iringa",
+        "slug": "iringa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 25
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.564",
+      "lon": "35.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1103",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Iringa Urban",
+      "en": "Iringa Urban",
+      "slug": "iringa-urban"
+    },
+    "code": {
+      "id": "TZ1103",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ11",
+      "level": 1,
+      "name": {
+        "local": "Iringa",
+        "en": "Iringa",
+        "slug": "iringa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.748",
+      "lon": "35.702"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1104",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kilolo",
+      "en": "Kilolo",
+      "slug": "kilolo"
+    },
+    "code": {
+      "id": "TZ1104",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ11",
+      "level": 1,
+      "name": {
+        "local": "Iringa",
+        "en": "Iringa",
+        "slug": "iringa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 22
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.785",
+      "lon": "36.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1105",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mafinga Township Authority",
+      "en": "Mafinga Township Authority",
+      "slug": "mafinga-township-authority"
+    },
+    "code": {
+      "id": "TZ1105",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ11",
+      "level": 1,
+      "name": {
+        "local": "Iringa",
+        "en": "Iringa",
+        "slug": "iringa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.362",
+      "lon": "35.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mufindi",
+      "en": "Mufindi",
+      "slug": "mufindi"
+    },
+    "code": {
+      "id": "TZ1102",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ11",
+      "level": 1,
+      "name": {
+        "local": "Iringa",
+        "en": "Iringa",
+        "slug": "iringa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 27
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.57",
+      "lon": "35.333"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

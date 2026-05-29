@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "TZ1807141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bugandika",
+      "en": "Bugandika",
+      "slug": "bugandika"
+    },
+    "code": {
+      "id": "TZ1807141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1807",
+      "level": 2,
+      "name": {
+        "local": "Missenyi",
+        "en": "Missenyi",
+        "slug": "missenyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1807",
+        "level": 2,
+        "name": {
+          "local": "Missenyi",
+          "en": "Missenyi",
+          "slug": "missenyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.288",
+      "lon": "31.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1807161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bugorora",
+      "en": "Bugorora",
+      "slug": "bugorora"
+    },
+    "code": {
+      "id": "TZ1807161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1807",
+      "level": 2,
+      "name": {
+        "local": "Missenyi",
+        "en": "Missenyi",
+        "slug": "missenyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1807",
+        "level": 2,
+        "name": {
+          "local": "Missenyi",
+          "en": "Missenyi",
+          "slug": "missenyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.243",
+      "lon": "31.578"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1807101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Buyango",
+      "en": "Buyango",
+      "slug": "buyango"
+    },
+    "code": {
+      "id": "TZ1807101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1807",
+      "level": 2,
+      "name": {
+        "local": "Missenyi",
+        "en": "Missenyi",
+        "slug": "missenyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1807",
+        "level": 2,
+        "name": {
+          "local": "Missenyi",
+          "en": "Missenyi",
+          "slug": "missenyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.125",
+      "lon": "31.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1807111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bwanjai",
+      "en": "Bwanjai",
+      "slug": "bwanjai"
+    },
+    "code": {
+      "id": "TZ1807111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1807",
+      "level": 2,
+      "name": {
+        "local": "Missenyi",
+        "en": "Missenyi",
+        "slug": "missenyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1807",
+        "level": 2,
+        "name": {
+          "local": "Missenyi",
+          "en": "Missenyi",
+          "slug": "missenyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.199",
+      "lon": "31.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1807131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gera",
+      "en": "Gera",
+      "slug": "gera"
+    },
+    "code": {
+      "id": "TZ1807131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1807",
+      "level": 2,
+      "name": {
+        "local": "Missenyi",
+        "en": "Missenyi",
+        "slug": "missenyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1807",
+        "level": 2,
+        "name": {
+          "local": "Missenyi",
+          "en": "Missenyi",
+          "slug": "missenyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.247",
+      "lon": "31.737"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1807121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ishozi",
+      "en": "Ishozi",
+      "slug": "ishozi"
+    },
+    "code": {
+      "id": "TZ1807121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1807",
+      "level": 2,
+      "name": {
+        "local": "Missenyi",
+        "en": "Missenyi",
+        "slug": "missenyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1807",
+        "level": 2,
+        "name": {
+          "local": "Missenyi",
+          "en": "Missenyi",
+          "slug": "missenyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.159",
+      "lon": "31.766"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1807091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ishunju",
+      "en": "Ishunju",
+      "slug": "ishunju"
+    },
+    "code": {
+      "id": "TZ1807091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1807",
+      "level": 2,
+      "name": {
+        "local": "Missenyi",
+        "en": "Missenyi",
+        "slug": "missenyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1807",
+        "level": 2,
+        "name": {
+          "local": "Missenyi",
+          "en": "Missenyi",
+          "slug": "missenyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.125",
+      "lon": "31.784"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1807011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kakunyu",
+      "en": "Kakunyu",
+      "slug": "kakunyu"
+    },
+    "code": {
+      "id": "TZ1807011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1807",
+      "level": 2,
+      "name": {
+        "local": "Missenyi",
+        "en": "Missenyi",
+        "slug": "missenyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1807",
+        "level": 2,
+        "name": {
+          "local": "Missenyi",
+          "en": "Missenyi",
+          "slug": "missenyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.105",
+      "lon": "31.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1807081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanyigo",
+      "en": "Kanyigo",
+      "slug": "kanyigo"
+    },
+    "code": {
+      "id": "TZ1807081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1807",
+      "level": 2,
+      "name": {
+        "local": "Missenyi",
+        "en": "Missenyi",
+        "slug": "missenyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1807",
+        "level": 2,
+        "name": {
+          "local": "Missenyi",
+          "en": "Missenyi",
+          "slug": "missenyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.099",
+      "lon": "31.737"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1807071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kashenye",
+      "en": "Kashenye",
+      "slug": "kashenye"
+    },
+    "code": {
+      "id": "TZ1807071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1807",
+      "level": 2,
+      "name": {
+        "local": "Missenyi",
+        "en": "Missenyi",
+        "slug": "missenyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1807",
+        "level": 2,
+        "name": {
+          "local": "Missenyi",
+          "en": "Missenyi",
+          "slug": "missenyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.019",
+      "lon": "31.734"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1807043",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kassambya",
+      "en": "Kassambya",
+      "slug": "kassambya"
+    },
+    "code": {
+      "id": "TZ1807043",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1807",
+      "level": 2,
+      "name": {
+        "local": "Missenyi",
+        "en": "Missenyi",
+        "slug": "missenyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1807",
+        "level": 2,
+        "name": {
+          "local": "Missenyi",
+          "en": "Missenyi",
+          "slug": "missenyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.189",
+      "lon": "31.482"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1807191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilimilil",
+      "en": "Kilimilil",
+      "slug": "kilimilil"
+    },
+    "code": {
+      "id": "TZ1807191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1807",
+      "level": 2,
+      "name": {
+        "local": "Missenyi",
+        "en": "Missenyi",
+        "slug": "missenyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1807",
+        "level": 2,
+        "name": {
+          "local": "Missenyi",
+          "en": "Missenyi",
+          "slug": "missenyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.317",
+      "lon": "31.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1807151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kitobo",
+      "en": "Kitobo",
+      "slug": "kitobo"
+    },
+    "code": {
+      "id": "TZ1807151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1807",
+      "level": 2,
+      "name": {
+        "local": "Missenyi",
+        "en": "Missenyi",
+        "slug": "missenyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1807",
+        "level": 2,
+        "name": {
+          "local": "Missenyi",
+          "en": "Missenyi",
+          "slug": "missenyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.215",
+      "lon": "31.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1807173",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kyaka",
+      "en": "Kyaka",
+      "slug": "kyaka"
+    },
+    "code": {
+      "id": "TZ1807173",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1807",
+      "level": 2,
+      "name": {
+        "local": "Missenyi",
+        "en": "Missenyi",
+        "slug": "missenyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1807",
+        "level": 2,
+        "name": {
+          "local": "Missenyi",
+          "en": "Missenyi",
+          "slug": "missenyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.286",
+      "lon": "31.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1807201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mabale",
+      "en": "Mabale",
+      "slug": "mabale"
+    },
+    "code": {
+      "id": "TZ1807201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1807",
+      "level": 2,
+      "name": {
+        "local": "Missenyi",
+        "en": "Missenyi",
+        "slug": "missenyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1807",
+        "level": 2,
+        "name": {
+          "local": "Missenyi",
+          "en": "Missenyi",
+          "slug": "missenyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.364",
+      "lon": "31.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1807051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Minziro",
+      "en": "Minziro",
+      "slug": "minziro"
+    },
+    "code": {
+      "id": "TZ1807051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1807",
+      "level": 2,
+      "name": {
+        "local": "Missenyi",
+        "en": "Missenyi",
+        "slug": "missenyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1807",
+        "level": 2,
+        "name": {
+          "local": "Missenyi",
+          "en": "Missenyi",
+          "slug": "missenyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.073",
+      "lon": "31.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1807181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mushasha",
+      "en": "Mushasha",
+      "slug": "mushasha"
+    },
+    "code": {
+      "id": "TZ1807181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1807",
+      "level": 2,
+      "name": {
+        "local": "Missenyi",
+        "en": "Missenyi",
+        "slug": "missenyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1807",
+        "level": 2,
+        "name": {
+          "local": "Missenyi",
+          "en": "Missenyi",
+          "slug": "missenyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.274",
+      "lon": "31.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1807033",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mutukula",
+      "en": "Mutukula",
+      "slug": "mutukula"
+    },
+    "code": {
+      "id": "TZ1807033",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1807",
+      "level": 2,
+      "name": {
+        "local": "Missenyi",
+        "en": "Missenyi",
+        "slug": "missenyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1807",
+        "level": 2,
+        "name": {
+          "local": "Missenyi",
+          "en": "Missenyi",
+          "slug": "missenyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.042",
+      "lon": "31.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1807021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nsunga",
+      "en": "Nsunga",
+      "slug": "nsunga"
+    },
+    "code": {
+      "id": "TZ1807021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1807",
+      "level": 2,
+      "name": {
+        "local": "Missenyi",
+        "en": "Missenyi",
+        "slug": "missenyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1807",
+        "level": 2,
+        "name": {
+          "local": "Missenyi",
+          "en": "Missenyi",
+          "slug": "missenyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.155",
+      "lon": "31.284"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1807061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ruzinga",
+      "en": "Ruzinga",
+      "slug": "ruzinga"
+    },
+    "code": {
+      "id": "TZ1807061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1807",
+      "level": 2,
+      "name": {
+        "local": "Missenyi",
+        "en": "Missenyi",
+        "slug": "missenyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1807",
+        "level": 2,
+        "name": {
+          "local": "Missenyi",
+          "en": "Missenyi",
+          "slug": "missenyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.065",
+      "lon": "31.658"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

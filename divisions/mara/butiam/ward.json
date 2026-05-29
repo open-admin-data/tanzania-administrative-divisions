@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "TZ2007171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bisumwa",
+      "en": "Bisumwa",
+      "slug": "bisumwa"
+    },
+    "code": {
+      "id": "TZ2007171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2007",
+      "level": 2,
+      "name": {
+        "local": "Butiam",
+        "en": "Butiam",
+        "slug": "butiam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2007",
+        "level": 2,
+        "name": {
+          "local": "Butiam",
+          "en": "Butiam",
+          "slug": "butiam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.593",
+      "lon": "33.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2007051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Buhemba",
+      "en": "Buhemba",
+      "slug": "buhemba"
+    },
+    "code": {
+      "id": "TZ2007051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2007",
+      "level": 2,
+      "name": {
+        "local": "Butiam",
+        "en": "Butiam",
+        "slug": "butiam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2007",
+        "level": 2,
+        "name": {
+          "local": "Butiam",
+          "en": "Butiam",
+          "slug": "butiam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.735",
+      "lon": "34.084"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2007181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bukabwa",
+      "en": "Bukabwa",
+      "slug": "bukabwa"
+    },
+    "code": {
+      "id": "TZ2007181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2007",
+      "level": 2,
+      "name": {
+        "local": "Butiam",
+        "en": "Butiam",
+        "slug": "butiam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2007",
+        "level": 2,
+        "name": {
+          "local": "Butiam",
+          "en": "Butiam",
+          "slug": "butiam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.58",
+      "lon": "33.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2007121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Buruma",
+      "en": "Buruma",
+      "slug": "buruma"
+    },
+    "code": {
+      "id": "TZ2007121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2007",
+      "level": 2,
+      "name": {
+        "local": "Butiam",
+        "en": "Butiam",
+        "slug": "butiam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2007",
+        "level": 2,
+        "name": {
+          "local": "Butiam",
+          "en": "Butiam",
+          "slug": "butiam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.676",
+      "lon": "33.838"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2007201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Busegwe",
+      "en": "Busegwe",
+      "slug": "busegwe"
+    },
+    "code": {
+      "id": "TZ2007201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2007",
+      "level": 2,
+      "name": {
+        "local": "Butiam",
+        "en": "Butiam",
+        "slug": "butiam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2007",
+        "level": 2,
+        "name": {
+          "local": "Butiam",
+          "en": "Butiam",
+          "slug": "butiam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.705",
+      "lon": "33.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2007021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Buswahili",
+      "en": "Buswahili",
+      "slug": "buswahili"
+    },
+    "code": {
+      "id": "TZ2007021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2007",
+      "level": 2,
+      "name": {
+        "local": "Butiam",
+        "en": "Butiam",
+        "slug": "butiam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2007",
+        "level": 2,
+        "name": {
+          "local": "Butiam",
+          "en": "Butiam",
+          "slug": "butiam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.591",
+      "lon": "34.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2007083",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Butiama",
+      "en": "Butiama",
+      "slug": "butiama"
+    },
+    "code": {
+      "id": "TZ2007083",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2007",
+      "level": 2,
+      "name": {
+        "local": "Butiam",
+        "en": "Butiam",
+        "slug": "butiam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2007",
+        "level": 2,
+        "name": {
+          "local": "Butiam",
+          "en": "Butiam",
+          "slug": "butiam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.786",
+      "lon": "33.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2007191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Butuguri",
+      "en": "Butuguri",
+      "slug": "butuguri"
+    },
+    "code": {
+      "id": "TZ2007191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2007",
+      "level": 2,
+      "name": {
+        "local": "Butiam",
+        "en": "Butiam",
+        "slug": "butiam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2007",
+        "level": 2,
+        "name": {
+          "local": "Butiam",
+          "en": "Butiam",
+          "slug": "butiam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.665",
+      "lon": "33.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2007011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bwiregi",
+      "en": "Bwiregi",
+      "slug": "bwiregi"
+    },
+    "code": {
+      "id": "TZ2007011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2007",
+      "level": 2,
+      "name": {
+        "local": "Butiam",
+        "en": "Butiam",
+        "slug": "butiam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2007",
+        "level": 2,
+        "name": {
+          "local": "Butiam",
+          "en": "Butiam",
+          "slug": "butiam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.592",
+      "lon": "34.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2007141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Etaro",
+      "en": "Etaro",
+      "slug": "etaro"
+    },
+    "code": {
+      "id": "TZ2007141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2007",
+      "level": 2,
+      "name": {
+        "local": "Butiam",
+        "en": "Butiam",
+        "slug": "butiam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2007",
+        "level": 2,
+        "name": {
+          "local": "Butiam",
+          "en": "Butiam",
+          "slug": "butiam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.456",
+      "lon": "33.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2007113",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kukirango",
+      "en": "Kukirango",
+      "slug": "kukirango"
+    },
+    "code": {
+      "id": "TZ2007113",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2007",
+      "level": 2,
+      "name": {
+        "local": "Butiam",
+        "en": "Butiam",
+        "slug": "butiam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2007",
+        "level": 2,
+        "name": {
+          "local": "Butiam",
+          "en": "Butiam",
+          "slug": "butiam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.758",
+      "lon": "33.83"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2007101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kyanyari",
+      "en": "Kyanyari",
+      "slug": "kyanyari"
+    },
+    "code": {
+      "id": "TZ2007101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2007",
+      "level": 2,
+      "name": {
+        "local": "Butiam",
+        "en": "Butiam",
+        "slug": "butiam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2007",
+        "level": 2,
+        "name": {
+          "local": "Butiam",
+          "en": "Butiam",
+          "slug": "butiam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.851",
+      "lon": "33.833"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2007091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masaba",
+      "en": "Masaba",
+      "slug": "masaba"
+    },
+    "code": {
+      "id": "TZ2007091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2007",
+      "level": 2,
+      "name": {
+        "local": "Butiam",
+        "en": "Butiam",
+        "slug": "butiam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2007",
+        "level": 2,
+        "name": {
+          "local": "Butiam",
+          "en": "Butiam",
+          "slug": "butiam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.884",
+      "lon": "33.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2007061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mirwa",
+      "en": "Mirwa",
+      "slug": "mirwa"
+    },
+    "code": {
+      "id": "TZ2007061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2007",
+      "level": 2,
+      "name": {
+        "local": "Butiam",
+        "en": "Butiam",
+        "slug": "butiam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2007",
+        "level": 2,
+        "name": {
+          "local": "Butiam",
+          "en": "Butiam",
+          "slug": "butiam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.773",
+      "lon": "34.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2007071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muriaza",
+      "en": "Muriaza",
+      "slug": "muriaza"
+    },
+    "code": {
+      "id": "TZ2007071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2007",
+      "level": 2,
+      "name": {
+        "local": "Butiam",
+        "en": "Butiam",
+        "slug": "butiam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2007",
+        "level": 2,
+        "name": {
+          "local": "Butiam",
+          "en": "Butiam",
+          "slug": "butiam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.706",
+      "lon": "34.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2007131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyakatende",
+      "en": "Nyakatende",
+      "slug": "nyakatende"
+    },
+    "code": {
+      "id": "TZ2007131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2007",
+      "level": 2,
+      "name": {
+        "local": "Butiam",
+        "en": "Butiam",
+        "slug": "butiam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2007",
+        "level": 2,
+        "name": {
+          "local": "Butiam",
+          "en": "Butiam",
+          "slug": "butiam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.613",
+      "lon": "33.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2007031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamimange",
+      "en": "Nyamimange",
+      "slug": "nyamimange"
+    },
+    "code": {
+      "id": "TZ2007031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2007",
+      "level": 2,
+      "name": {
+        "local": "Butiam",
+        "en": "Butiam",
+        "slug": "butiam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2007",
+        "level": 2,
+        "name": {
+          "local": "Butiam",
+          "en": "Butiam",
+          "slug": "butiam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.646",
+      "lon": "34.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2007161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyankanga",
+      "en": "Nyankanga",
+      "slug": "nyankanga"
+    },
+    "code": {
+      "id": "TZ2007161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2007",
+      "level": 2,
+      "name": {
+        "local": "Butiam",
+        "en": "Butiam",
+        "slug": "butiam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2007",
+        "level": 2,
+        "name": {
+          "local": "Butiam",
+          "en": "Butiam",
+          "slug": "butiam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.567",
+      "lon": "33.892"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2007151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyegina",
+      "en": "Nyegina",
+      "slug": "nyegina"
+    },
+    "code": {
+      "id": "TZ2007151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2007",
+      "level": 2,
+      "name": {
+        "local": "Butiam",
+        "en": "Butiam",
+        "slug": "butiam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2007",
+        "level": 2,
+        "name": {
+          "local": "Butiam",
+          "en": "Butiam",
+          "slug": "butiam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.547",
+      "lon": "33.735"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2007041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sirorisimba",
+      "en": "Sirorisimba",
+      "slug": "sirorisimba"
+    },
+    "code": {
+      "id": "TZ2007041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2007",
+      "level": 2,
+      "name": {
+        "local": "Butiam",
+        "en": "Butiam",
+        "slug": "butiam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2007",
+        "level": 2,
+        "name": {
+          "local": "Butiam",
+          "en": "Butiam",
+          "slug": "butiam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.733",
+      "lon": "34.184"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,812 @@
+[
+  {
+    "id": "TZ1502091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilemba",
+      "en": "Ilemba",
+      "slug": "ilemba"
+    },
+    "code": {
+      "id": "TZ1502091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1502",
+      "level": 2,
+      "name": {
+        "local": "Sumbawanga",
+        "en": "Sumbawanga",
+        "slug": "sumbawanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1502",
+        "level": 2,
+        "name": {
+          "local": "Sumbawanga",
+          "en": "Sumbawanga",
+          "slug": "sumbawanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.252",
+      "lon": "32.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1502061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaengesa",
+      "en": "Kaengesa",
+      "slug": "kaengesa"
+    },
+    "code": {
+      "id": "TZ1502061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1502",
+      "level": 2,
+      "name": {
+        "local": "Sumbawanga",
+        "en": "Sumbawanga",
+        "slug": "sumbawanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1502",
+        "level": 2,
+        "name": {
+          "local": "Sumbawanga",
+          "en": "Sumbawanga",
+          "slug": "sumbawanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.26",
+      "lon": "31.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1502131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalambanzite",
+      "en": "Kalambanzite",
+      "slug": "kalambanzite"
+    },
+    "code": {
+      "id": "TZ1502131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1502",
+      "level": 2,
+      "name": {
+        "local": "Sumbawanga",
+        "en": "Sumbawanga",
+        "slug": "sumbawanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1502",
+        "level": 2,
+        "name": {
+          "local": "Sumbawanga",
+          "en": "Sumbawanga",
+          "slug": "sumbawanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.39",
+      "lon": "31.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1502111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaoze",
+      "en": "Kaoze",
+      "slug": "kaoze"
+    },
+    "code": {
+      "id": "TZ1502111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1502",
+      "level": 2,
+      "name": {
+        "local": "Sumbawanga",
+        "en": "Sumbawanga",
+        "slug": "sumbawanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1502",
+        "level": 2,
+        "name": {
+          "local": "Sumbawanga",
+          "en": "Sumbawanga",
+          "slug": "sumbawanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.421",
+      "lon": "32.166"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1502101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kipeta",
+      "en": "Kipeta",
+      "slug": "kipeta"
+    },
+    "code": {
+      "id": "TZ1502101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1502",
+      "level": 2,
+      "name": {
+        "local": "Sumbawanga",
+        "en": "Sumbawanga",
+        "slug": "sumbawanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1502",
+        "level": 2,
+        "name": {
+          "local": "Sumbawanga",
+          "en": "Sumbawanga",
+          "slug": "sumbawanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.31",
+      "lon": "32.284"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1502151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Laela",
+      "en": "Laela",
+      "slug": "laela"
+    },
+    "code": {
+      "id": "TZ1502151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1502",
+      "level": 2,
+      "name": {
+        "local": "Sumbawanga",
+        "en": "Sumbawanga",
+        "slug": "sumbawanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1502",
+        "level": 2,
+        "name": {
+          "local": "Sumbawanga",
+          "en": "Sumbawanga",
+          "slug": "sumbawanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.616",
+      "lon": "31.992"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1502141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lusaka",
+      "en": "Lusaka",
+      "slug": "lusaka"
+    },
+    "code": {
+      "id": "TZ1502141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1502",
+      "level": 2,
+      "name": {
+        "local": "Sumbawanga",
+        "en": "Sumbawanga",
+        "slug": "sumbawanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1502",
+        "level": 2,
+        "name": {
+          "local": "Sumbawanga",
+          "en": "Sumbawanga",
+          "slug": "sumbawanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.449",
+      "lon": "32.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1502011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mfinga",
+      "en": "Mfinga",
+      "slug": "mfinga"
+    },
+    "code": {
+      "id": "TZ1502011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1502",
+      "level": 2,
+      "name": {
+        "local": "Sumbawanga",
+        "en": "Sumbawanga",
+        "slug": "sumbawanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1502",
+        "level": 2,
+        "name": {
+          "local": "Sumbawanga",
+          "en": "Sumbawanga",
+          "slug": "sumbawanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.51",
+      "lon": "31.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1502121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Miangalua",
+      "en": "Miangalua",
+      "slug": "miangalua"
+    },
+    "code": {
+      "id": "TZ1502121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1502",
+      "level": 2,
+      "name": {
+        "local": "Sumbawanga",
+        "en": "Sumbawanga",
+        "slug": "sumbawanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1502",
+        "level": 2,
+        "name": {
+          "local": "Sumbawanga",
+          "en": "Sumbawanga",
+          "slug": "sumbawanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.64",
+      "lon": "32.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1502041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Milepa",
+      "en": "Milepa",
+      "slug": "milepa"
+    },
+    "code": {
+      "id": "TZ1502041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1502",
+      "level": 2,
+      "name": {
+        "local": "Sumbawanga",
+        "en": "Sumbawanga",
+        "slug": "sumbawanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1502",
+        "level": 2,
+        "name": {
+          "local": "Sumbawanga",
+          "en": "Sumbawanga",
+          "slug": "sumbawanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.033",
+      "lon": "31.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1502071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpui",
+      "en": "Mpui",
+      "slug": "mpui"
+    },
+    "code": {
+      "id": "TZ1502071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1502",
+      "level": 2,
+      "name": {
+        "local": "Sumbawanga",
+        "en": "Sumbawanga",
+        "slug": "sumbawanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1502",
+        "level": 2,
+        "name": {
+          "local": "Sumbawanga",
+          "en": "Sumbawanga",
+          "slug": "sumbawanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.323",
+      "lon": "31.859"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1502081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msanda Muungano",
+      "en": "Msanda Muungano",
+      "slug": "msanda-muungano"
+    },
+    "code": {
+      "id": "TZ1502081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1502",
+      "level": 2,
+      "name": {
+        "local": "Sumbawanga",
+        "en": "Sumbawanga",
+        "slug": "sumbawanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1502",
+        "level": 2,
+        "name": {
+          "local": "Sumbawanga",
+          "en": "Sumbawanga",
+          "slug": "sumbawanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.091",
+      "lon": "31.814"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1502033",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtowisa",
+      "en": "Mtowisa",
+      "slug": "mtowisa"
+    },
+    "code": {
+      "id": "TZ1502033",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1502",
+      "level": 2,
+      "name": {
+        "local": "Sumbawanga",
+        "en": "Sumbawanga",
+        "slug": "sumbawanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1502",
+        "level": 2,
+        "name": {
+          "local": "Sumbawanga",
+          "en": "Sumbawanga",
+          "slug": "sumbawanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.818",
+      "lon": "31.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1502023",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muze",
+      "en": "Muze",
+      "slug": "muze"
+    },
+    "code": {
+      "id": "TZ1502023",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1502",
+      "level": 2,
+      "name": {
+        "local": "Sumbawanga",
+        "en": "Sumbawanga",
+        "slug": "sumbawanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1502",
+        "level": 2,
+        "name": {
+          "local": "Sumbawanga",
+          "en": "Sumbawanga",
+          "slug": "sumbawanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.691",
+      "lon": "31.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1502051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sandulula",
+      "en": "Sandulula",
+      "slug": "sandulula"
+    },
+    "code": {
+      "id": "TZ1502051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1502",
+      "level": 2,
+      "name": {
+        "local": "Sumbawanga",
+        "en": "Sumbawanga",
+        "slug": "sumbawanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ15",
+        "level": 1,
+        "name": {
+          "local": "Rukwa",
+          "en": "Rukwa",
+          "slug": "rukwa"
+        }
+      },
+      {
+        "id": "TZ1502",
+        "level": 2,
+        "name": {
+          "local": "Sumbawanga",
+          "en": "Sumbawanga",
+          "slug": "sumbawanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.202",
+      "lon": "31.817"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

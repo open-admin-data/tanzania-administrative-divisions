@@ -1,0 +1,47 @@
+{
+  "id": "TZ1207",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mbarali",
+    "en": "Mbarali",
+    "slug": "mbarali"
+  },
+  "code": {
+    "id": "TZ1207",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ12",
+    "level": 1,
+    "name": {
+      "local": "Mbeya",
+      "en": "Mbeya",
+      "slug": "mbeya"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ12",
+      "level": 1,
+      "name": {
+        "local": "Mbeya",
+        "en": "Mbeya",
+        "slug": "mbeya"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 20
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.278",
+    "lon": "34.259"
+  },
+  "metadata": {},
+  "source": {}
+}

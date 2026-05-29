@@ -1,0 +1,47 @@
+{
+  "id": "TZ0606",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mafia",
+    "en": "Mafia",
+    "slug": "mafia"
+  },
+  "code": {
+    "id": "TZ0606",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ06",
+    "level": 1,
+    "name": {
+      "local": "Pwani",
+      "en": "Pwani",
+      "slug": "pwani"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ06",
+      "level": 1,
+      "name": {
+        "local": "Pwani",
+        "en": "Pwani",
+        "slug": "pwani"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.86",
+    "lon": "39.706"
+  },
+  "metadata": {},
+  "source": {}
+}

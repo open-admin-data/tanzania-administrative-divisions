@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "TZ2006081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bukura",
+      "en": "Bukura",
+      "slug": "bukura"
+    },
+    "code": {
+      "id": "TZ2006081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2006",
+      "level": 2,
+      "name": {
+        "local": "Rorya",
+        "en": "Rorya",
+        "slug": "rorya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2006",
+        "level": 2,
+        "name": {
+          "local": "Rorya",
+          "en": "Rorya",
+          "slug": "rorya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.116",
+      "lon": "34.103"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2006151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bukwe",
+      "en": "Bukwe",
+      "slug": "bukwe"
+    },
+    "code": {
+      "id": "TZ2006151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2006",
+      "level": 2,
+      "name": {
+        "local": "Rorya",
+        "en": "Rorya",
+        "slug": "rorya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2006",
+        "level": 2,
+        "name": {
+          "local": "Rorya",
+          "en": "Rorya",
+          "slug": "rorya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.352",
+      "lon": "34.263"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2006121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Goribe",
+      "en": "Goribe",
+      "slug": "goribe"
+    },
+    "code": {
+      "id": "TZ2006121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2006",
+      "level": 2,
+      "name": {
+        "local": "Rorya",
+        "en": "Rorya",
+        "slug": "rorya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2006",
+        "level": 2,
+        "name": {
+          "local": "Rorya",
+          "en": "Rorya",
+          "slug": "rorya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.168",
+      "lon": "34.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2006131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikoma",
+      "en": "Ikoma",
+      "slug": "ikoma"
+    },
+    "code": {
+      "id": "TZ2006131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2006",
+      "level": 2,
+      "name": {
+        "local": "Rorya",
+        "en": "Rorya",
+        "slug": "rorya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2006",
+        "level": 2,
+        "name": {
+          "local": "Rorya",
+          "en": "Rorya",
+          "slug": "rorya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.177",
+      "lon": "34.318"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2006011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kigunga",
+      "en": "Kigunga",
+      "slug": "kigunga"
+    },
+    "code": {
+      "id": "TZ2006011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2006",
+      "level": 2,
+      "name": {
+        "local": "Rorya",
+        "en": "Rorya",
+        "slug": "rorya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2006",
+        "level": 2,
+        "name": {
+          "local": "Rorya",
+          "en": "Rorya",
+          "slug": "rorya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.292",
+      "lon": "34.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2006021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kirogo",
+      "en": "Kirogo",
+      "slug": "kirogo"
+    },
+    "code": {
+      "id": "TZ2006021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2006",
+      "level": 2,
+      "name": {
+        "local": "Rorya",
+        "en": "Rorya",
+        "slug": "rorya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2006",
+        "level": 2,
+        "name": {
+          "local": "Rorya",
+          "en": "Rorya",
+          "slug": "rorya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.329",
+      "lon": "34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2006181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisumwa",
+      "en": "Kisumwa",
+      "slug": "kisumwa"
+    },
+    "code": {
+      "id": "TZ2006181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2006",
+      "level": 2,
+      "name": {
+        "local": "Rorya",
+        "en": "Rorya",
+        "slug": "rorya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2006",
+        "level": 2,
+        "name": {
+          "local": "Rorya",
+          "en": "Rorya",
+          "slug": "rorya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.484",
+      "lon": "34.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2006101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kitembe",
+      "en": "Kitembe",
+      "slug": "kitembe"
+    },
+    "code": {
+      "id": "TZ2006101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2006",
+      "level": 2,
+      "name": {
+        "local": "Rorya",
+        "en": "Rorya",
+        "slug": "rorya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2006",
+        "level": 2,
+        "name": {
+          "local": "Rorya",
+          "en": "Rorya",
+          "slug": "rorya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.192",
+      "lon": "34.179"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2006191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Komuge",
+      "en": "Komuge",
+      "slug": "komuge"
+    },
+    "code": {
+      "id": "TZ2006191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2006",
+      "level": 2,
+      "name": {
+        "local": "Rorya",
+        "en": "Rorya",
+        "slug": "rorya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2006",
+        "level": 2,
+        "name": {
+          "local": "Rorya",
+          "en": "Rorya",
+          "slug": "rorya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.454",
+      "lon": "33.941"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2006143",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Koryo",
+      "en": "Koryo",
+      "slug": "koryo"
+    },
+    "code": {
+      "id": "TZ2006143",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2006",
+      "level": 2,
+      "name": {
+        "local": "Rorya",
+        "en": "Rorya",
+        "slug": "rorya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2006",
+        "level": 2,
+        "name": {
+          "local": "Rorya",
+          "en": "Rorya",
+          "slug": "rorya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.313",
+      "lon": "34.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2006211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kyang'ombe",
+      "en": "Kyang'ombe",
+      "slug": "kyangombe"
+    },
+    "code": {
+      "id": "TZ2006211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2006",
+      "level": 2,
+      "name": {
+        "local": "Rorya",
+        "en": "Rorya",
+        "slug": "rorya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2006",
+        "level": 2,
+        "name": {
+          "local": "Rorya",
+          "en": "Rorya",
+          "slug": "rorya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.373",
+      "lon": "33.889"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2006111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mirare",
+      "en": "Mirare",
+      "slug": "mirare"
+    },
+    "code": {
+      "id": "TZ2006111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2006",
+      "level": 2,
+      "name": {
+        "local": "Rorya",
+        "en": "Rorya",
+        "slug": "rorya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2006",
+        "level": 2,
+        "name": {
+          "local": "Rorya",
+          "en": "Rorya",
+          "slug": "rorya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.262",
+      "lon": "34.18"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2006063",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkoma",
+      "en": "Mkoma",
+      "slug": "mkoma"
+    },
+    "code": {
+      "id": "TZ2006063",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2006",
+      "level": 2,
+      "name": {
+        "local": "Rorya",
+        "en": "Rorya",
+        "slug": "rorya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2006",
+        "level": 2,
+        "name": {
+          "local": "Rorya",
+          "en": "Rorya",
+          "slug": "rorya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.184",
+      "lon": "34.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2006051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyahongo",
+      "en": "Nyahongo",
+      "slug": "nyahongo"
+    },
+    "code": {
+      "id": "TZ2006051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2006",
+      "level": 2,
+      "name": {
+        "local": "Rorya",
+        "en": "Rorya",
+        "slug": "rorya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2006",
+        "level": 2,
+        "name": {
+          "local": "Rorya",
+          "en": "Rorya",
+          "slug": "rorya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.216",
+      "lon": "34.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2006041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamagaro",
+      "en": "Nyamagaro",
+      "slug": "nyamagaro"
+    },
+    "code": {
+      "id": "TZ2006041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2006",
+      "level": 2,
+      "name": {
+        "local": "Rorya",
+        "en": "Rorya",
+        "slug": "rorya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2006",
+        "level": 2,
+        "name": {
+          "local": "Rorya",
+          "en": "Rorya",
+          "slug": "rorya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.244",
+      "lon": "33.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2006031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamtinga",
+      "en": "Nyamtinga",
+      "slug": "nyamtinga"
+    },
+    "code": {
+      "id": "TZ2006031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2006",
+      "level": 2,
+      "name": {
+        "local": "Rorya",
+        "en": "Rorya",
+        "slug": "rorya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2006",
+        "level": 2,
+        "name": {
+          "local": "Rorya",
+          "en": "Rorya",
+          "slug": "rorya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.244",
+      "lon": "33.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2006201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamunga",
+      "en": "Nyamunga",
+      "slug": "nyamunga"
+    },
+    "code": {
+      "id": "TZ2006201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2006",
+      "level": 2,
+      "name": {
+        "local": "Rorya",
+        "en": "Rorya",
+        "slug": "rorya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2006",
+        "level": 2,
+        "name": {
+          "local": "Rorya",
+          "en": "Rorya",
+          "slug": "rorya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.431",
+      "lon": "33.829"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2006161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyathorogo",
+      "en": "Nyathorogo",
+      "slug": "nyathorogo"
+    },
+    "code": {
+      "id": "TZ2006161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2006",
+      "level": 2,
+      "name": {
+        "local": "Rorya",
+        "en": "Rorya",
+        "slug": "rorya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2006",
+        "level": 2,
+        "name": {
+          "local": "Rorya",
+          "en": "Rorya",
+          "slug": "rorya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.377",
+      "lon": "34.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2006171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rabour",
+      "en": "Rabour",
+      "slug": "rabour"
+    },
+    "code": {
+      "id": "TZ2006171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2006",
+      "level": 2,
+      "name": {
+        "local": "Rorya",
+        "en": "Rorya",
+        "slug": "rorya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2006",
+        "level": 2,
+        "name": {
+          "local": "Rorya",
+          "en": "Rorya",
+          "slug": "rorya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.438",
+      "lon": "34.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2006091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Roche",
+      "en": "Roche",
+      "slug": "roche"
+    },
+    "code": {
+      "id": "TZ2006091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2006",
+      "level": 2,
+      "name": {
+        "local": "Rorya",
+        "en": "Rorya",
+        "slug": "rorya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2006",
+        "level": 2,
+        "name": {
+          "local": "Rorya",
+          "en": "Rorya",
+          "slug": "rorya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.107",
+      "lon": "34.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2006071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tai",
+      "en": "Tai",
+      "slug": "tai"
+    },
+    "code": {
+      "id": "TZ2006071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2006",
+      "level": 2,
+      "name": {
+        "local": "Rorya",
+        "en": "Rorya",
+        "slug": "rorya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2006",
+        "level": 2,
+        "name": {
+          "local": "Rorya",
+          "en": "Rorya",
+          "slug": "rorya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.129",
+      "lon": "34.042"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "TZ2003",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Musoma",
+    "en": "Musoma",
+    "slug": "musoma"
+  },
+  "code": {
+    "id": "TZ2003",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ20",
+    "level": 1,
+    "name": {
+      "local": "Mara",
+      "en": "Mara",
+      "slug": "mara"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ20",
+      "level": 1,
+      "name": {
+        "local": "Mara",
+        "en": "Mara",
+        "slug": "mara"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-1.825",
+    "lon": "33.532"
+  },
+  "metadata": {},
+  "source": {}
+}

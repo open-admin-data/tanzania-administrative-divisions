@@ -1,0 +1,47 @@
+{
+  "id": "TZ0702",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ilala",
+    "en": "Ilala",
+    "slug": "ilala"
+  },
+  "code": {
+    "id": "TZ0702",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ07",
+    "level": 1,
+    "name": {
+      "local": "Dar-es-salaam",
+      "en": "Dar-es-salaam",
+      "slug": "dar-es-salaam"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ07",
+      "level": 1,
+      "name": {
+        "local": "Dar-es-salaam",
+        "en": "Dar-es-salaam",
+        "slug": "dar-es-salaam"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 26
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-6.941",
+    "lon": "39.161"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,255 @@
+# Kaskazini Pemba — Tanzania Administrative Divisions
+
+> 2 districts, 59 wards
+> Code: TZ54
+> Coordinates: -5.036, 39.753
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Micheweni
+
+Code: TZ5402, Coordinates: -4.957, 39.775
+Wards: 27
+
+#### Chimba
+
+Code: TZ5402171, Coordinates: -4.975, 39.764
+
+#### Finya
+
+Code: TZ5402071, Coordinates: -5.03, 39.765
+
+#### Kifundi
+
+Code: TZ5402221, Coordinates: -4.968, 39.723
+
+#### Kinowe
+
+Code: TZ5402031, Coordinates: -4.944, 39.767
+
+#### Kinyasini
+
+Code: TZ5402201, Coordinates: -5.019, 39.743
+
+#### Kiuyu Mbuyuni
+
+Code: TZ5402101, Coordinates: -4.931, 39.862
+
+#### Konde
+
+Code: TZ5402083, Coordinates: -4.947, 39.734
+
+#### Majenzi
+
+Code: TZ5402142, Coordinates: -4.985, 39.83
+
+#### Makangale
+
+Code: TZ5402111, Coordinates: -4.897, 39.7
+
+#### Maziwa Ng&#39;ombe
+
+Code: TZ5402231, Coordinates: -4.994, 39.861
+
+#### Mgogoni
+
+Code: TZ5402051, Coordinates: -4.999, 39.737
+
+#### Micheweni
+
+Code: TZ5402013, Coordinates: -4.975, 39.841
+
+#### Mihogoni
+
+Code: TZ5402211, Coordinates: -4.99, 39.786
+
+#### Mjini Wingwi
+
+Code: TZ5402151, Coordinates: -5.001, 39.842
+
+#### Mlindo
+
+Code: TZ5402271, Coordinates: -5.032, 39.798
+
+#### Msuka Magharibi
+
+Code: TZ5402161, Coordinates: -4.92, 39.727
+
+#### Msuka Mashariki
+
+Code: TZ5402021, Coordinates: -4.924, 39.749
+
+#### Mtemani
+
+Code: TZ5402251, Coordinates: -5.028, 39.829
+
+#### Shumba Mjini
+
+Code: TZ5402131, Coordinates: -4.952, 39.827
+
+#### Shumba Viamboni
+
+Code: TZ5402061, Coordinates: -4.994, 39.768
+
+#### Sizini
+
+Code: TZ5402191, Coordinates: -4.986, 39.809
+
+#### Tondooni
+
+Code: TZ5402241, Coordinates: -4.942, 39.693
+
+#### Tumbe Magharibi
+
+Code: TZ5402181, Coordinates: -4.945, 39.779
+
+#### Tumbe Mashariki
+
+Code: TZ5402041, Coordinates: -4.957, 39.797
+
+#### Wingwi Mapofu
+
+Code: TZ5402091, Coordinates: -5.013, 39.804
+
+#### Wingwi Mjananza
+
+Code: TZ5402261, Coordinates: -5.042, 39.826
+
+#### Wingwi Njuguni
+
+Code: TZ5402121, Coordinates: -5.026, 39.808
+
+### Wete
+
+Code: TZ5401, Coordinates: -5.092, 39.752
+Wards: 32
+
+#### Bopwe
+
+Code: TZ5401162, Coordinates: -5.051, 39.725
+
+#### Chwale
+
+Code: TZ5401211, Coordinates: -5.103, 39.817
+
+#### Fundo
+
+Code: TZ5401031, Coordinates: -5.068, 39.647
+
+#### Gando
+
+Code: TZ5401121, Coordinates: -4.99, 39.701
+
+#### Jadida
+
+Code: TZ5401322, Coordinates: -5.065, 39.729
+
+#### Junguni
+
+Code: TZ5401271, Coordinates: -5.012, 39.709
+
+#### Kambini
+
+Code: TZ5401051, Coordinates: -5.131, 39.808
+
+#### Kangagani
+
+Code: TZ5401081, Coordinates: -5.142, 39.84
+
+#### Kinyikani
+
+Code: TZ5401201, Coordinates: -5.124, 39.794
+
+#### Kipangani
+
+Code: TZ5401012, Coordinates: -5.062, 39.723
+
+#### Kisiwani
+
+Code: TZ5401111, Coordinates: -5.155, 39.77
+
+#### Kiungoni
+
+Code: TZ5401281, Coordinates: -5.049, 39.815
+
+#### Kiuyu Kigongoni
+
+Code: TZ5401251, Coordinates: -5.162, 39.812
+
+#### Kiuyu Minungwini
+
+Code: TZ5401091, Coordinates: -5.145, 39.816
+
+#### Kizimbani
+
+Code: TZ5401302, Coordinates: -5.05, 39.735
+
+#### Kojani
+
+Code: TZ5401061, Coordinates: -5.075, 39.856
+
+#### Limbani
+
+Code: TZ5401312, Coordinates: -5.062, 39.749
+
+#### Maziwani
+
+Code: TZ5401221, Coordinates: -5.09, 39.793
+
+#### Mchanga Mdogo
+
+Code: TZ5401041, Coordinates: -5.12, 39.816
+
+#### Mjini Ole
+
+Code: TZ5401241, Coordinates: -5.178, 39.827
+
+#### Mpambani
+
+Code: TZ5401231, Coordinates: -5.101, 39.837
+
+#### Mtambwe Kaskazini
+
+Code: TZ5401021, Coordinates: -5.092, 39.712
+
+#### Mtambwe Kusini
+
+Code: TZ5401181, Coordinates: -5.141, 39.696
+
+#### Mzambarauni Takao
+
+Code: TZ5401261, Coordinates: -5.091, 39.772
+
+#### Ole
+
+Code: TZ5401071, Coordinates: -5.186, 39.823
+
+#### Pandani
+
+Code: TZ5401141, Coordinates: -5.057, 39.781
+
+#### Pembeni
+
+Code: TZ5401291, Coordinates: -5.066, 39.813
+
+#### Piki
+
+Code: TZ5401101, Coordinates: -5.107, 39.757
+
+#### Selem
+
+Code: TZ5401192, Coordinates: -5.058, 39.72
+
+#### Shengejuu
+
+Code: TZ5401151, Coordinates: -5.083, 39.816
+
+#### Ukunjwi
+
+Code: TZ5401131, Coordinates: -5.04, 39.701
+
+#### Utaani
+
+Code: TZ5401172, Coordinates: -5.059, 39.733
+

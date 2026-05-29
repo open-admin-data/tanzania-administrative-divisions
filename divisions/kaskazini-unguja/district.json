@@ -1,0 +1,96 @@
+[
+  {
+    "id": "TZ5101",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kaskazini A",
+      "en": "Kaskazini A",
+      "slug": "kaskazini-a"
+    },
+    "code": {
+      "id": "TZ5101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ51",
+      "level": 1,
+      "name": {
+        "local": "Kaskazini Unguja",
+        "en": "Kaskazini Unguja",
+        "slug": "kaskazini-unguja"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 36
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.856",
+      "lon": "39.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5102",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kaskazini B",
+      "en": "Kaskazini B",
+      "slug": "kaskazini-b"
+    },
+    "code": {
+      "id": "TZ5102",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ51",
+      "level": 1,
+      "name": {
+        "local": "Kaskazini Unguja",
+        "en": "Kaskazini Unguja",
+        "slug": "kaskazini-unguja"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ51",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Unguja",
+          "en": "Kaskazini Unguja",
+          "slug": "kaskazini-unguja"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 29
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.966",
+      "lon": "39.291"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

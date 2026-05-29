@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "TZ1702021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bubiki",
+      "en": "Bubiki",
+      "slug": "bubiki"
+    },
+    "code": {
+      "id": "TZ1702021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1702",
+      "level": 2,
+      "name": {
+        "local": "Kishapu",
+        "en": "Kishapu",
+        "slug": "kishapu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1702",
+        "level": 2,
+        "name": {
+          "local": "Kishapu",
+          "en": "Kishapu",
+          "slug": "kishapu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.399",
+      "lon": "33.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1702011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bunambiyu",
+      "en": "Bunambiyu",
+      "slug": "bunambiyu"
+    },
+    "code": {
+      "id": "TZ1702011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1702",
+      "level": 2,
+      "name": {
+        "local": "Kishapu",
+        "en": "Kishapu",
+        "slug": "kishapu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1702",
+        "level": 2,
+        "name": {
+          "local": "Kishapu",
+          "en": "Kishapu",
+          "slug": "kishapu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.412",
+      "lon": "33.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1702201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itilima",
+      "en": "Itilima",
+      "slug": "itilima"
+    },
+    "code": {
+      "id": "TZ1702201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1702",
+      "level": 2,
+      "name": {
+        "local": "Kishapu",
+        "en": "Kishapu",
+        "slug": "kishapu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1702",
+        "level": 2,
+        "name": {
+          "local": "Kishapu",
+          "en": "Kishapu",
+          "slug": "kishapu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.791",
+      "lon": "33.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1702171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiloleli",
+      "en": "Kiloleli",
+      "slug": "kiloleli"
+    },
+    "code": {
+      "id": "TZ1702171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1702",
+      "level": 2,
+      "name": {
+        "local": "Kishapu",
+        "en": "Kishapu",
+        "slug": "kishapu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1702",
+        "level": 2,
+        "name": {
+          "local": "Kishapu",
+          "en": "Kishapu",
+          "slug": "kishapu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.852",
+      "lon": "33.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1702083",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kishapu",
+      "en": "Kishapu",
+      "slug": "kishapu"
+    },
+    "code": {
+      "id": "TZ1702083",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1702",
+      "level": 2,
+      "name": {
+        "local": "Kishapu",
+        "en": "Kishapu",
+        "slug": "kishapu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1702",
+        "level": 2,
+        "name": {
+          "local": "Kishapu",
+          "en": "Kishapu",
+          "slug": "kishapu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.622",
+      "lon": "33.851"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1702141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lagana",
+      "en": "Lagana",
+      "slug": "lagana"
+    },
+    "code": {
+      "id": "TZ1702141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1702",
+      "level": 2,
+      "name": {
+        "local": "Kishapu",
+        "en": "Kishapu",
+        "slug": "kishapu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1702",
+        "level": 2,
+        "name": {
+          "local": "Kishapu",
+          "en": "Kishapu",
+          "slug": "kishapu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.917",
+      "lon": "33.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1702131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masanga",
+      "en": "Masanga",
+      "slug": "masanga"
+    },
+    "code": {
+      "id": "TZ1702131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1702",
+      "level": 2,
+      "name": {
+        "local": "Kishapu",
+        "en": "Kishapu",
+        "slug": "kishapu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1702",
+        "level": 2,
+        "name": {
+          "local": "Kishapu",
+          "en": "Kishapu",
+          "slug": "kishapu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.95",
+      "lon": "34.071"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1702051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mondo",
+      "en": "Mondo",
+      "slug": "mondo"
+    },
+    "code": {
+      "id": "TZ1702051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1702",
+      "level": 2,
+      "name": {
+        "local": "Kishapu",
+        "en": "Kishapu",
+        "slug": "kishapu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1702",
+        "level": 2,
+        "name": {
+          "local": "Kishapu",
+          "en": "Kishapu",
+          "slug": "kishapu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.4",
+      "lon": "33.557"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1702063",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwadui Lohumbo",
+      "en": "Mwadui Lohumbo",
+      "slug": "mwadui-lohumbo"
+    },
+    "code": {
+      "id": "TZ1702063",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1702",
+      "level": 2,
+      "name": {
+        "local": "Kishapu",
+        "en": "Kishapu",
+        "slug": "kishapu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1702",
+        "level": 2,
+        "name": {
+          "local": "Kishapu",
+          "en": "Kishapu",
+          "slug": "kishapu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.485",
+      "lon": "33.637"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1702091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwakipoya",
+      "en": "Mwakipoya",
+      "slug": "mwakipoya"
+    },
+    "code": {
+      "id": "TZ1702091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1702",
+      "level": 2,
+      "name": {
+        "local": "Kishapu",
+        "en": "Kishapu",
+        "slug": "kishapu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1702",
+        "level": 2,
+        "name": {
+          "local": "Kishapu",
+          "en": "Kishapu",
+          "slug": "kishapu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.603",
+      "lon": "33.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1702121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwamalasa",
+      "en": "Mwamalasa",
+      "slug": "mwamalasa"
+    },
+    "code": {
+      "id": "TZ1702121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1702",
+      "level": 2,
+      "name": {
+        "local": "Kishapu",
+        "en": "Kishapu",
+        "slug": "kishapu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1702",
+        "level": 2,
+        "name": {
+          "local": "Kishapu",
+          "en": "Kishapu",
+          "slug": "kishapu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.923",
+      "lon": "34.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1702151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwamashele",
+      "en": "Mwamashele",
+      "slug": "mwamashele"
+    },
+    "code": {
+      "id": "TZ1702151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1702",
+      "level": 2,
+      "name": {
+        "local": "Kishapu",
+        "en": "Kishapu",
+        "slug": "kishapu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1702",
+        "level": 2,
+        "name": {
+          "local": "Kishapu",
+          "en": "Kishapu",
+          "slug": "kishapu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.751",
+      "lon": "33.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1702161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngofila",
+      "en": "Ngofila",
+      "slug": "ngofila"
+    },
+    "code": {
+      "id": "TZ1702161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1702",
+      "level": 2,
+      "name": {
+        "local": "Kishapu",
+        "en": "Kishapu",
+        "slug": "kishapu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1702",
+        "level": 2,
+        "name": {
+          "local": "Kishapu",
+          "en": "Kishapu",
+          "slug": "kishapu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.876",
+      "lon": "33.772"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1702041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Seke Bugoro",
+      "en": "Seke Bugoro",
+      "slug": "seke-bugoro"
+    },
+    "code": {
+      "id": "TZ1702041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1702",
+      "level": 2,
+      "name": {
+        "local": "Kishapu",
+        "en": "Kishapu",
+        "slug": "kishapu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1702",
+        "level": 2,
+        "name": {
+          "local": "Kishapu",
+          "en": "Kishapu",
+          "slug": "kishapu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.374",
+      "lon": "33.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1702101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shagihilu",
+      "en": "Shagihilu",
+      "slug": "shagihilu"
+    },
+    "code": {
+      "id": "TZ1702101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1702",
+      "level": 2,
+      "name": {
+        "local": "Kishapu",
+        "en": "Kishapu",
+        "slug": "kishapu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1702",
+        "level": 2,
+        "name": {
+          "local": "Kishapu",
+          "en": "Kishapu",
+          "slug": "kishapu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.743",
+      "lon": "33.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1702111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Somagedi",
+      "en": "Somagedi",
+      "slug": "somagedi"
+    },
+    "code": {
+      "id": "TZ1702111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1702",
+      "level": 2,
+      "name": {
+        "local": "Kishapu",
+        "en": "Kishapu",
+        "slug": "kishapu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1702",
+        "level": 2,
+        "name": {
+          "local": "Kishapu",
+          "en": "Kishapu",
+          "slug": "kishapu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.739",
+      "lon": "34.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1702033",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Songwa",
+      "en": "Songwa",
+      "slug": "songwa"
+    },
+    "code": {
+      "id": "TZ1702033",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1702",
+      "level": 2,
+      "name": {
+        "local": "Kishapu",
+        "en": "Kishapu",
+        "slug": "kishapu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1702",
+        "level": 2,
+        "name": {
+          "local": "Kishapu",
+          "en": "Kishapu",
+          "slug": "kishapu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.525",
+      "lon": "33.514"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1702191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Talaga",
+      "en": "Talaga",
+      "slug": "talaga"
+    },
+    "code": {
+      "id": "TZ1702191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1702",
+      "level": 2,
+      "name": {
+        "local": "Kishapu",
+        "en": "Kishapu",
+        "slug": "kishapu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1702",
+        "level": 2,
+        "name": {
+          "local": "Kishapu",
+          "en": "Kishapu",
+          "slug": "kishapu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.743",
+      "lon": "33.583"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1702071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uchunga",
+      "en": "Uchunga",
+      "slug": "uchunga"
+    },
+    "code": {
+      "id": "TZ1702071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1702",
+      "level": 2,
+      "name": {
+        "local": "Kishapu",
+        "en": "Kishapu",
+        "slug": "kishapu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1702",
+        "level": 2,
+        "name": {
+          "local": "Kishapu",
+          "en": "Kishapu",
+          "slug": "kishapu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.6",
+      "lon": "33.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1702181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ukenyenge",
+      "en": "Ukenyenge",
+      "slug": "ukenyenge"
+    },
+    "code": {
+      "id": "TZ1702181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1702",
+      "level": 2,
+      "name": {
+        "local": "Kishapu",
+        "en": "Kishapu",
+        "slug": "kishapu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1702",
+        "level": 2,
+        "name": {
+          "local": "Kishapu",
+          "en": "Kishapu",
+          "slug": "kishapu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.695",
+      "lon": "33.663"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

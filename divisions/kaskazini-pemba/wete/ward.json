@@ -1,0 +1,1730 @@
+[
+  {
+    "id": "TZ5401162",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bopwe",
+      "en": "Bopwe",
+      "slug": "bopwe"
+    },
+    "code": {
+      "id": "TZ5401162",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.051",
+      "lon": "39.725"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chwale",
+      "en": "Chwale",
+      "slug": "chwale"
+    },
+    "code": {
+      "id": "TZ5401211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.103",
+      "lon": "39.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Fundo",
+      "en": "Fundo",
+      "slug": "fundo"
+    },
+    "code": {
+      "id": "TZ5401031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.068",
+      "lon": "39.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gando",
+      "en": "Gando",
+      "slug": "gando"
+    },
+    "code": {
+      "id": "TZ5401121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.99",
+      "lon": "39.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401322",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Jadida",
+      "en": "Jadida",
+      "slug": "jadida"
+    },
+    "code": {
+      "id": "TZ5401322",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.065",
+      "lon": "39.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Junguni",
+      "en": "Junguni",
+      "slug": "junguni"
+    },
+    "code": {
+      "id": "TZ5401271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.012",
+      "lon": "39.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kambini",
+      "en": "Kambini",
+      "slug": "kambini"
+    },
+    "code": {
+      "id": "TZ5401051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.131",
+      "lon": "39.808"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kangagani",
+      "en": "Kangagani",
+      "slug": "kangagani"
+    },
+    "code": {
+      "id": "TZ5401081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.142",
+      "lon": "39.84"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kinyikani",
+      "en": "Kinyikani",
+      "slug": "kinyikani"
+    },
+    "code": {
+      "id": "TZ5401201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.124",
+      "lon": "39.794"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401012",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kipangani",
+      "en": "Kipangani",
+      "slug": "kipangani"
+    },
+    "code": {
+      "id": "TZ5401012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.062",
+      "lon": "39.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisiwani",
+      "en": "Kisiwani",
+      "slug": "kisiwani"
+    },
+    "code": {
+      "id": "TZ5401111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.155",
+      "lon": "39.77"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401281",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiungoni",
+      "en": "Kiungoni",
+      "slug": "kiungoni"
+    },
+    "code": {
+      "id": "TZ5401281",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.049",
+      "lon": "39.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiuyu Kigongoni",
+      "en": "Kiuyu Kigongoni",
+      "slug": "kiuyu-kigongoni"
+    },
+    "code": {
+      "id": "TZ5401251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.162",
+      "lon": "39.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiuyu Minungwini",
+      "en": "Kiuyu Minungwini",
+      "slug": "kiuyu-minungwini"
+    },
+    "code": {
+      "id": "TZ5401091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.145",
+      "lon": "39.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401302",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kizimbani",
+      "en": "Kizimbani",
+      "slug": "kizimbani"
+    },
+    "code": {
+      "id": "TZ5401302",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.05",
+      "lon": "39.735"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kojani",
+      "en": "Kojani",
+      "slug": "kojani"
+    },
+    "code": {
+      "id": "TZ5401061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.075",
+      "lon": "39.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401312",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Limbani",
+      "en": "Limbani",
+      "slug": "limbani"
+    },
+    "code": {
+      "id": "TZ5401312",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.062",
+      "lon": "39.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maziwani",
+      "en": "Maziwani",
+      "slug": "maziwani"
+    },
+    "code": {
+      "id": "TZ5401221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.09",
+      "lon": "39.793"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mchanga Mdogo",
+      "en": "Mchanga Mdogo",
+      "slug": "mchanga-mdogo"
+    },
+    "code": {
+      "id": "TZ5401041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.12",
+      "lon": "39.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mjini Ole",
+      "en": "Mjini Ole",
+      "slug": "mjini-ole"
+    },
+    "code": {
+      "id": "TZ5401241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.178",
+      "lon": "39.827"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpambani",
+      "en": "Mpambani",
+      "slug": "mpambani"
+    },
+    "code": {
+      "id": "TZ5401231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.101",
+      "lon": "39.837"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtambwe Kaskazini",
+      "en": "Mtambwe Kaskazini",
+      "slug": "mtambwe-kaskazini"
+    },
+    "code": {
+      "id": "TZ5401021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.092",
+      "lon": "39.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtambwe Kusini",
+      "en": "Mtambwe Kusini",
+      "slug": "mtambwe-kusini"
+    },
+    "code": {
+      "id": "TZ5401181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.141",
+      "lon": "39.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mzambarauni Takao",
+      "en": "Mzambarauni Takao",
+      "slug": "mzambarauni-takao"
+    },
+    "code": {
+      "id": "TZ5401261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.091",
+      "lon": "39.772"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ole",
+      "en": "Ole",
+      "slug": "ole"
+    },
+    "code": {
+      "id": "TZ5401071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.186",
+      "lon": "39.823"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Pandani",
+      "en": "Pandani",
+      "slug": "pandani"
+    },
+    "code": {
+      "id": "TZ5401141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.057",
+      "lon": "39.781"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401291",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Pembeni",
+      "en": "Pembeni",
+      "slug": "pembeni"
+    },
+    "code": {
+      "id": "TZ5401291",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.066",
+      "lon": "39.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Piki",
+      "en": "Piki",
+      "slug": "piki"
+    },
+    "code": {
+      "id": "TZ5401101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.107",
+      "lon": "39.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401192",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Selem",
+      "en": "Selem",
+      "slug": "selem"
+    },
+    "code": {
+      "id": "TZ5401192",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.058",
+      "lon": "39.72"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shengejuu",
+      "en": "Shengejuu",
+      "slug": "shengejuu"
+    },
+    "code": {
+      "id": "TZ5401151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.083",
+      "lon": "39.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ukunjwi",
+      "en": "Ukunjwi",
+      "slug": "ukunjwi"
+    },
+    "code": {
+      "id": "TZ5401131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.04",
+      "lon": "39.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5401172",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Utaani",
+      "en": "Utaani",
+      "slug": "utaani"
+    },
+    "code": {
+      "id": "TZ5401172",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5401",
+      "level": 2,
+      "name": {
+        "local": "Wete",
+        "en": "Wete",
+        "slug": "wete"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ54",
+        "level": 1,
+        "name": {
+          "local": "Kaskazini Pemba",
+          "en": "Kaskazini Pemba",
+          "slug": "kaskazini-pemba"
+        }
+      },
+      {
+        "id": "TZ5401",
+        "level": 2,
+        "name": {
+          "local": "Wete",
+          "en": "Wete",
+          "slug": "wete"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.059",
+      "lon": "39.733"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,2000 @@
+[
+  {
+    "id": "TZ0105351",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chahwa",
+      "en": "Chahwa",
+      "slug": "chahwa"
+    },
+    "code": {
+      "id": "TZ0105351",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.064",
+      "lon": "35.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105032",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chamwino",
+      "en": "Chamwino",
+      "slug": "chamwino"
+    },
+    "code": {
+      "id": "TZ0105032",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.161",
+      "lon": "35.737"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105332",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chang'ombe",
+      "en": "Chang'ombe",
+      "slug": "changombe"
+    },
+    "code": {
+      "id": "TZ0105332",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.145",
+      "lon": "35.736"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105322",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chigongwe",
+      "en": "Chigongwe",
+      "slug": "chigongwe"
+    },
+    "code": {
+      "id": "TZ0105322",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.043",
+      "lon": "35.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chihanga",
+      "en": "Chihanga",
+      "slug": "chihanga"
+    },
+    "code": {
+      "id": "TZ0105091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.93",
+      "lon": "35.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dom-Makulu",
+      "en": "Dom-Makulu",
+      "slug": "dom-makulu"
+    },
+    "code": {
+      "id": "TZ0105131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.178",
+      "lon": "35.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105252",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Hazina",
+      "en": "Hazina",
+      "slug": "hazina"
+    },
+    "code": {
+      "id": "TZ0105252",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.177",
+      "lon": "35.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Hombolo",
+      "en": "Hombolo",
+      "slug": "hombolo"
+    },
+    "code": {
+      "id": "TZ0105101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.915",
+      "lon": "36.006"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105372",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ipagala",
+      "en": "Ipagala",
+      "slug": "ipagala"
+    },
+    "code": {
+      "id": "TZ0105372",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.145",
+      "lon": "35.781"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ipala",
+      "en": "Ipala",
+      "slug": "ipala"
+    },
+    "code": {
+      "id": "TZ0105111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.017",
+      "lon": "35.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105341",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iyumbu",
+      "en": "Iyumbu",
+      "slug": "iyumbu"
+    },
+    "code": {
+      "id": "TZ0105341",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.195",
+      "lon": "35.837"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kikombo",
+      "en": "Kikombo",
+      "slug": "kikombo"
+    },
+    "code": {
+      "id": "TZ0105151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.226",
+      "lon": "35.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105212",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kikuyu Kaskazini",
+      "en": "Kikuyu Kaskazini",
+      "slug": "kikuyu-kaskazini"
+    },
+    "code": {
+      "id": "TZ0105212",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.193",
+      "lon": "35.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105202",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kikuyu Kusini",
+      "en": "Kikuyu Kusini",
+      "slug": "kikuyu-kusini"
+    },
+    "code": {
+      "id": "TZ0105202",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.203",
+      "lon": "35.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105192",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilimani",
+      "en": "Kilimani",
+      "slug": "kilimani"
+    },
+    "code": {
+      "id": "TZ0105192",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.192",
+      "lon": "35.746"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105042",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiwanja cha ndege",
+      "en": "Kiwanja cha ndege",
+      "slug": "kiwanja-cha-ndege"
+    },
+    "code": {
+      "id": "TZ0105042",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.159",
+      "lon": "35.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105282",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kizota",
+      "en": "Kizota",
+      "slug": "kizota"
+    },
+    "code": {
+      "id": "TZ0105282",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.128",
+      "lon": "35.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105262",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Madukani",
+      "en": "Madukani",
+      "slug": "madukani"
+    },
+    "code": {
+      "id": "TZ0105262",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.179",
+      "lon": "35.742"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105272",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Majengo",
+      "en": "Majengo",
+      "slug": "majengo"
+    },
+    "code": {
+      "id": "TZ0105272",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.175",
+      "lon": "35.738"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105052",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makole",
+      "en": "Makole",
+      "slug": "makole"
+    },
+    "code": {
+      "id": "TZ0105052",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.162",
+      "lon": "35.762"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makutupora",
+      "en": "Makutupora",
+      "slug": "makutupora"
+    },
+    "code": {
+      "id": "TZ0105081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.957",
+      "lon": "35.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbabala",
+      "en": "Mbabala",
+      "slug": "mbabala"
+    },
+    "code": {
+      "id": "TZ0105231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.302",
+      "lon": "35.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105301",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbalawala",
+      "en": "Mbalawala",
+      "slug": "mbalawala"
+    },
+    "code": {
+      "id": "TZ0105301",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.013",
+      "lon": "35.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105062",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Miyuji",
+      "en": "Miyuji",
+      "slug": "miyuji"
+    },
+    "code": {
+      "id": "TZ0105062",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.124",
+      "lon": "35.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkonze",
+      "en": "Mkonze",
+      "slug": "mkonze"
+    },
+    "code": {
+      "id": "TZ0105221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.222",
+      "lon": "35.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105362",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mnadani",
+      "en": "Mnadani",
+      "slug": "mnadani"
+    },
+    "code": {
+      "id": "TZ0105362",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.107",
+      "lon": "35.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpunguzi",
+      "en": "Mpunguzi",
+      "slug": "mpunguzi"
+    },
+    "code": {
+      "id": "TZ0105171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.367",
+      "lon": "35.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msalato",
+      "en": "Msalato",
+      "slug": "msalato"
+    },
+    "code": {
+      "id": "TZ0105071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.07",
+      "lon": "35.758"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtumba",
+      "en": "Mtumba",
+      "slug": "mtumba"
+    },
+    "code": {
+      "id": "TZ0105141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.143",
+      "lon": "35.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105291",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nala",
+      "en": "Nala",
+      "slug": "nala"
+    },
+    "code": {
+      "id": "TZ0105291",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.089",
+      "lon": "35.605"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngh'ongh'onha",
+      "en": "Ngh'ongh'onha",
+      "slug": "nghonghonha"
+    },
+    "code": {
+      "id": "TZ0105161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.231",
+      "lon": "35.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105311",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ntyuka",
+      "en": "Ntyuka",
+      "slug": "ntyuka"
+    },
+    "code": {
+      "id": "TZ0105311",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.228",
+      "lon": "35.758"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nzuguni",
+      "en": "Nzuguni",
+      "slug": "nzuguni"
+    },
+    "code": {
+      "id": "TZ0105121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.097",
+      "lon": "35.857"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105182",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tambukareli",
+      "en": "Tambukareli",
+      "slug": "tambukareli"
+    },
+    "code": {
+      "id": "TZ0105182",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.181",
+      "lon": "35.76"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105022",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uhuru",
+      "en": "Uhuru",
+      "slug": "uhuru"
+    },
+    "code": {
+      "id": "TZ0105022",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.174",
+      "lon": "35.743"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105012",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Viwandani",
+      "en": "Viwandani",
+      "slug": "viwandani"
+    },
+    "code": {
+      "id": "TZ0105012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.174",
+      "lon": "35.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0105241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Zuzu",
+      "en": "Zuzu",
+      "slug": "zuzu"
+    },
+    "code": {
+      "id": "TZ0105241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0105",
+      "level": 2,
+      "name": {
+        "local": "Dodoma Urban",
+        "en": "Dodoma Urban",
+        "slug": "dodoma-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0105",
+        "level": 2,
+        "name": {
+          "local": "Dodoma Urban",
+          "en": "Dodoma Urban",
+          "slug": "dodoma-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.206",
+      "lon": "35.614"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

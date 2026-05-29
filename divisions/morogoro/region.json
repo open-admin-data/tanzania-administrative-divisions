@@ -1,0 +1,30 @@
+{
+  "id": "TZ05",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Morogoro",
+    "en": "Morogoro",
+    "slug": "morogoro"
+  },
+  "code": {
+    "id": "TZ05",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 7,
+    "ward": 154
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.861",
+    "lon": "36.92"
+  },
+  "metadata": {},
+  "source": {}
+}

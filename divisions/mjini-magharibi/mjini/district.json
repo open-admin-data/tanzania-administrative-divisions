@@ -1,0 +1,47 @@
+{
+  "id": "TZ5302",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mjini",
+    "en": "Mjini",
+    "slug": "mjini"
+  },
+  "code": {
+    "id": "TZ5302",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ53",
+    "level": 1,
+    "name": {
+      "local": "Mjini Magharibi",
+      "en": "Mjini Magharibi",
+      "slug": "mjini-magharibi"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ53",
+      "level": 1,
+      "name": {
+        "local": "Mjini Magharibi",
+        "en": "Mjini Magharibi",
+        "slug": "mjini-magharibi"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 45
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-6.167",
+    "lon": "39.206"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "TZ1805071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bugarama",
+      "en": "Bugarama",
+      "slug": "bugarama"
+    },
+    "code": {
+      "id": "TZ1805071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1805",
+      "level": 2,
+      "name": {
+        "local": "Ngara",
+        "en": "Ngara",
+        "slug": "ngara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1805",
+        "level": 2,
+        "name": {
+          "local": "Ngara",
+          "en": "Ngara",
+          "slug": "ngara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.844",
+      "lon": "30.515"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1805081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bukiriro",
+      "en": "Bukiriro",
+      "slug": "bukiriro"
+    },
+    "code": {
+      "id": "TZ1805081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1805",
+      "level": 2,
+      "name": {
+        "local": "Ngara",
+        "en": "Ngara",
+        "slug": "ngara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1805",
+        "level": 2,
+        "name": {
+          "local": "Ngara",
+          "en": "Ngara",
+          "slug": "ngara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.743",
+      "lon": "30.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1805093",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabanga",
+      "en": "Kabanga",
+      "slug": "kabanga"
+    },
+    "code": {
+      "id": "TZ1805093",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1805",
+      "level": 2,
+      "name": {
+        "local": "Ngara",
+        "en": "Ngara",
+        "slug": "ngara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1805",
+        "level": 2,
+        "name": {
+          "local": "Ngara",
+          "en": "Ngara",
+          "slug": "ngara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.639",
+      "lon": "30.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1805111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanazi",
+      "en": "Kanazi",
+      "slug": "kanazi"
+    },
+    "code": {
+      "id": "TZ1805111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1805",
+      "level": 2,
+      "name": {
+        "local": "Ngara",
+        "en": "Ngara",
+        "slug": "ngara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1805",
+        "level": 2,
+        "name": {
+          "local": "Ngara",
+          "en": "Ngara",
+          "slug": "ngara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.566",
+      "lon": "30.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1805201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasulo",
+      "en": "Kasulo",
+      "slug": "kasulo"
+    },
+    "code": {
+      "id": "TZ1805201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1805",
+      "level": 2,
+      "name": {
+        "local": "Ngara",
+        "en": "Ngara",
+        "slug": "ngara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1805",
+        "level": 2,
+        "name": {
+          "local": "Ngara",
+          "en": "Ngara",
+          "slug": "ngara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.454",
+      "lon": "30.913"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1805041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Keza",
+      "en": "Keza",
+      "slug": "keza"
+    },
+    "code": {
+      "id": "TZ1805041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1805",
+      "level": 2,
+      "name": {
+        "local": "Ngara",
+        "en": "Ngara",
+        "slug": "ngara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1805",
+        "level": 2,
+        "name": {
+          "local": "Ngara",
+          "en": "Ngara",
+          "slug": "ngara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.752",
+      "lon": "30.744"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1805171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibimba",
+      "en": "Kibimba",
+      "slug": "kibimba"
+    },
+    "code": {
+      "id": "TZ1805171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1805",
+      "level": 2,
+      "name": {
+        "local": "Ngara",
+        "en": "Ngara",
+        "slug": "ngara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1805",
+        "level": 2,
+        "name": {
+          "local": "Ngara",
+          "en": "Ngara",
+          "slug": "ngara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.548",
+      "lon": "30.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1805131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kirushya",
+      "en": "Kirushya",
+      "slug": "kirushya"
+    },
+    "code": {
+      "id": "TZ1805131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1805",
+      "level": 2,
+      "name": {
+        "local": "Ngara",
+        "en": "Ngara",
+        "slug": "ngara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1805",
+        "level": 2,
+        "name": {
+          "local": "Ngara",
+          "en": "Ngara",
+          "slug": "ngara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.459",
+      "lon": "30.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1805101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mabawe",
+      "en": "Mabawe",
+      "slug": "mabawe"
+    },
+    "code": {
+      "id": "TZ1805101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1805",
+      "level": 2,
+      "name": {
+        "local": "Ngara",
+        "en": "Ngara",
+        "slug": "ngara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1805",
+        "level": 2,
+        "name": {
+          "local": "Ngara",
+          "en": "Ngara",
+          "slug": "ngara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.587",
+      "lon": "30.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1805181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbuba",
+      "en": "Mbuba",
+      "slug": "mbuba"
+    },
+    "code": {
+      "id": "TZ1805181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1805",
+      "level": 2,
+      "name": {
+        "local": "Ngara",
+        "en": "Ngara",
+        "slug": "ngara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1805",
+        "level": 2,
+        "name": {
+          "local": "Ngara",
+          "en": "Ngara",
+          "slug": "ngara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.633",
+      "lon": "30.604"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1805061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muganza",
+      "en": "Muganza",
+      "slug": "muganza"
+    },
+    "code": {
+      "id": "TZ1805061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1805",
+      "level": 2,
+      "name": {
+        "local": "Ngara",
+        "en": "Ngara",
+        "slug": "ngara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1805",
+        "level": 2,
+        "name": {
+          "local": "Ngara",
+          "en": "Ngara",
+          "slug": "ngara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.887",
+      "lon": "30.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1805121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mugoma",
+      "en": "Mugoma",
+      "slug": "mugoma"
+    },
+    "code": {
+      "id": "TZ1805121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1805",
+      "level": 2,
+      "name": {
+        "local": "Ngara",
+        "en": "Ngara",
+        "slug": "ngara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1805",
+        "level": 2,
+        "name": {
+          "local": "Ngara",
+          "en": "Ngara",
+          "slug": "ngara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.524",
+      "lon": "30.526"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1805191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Murukulazo",
+      "en": "Murukulazo",
+      "slug": "murukulazo"
+    },
+    "code": {
+      "id": "TZ1805191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1805",
+      "level": 2,
+      "name": {
+        "local": "Ngara",
+        "en": "Ngara",
+        "slug": "ngara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1805",
+        "level": 2,
+        "name": {
+          "local": "Ngara",
+          "en": "Ngara",
+          "slug": "ngara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.42",
+      "lon": "30.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1805051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Murusagamba",
+      "en": "Murusagamba",
+      "slug": "murusagamba"
+    },
+    "code": {
+      "id": "TZ1805051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1805",
+      "level": 2,
+      "name": {
+        "local": "Ngara",
+        "en": "Ngara",
+        "slug": "ngara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1805",
+        "level": 2,
+        "name": {
+          "local": "Ngara",
+          "en": "Ngara",
+          "slug": "ngara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.88",
+      "lon": "30.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1805163",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngara Mjini",
+      "en": "Ngara Mjini",
+      "slug": "ngara-mjini"
+    },
+    "code": {
+      "id": "TZ1805163",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1805",
+      "level": 2,
+      "name": {
+        "local": "Ngara",
+        "en": "Ngara",
+        "slug": "ngara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1805",
+        "level": 2,
+        "name": {
+          "local": "Ngara",
+          "en": "Ngara",
+          "slug": "ngara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.498",
+      "lon": "30.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1805141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ntobeye",
+      "en": "Ntobeye",
+      "slug": "ntobeye"
+    },
+    "code": {
+      "id": "TZ1805141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1805",
+      "level": 2,
+      "name": {
+        "local": "Ngara",
+        "en": "Ngara",
+        "slug": "ngara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1805",
+        "level": 2,
+        "name": {
+          "local": "Ngara",
+          "en": "Ngara",
+          "slug": "ngara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.455",
+      "lon": "30.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1805021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyakisasa",
+      "en": "Nyakisasa",
+      "slug": "nyakisasa"
+    },
+    "code": {
+      "id": "TZ1805021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1805",
+      "level": 2,
+      "name": {
+        "local": "Ngara",
+        "en": "Ngara",
+        "slug": "ngara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1805",
+        "level": 2,
+        "name": {
+          "local": "Ngara",
+          "en": "Ngara",
+          "slug": "ngara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.628",
+      "lon": "30.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1805151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamiyaga",
+      "en": "Nyamiyaga",
+      "slug": "nyamiyaga"
+    },
+    "code": {
+      "id": "TZ1805151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1805",
+      "level": 2,
+      "name": {
+        "local": "Ngara",
+        "en": "Ngara",
+        "slug": "ngara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1805",
+        "level": 2,
+        "name": {
+          "local": "Ngara",
+          "en": "Ngara",
+          "slug": "ngara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.491",
+      "lon": "30.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1805033",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rulenge",
+      "en": "Rulenge",
+      "slug": "rulenge"
+    },
+    "code": {
+      "id": "TZ1805033",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1805",
+      "level": 2,
+      "name": {
+        "local": "Ngara",
+        "en": "Ngara",
+        "slug": "ngara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1805",
+        "level": 2,
+        "name": {
+          "local": "Ngara",
+          "en": "Ngara",
+          "slug": "ngara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.734",
+      "lon": "30.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1805011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rusumo",
+      "en": "Rusumo",
+      "slug": "rusumo"
+    },
+    "code": {
+      "id": "TZ1805011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1805",
+      "level": 2,
+      "name": {
+        "local": "Ngara",
+        "en": "Ngara",
+        "slug": "ngara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1805",
+        "level": 2,
+        "name": {
+          "local": "Ngara",
+          "en": "Ngara",
+          "slug": "ngara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.42",
+      "lon": "30.794"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

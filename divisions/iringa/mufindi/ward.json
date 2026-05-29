@@ -1,0 +1,1460 @@
+[
+  {
+    "id": "TZ1102161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bumilayinga",
+      "en": "Bumilayinga",
+      "slug": "bumilayinga"
+    },
+    "code": {
+      "id": "TZ1102161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.393",
+      "lon": "35.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Idunda",
+      "en": "Idunda",
+      "slug": "idunda"
+    },
+    "code": {
+      "id": "TZ1102091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.639",
+      "lon": "34.805"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ifwagi",
+      "en": "Ifwagi",
+      "slug": "ifwagi"
+    },
+    "code": {
+      "id": "TZ1102201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.405",
+      "lon": "35.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igombavanu",
+      "en": "Igombavanu",
+      "slug": "igombavanu"
+    },
+    "code": {
+      "id": "TZ1102151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.238",
+      "lon": "35.113"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102053",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igowole",
+      "en": "Igowole",
+      "slug": "igowole"
+    },
+    "code": {
+      "id": "TZ1102053",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.567",
+      "lon": "35.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ihalimba",
+      "en": "Ihalimba",
+      "slug": "ihalimba"
+    },
+    "code": {
+      "id": "TZ1102221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.304",
+      "lon": "35.559"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ihanu",
+      "en": "Ihanu",
+      "slug": "ihanu"
+    },
+    "code": {
+      "id": "TZ1102261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.555",
+      "lon": "35.627"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ihowanza",
+      "en": "Ihowanza",
+      "slug": "ihowanza"
+    },
+    "code": {
+      "id": "TZ1102121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.508",
+      "lon": "34.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikweha",
+      "en": "Ikweha",
+      "slug": "ikweha"
+    },
+    "code": {
+      "id": "TZ1102131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.322",
+      "lon": "34.903"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isalavanu",
+      "en": "Isalavanu",
+      "slug": "isalavanu"
+    },
+    "code": {
+      "id": "TZ1102181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.207",
+      "lon": "35.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itandula",
+      "en": "Itandula",
+      "slug": "itandula"
+    },
+    "code": {
+      "id": "TZ1102071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.737",
+      "lon": "34.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasanga",
+      "en": "Kasanga",
+      "slug": "kasanga"
+    },
+    "code": {
+      "id": "TZ1102041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.668",
+      "lon": "35.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibengu",
+      "en": "Kibengu",
+      "slug": "kibengu"
+    },
+    "code": {
+      "id": "TZ1102231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.304",
+      "lon": "35.772"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiyowela",
+      "en": "Kiyowela",
+      "slug": "kiyowela"
+    },
+    "code": {
+      "id": "TZ1102011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.869",
+      "lon": "35.226"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luhanga",
+      "en": "Luhanga",
+      "slug": "luhanga"
+    },
+    "code": {
+      "id": "TZ1102271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.593",
+      "lon": "35.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102023",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makungu",
+      "en": "Makungu",
+      "slug": "makungu"
+    },
+    "code": {
+      "id": "TZ1102023",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.718",
+      "lon": "35.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102103",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malangali",
+      "en": "Malangali",
+      "slug": "malangali"
+    },
+    "code": {
+      "id": "TZ1102103",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.555",
+      "lon": "34.862"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mapanda",
+      "en": "Mapanda",
+      "slug": "mapanda"
+    },
+    "code": {
+      "id": "TZ1102241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.502",
+      "lon": "35.77"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbalamaziwa",
+      "en": "Mbalamaziwa",
+      "slug": "mbalamaziwa"
+    },
+    "code": {
+      "id": "TZ1102081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.588",
+      "lon": "34.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mdabulo",
+      "en": "Mdabulo",
+      "slug": "mdabulo"
+    },
+    "code": {
+      "id": "TZ1102211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.475",
+      "lon": "35.532"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mninga",
+      "en": "Mninga",
+      "slug": "mninga"
+    },
+    "code": {
+      "id": "TZ1102031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.604",
+      "lon": "35.236"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpanga",
+      "en": "Mpanga",
+      "slug": "mpanga"
+    },
+    "code": {
+      "id": "TZ1102251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.691",
+      "lon": "35.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtambula",
+      "en": "Mtambula",
+      "slug": "mtambula"
+    },
+    "code": {
+      "id": "TZ1102061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.707",
+      "lon": "35.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102173",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtwango",
+      "en": "Mtwango",
+      "slug": "mtwango"
+    },
+    "code": {
+      "id": "TZ1102173",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.57",
+      "lon": "35.331"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102113",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyololo",
+      "en": "Nyololo",
+      "slug": "nyololo"
+    },
+    "code": {
+      "id": "TZ1102113",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.463",
+      "lon": "34.952"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rungemba",
+      "en": "Rungemba",
+      "slug": "rungemba"
+    },
+    "code": {
+      "id": "TZ1102191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.231",
+      "lon": "35.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1102141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sadani",
+      "en": "Sadani",
+      "slug": "sadani"
+    },
+    "code": {
+      "id": "TZ1102141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1102",
+      "level": 2,
+      "name": {
+        "local": "Mufindi",
+        "en": "Mufindi",
+        "slug": "mufindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1102",
+        "level": 2,
+        "name": {
+          "local": "Mufindi",
+          "en": "Mufindi",
+          "slug": "mufindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.192",
+      "lon": "34.951"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

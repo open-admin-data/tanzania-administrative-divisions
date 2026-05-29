@@ -1,0 +1,47 @@
+{
+  "id": "TZ2104",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Simanjiro",
+    "en": "Simanjiro",
+    "slug": "simanjiro"
+  },
+  "code": {
+    "id": "TZ2104",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ21",
+    "level": 1,
+    "name": {
+      "local": "Manyara",
+      "en": "Manyara",
+      "slug": "manyara"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ21",
+      "level": 1,
+      "name": {
+        "local": "Manyara",
+        "en": "Manyara",
+        "slug": "manyara"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-4.321",
+    "lon": "37.145"
+  },
+  "metadata": {},
+  "source": {}
+}

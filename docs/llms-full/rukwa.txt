@@ -1,0 +1,285 @@
+# Rukwa — Tanzania Administrative Divisions
+
+> 4 districts, 64 wards
+> Code: TZ15
+> Coordinates: -7.979, 31.477
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Kalambo
+
+Code: TZ1501, Coordinates: -8.538, 31.581
+Wards: 17
+
+#### Kasanga
+
+Code: TZ1501011, Coordinates: -8.407, 31.123
+
+#### Katazi
+
+Code: TZ1501071, Coordinates: -8.574, 31.824
+
+#### Katete
+
+Code: TZ1501141, Coordinates: -8.59, 31.472
+
+#### Kilesha
+
+Code: TZ1501171, Coordinates: -8.458, 31.7
+
+#### Kisumba
+
+Code: TZ1501151, Coordinates: -8.41, 31.256
+
+#### Legeza Mwendo
+
+Code: TZ1501111, Coordinates: -8.84, 32.015
+
+#### Mabwekenya
+
+Code: TZ1501091, Coordinates: -8.847, 31.798
+
+#### Matai
+
+Code: TZ1501043, Coordinates: -8.303, 31.485
+
+#### Mkali
+
+Code: TZ1501161, Coordinates: -8.355, 31.547
+
+#### Mkowe
+
+Code: TZ1501021, Coordinates: -8.248, 31.332
+
+#### Mnamba
+
+Code: TZ1501131, Coordinates: -8.807, 31.643
+
+#### Msanzi
+
+Code: TZ1501031, Coordinates: -8.125, 31.436
+
+#### Mwazye
+
+Code: TZ1501061, Coordinates: -8.404, 31.752
+
+#### Mwembenkoswe
+
+Code: TZ1501101, Coordinates: -8.963, 31.998
+
+#### Mwimbi
+
+Code: TZ1501081, Coordinates: -8.658, 31.686
+
+#### Sopa
+
+Code: TZ1501051, Coordinates: -8.496, 31.481
+
+#### Ulumi
+
+Code: TZ1501121, Coordinates: -8.742, 31.788
+
+### Nkasi
+
+Code: TZ1503, Coordinates: -7.587, 31.011
+Wards: 17
+
+#### Chala
+
+Code: TZ1503043, Coordinates: -7.559, 31.255
+
+#### Isale
+
+Code: TZ1503061, Coordinates: -7.658, 31.034
+
+#### Kabwe
+
+Code: TZ1503133, Coordinates: -7.028, 30.663
+
+#### Kala
+
+Code: TZ1503091, Coordinates: -8.177, 31.028
+
+#### Kate
+
+Code: TZ1503071, Coordinates: -7.813, 31.186
+
+#### Kipande
+
+Code: TZ1503051, Coordinates: -7.808, 31.407
+
+#### Kipili
+
+Code: TZ1503141, Coordinates: -7.477, 30.697
+
+#### Kirando
+
+Code: TZ1503123, Coordinates: -7.365, 30.753
+
+#### Korongwe
+
+Code: TZ1503013, Coordinates: -7.211, 30.651
+
+#### Mkwamba
+
+Code: TZ1503031, Coordinates: -7.419, 31.312
+
+#### Mtenga
+
+Code: TZ1503021, Coordinates: -7.215, 31.046
+
+#### Namanyere
+
+Code: TZ1503162, Coordinates: -7.537, 31.079
+
+#### Ninde
+
+Code: TZ1503111, Coordinates: -7.67, 30.844
+
+#### Nkandasi
+
+Code: TZ1503151, Coordinates: -7.671, 31.363
+
+#### Nkomolo
+
+Code: TZ1503172, Coordinates: -7.467, 30.941
+
+#### Sintali
+
+Code: TZ1503081, Coordinates: -8.048, 31.25
+
+#### Wampembe
+
+Code: TZ1503101, Coordinates: -7.945, 30.956
+
+### Sumbawanga
+
+Code: TZ1502, Coordinates: -8.085, 31.915
+Wards: 15
+
+#### Ilemba
+
+Code: TZ1502091, Coordinates: -8.252, 32.01
+
+#### Kaengesa
+
+Code: TZ1502061, Coordinates: -8.26, 31.67
+
+#### Kalambanzite
+
+Code: TZ1502131, Coordinates: -8.39, 31.939
+
+#### Kaoze
+
+Code: TZ1502111, Coordinates: -8.421, 32.166
+
+#### Kipeta
+
+Code: TZ1502101, Coordinates: -8.31, 32.284
+
+#### Laela
+
+Code: TZ1502151, Coordinates: -8.616, 31.992
+
+#### Lusaka
+
+Code: TZ1502141, Coordinates: -8.449, 32.015
+
+#### Mfinga
+
+Code: TZ1502011, Coordinates: -7.51, 31.473
+
+#### Miangalua
+
+Code: TZ1502121, Coordinates: -8.64, 32.128
+
+#### Milepa
+
+Code: TZ1502041, Coordinates: -8.033, 31.914
+
+#### Mpui
+
+Code: TZ1502071, Coordinates: -8.323, 31.859
+
+#### Msanda Muungano
+
+Code: TZ1502081, Coordinates: -8.091, 31.814
+
+#### Mtowisa
+
+Code: TZ1502033, Coordinates: -7.818, 31.749
+
+#### Muze
+
+Code: TZ1502023, Coordinates: -7.691, 31.562
+
+#### Sandulula
+
+Code: TZ1502051, Coordinates: -8.202, 31.817
+
+### Sumbawanga Urban
+
+Code: TZ1504, Coordinates: -7.975, 31.629
+Wards: 15
+
+#### Chanji
+
+Code: TZ1504152, Coordinates: -7.987, 31.654
+
+#### Izia
+
+Code: TZ1504032, Coordinates: -7.94, 31.627
+
+#### Kasense
+
+Code: TZ1504131, Coordinates: -7.961, 31.481
+
+#### Katandala
+
+Code: TZ1504042, Coordinates: -7.959, 31.622
+
+#### Kizwite
+
+Code: TZ1504062, Coordinates: -8.002, 31.638
+
+#### Majengo
+
+Code: TZ1504142, Coordinates: -7.935, 31.731
+
+#### Malangali
+
+Code: TZ1504012, Coordinates: -7.968, 31.584
+
+#### Matanga
+
+Code: TZ1504121, Coordinates: -8.045, 31.515
+
+#### Mazwi
+
+Code: TZ1504022, Coordinates: -7.962, 31.61
+
+#### Milanzi
+
+Code: TZ1504111, Coordinates: -8.04, 31.629
+
+#### Mollo
+
+Code: TZ1504091, Coordinates: -8.052, 31.752
+
+#### Ntendo
+
+Code: TZ1504071, Coordinates: -7.853, 31.523
+
+#### Old Sumbawanga
+
+Code: TZ1504052, Coordinates: -7.928, 31.596
+
+#### Pito
+
+Code: TZ1504101, Coordinates: -8.119, 31.632
+
+#### Senga
+
+Code: TZ1504081, Coordinates: -7.846, 31.646
+

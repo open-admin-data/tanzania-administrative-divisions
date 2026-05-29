@@ -1,0 +1,493 @@
+# Kigoma — Tanzania Administrative Divisions
+
+> 8 districts, 111 wards
+> Code: TZ16
+> Coordinates: -4.699, 30.541
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Buhigwe
+
+Code: TZ1606, Coordinates: -4.477, 29.986
+Wards: 15
+
+#### Biharu
+
+Code: TZ1606021, Coordinates: -4.309, 30.006
+
+#### Buhigwe
+
+Code: TZ1606081, Coordinates: -4.484, 29.904
+
+#### Janda
+
+Code: TZ1606101, Coordinates: -4.61, 29.892
+
+#### Kajana
+
+Code: TZ1606041, Coordinates: -4.345, 30.124
+
+#### Kibande
+
+Code: TZ1606091, Coordinates: -4.388, 29.9
+
+#### Kilelema
+
+Code: TZ1606061, Coordinates: -4.205, 30.105
+
+#### Mugera
+
+Code: TZ1606051, Coordinates: -4.259, 30.155
+
+#### Muhinda
+
+Code: TZ1606131, Coordinates: -4.549, 29.822
+
+#### Munanila
+
+Code: TZ1606141, Coordinates: -4.436, 29.813
+
+#### Munyegera
+
+Code: TZ1606071, Coordinates: -4.449, 30.018
+
+#### Munzeze
+
+Code: TZ1606111, Coordinates: -4.766, 29.864
+
+#### Muyama
+
+Code: TZ1606031, Coordinates: -4.333, 30.08
+
+#### Mwayaya
+
+Code: TZ1606151, Coordinates: -4.458, 29.854
+
+#### Nyamugali
+
+Code: TZ1606011, Coordinates: -4.376, 29.968
+
+#### Rusaba
+
+Code: TZ1606121, Coordinates: -4.633, 29.81
+
+### Kakonko
+
+Code: TZ1607, Coordinates: -3.21, 30.849
+Wards: 11
+
+#### Gwamumpu
+
+Code: TZ1607091, Coordinates: -3.386, 30.737
+
+#### Kakonko
+
+Code: TZ1607053, Coordinates: -3.276, 31.034
+
+#### Kasanda
+
+Code: TZ1607081, Coordinates: -3.399, 30.864
+
+#### Kasunga
+
+Code: TZ1607041, Coordinates: -3.224, 30.901
+
+#### Katanga
+
+Code: TZ1607101, Coordinates: -3.455, 30.673
+
+#### Kiziguzigu
+
+Code: TZ1607061, Coordinates: -3.359, 31.033
+
+#### Mugunzu
+
+Code: TZ1607111, Coordinates: -3.528, 30.577
+
+#### Muhange
+
+Code: TZ1607031, Coordinates: -3.112, 30.932
+
+#### Nyabibuye
+
+Code: TZ1607011, Coordinates: -3.021, 30.852
+
+#### Nyamtukuza
+
+Code: TZ1607021, Coordinates: -2.952, 30.975
+
+#### Rugenge
+
+Code: TZ1607071, Coordinates: -3.283, 30.803
+
+### Kasulu
+
+Code: TZ1602, Coordinates: -4.434, 30.41
+Wards: 19
+
+#### Asante Nyerere
+
+Code: TZ1602121, Coordinates: -4.869, 30.335
+
+#### Bugaga
+
+Code: TZ1602161, Coordinates: -4.685, 30.062
+
+#### Buhoro
+
+Code: TZ1602061, Coordinates: -4.374, 30.231
+
+#### Heru Shingo
+
+Code: TZ1602021, Coordinates: -4.122, 30.303
+
+#### Kagerankanda
+
+Code: TZ1602091, Coordinates: -4.718, 30.675
+
+#### Kigembe
+
+Code: TZ1602171, Coordinates: -4.88, 30.087
+
+#### Kitagata
+
+Code: TZ1602041, Coordinates: -4.279, 30.531
+
+#### Kitanga
+
+Code: TZ1602011, Coordinates: -3.888, 30.319
+
+#### Kurugongo
+
+Code: TZ1602101, Coordinates: -4.723, 30.368
+
+#### Kwaga
+
+Code: TZ1602191, Coordinates: -4.824, 29.946
+
+#### Muzye
+
+Code: TZ1602151, Coordinates: -4.73, 30.052
+
+#### Nyachenda
+
+Code: TZ1602051, Coordinates: -4.361, 30.36
+
+#### Nyakitonto
+
+Code: TZ1602081, Coordinates: -4.484, 30.335
+
+#### Nyamidaho
+
+Code: TZ1602031, Coordinates: -4.155, 30.562
+
+#### Nyamnyusi
+
+Code: TZ1602071, Coordinates: -4.551, 30.332
+
+#### Rungwe Mpya
+
+Code: TZ1602111, Coordinates: -4.852, 30.245
+
+#### Rusesa
+
+Code: TZ1602183, Coordinates: -4.925, 30.091
+
+#### Shunguliba
+
+Code: TZ1602141, Coordinates: -4.73, 30.284
+
+#### Titye
+
+Code: TZ1602131, Coordinates: -4.67, 30.282
+
+### Kasulu Township Authority
+
+Code: TZ1608, Coordinates: -4.582, 30.09
+Wards: 9
+
+#### Kasulu Mjini
+
+Code: TZ1608082, Coordinates: -4.563, 30.102
+
+#### Kigondo
+
+Code: TZ1608021, Coordinates: -4.557, 30.17
+
+#### Msambara
+
+Code: TZ1608031, Coordinates: -4.489, 30.139
+
+#### Muganza
+
+Code: TZ1608011, Coordinates: -4.459, 30.1
+
+#### Muhunga
+
+Code: TZ1608091, Coordinates: -4.612, 30.007
+
+#### Murufiti
+
+Code: TZ1608061, Coordinates: -4.636, 30.204
+
+#### Nyansha
+
+Code: TZ1608071, Coordinates: -4.611, 30.123
+
+#### Nyumbigwa
+
+Code: TZ1608051, Coordinates: -4.681, 30.155
+
+#### Ruhita
+
+Code: TZ1608041, Coordinates: -4.541, 30.219
+
+### Kibondo
+
+Code: TZ1601, Coordinates: -4.184, 30.94
+Wards: 13
+
+#### Bitare
+
+Code: TZ1601021, Coordinates: -3.547, 30.693
+
+#### Bunyambo
+
+Code: TZ1601111, Coordinates: -3.562, 30.615
+
+#### Busagara
+
+Code: TZ1601051, Coordinates: -4.184, 31.006
+
+#### Busunzu
+
+Code: TZ1601071, Coordinates: -3.939, 30.567
+
+#### Itaba
+
+Code: TZ1601121, Coordinates: -3.658, 30.584
+
+#### Kibondo
+
+Code: TZ1601033, Coordinates: -3.624, 30.738
+
+#### Kitahana
+
+Code: TZ1601131, Coordinates: -3.677, 30.715
+
+#### Kizazi
+
+Code: TZ1601091, Coordinates: -3.672, 30.461
+
+#### Kumsenga
+
+Code: TZ1601081, Coordinates: -3.781, 30.457
+
+#### Mabamba
+
+Code: TZ1601103, Coordinates: -3.576, 30.499
+
+#### Misezero
+
+Code: TZ1601011, Coordinates: -3.511, 30.824
+
+#### Murungu
+
+Code: TZ1601041, Coordinates: -3.643, 30.869
+
+#### Rugongwe
+
+Code: TZ1601061, Coordinates: -3.879, 30.505
+
+### Kigoma
+
+Code: TZ1603, Coordinates: -4.701, 29.794
+Wards: 11
+
+#### Bitale
+
+Code: TZ1603051, Coordinates: -4.737, 29.709
+
+#### Kagongo
+
+Code: TZ1603101, Coordinates: -4.751, 29.638
+
+#### Kagunga
+
+Code: TZ1603011, Coordinates: -4.487, 29.697
+
+#### Kalinzi
+
+Code: TZ1603041, Coordinates: -4.649, 29.758
+
+#### Mahembe
+
+Code: TZ1603071, Coordinates: -4.781, 29.765
+
+#### Matendo
+
+Code: TZ1603081, Coordinates: -4.887, 29.888
+
+#### Mkigo
+
+Code: TZ1603021, Coordinates: -4.526, 29.742
+
+#### Mkongoro
+
+Code: TZ1603061, Coordinates: -4.703, 29.727
+
+#### Mungonya
+
+Code: TZ1603091, Coordinates: -4.849, 29.71
+
+#### Mwamgongo
+
+Code: TZ1603031, Coordinates: -4.593, 29.665
+
+#### Mwandiga
+
+Code: TZ1603113, Coordinates: -4.794, 29.676
+
+### Kigoma  Urban
+
+Code: TZ1604, Coordinates: -4.894, 29.66
+Wards: 19
+
+#### Bangwe
+
+Code: TZ1604172, Coordinates: -4.9, 29.615
+
+#### Buhanda
+
+Code: TZ1604032, Coordinates: -4.865, 29.664
+
+#### Businde
+
+Code: TZ1604042, Coordinates: -4.879, 29.683
+
+#### Buzebazeba
+
+Code: TZ1604142, Coordinates: -4.903, 29.656
+
+#### Gungu
+
+Code: TZ1604012, Coordinates: -4.862, 29.645
+
+#### Kagera
+
+Code: TZ1604062, Coordinates: -4.929, 29.709
+
+#### Kasimbu
+
+Code: TZ1604072, Coordinates: -4.91, 29.687
+
+#### Kasingirima
+
+Code: TZ1604092, Coordinates: -4.909, 29.677
+
+#### Katubuka
+
+Code: TZ1604192, Coordinates: -4.888, 29.658
+
+#### Kibirizi
+
+Code: TZ1604022, Coordinates: -4.841, 29.64
+
+#### Kigoma
+
+Code: TZ1604162, Coordinates: -4.879, 29.629
+
+#### Kipampa
+
+Code: TZ1604122, Coordinates: -4.911, 29.664
+
+#### Kitongoni
+
+Code: TZ1604112, Coordinates: -4.914, 29.675
+
+#### Machinjioni
+
+Code: TZ1604052, Coordinates: -4.9, 29.682
+
+#### Majengo
+
+Code: TZ1604102, Coordinates: -4.9, 29.675
+
+#### Mwanga Kaskazini
+
+Code: TZ1604182, Coordinates: -4.878, 29.646
+
+#### Mwanga Kusini
+
+Code: TZ1604152, Coordinates: -4.895, 29.644
+
+#### Rubuga
+
+Code: TZ1604082, Coordinates: -4.902, 29.685
+
+#### Rusimbi
+
+Code: TZ1604132, Coordinates: -4.9, 29.672
+
+### Uvinza
+
+Code: TZ1605, Coordinates: -5.704, 30.48
+Wards: 14
+
+#### Buhingu
+
+Code: TZ1605021, Coordinates: -6.197, 29.921
+
+#### Igalula
+
+Code: TZ1605031, Coordinates: -6.08, 30.065
+
+#### Ilagala
+
+Code: TZ1605061, Coordinates: -5.17, 29.951
+
+#### Itebula
+
+Code: TZ1605141, Coordinates: -5.193, 31.073
+
+#### Kalya
+
+Code: TZ1605011, Coordinates: -6.433, 30.087
+
+#### Kandaga
+
+Code: TZ1605081, Coordinates: -4.956, 29.871
+
+#### Kazuramimba
+
+Code: TZ1605091, Coordinates: -5.068, 30.085
+
+#### Mganza
+
+Code: TZ1605111, Coordinates: -5.106, 30.903
+
+#### Mtego wa Noti
+
+Code: TZ1605121, Coordinates: -5.006, 31.123
+
+#### Nguruka
+
+Code: TZ1605133, Coordinates: -5.109, 31.121
+
+#### Sigunga
+
+Code: TZ1605041, Coordinates: -5.669, 30.009
+
+#### Simbo
+
+Code: TZ1605071, Coordinates: -4.956, 29.773
+
+#### Sunuka
+
+Code: TZ1605051, Coordinates: -5.388, 29.912
+
+#### Uvinza
+
+Code: TZ1605103, Coordinates: -5.031, 30.429
+

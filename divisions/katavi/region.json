@@ -1,0 +1,30 @@
+{
+  "id": "TZ23",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Katavi",
+    "en": "Katavi",
+    "slug": "katavi"
+  },
+  "code": {
+    "id": "TZ23",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 3,
+    "ward": 42
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-6.373",
+    "lon": "31.331"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,1892 @@
+[
+  {
+    "id": "TZ0501031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Berega",
+      "en": "Berega",
+      "slug": "berega"
+    },
+    "code": {
+      "id": "TZ0501031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.164",
+      "lon": "37.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chanzulu",
+      "en": "Chanzulu",
+      "slug": "chanzulu"
+    },
+    "code": {
+      "id": "TZ0501101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.748",
+      "lon": "37.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501063",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dumila",
+      "en": "Dumila",
+      "slug": "dumila"
+    },
+    "code": {
+      "id": "TZ0501063",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.35",
+      "lon": "37.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501162",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasiki",
+      "en": "Kasiki",
+      "slug": "kasiki"
+    },
+    "code": {
+      "id": "TZ0501162",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.825",
+      "lon": "36.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501301",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kidete",
+      "en": "Kidete",
+      "slug": "kidete"
+    },
+    "code": {
+      "id": "TZ0501301",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.658",
+      "lon": "36.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501213",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kidodi",
+      "en": "Kidodi",
+      "slug": "kidodi"
+    },
+    "code": {
+      "id": "TZ0501213",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.535",
+      "lon": "37.157"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilangali",
+      "en": "Kilangali",
+      "slug": "kilangali"
+    },
+    "code": {
+      "id": "TZ0501181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.011",
+      "lon": "37.088"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501122",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kimamba ' B '",
+      "en": "Kimamba ' B '",
+      "slug": "kimamba-b"
+    },
+    "code": {
+      "id": "TZ0501122",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.776",
+      "lon": "37.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501112",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kimamba 'A'",
+      "en": "Kimamba 'A'",
+      "slug": "kimamba-a"
+    },
+    "code": {
+      "id": "TZ0501112",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.796",
+      "lon": "37.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501243",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisanga",
+      "en": "Kisanga",
+      "slug": "kisanga"
+    },
+    "code": {
+      "id": "TZ0501243",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.272",
+      "lon": "36.772"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501321",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kitete",
+      "en": "Kitete",
+      "slug": "kitete"
+    },
+    "code": {
+      "id": "TZ0501321",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.43",
+      "lon": "37.249"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501311",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lumbiji",
+      "en": "Lumbiji",
+      "slug": "lumbiji"
+    },
+    "code": {
+      "id": "TZ0501311",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.612",
+      "lon": "36.977"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501281",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lumuma",
+      "en": "Lumuma",
+      "slug": "lumuma"
+    },
+    "code": {
+      "id": "TZ0501281",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.855",
+      "lon": "36.707"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mabula",
+      "en": "Mabula",
+      "slug": "mabula"
+    },
+    "code": {
+      "id": "TZ0501011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.108",
+      "lon": "37.08"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mabwerebwere",
+      "en": "Mabwerebwere",
+      "slug": "mabwerebwere"
+    },
+    "code": {
+      "id": "TZ0501171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.82",
+      "lon": "37.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501331",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Madoto",
+      "en": "Madoto",
+      "slug": "madoto"
+    },
+    "code": {
+      "id": "TZ0501331",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.743",
+      "lon": "37.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501073",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magole",
+      "en": "Magole",
+      "slug": "magole"
+    },
+    "code": {
+      "id": "TZ0501073",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.425",
+      "lon": "37.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501152",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magomeni",
+      "en": "Magomeni",
+      "slug": "magomeni"
+    },
+    "code": {
+      "id": "TZ0501152",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.83",
+      "lon": "36.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501043",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magubike",
+      "en": "Magubike",
+      "slug": "magubike"
+    },
+    "code": {
+      "id": "TZ0501043",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.206",
+      "lon": "37.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maguha",
+      "en": "Maguha",
+      "slug": "maguha"
+    },
+    "code": {
+      "id": "TZ0501021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.275",
+      "lon": "37.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malolo",
+      "en": "Malolo",
+      "slug": "malolo"
+    },
+    "code": {
+      "id": "TZ0501231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.36",
+      "lon": "36.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mamboya",
+      "en": "Mamboya",
+      "slug": "mamboya"
+    },
+    "code": {
+      "id": "TZ0501051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.25",
+      "lon": "37.03"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501291",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masanze",
+      "en": "Masanze",
+      "slug": "masanze"
+    },
+    "code": {
+      "id": "TZ0501291",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.82",
+      "lon": "36.898"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501132",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbumi",
+      "en": "Mbumi",
+      "slug": "mbumi"
+    },
+    "code": {
+      "id": "TZ0501132",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.836",
+      "lon": "36.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501193",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mikumi",
+      "en": "Mikumi",
+      "slug": "mikumi"
+    },
+    "code": {
+      "id": "TZ0501193",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.401",
+      "lon": "37.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501142",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkwatani",
+      "en": "Mkwatani",
+      "slug": "mkwatani"
+    },
+    "code": {
+      "id": "TZ0501142",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.802",
+      "lon": "36.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501083",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msowero",
+      "en": "Msowero",
+      "slug": "msowero"
+    },
+    "code": {
+      "id": "TZ0501083",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.518",
+      "lon": "37.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501353",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ruaha",
+      "en": "Ruaha",
+      "slug": "ruaha"
+    },
+    "code": {
+      "id": "TZ0501353",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.647",
+      "lon": "37.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rudewa",
+      "en": "Rudewa",
+      "slug": "rudewa"
+    },
+    "code": {
+      "id": "TZ0501091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.642",
+      "lon": "37.229"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ruhembe",
+      "en": "Ruhembe",
+      "slug": "ruhembe"
+    },
+    "code": {
+      "id": "TZ0501201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.699",
+      "lon": "37.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501341",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tindiga",
+      "en": "Tindiga",
+      "slug": "tindiga"
+    },
+    "code": {
+      "id": "TZ0501341",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.852",
+      "lon": "37.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ulaya",
+      "en": "Ulaya",
+      "slug": "ulaya"
+    },
+    "code": {
+      "id": "TZ0501261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.131",
+      "lon": "36.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uleling'ombe",
+      "en": "Uleling'ombe",
+      "slug": "ulelingombe"
+    },
+    "code": {
+      "id": "TZ0501251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.134",
+      "lon": "36.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Vidunda",
+      "en": "Vidunda",
+      "slug": "vidunda"
+    },
+    "code": {
+      "id": "TZ0501221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.568",
+      "lon": "36.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Zombo",
+      "en": "Zombo",
+      "slug": "zombo"
+    },
+    "code": {
+      "id": "TZ0501271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0501",
+      "level": 2,
+      "name": {
+        "local": "Kilosa",
+        "en": "Kilosa",
+        "slug": "kilosa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0501",
+        "level": 2,
+        "name": {
+          "local": "Kilosa",
+          "en": "Kilosa",
+          "slug": "kilosa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.961",
+      "lon": "36.822"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

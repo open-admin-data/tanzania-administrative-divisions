@@ -1,0 +1,1676 @@
+[
+  {
+    "id": "TZ0303163",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bendera",
+      "en": "Bendera",
+      "slug": "bendera"
+    },
+    "code": {
+      "id": "TZ0303163",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.549",
+      "lon": "38.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bombo",
+      "en": "Bombo",
+      "slug": "bombo"
+    },
+    "code": {
+      "id": "TZ0303111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.264",
+      "lon": "37.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bwambo",
+      "en": "Bwambo",
+      "slug": "bwambo"
+    },
+    "code": {
+      "id": "TZ0303191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.366",
+      "lon": "37.952"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chome",
+      "en": "Chome",
+      "slug": "chome"
+    },
+    "code": {
+      "id": "TZ0303211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.27",
+      "lon": "37.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303243",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Hedaru",
+      "en": "Hedaru",
+      "slug": "hedaru"
+    },
+    "code": {
+      "id": "TZ0303243",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.483",
+      "lon": "37.879"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303301",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalemawe",
+      "en": "Kalemawe",
+      "slug": "kalemawe"
+    },
+    "code": {
+      "id": "TZ0303301",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.395",
+      "lon": "38.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303153",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kihurio",
+      "en": "Kihurio",
+      "slug": "kihurio"
+    },
+    "code": {
+      "id": "TZ0303153",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.464",
+      "lon": "38.061"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kirangare",
+      "en": "Kirangare",
+      "slug": "kirangare"
+    },
+    "code": {
+      "id": "TZ0303251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.449",
+      "lon": "37.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303262",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisima",
+      "en": "Kisima",
+      "slug": "kisima"
+    },
+    "code": {
+      "id": "TZ0303262",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.084",
+      "lon": "37.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303043",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisiwani",
+      "en": "Kisiwani",
+      "slug": "kisiwani"
+    },
+    "code": {
+      "id": "TZ0303043",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4",
+      "lon": "38.153"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303311",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lugulu",
+      "en": "Lugulu",
+      "slug": "lugulu"
+    },
+    "code": {
+      "id": "TZ0303311",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.336",
+      "lon": "38.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303291",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mabilioni",
+      "en": "Mabilioni",
+      "slug": "mabilioni"
+    },
+    "code": {
+      "id": "TZ0303291",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.526",
+      "lon": "37.821"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303233",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makanya",
+      "en": "Makanya",
+      "slug": "makanya"
+    },
+    "code": {
+      "id": "TZ0303233",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.365",
+      "lon": "37.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303133",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maore",
+      "en": "Maore",
+      "slug": "maore"
+    },
+    "code": {
+      "id": "TZ0303133",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.263",
+      "lon": "38.16"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mhezi",
+      "en": "Mhezi",
+      "slug": "mhezi"
+    },
+    "code": {
+      "id": "TZ0303071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.148",
+      "lon": "37.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpinji",
+      "en": "Mpinji",
+      "slug": "mpinji"
+    },
+    "code": {
+      "id": "TZ0303181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.358",
+      "lon": "37.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mshewa",
+      "en": "Mshewa",
+      "slug": "mshewa"
+    },
+    "code": {
+      "id": "TZ0303061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.153",
+      "lon": "37.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msindo",
+      "en": "Msindo",
+      "slug": "msindo"
+    },
+    "code": {
+      "id": "TZ0303051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.194",
+      "lon": "37.971"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtii",
+      "en": "Mtii",
+      "slug": "mtii"
+    },
+    "code": {
+      "id": "TZ0303121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.303",
+      "lon": "38.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303083",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwembe",
+      "en": "Mwembe",
+      "slug": "mwembe"
+    },
+    "code": {
+      "id": "TZ0303083",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.206",
+      "lon": "37.766"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Myamba",
+      "en": "Myamba",
+      "slug": "myamba"
+    },
+    "code": {
+      "id": "TZ0303171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.402",
+      "lon": "38.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303143",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndungu",
+      "en": "Ndungu",
+      "slug": "ndungu"
+    },
+    "code": {
+      "id": "TZ0303143",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.37",
+      "lon": "38.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Njoro",
+      "en": "Njoro",
+      "slug": "njoro"
+    },
+    "code": {
+      "id": "TZ0303031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.975",
+      "lon": "37.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ruvu",
+      "en": "Ruvu",
+      "slug": "ruvu"
+    },
+    "code": {
+      "id": "TZ0303021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.227",
+      "lon": "37.581"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303012",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Same",
+      "en": "Same",
+      "slug": "same"
+    },
+    "code": {
+      "id": "TZ0303012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.041",
+      "lon": "37.697"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303272",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Stesheni",
+      "en": "Stesheni",
+      "slug": "stesheni"
+    },
+    "code": {
+      "id": "TZ0303272",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.111",
+      "lon": "37.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Suji",
+      "en": "Suji",
+      "slug": "suji"
+    },
+    "code": {
+      "id": "TZ0303221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.353",
+      "lon": "37.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Vudee",
+      "en": "Vudee",
+      "slug": "vudee"
+    },
+    "code": {
+      "id": "TZ0303091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.202",
+      "lon": "37.877"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Vuje",
+      "en": "Vuje",
+      "slug": "vuje"
+    },
+    "code": {
+      "id": "TZ0303101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.245",
+      "lon": "37.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303281",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Vumari",
+      "en": "Vumari",
+      "slug": "vumari"
+    },
+    "code": {
+      "id": "TZ0303281",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.988",
+      "lon": "37.795"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0303201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Vunta",
+      "en": "Vunta",
+      "slug": "vunta"
+    },
+    "code": {
+      "id": "TZ0303201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0303",
+      "level": 2,
+      "name": {
+        "local": "Same",
+        "en": "Same",
+        "slug": "same"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0303",
+        "level": 2,
+        "name": {
+          "local": "Same",
+          "en": "Same",
+          "slug": "same"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.519",
+      "lon": "37.994"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

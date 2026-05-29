@@ -1,0 +1,7 @@
+id,name.local,name.en,name.slug,code.id,children_count.ward,geo.lat,geo.lon
+TZ0801,Kilwa,Kilwa,kilwa,TZ0801,21,-9.089,39.05
+TZ0802,Lindi,Lindi,lindi,TZ0802,30,-10.037,39.499
+TZ0806,Lindi Urban,Lindi Urban,lindi-urban,TZ0806,18,-9.961,39.598
+TZ0804,Liwale,Liwale,liwale,TZ0804,20,-9.186,37.793
+TZ0803,Nachingwea,Nachingwea,nachingwea,TZ0803,26,-10.327,38.219
+TZ0805,Ruangwa,Ruangwa,ruangwa,TZ0805,21,-10.09,38.954

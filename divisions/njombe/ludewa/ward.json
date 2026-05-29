@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "TZ2205121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ibumi",
+      "en": "Ibumi",
+      "slug": "ibumi"
+    },
+    "code": {
+      "id": "TZ2205121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.189",
+      "lon": "34.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iwela",
+      "en": "Iwela",
+      "slug": "iwela"
+    },
+    "code": {
+      "id": "TZ2205171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.264",
+      "lon": "34.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilondo",
+      "en": "Kilondo",
+      "slug": "kilondo"
+    },
+    "code": {
+      "id": "TZ2205021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.724",
+      "lon": "34.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lifuma",
+      "en": "Lifuma",
+      "slug": "lifuma"
+    },
+    "code": {
+      "id": "TZ2205241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.959",
+      "lon": "34.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luana",
+      "en": "Luana",
+      "slug": "luana"
+    },
+    "code": {
+      "id": "TZ2205211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.957",
+      "lon": "34.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ludende",
+      "en": "Ludende",
+      "slug": "ludende"
+    },
+    "code": {
+      "id": "TZ2205201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.97",
+      "lon": "34.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205193",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ludewa",
+      "en": "Ludewa",
+      "slug": "ludewa"
+    },
+    "code": {
+      "id": "TZ2205193",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.107",
+      "lon": "34.687"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205073",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lugarawa",
+      "en": "Lugarawa",
+      "slug": "lugarawa"
+    },
+    "code": {
+      "id": "TZ2205073",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.82",
+      "lon": "34.795"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luilo",
+      "en": "Luilo",
+      "slug": "luilo"
+    },
+    "code": {
+      "id": "TZ2205141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.377",
+      "lon": "34.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lumbila",
+      "en": "Lumbila",
+      "slug": "lumbila"
+    },
+    "code": {
+      "id": "TZ2205011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.56",
+      "lon": "34.154"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lupanga",
+      "en": "Lupanga",
+      "slug": "lupanga"
+    },
+    "code": {
+      "id": "TZ2205041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.705",
+      "lon": "34.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lupingu",
+      "en": "Lupingu",
+      "slug": "lupingu"
+    },
+    "code": {
+      "id": "TZ2205181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.102",
+      "lon": "34.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Madilu",
+      "en": "Madilu",
+      "slug": "madilu"
+    },
+    "code": {
+      "id": "TZ2205091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.752",
+      "lon": "34.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Madope",
+      "en": "Madope",
+      "slug": "madope"
+    },
+    "code": {
+      "id": "TZ2205081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.698",
+      "lon": "34.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makonde",
+      "en": "Makonde",
+      "slug": "makonde"
+    },
+    "code": {
+      "id": "TZ2205221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.875",
+      "lon": "34.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205163",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Manda",
+      "en": "Manda",
+      "slug": "manda"
+    },
+    "code": {
+      "id": "TZ2205163",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.43",
+      "lon": "34.627"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masasi",
+      "en": "Masasi",
+      "slug": "masasi"
+    },
+    "code": {
+      "id": "TZ2205151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.474",
+      "lon": "34.746"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mavanga",
+      "en": "Mavanga",
+      "slug": "mavanga"
+    },
+    "code": {
+      "id": "TZ2205111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.847",
+      "lon": "35.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mawengi",
+      "en": "Mawengi",
+      "slug": "mawengi"
+    },
+    "code": {
+      "id": "TZ2205031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.841",
+      "lon": "34.489"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Milo",
+      "en": "Milo",
+      "slug": "milo"
+    },
+    "code": {
+      "id": "TZ2205061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.868",
+      "lon": "34.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkongobaki",
+      "en": "Mkongobaki",
+      "slug": "mkongobaki"
+    },
+    "code": {
+      "id": "TZ2205231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.857",
+      "lon": "34.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205053",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mlangali",
+      "en": "Mlangali",
+      "slug": "mlangali"
+    },
+    "code": {
+      "id": "TZ2205053",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.747",
+      "lon": "34.564"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mundindi",
+      "en": "Mundindi",
+      "slug": "mundindi"
+    },
+    "code": {
+      "id": "TZ2205101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.867",
+      "lon": "34.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkomang'ombe",
+      "en": "Nkomang'ombe",
+      "slug": "nkomangombe"
+    },
+    "code": {
+      "id": "TZ2205131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.264",
+      "lon": "34.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2205251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ruhuhu",
+      "en": "Ruhuhu",
+      "slug": "ruhuhu"
+    },
+    "code": {
+      "id": "TZ2205251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2205",
+      "level": 2,
+      "name": {
+        "local": "Ludewa",
+        "en": "Ludewa",
+        "slug": "ludewa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2205",
+        "level": 2,
+        "name": {
+          "local": "Ludewa",
+          "en": "Ludewa",
+          "slug": "ludewa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.512",
+      "lon": "34.618"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

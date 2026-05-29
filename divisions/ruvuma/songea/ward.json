@@ -1,0 +1,920 @@
+[
+  {
+    "id": "TZ1002051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gumbiro",
+      "en": "Gumbiro",
+      "slug": "gumbiro"
+    },
+    "code": {
+      "id": "TZ1002051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1002",
+      "level": 2,
+      "name": {
+        "local": "Songea",
+        "en": "Songea",
+        "slug": "songea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1002",
+        "level": 2,
+        "name": {
+          "local": "Songea",
+          "en": "Songea",
+          "slug": "songea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.156",
+      "lon": "35.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1002101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilagano",
+      "en": "Kilagano",
+      "slug": "kilagano"
+    },
+    "code": {
+      "id": "TZ1002101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1002",
+      "level": 2,
+      "name": {
+        "local": "Songea",
+        "en": "Songea",
+        "slug": "songea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1002",
+        "level": 2,
+        "name": {
+          "local": "Songea",
+          "en": "Songea",
+          "slug": "songea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.406",
+      "lon": "35.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1002091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Litisha",
+      "en": "Litisha",
+      "slug": "litisha"
+    },
+    "code": {
+      "id": "TZ1002091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1002",
+      "level": 2,
+      "name": {
+        "local": "Songea",
+        "en": "Songea",
+        "slug": "songea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1002",
+        "level": 2,
+        "name": {
+          "local": "Songea",
+          "en": "Songea",
+          "slug": "songea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.631",
+      "lon": "35.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1002081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magagura",
+      "en": "Magagura",
+      "slug": "magagura"
+    },
+    "code": {
+      "id": "TZ1002081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1002",
+      "level": 2,
+      "name": {
+        "local": "Songea",
+        "en": "Songea",
+        "slug": "songea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1002",
+        "level": 2,
+        "name": {
+          "local": "Songea",
+          "en": "Songea",
+          "slug": "songea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.882",
+      "lon": "35.304"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1002133",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mahanje",
+      "en": "Mahanje",
+      "slug": "mahanje"
+    },
+    "code": {
+      "id": "TZ1002133",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1002",
+      "level": 2,
+      "name": {
+        "local": "Songea",
+        "en": "Songea",
+        "slug": "songea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1002",
+        "level": 2,
+        "name": {
+          "local": "Songea",
+          "en": "Songea",
+          "slug": "songea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.096",
+      "lon": "35.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1002111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maposeni",
+      "en": "Maposeni",
+      "slug": "maposeni"
+    },
+    "code": {
+      "id": "TZ1002111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1002",
+      "level": 2,
+      "name": {
+        "local": "Songea",
+        "en": "Songea",
+        "slug": "songea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1002",
+        "level": 2,
+        "name": {
+          "local": "Songea",
+          "en": "Songea",
+          "slug": "songea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.465",
+      "lon": "35.457"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1002141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matimira",
+      "en": "Matimira",
+      "slug": "matimira"
+    },
+    "code": {
+      "id": "TZ1002141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1002",
+      "level": 2,
+      "name": {
+        "local": "Songea",
+        "en": "Songea",
+        "slug": "songea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1002",
+        "level": 2,
+        "name": {
+          "local": "Songea",
+          "en": "Songea",
+          "slug": "songea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.79",
+      "lon": "35.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1002031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matumbi",
+      "en": "Matumbi",
+      "slug": "matumbi"
+    },
+    "code": {
+      "id": "TZ1002031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1002",
+      "level": 2,
+      "name": {
+        "local": "Songea",
+        "en": "Songea",
+        "slug": "songea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1002",
+        "level": 2,
+        "name": {
+          "local": "Songea",
+          "en": "Songea",
+          "slug": "songea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.524",
+      "lon": "35.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1002171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbinga Mhalule",
+      "en": "Mbinga Mhalule",
+      "slug": "mbinga-mhalule"
+    },
+    "code": {
+      "id": "TZ1002171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1002",
+      "level": 2,
+      "name": {
+        "local": "Songea",
+        "en": "Songea",
+        "slug": "songea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1002",
+        "level": 2,
+        "name": {
+          "local": "Songea",
+          "en": "Songea",
+          "slug": "songea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.764",
+      "lon": "35.33"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1002161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkongotema",
+      "en": "Mkongotema",
+      "slug": "mkongotema"
+    },
+    "code": {
+      "id": "TZ1002161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1002",
+      "level": 2,
+      "name": {
+        "local": "Songea",
+        "en": "Songea",
+        "slug": "songea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1002",
+        "level": 2,
+        "name": {
+          "local": "Songea",
+          "en": "Songea",
+          "slug": "songea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.119",
+      "lon": "35.539"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1002041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpandangino",
+      "en": "Mpandangino",
+      "slug": "mpandangino"
+    },
+    "code": {
+      "id": "TZ1002041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1002",
+      "level": 2,
+      "name": {
+        "local": "Songea",
+        "en": "Songea",
+        "slug": "songea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1002",
+        "level": 2,
+        "name": {
+          "local": "Songea",
+          "en": "Songea",
+          "slug": "songea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.533",
+      "lon": "35.581"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1002061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpitimbi",
+      "en": "Mpitimbi",
+      "slug": "mpitimbi"
+    },
+    "code": {
+      "id": "TZ1002061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1002",
+      "level": 2,
+      "name": {
+        "local": "Songea",
+        "en": "Songea",
+        "slug": "songea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1002",
+        "level": 2,
+        "name": {
+          "local": "Songea",
+          "en": "Songea",
+          "slug": "songea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.799",
+      "lon": "35.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1002151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtyangimbole",
+      "en": "Mtyangimbole",
+      "slug": "mtyangimbole"
+    },
+    "code": {
+      "id": "TZ1002151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1002",
+      "level": 2,
+      "name": {
+        "local": "Songea",
+        "en": "Songea",
+        "slug": "songea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1002",
+        "level": 2,
+        "name": {
+          "local": "Songea",
+          "en": "Songea",
+          "slug": "songea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.405",
+      "lon": "35.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1002071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muhuruku",
+      "en": "Muhuruku",
+      "slug": "muhuruku"
+    },
+    "code": {
+      "id": "TZ1002071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1002",
+      "level": 2,
+      "name": {
+        "local": "Songea",
+        "en": "Songea",
+        "slug": "songea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1002",
+        "level": 2,
+        "name": {
+          "local": "Songea",
+          "en": "Songea",
+          "slug": "songea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.304",
+      "lon": "35.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1002021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndongosi",
+      "en": "Ndongosi",
+      "slug": "ndongosi"
+    },
+    "code": {
+      "id": "TZ1002021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1002",
+      "level": 2,
+      "name": {
+        "local": "Songea",
+        "en": "Songea",
+        "slug": "songea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1002",
+        "level": 2,
+        "name": {
+          "local": "Songea",
+          "en": "Songea",
+          "slug": "songea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.139",
+      "lon": "35.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1002123",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Peramiho",
+      "en": "Peramiho",
+      "slug": "peramiho"
+    },
+    "code": {
+      "id": "TZ1002123",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1002",
+      "level": 2,
+      "name": {
+        "local": "Songea",
+        "en": "Songea",
+        "slug": "songea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1002",
+        "level": 2,
+        "name": {
+          "local": "Songea",
+          "en": "Songea",
+          "slug": "songea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.612",
+      "lon": "35.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1002011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Wino",
+      "en": "Wino",
+      "slug": "wino"
+    },
+    "code": {
+      "id": "TZ1002011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1002",
+      "level": 2,
+      "name": {
+        "local": "Songea",
+        "en": "Songea",
+        "slug": "songea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1002",
+        "level": 2,
+        "name": {
+          "local": "Songea",
+          "en": "Songea",
+          "slug": "songea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.752",
+      "lon": "35.301"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,536 @@
+# Arusha — Tanzania Administrative Divisions
+
+> 7 districts, 123 wards
+> Code: TZ02
+> Coordinates: -2.918, 36.089
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Arusha
+
+Code: TZ0206, Coordinates: -3.359, 36.679
+Wards: 21
+
+#### Bangata
+
+Code: TZ0206041, Coordinates: -3.328, 36.747
+
+#### Bwawani
+
+Code: TZ0206161, Coordinates: -3.57, 36.792
+
+#### Ilkiding&#39;a
+
+Code: TZ0206031, Coordinates: -3.261, 36.719
+
+#### Kimnyaki
+
+Code: TZ0206091, Coordinates: -3.312, 36.675
+
+#### Kiranyi
+
+Code: TZ0206083, Coordinates: -3.349, 36.675
+
+#### Kisongo
+
+Code: TZ0206131, Coordinates: -3.379, 36.518
+
+#### Mateves
+
+Code: TZ0206141, Coordinates: -3.437, 36.604
+
+#### Mlangarini
+
+Code: TZ0206181, Coordinates: -3.443, 36.779
+
+#### Moivo
+
+Code: TZ0206073, Coordinates: -3.349, 36.69
+
+#### Mussa
+
+Code: TZ0206121, Coordinates: -3.335, 36.528
+
+#### Mwandeti
+
+Code: TZ0206111, Coordinates: -3.261, 36.562
+
+#### Nduruma
+
+Code: TZ0206171, Coordinates: -3.491, 36.813
+
+#### Oldonyosambu
+
+Code: TZ0206011, Coordinates: -3.134, 36.757
+
+#### Oljoro
+
+Code: TZ0206151, Coordinates: -3.579, 36.659
+
+#### Olkokola
+
+Code: TZ0206021, Coordinates: -3.224, 36.624
+
+#### Olmotonyi
+
+Code: TZ0206213, Coordinates: -3.301, 36.658
+
+#### Olorieni
+
+Code: TZ0206201, Coordinates: -3.338, 36.645
+
+#### Oltoroto
+
+Code: TZ0206061, Coordinates: -3.332, 36.702
+
+#### Oltrumet
+
+Code: TZ0206101, Coordinates: -3.297, 36.62
+
+#### Sambasha
+
+Code: TZ0206191, Coordinates: -3.251, 36.693
+
+#### Sokon II
+
+Code: TZ0206053, Coordinates: -3.333, 36.725
+
+### Arusha Urban
+
+Code: TZ0203, Coordinates: -3.448, 36.675
+Wards: 19
+
+#### Baraa
+
+Code: TZ0203052, Coordinates: -3.375, 36.738
+
+#### Daraja Mbili
+
+Code: TZ0203112, Coordinates: -3.382, 36.69
+
+#### Elerai
+
+Code: TZ0203172, Coordinates: -3.365, 36.662
+
+#### Engutoto
+
+Code: TZ0203162, Coordinates: -3.443, 36.715
+
+#### Kaloleni
+
+Code: TZ0203022, Coordinates: -3.363, 36.688
+
+#### Kati
+
+Code: TZ0203012, Coordinates: -3.372, 36.687
+
+#### Kimandolu
+
+Code: TZ0203042, Coordinates: -3.373, 36.717
+
+#### Lemara
+
+Code: TZ0203082, Coordinates: -3.421, 36.698
+
+#### Levolosi
+
+Code: TZ0203152, Coordinates: -3.367, 36.681
+
+#### Moshono
+
+Code: TZ0203192, Coordinates: -3.418, 36.739
+
+#### Ngarenaro
+
+Code: TZ0203142, Coordinates: -3.366, 36.674
+
+#### Olasiti
+
+Code: TZ0203182, Coordinates: -3.405, 36.621
+
+#### Oloirieni
+
+Code: TZ0203062, Coordinates: -3.387, 36.716
+
+#### Sekei
+
+Code: TZ0203032, Coordinates: -3.367, 36.699
+
+#### Sokoni I
+
+Code: TZ0203102, Coordinates: -3.409, 36.68
+
+#### Sombetini
+
+Code: TZ0203132, Coordinates: -3.392, 36.662
+
+#### Terrat
+
+Code: TZ0203092, Coordinates: -3.48, 36.679
+
+#### Themi
+
+Code: TZ0203072, Coordinates: -3.389, 36.706
+
+#### Unga Ltd
+
+Code: TZ0203122, Coordinates: -3.38, 36.678
+
+### Karatu
+
+Code: TZ0204, Coordinates: -3.487, 35.362
+Wards: 14
+
+#### Baray
+
+Code: TZ0204061, Coordinates: -3.702, 35.12
+
+#### Buger
+
+Code: TZ0204031, Coordinates: -3.661, 35.653
+
+#### Daa
+
+Code: TZ0204081, Coordinates: -3.4, 35.486
+
+#### Endabash
+
+Code: TZ0204041, Coordinates: -3.53, 35.558
+
+#### Endamaghang
+
+Code: TZ0204141, Coordinates: -3.432, 35.354
+
+#### Endamarariek
+
+Code: TZ0204021, Coordinates: -3.494, 35.704
+
+#### Ganako
+
+Code: TZ0204111, Coordinates: -3.332, 35.647
+
+#### Kansay
+
+Code: TZ0204051, Coordinates: -3.636, 35.53
+
+#### Karatu
+
+Code: TZ0204013, Coordinates: -3.377, 35.692
+
+#### Mang&#39;ola
+
+Code: TZ0204071, Coordinates: -3.499, 35.338
+
+#### Mbulumbulu
+
+Code: TZ0204131, Coordinates: -3.179, 35.87
+
+#### Oldean
+
+Code: TZ0204091, Coordinates: -3.34, 35.523
+
+#### Qurus
+
+Code: TZ0204101, Coordinates: -3.403, 35.621
+
+#### Rhotia
+
+Code: TZ0204121, Coordinates: -3.355, 35.774
+
+### Longido
+
+Code: TZ0207, Coordinates: -2.642, 36.658
+Wards: 16
+
+#### Eleng&#39;ata Dapash
+
+Code: TZ0207031, Coordinates: -2.968, 36.289
+
+#### Engarenaibor
+
+Code: TZ0207081, Coordinates: -2.491, 36.558
+
+#### Engikaret
+
+Code: TZ0207021, Coordinates: -2.927, 36.601
+
+#### Gelai lumbwa
+
+Code: TZ0207061, Coordinates: -2.528, 36.177
+
+#### Gelai Meirugoi
+
+Code: TZ0207051, Coordinates: -2.731, 36.06
+
+#### Ilorienito
+
+Code: TZ0207041, Coordinates: -2.87, 36.195
+
+#### Kamwanga
+
+Code: TZ0207161, Coordinates: -2.852, 37.326
+
+#### Kimokouwa
+
+Code: TZ0207101, Coordinates: -2.604, 36.749
+
+#### Kitumbeine
+
+Code: TZ0207011, Coordinates: -2.816, 36.34
+
+#### Longido
+
+Code: TZ0207132, Coordinates: -2.713, 36.709
+
+#### Matale
+
+Code: TZ0207071, Coordinates: -2.328, 36.285
+
+#### Mundarara
+
+Code: TZ0207091, Coordinates: -2.621, 36.451
+
+#### Namanga
+
+Code: TZ0207113, Coordinates: -2.553, 36.783
+
+#### Olmolog
+
+Code: TZ0207151, Coordinates: -2.845, 37.111
+
+#### Orbomba
+
+Code: TZ0207121, Coordinates: -2.766, 36.697
+
+#### Tingatinga
+
+Code: TZ0207141, Coordinates: -2.835, 36.934
+
+### Meru
+
+Code: TZ0202, Coordinates: -3.323, 36.906
+Wards: 17
+
+#### Akheri
+
+Code: TZ0202143, Coordinates: -3.367, 36.794
+
+#### Kikatiti
+
+Code: TZ0202053, Coordinates: -3.367, 36.96
+
+#### Kikwe
+
+Code: TZ0202091, Coordinates: -3.461, 36.864
+
+#### King&#39;ori
+
+Code: TZ0202033, Coordinates: -3.342, 36.996
+
+#### Leguruki
+
+Code: TZ0202021, Coordinates: -3.239, 36.949
+
+#### Maji ya chai
+
+Code: TZ0202043, Coordinates: -3.353, 36.91
+
+#### Makiba
+
+Code: TZ0202073, Coordinates: -3.492, 36.991
+
+#### Maroroni
+
+Code: TZ0202061, Coordinates: -3.432, 36.938
+
+#### Mbuguni
+
+Code: TZ0202083, Coordinates: -3.556, 36.91
+
+#### Ngarenanyuki
+
+Code: TZ0202011, Coordinates: -3.186, 36.837
+
+#### Nkoanrua
+
+Code: TZ0202151, Coordinates: -3.355, 36.762
+
+#### Nkoaranga
+
+Code: TZ0202113, Coordinates: -3.333, 36.84
+
+#### Nkoarisambu
+
+Code: TZ0202171, Coordinates: -3.336, 36.778
+
+#### Poli
+
+Code: TZ0202123, Coordinates: -3.359, 36.82
+
+#### Seela Sing&#39;isi
+
+Code: TZ0202131, Coordinates: -3.35, 36.804
+
+#### Songoro
+
+Code: TZ0202161, Coordinates: -3.289, 36.831
+
+#### Usariver
+
+Code: TZ0202103, Coordinates: -3.393, 36.848
+
+### Monduli
+
+Code: TZ0201, Coordinates: -3.452, 36.235
+Wards: 15
+
+#### Engaruka
+
+Code: TZ0201011, Coordinates: -2.923, 36.066
+
+#### Engutoto
+
+Code: TZ0201043, Coordinates: -3.301, 36.461
+
+#### Esilalei
+
+Code: TZ0201101, Coordinates: -3.464, 35.953
+
+#### Lepurko
+
+Code: TZ0201121, Coordinates: -3.353, 36.191
+
+#### Lolkisale
+
+Code: TZ0201081, Coordinates: -3.895, 36.365
+
+#### Majengo
+
+Code: TZ0201151, Coordinates: -3.341, 35.847
+
+#### Makuyuni
+
+Code: TZ0201091, Coordinates: -3.526, 36.122
+
+#### Meserani
+
+Code: TZ0201131, Coordinates: -3.534, 36.334
+
+#### Moita
+
+Code: TZ0201061, Coordinates: -3.532, 36.576
+
+#### Monduli juu
+
+Code: TZ0201031, Coordinates: -3.118, 36.441
+
+#### Monduli Mjini
+
+Code: TZ0201052, Coordinates: -3.299, 36.446
+
+#### Mswakini
+
+Code: TZ0201141, Coordinates: -3.675, 36.063
+
+#### Mto wa Mbu
+
+Code: TZ0201113, Coordinates: -3.395, 35.858
+
+#### Selela
+
+Code: TZ0201021, Coordinates: -3.243, 36.094
+
+#### Sepeko
+
+Code: TZ0201071, Coordinates: -3.399, 36.364
+
+### Ngorongoro
+
+Code: TZ0205, Coordinates: -2.654, 35.505
+Wards: 21
+
+#### Alailelai
+
+Code: TZ0205181, Coordinates: -2.898, 35.69
+
+#### Arash
+
+Code: TZ0205131, Coordinates: -2.45, 35.403
+
+#### Digodigo
+
+Code: TZ0205021, Coordinates: -2.14, 35.814
+
+#### Endulen
+
+Code: TZ0205111, Coordinates: -3.184, 35.108
+
+#### Engusero Sambu
+
+Code: TZ0205151, Coordinates: -2.03, 35.688
+
+#### Kakesio
+
+Code: TZ0205121, Coordinates: -3.371, 35.03
+
+#### Maalon
+
+Code: TZ0205191, Coordinates: -2.272, 35.456
+
+#### Malambo
+
+Code: TZ0205061, Coordinates: -2.613, 35.474
+
+#### Nainokanoka
+
+Code: TZ0205081, Coordinates: -3.076, 35.764
+
+#### Naiyobi
+
+Code: TZ0205071, Coordinates: -2.882, 35.854
+
+#### Ngorongoro
+
+Code: TZ0205103, Coordinates: -3.204, 35.474
+
+#### Olbalbal
+
+Code: TZ0205091, Coordinates: -2.959, 35.368
+
+#### Oldonyo Sambu
+
+Code: TZ0205031, Coordinates: -2.135, 35.87
+
+#### Oloipiri
+
+Code: TZ0205211, Coordinates: -2.048, 35.402
+
+#### Oloirien
+
+Code: TZ0205161, Coordinates: -2.097, 35.57
+
+#### Ololosokwan
+
+Code: TZ0205201, Coordinates: -1.825, 35.317
+
+#### Orgosorok
+
+Code: TZ0205013, Coordinates: -1.983, 35.708
+
+#### Pinyinyi
+
+Code: TZ0205041, Coordinates: -2.468, 35.941
+
+#### Sale
+
+Code: TZ0205051, Coordinates: -2.286, 35.705
+
+#### Samunge
+
+Code: TZ0205171, Coordinates: -2.163, 35.682
+
+#### Soitsambu
+
+Code: TZ0205141, Coordinates: -1.926, 35.401
+

@@ -1,0 +1,596 @@
+[
+  {
+    "id": "TZ1603051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bitale",
+      "en": "Bitale",
+      "slug": "bitale"
+    },
+    "code": {
+      "id": "TZ1603051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1603",
+      "level": 2,
+      "name": {
+        "local": "Kigoma",
+        "en": "Kigoma",
+        "slug": "kigoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1603",
+        "level": 2,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.737",
+      "lon": "29.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1603101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kagongo",
+      "en": "Kagongo",
+      "slug": "kagongo"
+    },
+    "code": {
+      "id": "TZ1603101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1603",
+      "level": 2,
+      "name": {
+        "local": "Kigoma",
+        "en": "Kigoma",
+        "slug": "kigoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1603",
+        "level": 2,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.751",
+      "lon": "29.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1603011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kagunga",
+      "en": "Kagunga",
+      "slug": "kagunga"
+    },
+    "code": {
+      "id": "TZ1603011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1603",
+      "level": 2,
+      "name": {
+        "local": "Kigoma",
+        "en": "Kigoma",
+        "slug": "kigoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1603",
+        "level": 2,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.487",
+      "lon": "29.697"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1603041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalinzi",
+      "en": "Kalinzi",
+      "slug": "kalinzi"
+    },
+    "code": {
+      "id": "TZ1603041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1603",
+      "level": 2,
+      "name": {
+        "local": "Kigoma",
+        "en": "Kigoma",
+        "slug": "kigoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1603",
+        "level": 2,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.649",
+      "lon": "29.758"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1603071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mahembe",
+      "en": "Mahembe",
+      "slug": "mahembe"
+    },
+    "code": {
+      "id": "TZ1603071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1603",
+      "level": 2,
+      "name": {
+        "local": "Kigoma",
+        "en": "Kigoma",
+        "slug": "kigoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1603",
+        "level": 2,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.781",
+      "lon": "29.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1603081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matendo",
+      "en": "Matendo",
+      "slug": "matendo"
+    },
+    "code": {
+      "id": "TZ1603081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1603",
+      "level": 2,
+      "name": {
+        "local": "Kigoma",
+        "en": "Kigoma",
+        "slug": "kigoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1603",
+        "level": 2,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.887",
+      "lon": "29.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1603021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkigo",
+      "en": "Mkigo",
+      "slug": "mkigo"
+    },
+    "code": {
+      "id": "TZ1603021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1603",
+      "level": 2,
+      "name": {
+        "local": "Kigoma",
+        "en": "Kigoma",
+        "slug": "kigoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1603",
+        "level": 2,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.526",
+      "lon": "29.742"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1603061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkongoro",
+      "en": "Mkongoro",
+      "slug": "mkongoro"
+    },
+    "code": {
+      "id": "TZ1603061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1603",
+      "level": 2,
+      "name": {
+        "local": "Kigoma",
+        "en": "Kigoma",
+        "slug": "kigoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1603",
+        "level": 2,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.703",
+      "lon": "29.727"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1603091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mungonya",
+      "en": "Mungonya",
+      "slug": "mungonya"
+    },
+    "code": {
+      "id": "TZ1603091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1603",
+      "level": 2,
+      "name": {
+        "local": "Kigoma",
+        "en": "Kigoma",
+        "slug": "kigoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1603",
+        "level": 2,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.849",
+      "lon": "29.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1603031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwamgongo",
+      "en": "Mwamgongo",
+      "slug": "mwamgongo"
+    },
+    "code": {
+      "id": "TZ1603031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1603",
+      "level": 2,
+      "name": {
+        "local": "Kigoma",
+        "en": "Kigoma",
+        "slug": "kigoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1603",
+        "level": 2,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.593",
+      "lon": "29.665"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1603113",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwandiga",
+      "en": "Mwandiga",
+      "slug": "mwandiga"
+    },
+    "code": {
+      "id": "TZ1603113",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1603",
+      "level": 2,
+      "name": {
+        "local": "Kigoma",
+        "en": "Kigoma",
+        "slug": "kigoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1603",
+        "level": 2,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.794",
+      "lon": "29.676"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

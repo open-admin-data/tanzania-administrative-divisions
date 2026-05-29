@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "TZ0408181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Boma",
+      "en": "Boma",
+      "slug": "boma"
+    },
+    "code": {
+      "id": "TZ0408181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0408",
+      "level": 2,
+      "name": {
+        "local": "Mkinga",
+        "en": "Mkinga",
+        "slug": "mkinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0408",
+        "level": 2,
+        "name": {
+          "local": "Mkinga",
+          "en": "Mkinga",
+          "slug": "mkinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.861",
+      "lon": "39.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0408131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bosha",
+      "en": "Bosha",
+      "slug": "bosha"
+    },
+    "code": {
+      "id": "TZ0408131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0408",
+      "level": 2,
+      "name": {
+        "local": "Mkinga",
+        "en": "Mkinga",
+        "slug": "mkinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0408",
+        "level": 2,
+        "name": {
+          "local": "Mkinga",
+          "en": "Mkinga",
+          "slug": "mkinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.878",
+      "lon": "38.708"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0408151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bwiti",
+      "en": "Bwiti",
+      "slug": "bwiti"
+    },
+    "code": {
+      "id": "TZ0408151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0408",
+      "level": 2,
+      "name": {
+        "local": "Mkinga",
+        "en": "Mkinga",
+        "slug": "mkinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0408",
+        "level": 2,
+        "name": {
+          "local": "Mkinga",
+          "en": "Mkinga",
+          "slug": "mkinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.741",
+      "lon": "38.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0408121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Daluni",
+      "en": "Daluni",
+      "slug": "daluni"
+    },
+    "code": {
+      "id": "TZ0408121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0408",
+      "level": 2,
+      "name": {
+        "local": "Mkinga",
+        "en": "Mkinga",
+        "slug": "mkinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0408",
+        "level": 2,
+        "name": {
+          "local": "Mkinga",
+          "en": "Mkinga",
+          "slug": "mkinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.703",
+      "lon": "38.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0408171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Doda",
+      "en": "Doda",
+      "slug": "doda"
+    },
+    "code": {
+      "id": "TZ0408171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0408",
+      "level": 2,
+      "name": {
+        "local": "Mkinga",
+        "en": "Mkinga",
+        "slug": "mkinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0408",
+        "level": 2,
+        "name": {
+          "local": "Mkinga",
+          "en": "Mkinga",
+          "slug": "mkinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.847",
+      "lon": "39.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0408031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Duga",
+      "en": "Duga",
+      "slug": "duga"
+    },
+    "code": {
+      "id": "TZ0408031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0408",
+      "level": 2,
+      "name": {
+        "local": "Mkinga",
+        "en": "Mkinga",
+        "slug": "mkinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0408",
+        "level": 2,
+        "name": {
+          "local": "Mkinga",
+          "en": "Mkinga",
+          "slug": "mkinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.626",
+      "lon": "39.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0408081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gombero",
+      "en": "Gombero",
+      "slug": "gombero"
+    },
+    "code": {
+      "id": "TZ0408081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0408",
+      "level": 2,
+      "name": {
+        "local": "Mkinga",
+        "en": "Mkinga",
+        "slug": "mkinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0408",
+        "level": 2,
+        "name": {
+          "local": "Mkinga",
+          "en": "Mkinga",
+          "slug": "mkinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.922",
+      "lon": "38.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0408111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kigongoi",
+      "en": "Kigongoi",
+      "slug": "kigongoi"
+    },
+    "code": {
+      "id": "TZ0408111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0408",
+      "level": 2,
+      "name": {
+        "local": "Mkinga",
+        "en": "Mkinga",
+        "slug": "mkinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0408",
+        "level": 2,
+        "name": {
+          "local": "Mkinga",
+          "en": "Mkinga",
+          "slug": "mkinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.801",
+      "lon": "38.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0408061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwale",
+      "en": "Kwale",
+      "slug": "kwale"
+    },
+    "code": {
+      "id": "TZ0408061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0408",
+      "level": 2,
+      "name": {
+        "local": "Mkinga",
+        "en": "Mkinga",
+        "slug": "mkinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0408",
+        "level": 2,
+        "name": {
+          "local": "Mkinga",
+          "en": "Mkinga",
+          "slug": "mkinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.95",
+      "lon": "39.122"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0408051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Manza",
+      "en": "Manza",
+      "slug": "manza"
+    },
+    "code": {
+      "id": "TZ0408051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0408",
+      "level": 2,
+      "name": {
+        "local": "Mkinga",
+        "en": "Mkinga",
+        "slug": "mkinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0408",
+        "level": 2,
+        "name": {
+          "local": "Mkinga",
+          "en": "Mkinga",
+          "slug": "mkinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.867",
+      "lon": "39.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0408141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mapatano",
+      "en": "Mapatano",
+      "slug": "mapatano"
+    },
+    "code": {
+      "id": "TZ0408141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0408",
+      "level": 2,
+      "name": {
+        "local": "Mkinga",
+        "en": "Mkinga",
+        "slug": "mkinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0408",
+        "level": 2,
+        "name": {
+          "local": "Mkinga",
+          "en": "Mkinga",
+          "slug": "mkinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.901",
+      "lon": "38.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0408103",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maramba",
+      "en": "Maramba",
+      "slug": "maramba"
+    },
+    "code": {
+      "id": "TZ0408103",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0408",
+      "level": 2,
+      "name": {
+        "local": "Mkinga",
+        "en": "Mkinga",
+        "slug": "mkinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0408",
+        "level": 2,
+        "name": {
+          "local": "Mkinga",
+          "en": "Mkinga",
+          "slug": "mkinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.862",
+      "lon": "38.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0408201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mayomboni",
+      "en": "Mayomboni",
+      "slug": "mayomboni"
+    },
+    "code": {
+      "id": "TZ0408201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0408",
+      "level": 2,
+      "name": {
+        "local": "Mkinga",
+        "en": "Mkinga",
+        "slug": "mkinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0408",
+        "level": 2,
+        "name": {
+          "local": "Mkinga",
+          "en": "Mkinga",
+          "slug": "mkinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.705",
+      "lon": "39.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0408091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mhinduro",
+      "en": "Mhinduro",
+      "slug": "mhinduro"
+    },
+    "code": {
+      "id": "TZ0408091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0408",
+      "level": 2,
+      "name": {
+        "local": "Mkinga",
+        "en": "Mkinga",
+        "slug": "mkinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0408",
+        "level": 2,
+        "name": {
+          "local": "Mkinga",
+          "en": "Mkinga",
+          "slug": "mkinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.961",
+      "lon": "38.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0408021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkinga",
+      "en": "Mkinga",
+      "slug": "mkinga"
+    },
+    "code": {
+      "id": "TZ0408021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0408",
+      "level": 2,
+      "name": {
+        "local": "Mkinga",
+        "en": "Mkinga",
+        "slug": "mkinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0408",
+        "level": 2,
+        "name": {
+          "local": "Mkinga",
+          "en": "Mkinga",
+          "slug": "mkinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.851",
+      "lon": "39.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0408161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mnyenzani",
+      "en": "Mnyenzani",
+      "slug": "mnyenzani"
+    },
+    "code": {
+      "id": "TZ0408161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0408",
+      "level": 2,
+      "name": {
+        "local": "Mkinga",
+        "en": "Mkinga",
+        "slug": "mkinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0408",
+        "level": 2,
+        "name": {
+          "local": "Mkinga",
+          "en": "Mkinga",
+          "slug": "mkinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.975",
+      "lon": "38.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0408041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Moa",
+      "en": "Moa",
+      "slug": "moa"
+    },
+    "code": {
+      "id": "TZ0408041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0408",
+      "level": 2,
+      "name": {
+        "local": "Mkinga",
+        "en": "Mkinga",
+        "slug": "mkinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0408",
+        "level": 2,
+        "name": {
+          "local": "Mkinga",
+          "en": "Mkinga",
+          "slug": "mkinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.787",
+      "lon": "39.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0408071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtimbwani",
+      "en": "Mtimbwani",
+      "slug": "mtimbwani"
+    },
+    "code": {
+      "id": "TZ0408071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0408",
+      "level": 2,
+      "name": {
+        "local": "Mkinga",
+        "en": "Mkinga",
+        "slug": "mkinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0408",
+        "level": 2,
+        "name": {
+          "local": "Mkinga",
+          "en": "Mkinga",
+          "slug": "mkinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.945",
+      "lon": "39.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0408011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwakijembe",
+      "en": "Mwakijembe",
+      "slug": "mwakijembe"
+    },
+    "code": {
+      "id": "TZ0408011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0408",
+      "level": 2,
+      "name": {
+        "local": "Mkinga",
+        "en": "Mkinga",
+        "slug": "mkinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0408",
+        "level": 2,
+        "name": {
+          "local": "Mkinga",
+          "en": "Mkinga",
+          "slug": "mkinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.544",
+      "lon": "38.898"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0408191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Parungu Kasera",
+      "en": "Parungu Kasera",
+      "slug": "parungu-kasera"
+    },
+    "code": {
+      "id": "TZ0408191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0408",
+      "level": 2,
+      "name": {
+        "local": "Mkinga",
+        "en": "Mkinga",
+        "slug": "mkinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0408",
+        "level": 2,
+        "name": {
+          "local": "Mkinga",
+          "en": "Mkinga",
+          "slug": "mkinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.767",
+      "lon": "39.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0408211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sigaya",
+      "en": "Sigaya",
+      "slug": "sigaya"
+    },
+    "code": {
+      "id": "TZ0408211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0408",
+      "level": 2,
+      "name": {
+        "local": "Mkinga",
+        "en": "Mkinga",
+        "slug": "mkinga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0408",
+        "level": 2,
+        "name": {
+          "local": "Mkinga",
+          "en": "Mkinga",
+          "slug": "mkinga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.725",
+      "lon": "39.104"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

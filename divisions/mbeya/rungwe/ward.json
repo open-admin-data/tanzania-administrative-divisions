@@ -1,0 +1,2000 @@
+[
+  {
+    "id": "TZ1204332",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bagamoyo",
+      "en": "Bagamoyo",
+      "slug": "bagamoyo"
+    },
+    "code": {
+      "id": "TZ1204332",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.249",
+      "lon": "33.637"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bujela",
+      "en": "Bujela",
+      "slug": "bujela"
+    },
+    "code": {
+      "id": "TZ1204181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.348",
+      "lon": "33.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204352",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bulyaga",
+      "en": "Bulyaga",
+      "slug": "bulyaga"
+    },
+    "code": {
+      "id": "TZ1204352",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.252",
+      "lon": "33.654"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204322",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ibighi",
+      "en": "Ibighi",
+      "slug": "ibighi"
+    },
+    "code": {
+      "id": "TZ1204322",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.198",
+      "lon": "33.632"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204312",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikama",
+      "en": "Ikama",
+      "slug": "ikama"
+    },
+    "code": {
+      "id": "TZ1204312",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.202",
+      "lon": "33.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikuti",
+      "en": "Ikuti",
+      "slug": "ikuti"
+    },
+    "code": {
+      "id": "TZ1204211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.298",
+      "lon": "33.522"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilima",
+      "en": "Ilima",
+      "slug": "ilima"
+    },
+    "code": {
+      "id": "TZ1204191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.401",
+      "lon": "33.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isange",
+      "en": "Isange",
+      "slug": "isange"
+    },
+    "code": {
+      "id": "TZ1204071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.17",
+      "lon": "33.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204301",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isongole",
+      "en": "Isongole",
+      "slug": "isongole"
+    },
+    "code": {
+      "id": "TZ1204301",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.069",
+      "lon": "33.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itete",
+      "en": "Itete",
+      "slug": "itete"
+    },
+    "code": {
+      "id": "TZ1204111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.332",
+      "lon": "33.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabula",
+      "en": "Kabula",
+      "slug": "kabula"
+    },
+    "code": {
+      "id": "TZ1204081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.269",
+      "lon": "33.768"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kambasegela",
+      "en": "Kambasegela",
+      "slug": "kambasegela"
+    },
+    "code": {
+      "id": "TZ1204141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.394",
+      "lon": "33.823"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204043",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kandete",
+      "en": "Kandete",
+      "slug": "kandete"
+    },
+    "code": {
+      "id": "TZ1204043",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.141",
+      "lon": "33.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204342",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kawetele",
+      "en": "Kawetele",
+      "slug": "kawetele"
+    },
+    "code": {
+      "id": "TZ1204342",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.259",
+      "lon": "33.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kikole",
+      "en": "Kikole",
+      "slug": "kikole"
+    },
+    "code": {
+      "id": "TZ1204241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.433",
+      "lon": "33.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204281",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kinyala",
+      "en": "Kinyala",
+      "slug": "kinyala"
+    },
+    "code": {
+      "id": "TZ1204281",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.081",
+      "lon": "33.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisegese",
+      "en": "Kisegese",
+      "slug": "kisegese"
+    },
+    "code": {
+      "id": "TZ1204121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.368",
+      "lon": "33.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisiba",
+      "en": "Kisiba",
+      "slug": "kisiba"
+    },
+    "code": {
+      "id": "TZ1204161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.341",
+      "lon": "33.763"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisondela",
+      "en": "Kisondela",
+      "slug": "kisondela"
+    },
+    "code": {
+      "id": "TZ1204201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.395",
+      "lon": "33.634"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204293",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiwira",
+      "en": "Kiwira",
+      "slug": "kiwira"
+    },
+    "code": {
+      "id": "TZ1204293",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.15",
+      "lon": "33.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kyimo",
+      "en": "Kyimo",
+      "slug": "kyimo"
+    },
+    "code": {
+      "id": "TZ1204271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.165",
+      "lon": "33.598"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lufilyo",
+      "en": "Lufilyo",
+      "slug": "lufilyo"
+    },
+    "code": {
+      "id": "TZ1204101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.281",
+      "lon": "33.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lufingo",
+      "en": "Lufingo",
+      "slug": "lufingo"
+    },
+    "code": {
+      "id": "TZ1204251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.273",
+      "lon": "33.58"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lupata",
+      "en": "Lupata",
+      "slug": "lupata"
+    },
+    "code": {
+      "id": "TZ1204131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.332",
+      "lon": "33.823"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luteba",
+      "en": "Luteba",
+      "slug": "luteba"
+    },
+    "code": {
+      "id": "TZ1204051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.092",
+      "lon": "33.793"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lwangwa",
+      "en": "Lwangwa",
+      "slug": "lwangwa"
+    },
+    "code": {
+      "id": "TZ1204091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.239",
+      "lon": "33.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204372",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makandana",
+      "en": "Makandana",
+      "slug": "makandana"
+    },
+    "code": {
+      "id": "TZ1204372",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.28",
+      "lon": "33.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malindo",
+      "en": "Malindo",
+      "slug": "malindo"
+    },
+    "code": {
+      "id": "TZ1204221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.324",
+      "lon": "33.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masebe",
+      "en": "Masebe",
+      "slug": "masebe"
+    },
+    "code": {
+      "id": "TZ1204021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.199",
+      "lon": "33.715"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masoko",
+      "en": "Masoko",
+      "slug": "masoko"
+    },
+    "code": {
+      "id": "TZ1204171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.301",
+      "lon": "33.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masukulu",
+      "en": "Masukulu",
+      "slug": "masukulu"
+    },
+    "code": {
+      "id": "TZ1204151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.397",
+      "lon": "33.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpombo",
+      "en": "Mpombo",
+      "slug": "mpombo"
+    },
+    "code": {
+      "id": "TZ1204061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.199",
+      "lon": "33.781"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpuguso",
+      "en": "Mpuguso",
+      "slug": "mpuguso"
+    },
+    "code": {
+      "id": "TZ1204231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.309",
+      "lon": "33.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204362",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msasani",
+      "en": "Msasani",
+      "slug": "msasani"
+    },
+    "code": {
+      "id": "TZ1204362",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.276",
+      "lon": "33.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkunga",
+      "en": "Nkunga",
+      "slug": "nkunga"
+    },
+    "code": {
+      "id": "TZ1204261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.204",
+      "lon": "33.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Suma",
+      "en": "Suma",
+      "slug": "suma"
+    },
+    "code": {
+      "id": "TZ1204031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.216",
+      "lon": "33.697"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Swaya",
+      "en": "Swaya",
+      "slug": "swaya"
+    },
+    "code": {
+      "id": "TZ1204011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1204",
+      "level": 2,
+      "name": {
+        "local": "Rungwe",
+        "en": "Rungwe",
+        "slug": "rungwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1204",
+        "level": 2,
+        "name": {
+          "local": "Rungwe",
+          "en": "Rungwe",
+          "slug": "rungwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.043",
+      "lon": "33.519"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

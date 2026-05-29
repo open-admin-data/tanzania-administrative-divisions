@@ -1,0 +1,1838 @@
+[
+  {
+    "id": "TZ1905261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bulyaheke",
+      "en": "Bulyaheke",
+      "slug": "bulyaheke"
+    },
+    "code": {
+      "id": "TZ1905261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.242",
+      "lon": "32.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bupandwa",
+      "en": "Bupandwa",
+      "slug": "bupandwa"
+    },
+    "code": {
+      "id": "TZ1905171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.404",
+      "lon": "32.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Busisi",
+      "en": "Busisi",
+      "slug": "busisi"
+    },
+    "code": {
+      "id": "TZ1905081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.707",
+      "lon": "32.814"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Buyagu",
+      "en": "Buyagu",
+      "slug": "buyagu"
+    },
+    "code": {
+      "id": "TZ1905091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.805",
+      "lon": "32.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Buzilasoga",
+      "en": "Buzilasoga",
+      "slug": "buzilasoga"
+    },
+    "code": {
+      "id": "TZ1905241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.718",
+      "lon": "32.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chifumfu",
+      "en": "Chifumfu",
+      "slug": "chifumfu"
+    },
+    "code": {
+      "id": "TZ1905031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.4",
+      "lon": "32.674"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905012",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ibisabageni",
+      "en": "Ibisabageni",
+      "slug": "ibisabageni"
+    },
+    "code": {
+      "id": "TZ1905012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.655",
+      "lon": "32.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igalula",
+      "en": "Igalula",
+      "slug": "igalula"
+    },
+    "code": {
+      "id": "TZ1905101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.927",
+      "lon": "32.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905341",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igulumuki",
+      "en": "Igulumuki",
+      "slug": "igulumuki"
+    },
+    "code": {
+      "id": "TZ1905341",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.648",
+      "lon": "32.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Irenza",
+      "en": "Irenza",
+      "slug": "irenza"
+    },
+    "code": {
+      "id": "TZ1905271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.44",
+      "lon": "32.328"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kafunzo",
+      "en": "Kafunzo",
+      "slug": "kafunzo"
+    },
+    "code": {
+      "id": "TZ1905161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.458",
+      "lon": "32.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kagunga",
+      "en": "Kagunga",
+      "slug": "kagunga"
+    },
+    "code": {
+      "id": "TZ1905111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.867",
+      "lon": "32.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalebezo",
+      "en": "Kalebezo",
+      "slug": "kalebezo"
+    },
+    "code": {
+      "id": "TZ1905141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.543",
+      "lon": "32.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905281",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasenyi",
+      "en": "Kasenyi",
+      "slug": "kasenyi"
+    },
+    "code": {
+      "id": "TZ1905281",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.516",
+      "lon": "32.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasungamile",
+      "en": "Kasungamile",
+      "slug": "kasungamile"
+    },
+    "code": {
+      "id": "TZ1905051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.59",
+      "lon": "32.702"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katunguru",
+      "en": "Katunguru",
+      "slug": "katunguru"
+    },
+    "code": {
+      "id": "TZ1905041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.492",
+      "lon": "32.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katwe",
+      "en": "Katwe",
+      "slug": "katwe"
+    },
+    "code": {
+      "id": "TZ1905181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.425",
+      "lon": "32.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kazunzu",
+      "en": "Kazunzu",
+      "slug": "kazunzu"
+    },
+    "code": {
+      "id": "TZ1905201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.364",
+      "lon": "32.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905331",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kishinda",
+      "en": "Kishinda",
+      "slug": "kishinda"
+    },
+    "code": {
+      "id": "TZ1905331",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.773",
+      "lon": "32.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lugata",
+      "en": "Lugata",
+      "slug": "lugata"
+    },
+    "code": {
+      "id": "TZ1905211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.333",
+      "lon": "32.441"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maisome",
+      "en": "Maisome",
+      "slug": "maisome"
+    },
+    "code": {
+      "id": "TZ1905191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.289",
+      "lon": "32.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905292",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwambului",
+      "en": "Mwambului",
+      "slug": "mwambului"
+    },
+    "code": {
+      "id": "TZ1905292",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.692",
+      "lon": "32.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyakaliro",
+      "en": "Nyakaliro",
+      "slug": "nyakaliro"
+    },
+    "code": {
+      "id": "TZ1905221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.508",
+      "lon": "32.405"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyakasasa",
+      "en": "Nyakasasa",
+      "slug": "nyakasasa"
+    },
+    "code": {
+      "id": "TZ1905231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.348",
+      "lon": "32.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyakasunga",
+      "en": "Nyakasunga",
+      "slug": "nyakasunga"
+    },
+    "code": {
+      "id": "TZ1905131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.515",
+      "lon": "32.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamatongo",
+      "en": "Nyamatongo",
+      "slug": "nyamatongo"
+    },
+    "code": {
+      "id": "TZ1905061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.556",
+      "lon": "32.802"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamazugo",
+      "en": "Nyamazugo",
+      "slug": "nyamazugo"
+    },
+    "code": {
+      "id": "TZ1905021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.574",
+      "lon": "32.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905321",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyampande",
+      "en": "Nyampande",
+      "slug": "nyampande"
+    },
+    "code": {
+      "id": "TZ1905321",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.698",
+      "lon": "32.753"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905312",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyampulukano",
+      "en": "Nyampulukano",
+      "slug": "nyampulukano"
+    },
+    "code": {
+      "id": "TZ1905312",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.618",
+      "lon": "32.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyanzenda",
+      "en": "Nyanzenda",
+      "slug": "nyanzenda"
+    },
+    "code": {
+      "id": "TZ1905251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.584",
+      "lon": "32.462"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905302",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyatukala",
+      "en": "Nyatukala",
+      "slug": "nyatukala"
+    },
+    "code": {
+      "id": "TZ1905302",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.658",
+      "lon": "32.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyehunge",
+      "en": "Nyehunge",
+      "slug": "nyehunge"
+    },
+    "code": {
+      "id": "TZ1905151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.506",
+      "lon": "32.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sima",
+      "en": "Sima",
+      "slug": "sima"
+    },
+    "code": {
+      "id": "TZ1905121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.737",
+      "lon": "32.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1905071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tabaruka",
+      "en": "Tabaruka",
+      "slug": "tabaruka"
+    },
+    "code": {
+      "id": "TZ1905071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1905",
+      "level": 2,
+      "name": {
+        "local": "Sengerema",
+        "en": "Sengerema",
+        "slug": "sengerema"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1905",
+        "level": 2,
+        "name": {
+          "local": "Sengerema",
+          "en": "Sengerema",
+          "slug": "sengerema"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.688",
+      "lon": "32.704"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

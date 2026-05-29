@@ -1,0 +1,331 @@
+[
+  {
+    "id": "TZ0507",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gairo",
+      "en": "Gairo",
+      "slug": "gairo"
+    },
+    "code": {
+      "id": "TZ0507",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ05",
+      "level": 1,
+      "name": {
+        "local": "Morogoro",
+        "en": "Morogoro",
+        "slug": "morogoro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.228",
+      "lon": "37.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0503",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kilombero",
+      "en": "Kilombero",
+      "slug": "kilombero"
+    },
+    "code": {
+      "id": "TZ0503",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ05",
+      "level": 1,
+      "name": {
+        "local": "Morogoro",
+        "en": "Morogoro",
+        "slug": "morogoro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 19
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.562",
+      "lon": "36.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0501",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kilosa",
+      "en": "Kilosa",
+      "slug": "kilosa"
+    },
+    "code": {
+      "id": "TZ0501",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ05",
+      "level": 1,
+      "name": {
+        "local": "Morogoro",
+        "en": "Morogoro",
+        "slug": "morogoro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 35
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.957",
+      "lon": "36.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0502",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Morogoro",
+      "en": "Morogoro",
+      "slug": "morogoro"
+    },
+    "code": {
+      "id": "TZ0502",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ05",
+      "level": 1,
+      "name": {
+        "local": "Morogoro",
+        "en": "Morogoro",
+        "slug": "morogoro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 29
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.052",
+      "lon": "37.826"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0505",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Morogoro Urban",
+      "en": "Morogoro Urban",
+      "slug": "morogoro-urban"
+    },
+    "code": {
+      "id": "TZ0505",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ05",
+      "level": 1,
+      "name": {
+        "local": "Morogoro",
+        "en": "Morogoro",
+        "slug": "morogoro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 19
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.786",
+      "lon": "37.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0506",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mvomero",
+      "en": "Mvomero",
+      "slug": "mvomero"
+    },
+    "code": {
+      "id": "TZ0506",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ05",
+      "level": 1,
+      "name": {
+        "local": "Morogoro",
+        "en": "Morogoro",
+        "slug": "morogoro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.599",
+      "lon": "37.634"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ulanga",
+      "en": "Ulanga",
+      "slug": "ulanga"
+    },
+    "code": {
+      "id": "TZ0504",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ05",
+      "level": 1,
+      "name": {
+        "local": "Morogoro",
+        "en": "Morogoro",
+        "slug": "morogoro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 24
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.043",
+      "lon": "36.555"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

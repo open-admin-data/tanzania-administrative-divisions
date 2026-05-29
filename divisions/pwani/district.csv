@@ -1,0 +1,8 @@
+id,name.local,name.en,name.slug,code.id,children_count.ward,geo.lat,geo.lon
+TZ0601,Bagamoyo,Bagamoyo,bagamoyo,TZ0601,22,-6.309,38.46
+TZ0602,Kibaha,Kibaha,kibaha,TZ0602,11,-6.806,38.61
+TZ0607,Kibaha Urban,Kibaha Urban,kibaha-urban,TZ0607,11,-6.691,38.913
+TZ0603,Kisarawe,Kisarawe,kisarawe,TZ0603,15,-7.182,38.692
+TZ0606,Mafia,Mafia,mafia,TZ0606,8,-7.86,39.706
+TZ0604,Mkuranga,Mkuranga,mkuranga,TZ0604,18,-7.246,39.136
+TZ0605,Rufiji,Rufiji,rufiji,TZ0605,26,-7.991,38.62

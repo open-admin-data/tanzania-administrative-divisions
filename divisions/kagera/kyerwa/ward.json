@@ -1,0 +1,974 @@
+[
+  {
+    "id": "TZ1808061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bugomora",
+      "en": "Bugomora",
+      "slug": "bugomora"
+    },
+    "code": {
+      "id": "TZ1808061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1808",
+      "level": 2,
+      "name": {
+        "local": "Kyerwa",
+        "en": "Kyerwa",
+        "slug": "kyerwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1808",
+        "level": 2,
+        "name": {
+          "local": "Kyerwa",
+          "en": "Kyerwa",
+          "slug": "kyerwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.077",
+      "lon": "30.746"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1808091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Businde",
+      "en": "Businde",
+      "slug": "businde"
+    },
+    "code": {
+      "id": "TZ1808091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1808",
+      "level": 2,
+      "name": {
+        "local": "Kyerwa",
+        "en": "Kyerwa",
+        "slug": "kyerwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1808",
+        "level": 2,
+        "name": {
+          "local": "Kyerwa",
+          "en": "Kyerwa",
+          "slug": "kyerwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.134",
+      "lon": "30.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1808011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isingiro",
+      "en": "Isingiro",
+      "slug": "isingiro"
+    },
+    "code": {
+      "id": "TZ1808011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1808",
+      "level": 2,
+      "name": {
+        "local": "Kyerwa",
+        "en": "Kyerwa",
+        "slug": "kyerwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1808",
+        "level": 2,
+        "name": {
+          "local": "Kyerwa",
+          "en": "Kyerwa",
+          "slug": "kyerwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.33",
+      "lon": "30.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1808021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaisho",
+      "en": "Kaisho",
+      "slug": "kaisho"
+    },
+    "code": {
+      "id": "TZ1808021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1808",
+      "level": 2,
+      "name": {
+        "local": "Kyerwa",
+        "en": "Kyerwa",
+        "slug": "kyerwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1808",
+        "level": 2,
+        "name": {
+          "local": "Kyerwa",
+          "en": "Kyerwa",
+          "slug": "kyerwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.28",
+      "lon": "30.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1808101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamuli",
+      "en": "Kamuli",
+      "slug": "kamuli"
+    },
+    "code": {
+      "id": "TZ1808101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1808",
+      "level": 2,
+      "name": {
+        "local": "Kyerwa",
+        "en": "Kyerwa",
+        "slug": "kyerwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1808",
+        "level": 2,
+        "name": {
+          "local": "Kyerwa",
+          "en": "Kyerwa",
+          "slug": "kyerwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.259",
+      "lon": "30.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1808071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibale",
+      "en": "Kibale",
+      "slug": "kibale"
+    },
+    "code": {
+      "id": "TZ1808071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1808",
+      "level": 2,
+      "name": {
+        "local": "Kyerwa",
+        "en": "Kyerwa",
+        "slug": "kyerwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1808",
+        "level": 2,
+        "name": {
+          "local": "Kyerwa",
+          "en": "Kyerwa",
+          "slug": "kyerwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.096",
+      "lon": "30.808"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1808041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibingo",
+      "en": "Kibingo",
+      "slug": "kibingo"
+    },
+    "code": {
+      "id": "TZ1808041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1808",
+      "level": 2,
+      "name": {
+        "local": "Kyerwa",
+        "en": "Kyerwa",
+        "slug": "kyerwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1808",
+        "level": 2,
+        "name": {
+          "local": "Kyerwa",
+          "en": "Kyerwa",
+          "slug": "kyerwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.171",
+      "lon": "30.598"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1808131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kikukuru",
+      "en": "Kikukuru",
+      "slug": "kikukuru"
+    },
+    "code": {
+      "id": "TZ1808131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1808",
+      "level": 2,
+      "name": {
+        "local": "Kyerwa",
+        "en": "Kyerwa",
+        "slug": "kyerwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1808",
+        "level": 2,
+        "name": {
+          "local": "Kyerwa",
+          "en": "Kyerwa",
+          "slug": "kyerwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.344",
+      "lon": "30.898"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1808121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kimuli",
+      "en": "Kimuli",
+      "slug": "kimuli"
+    },
+    "code": {
+      "id": "TZ1808121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1808",
+      "level": 2,
+      "name": {
+        "local": "Kyerwa",
+        "en": "Kyerwa",
+        "slug": "kyerwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1808",
+        "level": 2,
+        "name": {
+          "local": "Kyerwa",
+          "en": "Kyerwa",
+          "slug": "kyerwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.397",
+      "lon": "30.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1808181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kyerwa",
+      "en": "Kyerwa",
+      "slug": "kyerwa"
+    },
+    "code": {
+      "id": "TZ1808181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1808",
+      "level": 2,
+      "name": {
+        "local": "Kyerwa",
+        "en": "Kyerwa",
+        "slug": "kyerwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1808",
+        "level": 2,
+        "name": {
+          "local": "Kyerwa",
+          "en": "Kyerwa",
+          "slug": "kyerwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.358",
+      "lon": "30.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1808081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mabira",
+      "en": "Mabira",
+      "slug": "mabira"
+    },
+    "code": {
+      "id": "TZ1808081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1808",
+      "level": 2,
+      "name": {
+        "local": "Kyerwa",
+        "en": "Kyerwa",
+        "slug": "kyerwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1808",
+        "level": 2,
+        "name": {
+          "local": "Kyerwa",
+          "en": "Kyerwa",
+          "slug": "kyerwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.272",
+      "lon": "30.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1808051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Murongo",
+      "en": "Murongo",
+      "slug": "murongo"
+    },
+    "code": {
+      "id": "TZ1808051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1808",
+      "level": 2,
+      "name": {
+        "local": "Kyerwa",
+        "en": "Kyerwa",
+        "slug": "kyerwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1808",
+        "level": 2,
+        "name": {
+          "local": "Kyerwa",
+          "en": "Kyerwa",
+          "slug": "kyerwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.086",
+      "lon": "30.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1808151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkwenda",
+      "en": "Nkwenda",
+      "slug": "nkwenda"
+    },
+    "code": {
+      "id": "TZ1808151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1808",
+      "level": 2,
+      "name": {
+        "local": "Kyerwa",
+        "en": "Kyerwa",
+        "slug": "kyerwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1808",
+        "level": 2,
+        "name": {
+          "local": "Kyerwa",
+          "en": "Kyerwa",
+          "slug": "kyerwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.479",
+      "lon": "30.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1808111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyakatuntu",
+      "en": "Nyakatuntu",
+      "slug": "nyakatuntu"
+    },
+    "code": {
+      "id": "TZ1808111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1808",
+      "level": 2,
+      "name": {
+        "local": "Kyerwa",
+        "en": "Kyerwa",
+        "slug": "kyerwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1808",
+        "level": 2,
+        "name": {
+          "local": "Kyerwa",
+          "en": "Kyerwa",
+          "slug": "kyerwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.284",
+      "lon": "30.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1808161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rukuraijo",
+      "en": "Rukuraijo",
+      "slug": "rukuraijo"
+    },
+    "code": {
+      "id": "TZ1808161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1808",
+      "level": 2,
+      "name": {
+        "local": "Kyerwa",
+        "en": "Kyerwa",
+        "slug": "kyerwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1808",
+        "level": 2,
+        "name": {
+          "local": "Kyerwa",
+          "en": "Kyerwa",
+          "slug": "kyerwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.489",
+      "lon": "30.807"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1808031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rutunguru",
+      "en": "Rutunguru",
+      "slug": "rutunguru"
+    },
+    "code": {
+      "id": "TZ1808031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1808",
+      "level": 2,
+      "name": {
+        "local": "Kyerwa",
+        "en": "Kyerwa",
+        "slug": "kyerwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1808",
+        "level": 2,
+        "name": {
+          "local": "Kyerwa",
+          "en": "Kyerwa",
+          "slug": "kyerwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.202",
+      "lon": "30.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1808141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rwabwere",
+      "en": "Rwabwere",
+      "slug": "rwabwere"
+    },
+    "code": {
+      "id": "TZ1808141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1808",
+      "level": 2,
+      "name": {
+        "local": "Kyerwa",
+        "en": "Kyerwa",
+        "slug": "kyerwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1808",
+        "level": 2,
+        "name": {
+          "local": "Kyerwa",
+          "en": "Kyerwa",
+          "slug": "kyerwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.511",
+      "lon": "30.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1808171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Songambele",
+      "en": "Songambele",
+      "slug": "songambele"
+    },
+    "code": {
+      "id": "TZ1808171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1808",
+      "level": 2,
+      "name": {
+        "local": "Kyerwa",
+        "en": "Kyerwa",
+        "slug": "kyerwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1808",
+        "level": 2,
+        "name": {
+          "local": "Kyerwa",
+          "en": "Kyerwa",
+          "slug": "kyerwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.564",
+      "lon": "30.843"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

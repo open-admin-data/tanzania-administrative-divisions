@@ -1,0 +1,47 @@
+{
+  "id": "TZ0905",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mtwara Urban",
+    "en": "Mtwara Urban",
+    "slug": "mtwara-urban"
+  },
+  "code": {
+    "id": "TZ0905",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ09",
+    "level": 1,
+    "name": {
+      "local": "Mtwara",
+      "en": "Mtwara",
+      "slug": "mtwara"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ09",
+      "level": 1,
+      "name": {
+        "local": "Mtwara",
+        "en": "Mtwara",
+        "slug": "mtwara"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-10.316",
+    "lon": "40.148"
+  },
+  "metadata": {},
+  "source": {}
+}

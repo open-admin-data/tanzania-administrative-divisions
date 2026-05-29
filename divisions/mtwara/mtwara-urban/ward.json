@@ -1,0 +1,812 @@
+[
+  {
+    "id": "TZ0905022",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chikongola",
+      "en": "Chikongola",
+      "slug": "chikongola"
+    },
+    "code": {
+      "id": "TZ0905022",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0905",
+      "level": 2,
+      "name": {
+        "local": "Mtwara Urban",
+        "en": "Mtwara Urban",
+        "slug": "mtwara-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0905",
+        "level": 2,
+        "name": {
+          "local": "Mtwara Urban",
+          "en": "Mtwara Urban",
+          "slug": "mtwara-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.289",
+      "lon": "40.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0905072",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chuno",
+      "en": "Chuno",
+      "slug": "chuno"
+    },
+    "code": {
+      "id": "TZ0905072",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0905",
+      "level": 2,
+      "name": {
+        "local": "Mtwara Urban",
+        "en": "Mtwara Urban",
+        "slug": "mtwara-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0905",
+        "level": 2,
+        "name": {
+          "local": "Mtwara Urban",
+          "en": "Mtwara Urban",
+          "slug": "mtwara-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.274",
+      "lon": "40.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0905083",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Jangwani",
+      "en": "Jangwani",
+      "slug": "jangwani"
+    },
+    "code": {
+      "id": "TZ0905083",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0905",
+      "level": 2,
+      "name": {
+        "local": "Mtwara Urban",
+        "en": "Mtwara Urban",
+        "slug": "mtwara-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0905",
+        "level": 2,
+        "name": {
+          "local": "Mtwara Urban",
+          "en": "Mtwara Urban",
+          "slug": "mtwara-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.299",
+      "lon": "40.087"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0905092",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisungule",
+      "en": "Kisungule",
+      "slug": "kisungule"
+    },
+    "code": {
+      "id": "TZ0905092",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0905",
+      "level": 2,
+      "name": {
+        "local": "Mtwara Urban",
+        "en": "Mtwara Urban",
+        "slug": "mtwara-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0905",
+        "level": 2,
+        "name": {
+          "local": "Mtwara Urban",
+          "en": "Mtwara Urban",
+          "slug": "mtwara-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.298",
+      "lon": "40.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0905032",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Likombe",
+      "en": "Likombe",
+      "slug": "likombe"
+    },
+    "code": {
+      "id": "TZ0905032",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0905",
+      "level": 2,
+      "name": {
+        "local": "Mtwara Urban",
+        "en": "Mtwara Urban",
+        "slug": "mtwara-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0905",
+        "level": 2,
+        "name": {
+          "local": "Mtwara Urban",
+          "en": "Mtwara Urban",
+          "slug": "mtwara-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.321",
+      "lon": "40.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0905132",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magengeni",
+      "en": "Magengeni",
+      "slug": "magengeni"
+    },
+    "code": {
+      "id": "TZ0905132",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0905",
+      "level": 2,
+      "name": {
+        "local": "Mtwara Urban",
+        "en": "Mtwara Urban",
+        "slug": "mtwara-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0905",
+        "level": 2,
+        "name": {
+          "local": "Mtwara Urban",
+          "en": "Mtwara Urban",
+          "slug": "mtwara-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.297",
+      "lon": "40.122"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0905012",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Majengo",
+      "en": "Majengo",
+      "slug": "majengo"
+    },
+    "code": {
+      "id": "TZ0905012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0905",
+      "level": 2,
+      "name": {
+        "local": "Mtwara Urban",
+        "en": "Mtwara Urban",
+        "slug": "mtwara-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0905",
+        "level": 2,
+        "name": {
+          "local": "Mtwara Urban",
+          "en": "Mtwara Urban",
+          "slug": "mtwara-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.284",
+      "lon": "40.195"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0905102",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mitengo",
+      "en": "Mitengo",
+      "slug": "mitengo"
+    },
+    "code": {
+      "id": "TZ0905102",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0905",
+      "level": 2,
+      "name": {
+        "local": "Mtwara Urban",
+        "en": "Mtwara Urban",
+        "slug": "mtwara-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0905",
+        "level": 2,
+        "name": {
+          "local": "Mtwara Urban",
+          "en": "Mtwara Urban",
+          "slug": "mtwara-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.279",
+      "lon": "40.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0905112",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtonya",
+      "en": "Mtonya",
+      "slug": "mtonya"
+    },
+    "code": {
+      "id": "TZ0905112",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0905",
+      "level": 2,
+      "name": {
+        "local": "Mtwara Urban",
+        "en": "Mtwara Urban",
+        "slug": "mtwara-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0905",
+        "level": 2,
+        "name": {
+          "local": "Mtwara Urban",
+          "en": "Mtwara Urban",
+          "slug": "mtwara-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.297",
+      "lon": "40.11"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0905151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Naliendele",
+      "en": "Naliendele",
+      "slug": "naliendele"
+    },
+    "code": {
+      "id": "TZ0905151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0905",
+      "level": 2,
+      "name": {
+        "local": "Mtwara Urban",
+        "en": "Mtwara Urban",
+        "slug": "mtwara-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0905",
+        "level": 2,
+        "name": {
+          "local": "Mtwara Urban",
+          "en": "Mtwara Urban",
+          "slug": "mtwara-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.346",
+      "lon": "40.154"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0905142",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rahaleo",
+      "en": "Rahaleo",
+      "slug": "rahaleo"
+    },
+    "code": {
+      "id": "TZ0905142",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0905",
+      "level": 2,
+      "name": {
+        "local": "Mtwara Urban",
+        "en": "Mtwara Urban",
+        "slug": "mtwara-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0905",
+        "level": 2,
+        "name": {
+          "local": "Mtwara Urban",
+          "en": "Mtwara Urban",
+          "slug": "mtwara-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.277",
+      "lon": "40.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0905042",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Railway",
+      "en": "Railway",
+      "slug": "railway"
+    },
+    "code": {
+      "id": "TZ0905042",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0905",
+      "level": 2,
+      "name": {
+        "local": "Mtwara Urban",
+        "en": "Mtwara Urban",
+        "slug": "mtwara-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0905",
+        "level": 2,
+        "name": {
+          "local": "Mtwara Urban",
+          "en": "Mtwara Urban",
+          "slug": "mtwara-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.273",
+      "lon": "40.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0905052",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shangani",
+      "en": "Shangani",
+      "slug": "shangani"
+    },
+    "code": {
+      "id": "TZ0905052",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0905",
+      "level": 2,
+      "name": {
+        "local": "Mtwara Urban",
+        "en": "Mtwara Urban",
+        "slug": "mtwara-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0905",
+        "level": 2,
+        "name": {
+          "local": "Mtwara Urban",
+          "en": "Mtwara Urban",
+          "slug": "mtwara-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.265",
+      "lon": "40.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0905122",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ufukoni",
+      "en": "Ufukoni",
+      "slug": "ufukoni"
+    },
+    "code": {
+      "id": "TZ0905122",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0905",
+      "level": 2,
+      "name": {
+        "local": "Mtwara Urban",
+        "en": "Mtwara Urban",
+        "slug": "mtwara-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0905",
+        "level": 2,
+        "name": {
+          "local": "Mtwara Urban",
+          "en": "Mtwara Urban",
+          "slug": "mtwara-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.299",
+      "lon": "40.158"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0905062",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Vigaeni",
+      "en": "Vigaeni",
+      "slug": "vigaeni"
+    },
+    "code": {
+      "id": "TZ0905062",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0905",
+      "level": 2,
+      "name": {
+        "local": "Mtwara Urban",
+        "en": "Mtwara Urban",
+        "slug": "mtwara-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0905",
+        "level": 2,
+        "name": {
+          "local": "Mtwara Urban",
+          "en": "Mtwara Urban",
+          "slug": "mtwara-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.277",
+      "lon": "40.189"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

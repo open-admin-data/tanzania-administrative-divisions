@@ -1,0 +1,1406 @@
+[
+  {
+    "id": "TZ1703201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bukene",
+      "en": "Bukene",
+      "slug": "bukene"
+    },
+    "code": {
+      "id": "TZ1703201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.703",
+      "lon": "33.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Didia",
+      "en": "Didia",
+      "slug": "didia"
+    },
+    "code": {
+      "id": "TZ1703041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.801",
+      "lon": "33.038"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilola",
+      "en": "Ilola",
+      "slug": "ilola"
+    },
+    "code": {
+      "id": "TZ1703031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.732",
+      "lon": "33.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Imesela",
+      "en": "Imesela",
+      "slug": "imesela"
+    },
+    "code": {
+      "id": "TZ1703011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.737",
+      "lon": "33.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iselamagazi",
+      "en": "Iselamagazi",
+      "slug": "iselamagazi"
+    },
+    "code": {
+      "id": "TZ1703101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.574",
+      "lon": "33.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itwangi",
+      "en": "Itwangi",
+      "slug": "itwangi"
+    },
+    "code": {
+      "id": "TZ1703051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.819",
+      "lon": "33.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lyabukande",
+      "en": "Lyabukande",
+      "slug": "lyabukande"
+    },
+    "code": {
+      "id": "TZ1703111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.54",
+      "lon": "32.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lyabusalu",
+      "en": "Lyabusalu",
+      "slug": "lyabusalu"
+    },
+    "code": {
+      "id": "TZ1703231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.507",
+      "lon": "33.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lyamidati",
+      "en": "Lyamidati",
+      "slug": "lyamidati"
+    },
+    "code": {
+      "id": "TZ1703261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.646",
+      "lon": "32.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masengwa",
+      "en": "Masengwa",
+      "slug": "masengwa"
+    },
+    "code": {
+      "id": "TZ1703211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.834",
+      "lon": "33.461"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwakitolyoo",
+      "en": "Mwakitolyoo",
+      "slug": "mwakitolyoo"
+    },
+    "code": {
+      "id": "TZ1703071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.385",
+      "lon": "32.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwalukwa",
+      "en": "Mwalukwa",
+      "slug": "mwalukwa"
+    },
+    "code": {
+      "id": "TZ1703241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.506",
+      "lon": "33.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwamala",
+      "en": "Mwamala",
+      "slug": "mwamala"
+    },
+    "code": {
+      "id": "TZ1703141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.743",
+      "lon": "33.309"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwantini",
+      "en": "Mwantini",
+      "slug": "mwantini"
+    },
+    "code": {
+      "id": "TZ1703121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.669",
+      "lon": "33.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwenge",
+      "en": "Mwenge",
+      "slug": "mwenge"
+    },
+    "code": {
+      "id": "TZ1703221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.313",
+      "lon": "32.794"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nsalala",
+      "en": "Nsalala",
+      "slug": "nsalala"
+    },
+    "code": {
+      "id": "TZ1703191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.921",
+      "lon": "33.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamalogo",
+      "en": "Nyamalogo",
+      "slug": "nyamalogo"
+    },
+    "code": {
+      "id": "TZ1703251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.607",
+      "lon": "33.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyida",
+      "en": "Nyida",
+      "slug": "nyida"
+    },
+    "code": {
+      "id": "TZ1703181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.917",
+      "lon": "33.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Pandagichiza",
+      "en": "Pandagichiza",
+      "slug": "pandagichiza"
+    },
+    "code": {
+      "id": "TZ1703131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.526",
+      "lon": "33.287"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Puni",
+      "en": "Puni",
+      "slug": "puni"
+    },
+    "code": {
+      "id": "TZ1703171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.887",
+      "lon": "32.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Salawe",
+      "en": "Salawe",
+      "slug": "salawe"
+    },
+    "code": {
+      "id": "TZ1703081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.327",
+      "lon": "32.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Samuye",
+      "en": "Samuye",
+      "slug": "samuye"
+    },
+    "code": {
+      "id": "TZ1703151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.818",
+      "lon": "33.374"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Solwa",
+      "en": "Solwa",
+      "slug": "solwa"
+    },
+    "code": {
+      "id": "TZ1703091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.412",
+      "lon": "32.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703063",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tinde",
+      "en": "Tinde",
+      "slug": "tinde"
+    },
+    "code": {
+      "id": "TZ1703063",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.853",
+      "lon": "33.172"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Usanda",
+      "en": "Usanda",
+      "slug": "usanda"
+    },
+    "code": {
+      "id": "TZ1703161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.849",
+      "lon": "33.278"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1703021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Usule",
+      "en": "Usule",
+      "slug": "usule"
+    },
+    "code": {
+      "id": "TZ1703021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1703",
+      "level": 2,
+      "name": {
+        "local": "Shinyanga",
+        "en": "Shinyanga",
+        "slug": "shinyanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ17",
+        "level": 1,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      },
+      {
+        "id": "TZ1703",
+        "level": 2,
+        "name": {
+          "local": "Shinyanga",
+          "en": "Shinyanga",
+          "slug": "shinyanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.752",
+      "lon": "33.192"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

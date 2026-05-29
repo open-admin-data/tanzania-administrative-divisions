@@ -1,0 +1,704 @@
+[
+  {
+    "id": "TZ1601021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bitare",
+      "en": "Bitare",
+      "slug": "bitare"
+    },
+    "code": {
+      "id": "TZ1601021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1601",
+      "level": 2,
+      "name": {
+        "local": "Kibondo",
+        "en": "Kibondo",
+        "slug": "kibondo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1601",
+        "level": 2,
+        "name": {
+          "local": "Kibondo",
+          "en": "Kibondo",
+          "slug": "kibondo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.547",
+      "lon": "30.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1601111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bunyambo",
+      "en": "Bunyambo",
+      "slug": "bunyambo"
+    },
+    "code": {
+      "id": "TZ1601111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1601",
+      "level": 2,
+      "name": {
+        "local": "Kibondo",
+        "en": "Kibondo",
+        "slug": "kibondo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1601",
+        "level": 2,
+        "name": {
+          "local": "Kibondo",
+          "en": "Kibondo",
+          "slug": "kibondo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.562",
+      "lon": "30.615"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1601051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Busagara",
+      "en": "Busagara",
+      "slug": "busagara"
+    },
+    "code": {
+      "id": "TZ1601051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1601",
+      "level": 2,
+      "name": {
+        "local": "Kibondo",
+        "en": "Kibondo",
+        "slug": "kibondo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1601",
+        "level": 2,
+        "name": {
+          "local": "Kibondo",
+          "en": "Kibondo",
+          "slug": "kibondo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.184",
+      "lon": "31.006"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1601071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Busunzu",
+      "en": "Busunzu",
+      "slug": "busunzu"
+    },
+    "code": {
+      "id": "TZ1601071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1601",
+      "level": 2,
+      "name": {
+        "local": "Kibondo",
+        "en": "Kibondo",
+        "slug": "kibondo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1601",
+        "level": 2,
+        "name": {
+          "local": "Kibondo",
+          "en": "Kibondo",
+          "slug": "kibondo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.939",
+      "lon": "30.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1601121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itaba",
+      "en": "Itaba",
+      "slug": "itaba"
+    },
+    "code": {
+      "id": "TZ1601121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1601",
+      "level": 2,
+      "name": {
+        "local": "Kibondo",
+        "en": "Kibondo",
+        "slug": "kibondo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1601",
+        "level": 2,
+        "name": {
+          "local": "Kibondo",
+          "en": "Kibondo",
+          "slug": "kibondo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.658",
+      "lon": "30.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1601033",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibondo",
+      "en": "Kibondo",
+      "slug": "kibondo"
+    },
+    "code": {
+      "id": "TZ1601033",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1601",
+      "level": 2,
+      "name": {
+        "local": "Kibondo",
+        "en": "Kibondo",
+        "slug": "kibondo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1601",
+        "level": 2,
+        "name": {
+          "local": "Kibondo",
+          "en": "Kibondo",
+          "slug": "kibondo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.624",
+      "lon": "30.738"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1601131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kitahana",
+      "en": "Kitahana",
+      "slug": "kitahana"
+    },
+    "code": {
+      "id": "TZ1601131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1601",
+      "level": 2,
+      "name": {
+        "local": "Kibondo",
+        "en": "Kibondo",
+        "slug": "kibondo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1601",
+        "level": 2,
+        "name": {
+          "local": "Kibondo",
+          "en": "Kibondo",
+          "slug": "kibondo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.677",
+      "lon": "30.715"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1601091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kizazi",
+      "en": "Kizazi",
+      "slug": "kizazi"
+    },
+    "code": {
+      "id": "TZ1601091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1601",
+      "level": 2,
+      "name": {
+        "local": "Kibondo",
+        "en": "Kibondo",
+        "slug": "kibondo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1601",
+        "level": 2,
+        "name": {
+          "local": "Kibondo",
+          "en": "Kibondo",
+          "slug": "kibondo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.672",
+      "lon": "30.461"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1601081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kumsenga",
+      "en": "Kumsenga",
+      "slug": "kumsenga"
+    },
+    "code": {
+      "id": "TZ1601081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1601",
+      "level": 2,
+      "name": {
+        "local": "Kibondo",
+        "en": "Kibondo",
+        "slug": "kibondo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1601",
+        "level": 2,
+        "name": {
+          "local": "Kibondo",
+          "en": "Kibondo",
+          "slug": "kibondo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.781",
+      "lon": "30.457"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1601103",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mabamba",
+      "en": "Mabamba",
+      "slug": "mabamba"
+    },
+    "code": {
+      "id": "TZ1601103",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1601",
+      "level": 2,
+      "name": {
+        "local": "Kibondo",
+        "en": "Kibondo",
+        "slug": "kibondo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1601",
+        "level": 2,
+        "name": {
+          "local": "Kibondo",
+          "en": "Kibondo",
+          "slug": "kibondo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.576",
+      "lon": "30.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1601011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Misezero",
+      "en": "Misezero",
+      "slug": "misezero"
+    },
+    "code": {
+      "id": "TZ1601011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1601",
+      "level": 2,
+      "name": {
+        "local": "Kibondo",
+        "en": "Kibondo",
+        "slug": "kibondo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1601",
+        "level": 2,
+        "name": {
+          "local": "Kibondo",
+          "en": "Kibondo",
+          "slug": "kibondo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.511",
+      "lon": "30.824"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1601041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Murungu",
+      "en": "Murungu",
+      "slug": "murungu"
+    },
+    "code": {
+      "id": "TZ1601041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1601",
+      "level": 2,
+      "name": {
+        "local": "Kibondo",
+        "en": "Kibondo",
+        "slug": "kibondo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1601",
+        "level": 2,
+        "name": {
+          "local": "Kibondo",
+          "en": "Kibondo",
+          "slug": "kibondo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.643",
+      "lon": "30.869"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1601061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rugongwe",
+      "en": "Rugongwe",
+      "slug": "rugongwe"
+    },
+    "code": {
+      "id": "TZ1601061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1601",
+      "level": 2,
+      "name": {
+        "local": "Kibondo",
+        "en": "Kibondo",
+        "slug": "kibondo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1601",
+        "level": 2,
+        "name": {
+          "local": "Kibondo",
+          "en": "Kibondo",
+          "slug": "kibondo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.879",
+      "lon": "30.505"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

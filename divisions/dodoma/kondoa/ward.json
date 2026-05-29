@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "TZ0101091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bereko",
+      "en": "Bereko",
+      "slug": "bereko"
+    },
+    "code": {
+      "id": "TZ0101091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.439",
+      "lon": "35.768"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bolisa",
+      "en": "Bolisa",
+      "slug": "bolisa"
+    },
+    "code": {
+      "id": "TZ0101161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.832",
+      "lon": "35.801"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bumbuta",
+      "en": "Bumbuta",
+      "slug": "bumbuta"
+    },
+    "code": {
+      "id": "TZ0101011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.613",
+      "lon": "36.034"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Busi",
+      "en": "Busi",
+      "slug": "busi"
+    },
+    "code": {
+      "id": "TZ0101031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.7",
+      "lon": "36.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Changaa",
+      "en": "Changaa",
+      "slug": "changaa"
+    },
+    "code": {
+      "id": "TZ0101251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.805",
+      "lon": "35.708"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101142",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chemchem",
+      "en": "Chemchem",
+      "slug": "chemchem"
+    },
+    "code": {
+      "id": "TZ0101142",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.924",
+      "lon": "35.784"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Haubi",
+      "en": "Haubi",
+      "slug": "haubi"
+    },
+    "code": {
+      "id": "TZ0101041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.81",
+      "lon": "35.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Hondo mairo",
+      "en": "Hondo mairo",
+      "slug": "hondo-mairo"
+    },
+    "code": {
+      "id": "TZ0101151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.773",
+      "lon": "35.593"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itaswi",
+      "en": "Itaswi",
+      "slug": "itaswi"
+    },
+    "code": {
+      "id": "TZ0101201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.505",
+      "lon": "36.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itololo",
+      "en": "Itololo",
+      "slug": "itololo"
+    },
+    "code": {
+      "id": "TZ0101191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.523",
+      "lon": "35.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalamba",
+      "en": "Kalamba",
+      "slug": "kalamba"
+    },
+    "code": {
+      "id": "TZ0101051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.875",
+      "lon": "35.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kikilo",
+      "en": "Kikilo",
+      "slug": "kikilo"
+    },
+    "code": {
+      "id": "TZ0101081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.551",
+      "lon": "35.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kikore",
+      "en": "Kikore",
+      "slug": "kikore"
+    },
+    "code": {
+      "id": "TZ0101111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.374",
+      "lon": "35.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101133",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilimani",
+      "en": "Kilimani",
+      "slug": "kilimani"
+    },
+    "code": {
+      "id": "TZ0101133",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.891",
+      "lon": "35.824"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kingale",
+      "en": "Kingale",
+      "slug": "kingale"
+    },
+    "code": {
+      "id": "TZ0101221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.112",
+      "lon": "35.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kinyasi",
+      "en": "Kinyasi",
+      "slug": "kinyasi"
+    },
+    "code": {
+      "id": "TZ0101171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.707",
+      "lon": "36.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisese",
+      "en": "Kisese",
+      "slug": "kisese"
+    },
+    "code": {
+      "id": "TZ0101101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.49",
+      "lon": "35.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kolo",
+      "en": "Kolo",
+      "slug": "kolo"
+    },
+    "code": {
+      "id": "TZ0101241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.768",
+      "lon": "35.84"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101232",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kondoa mjini",
+      "en": "Kondoa mjini",
+      "slug": "kondoa-mjini"
+    },
+    "code": {
+      "id": "TZ0101232",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.887",
+      "lon": "35.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwadelo",
+      "en": "Kwadelo",
+      "slug": "kwadelo"
+    },
+    "code": {
+      "id": "TZ0101061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.907",
+      "lon": "36.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masange",
+      "en": "Masange",
+      "slug": "masange"
+    },
+    "code": {
+      "id": "TZ0101071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.575",
+      "lon": "35.835"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mnenia",
+      "en": "Mnenia",
+      "slug": "mnenia"
+    },
+    "code": {
+      "id": "TZ0101271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.644",
+      "lon": "35.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Pahi",
+      "en": "Pahi",
+      "slug": "pahi"
+    },
+    "code": {
+      "id": "TZ0101021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.678",
+      "lon": "35.935"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Salanka",
+      "en": "Salanka",
+      "slug": "salanka"
+    },
+    "code": {
+      "id": "TZ0101181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.526",
+      "lon": "35.73"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Serya",
+      "en": "Serya",
+      "slug": "serya"
+    },
+    "code": {
+      "id": "TZ0101121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.943",
+      "lon": "35.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101281",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Soera",
+      "en": "Soera",
+      "slug": "soera"
+    },
+    "code": {
+      "id": "TZ0101281",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.651",
+      "lon": "35.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Suruke",
+      "en": "Suruke",
+      "slug": "suruke"
+    },
+    "code": {
+      "id": "TZ0101211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.959",
+      "lon": "35.762"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0101261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Thawi",
+      "en": "Thawi",
+      "slug": "thawi"
+    },
+    "code": {
+      "id": "TZ0101261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0101",
+      "level": 2,
+      "name": {
+        "local": "Kondoa",
+        "en": "Kondoa",
+        "slug": "kondoa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0101",
+        "level": 2,
+        "name": {
+          "local": "Kondoa",
+          "en": "Kondoa",
+          "slug": "kondoa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.676",
+      "lon": "35.695"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

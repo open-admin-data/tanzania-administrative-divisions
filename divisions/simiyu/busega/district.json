@@ -1,0 +1,47 @@
+{
+  "id": "TZ2405",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Busega",
+    "en": "Busega",
+    "slug": "busega"
+  },
+  "code": {
+    "id": "TZ2405",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ24",
+    "level": 1,
+    "name": {
+      "local": "Simiyu",
+      "en": "Simiyu",
+      "slug": "simiyu"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ24",
+      "level": 1,
+      "name": {
+        "local": "Simiyu",
+        "en": "Simiyu",
+        "slug": "simiyu"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-2.377",
+    "lon": "33.761"
+  },
+  "metadata": {},
+  "source": {}
+}

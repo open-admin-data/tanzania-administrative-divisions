@@ -1,0 +1,47 @@
+{
+  "id": "TZ2004",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bunda",
+    "en": "Bunda",
+    "slug": "bunda"
+  },
+  "code": {
+    "id": "TZ2004",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ20",
+    "level": 1,
+    "name": {
+      "local": "Mara",
+      "en": "Mara",
+      "slug": "mara"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ20",
+      "level": 1,
+      "name": {
+        "local": "Mara",
+        "en": "Mara",
+        "slug": "mara"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 28
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-2.036",
+    "lon": "33.763"
+  },
+  "metadata": {},
+  "source": {}
+}

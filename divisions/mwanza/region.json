@@ -1,0 +1,30 @@
+{
+  "id": "TZ19",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Mwanza",
+    "en": "Mwanza",
+    "slug": "mwanza"
+  },
+  "code": {
+    "id": "TZ19",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 7,
+    "ward": 154
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-2.551",
+    "lon": "32.861"
+  },
+  "metadata": {},
+  "source": {}
+}

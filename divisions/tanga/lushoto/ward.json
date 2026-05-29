@@ -1,0 +1,2378 @@
+[
+  {
+    "id": "TZ0401141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Baga",
+      "en": "Baga",
+      "slug": "baga"
+    },
+    "code": {
+      "id": "TZ0401141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.767",
+      "lon": "38.423"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bumbuli",
+      "en": "Bumbuli",
+      "slug": "bumbuli"
+    },
+    "code": {
+      "id": "TZ0401111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.861",
+      "lon": "38.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401401",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dule \"B\"",
+      "en": "Dule \"B\"",
+      "slug": "dule-b"
+    },
+    "code": {
+      "id": "TZ0401401",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.859",
+      "lon": "38.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401371",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dule \"M\"",
+      "en": "Dule \"M\"",
+      "slug": "dule-m"
+    },
+    "code": {
+      "id": "TZ0401371",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.566",
+      "lon": "38.309"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Funta",
+      "en": "Funta",
+      "slug": "funta"
+    },
+    "code": {
+      "id": "TZ0401121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.915",
+      "lon": "38.456"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gare",
+      "en": "Gare",
+      "slug": "gare"
+    },
+    "code": {
+      "id": "TZ0401021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.786",
+      "lon": "38.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401281",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Hemtoye",
+      "en": "Hemtoye",
+      "slug": "hemtoye"
+    },
+    "code": {
+      "id": "TZ0401281",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.62",
+      "lon": "38.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401331",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilole",
+      "en": "Kilole",
+      "slug": "kilole"
+    },
+    "code": {
+      "id": "TZ0401331",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.638",
+      "lon": "38.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwai",
+      "en": "Kwai",
+      "slug": "kwai"
+    },
+    "code": {
+      "id": "TZ0401031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.736",
+      "lon": "38.349"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401341",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwekanga",
+      "en": "Kwekanga",
+      "slug": "kwekanga"
+    },
+    "code": {
+      "id": "TZ0401341",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.671",
+      "lon": "38.363"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401441",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwemashai",
+      "en": "Kwemashai",
+      "slug": "kwemashai"
+    },
+    "code": {
+      "id": "TZ0401441",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.804",
+      "lon": "38.331"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401383",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwemshasha",
+      "en": "Kwemshasha",
+      "slug": "kwemshasha"
+    },
+    "code": {
+      "id": "TZ0401383",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.58",
+      "lon": "38.369"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401351",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukozi",
+      "en": "Lukozi",
+      "slug": "lukozi"
+    },
+    "code": {
+      "id": "TZ0401351",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.663",
+      "lon": "38.3"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lunguza",
+      "en": "Lunguza",
+      "slug": "lunguza"
+    },
+    "code": {
+      "id": "TZ0401211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.329",
+      "lon": "38.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401012",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lushoto",
+      "en": "Lushoto",
+      "slug": "lushoto"
+    },
+    "code": {
+      "id": "TZ0401012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.764",
+      "lon": "38.281"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401411",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maheza ngulu",
+      "en": "Maheza ngulu",
+      "slug": "maheza-ngulu"
+    },
+    "code": {
+      "id": "TZ0401411",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.926",
+      "lon": "38.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401311",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makanya",
+      "en": "Makanya",
+      "slug": "makanya"
+    },
+    "code": {
+      "id": "TZ0401311",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.648",
+      "lon": "38.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401291",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malibwi",
+      "en": "Malibwi",
+      "slug": "malibwi"
+    },
+    "code": {
+      "id": "TZ0401291",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.718",
+      "lon": "38.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malindi",
+      "en": "Malindi",
+      "slug": "malindi"
+    },
+    "code": {
+      "id": "TZ0401271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.626",
+      "lon": "38.3"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mamba",
+      "en": "Mamba",
+      "slug": "mamba"
+    },
+    "code": {
+      "id": "TZ0401081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.833",
+      "lon": "38.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401361",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Manolo",
+      "en": "Manolo",
+      "slug": "manolo"
+    },
+    "code": {
+      "id": "TZ0401361",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.661",
+      "lon": "38.181"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mayo",
+      "en": "Mayo",
+      "slug": "mayo"
+    },
+    "code": {
+      "id": "TZ0401131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.848",
+      "lon": "38.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbaramo",
+      "en": "Mbaramo",
+      "slug": "mbaramo"
+    },
+    "code": {
+      "id": "TZ0401221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.468",
+      "lon": "38.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbuzii",
+      "en": "Mbuzii",
+      "slug": "mbuzii"
+    },
+    "code": {
+      "id": "TZ0401091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.851",
+      "lon": "38.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mgwashi",
+      "en": "Mgwashi",
+      "slug": "mgwashi"
+    },
+    "code": {
+      "id": "TZ0401161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.764",
+      "lon": "38.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Milingano",
+      "en": "Milingano",
+      "slug": "milingano"
+    },
+    "code": {
+      "id": "TZ0401151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.745",
+      "lon": "38.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401243",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mlalo",
+      "en": "Mlalo",
+      "slug": "mlalo"
+    },
+    "code": {
+      "id": "TZ0401243",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.554",
+      "lon": "38.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401301",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mlola",
+      "en": "Mlola",
+      "slug": "mlola"
+    },
+    "code": {
+      "id": "TZ0401301",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.63",
+      "lon": "38.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mnazi",
+      "en": "Mnazi",
+      "slug": "mnazi"
+    },
+    "code": {
+      "id": "TZ0401201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.365",
+      "lon": "38.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mng'aro",
+      "en": "Mng'aro",
+      "slug": "mngaro"
+    },
+    "code": {
+      "id": "TZ0401231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.589",
+      "lon": "38.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mponde",
+      "en": "Mponde",
+      "slug": "mponde"
+    },
+    "code": {
+      "id": "TZ0401071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.923",
+      "lon": "38.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtae",
+      "en": "Mtae",
+      "slug": "mtae"
+    },
+    "code": {
+      "id": "TZ0401171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.475",
+      "lon": "38.259"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwangoi",
+      "en": "Mwangoi",
+      "slug": "mwangoi"
+    },
+    "code": {
+      "id": "TZ0401251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.606",
+      "lon": "38.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401431",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngulwi",
+      "en": "Ngulwi",
+      "slug": "ngulwi"
+    },
+    "code": {
+      "id": "TZ0401431",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.838",
+      "lon": "38.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401321",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngwelo",
+      "en": "Ngwelo",
+      "slug": "ngwelo"
+    },
+    "code": {
+      "id": "TZ0401321",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.589",
+      "lon": "38.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401391",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkongoi",
+      "en": "Nkongoi",
+      "slug": "nkongoi"
+    },
+    "code": {
+      "id": "TZ0401391",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.748",
+      "lon": "38.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rangwi",
+      "en": "Rangwi",
+      "slug": "rangwi"
+    },
+    "code": {
+      "id": "TZ0401191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.584",
+      "lon": "38.245"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shume",
+      "en": "Shume",
+      "slug": "shume"
+    },
+    "code": {
+      "id": "TZ0401261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.697",
+      "lon": "38.256"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401053",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Soni",
+      "en": "Soni",
+      "slug": "soni"
+    },
+    "code": {
+      "id": "TZ0401053",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.849",
+      "lon": "38.38"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sunga",
+      "en": "Sunga",
+      "slug": "sunga"
+    },
+    "code": {
+      "id": "TZ0401181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.521",
+      "lon": "38.206"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tamota",
+      "en": "Tamota",
+      "slug": "tamota"
+    },
+    "code": {
+      "id": "TZ0401101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.943",
+      "lon": "38.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ubiri",
+      "en": "Ubiri",
+      "slug": "ubiri"
+    },
+    "code": {
+      "id": "TZ0401041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.848",
+      "lon": "38.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401421",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Usambara",
+      "en": "Usambara",
+      "slug": "usambara"
+    },
+    "code": {
+      "id": "TZ0401421",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.943",
+      "lon": "38.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0401061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Vuga",
+      "en": "Vuga",
+      "slug": "vuga"
+    },
+    "code": {
+      "id": "TZ0401061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0401",
+      "level": 2,
+      "name": {
+        "local": "Lushoto",
+        "en": "Lushoto",
+        "slug": "lushoto"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0401",
+        "level": 2,
+        "name": {
+          "local": "Lushoto",
+          "en": "Lushoto",
+          "slug": "lushoto"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.897",
+      "lon": "38.347"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

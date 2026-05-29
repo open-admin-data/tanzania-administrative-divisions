@@ -1,0 +1,812 @@
+[
+  {
+    "id": "TZ1006031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chiwanda",
+      "en": "Chiwanda",
+      "slug": "chiwanda"
+    },
+    "code": {
+      "id": "TZ1006031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1006",
+      "level": 2,
+      "name": {
+        "local": "Nyasa",
+        "en": "Nyasa",
+        "slug": "nyasa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1006",
+        "level": 2,
+        "name": {
+          "local": "Nyasa",
+          "en": "Nyasa",
+          "slug": "nyasa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.463",
+      "lon": "34.958"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1006111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kihagara",
+      "en": "Kihagara",
+      "slug": "kihagara"
+    },
+    "code": {
+      "id": "TZ1006111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1006",
+      "level": 2,
+      "name": {
+        "local": "Nyasa",
+        "en": "Nyasa",
+        "slug": "nyasa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1006",
+        "level": 2,
+        "name": {
+          "local": "Nyasa",
+          "en": "Nyasa",
+          "slug": "nyasa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.012",
+      "lon": "34.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1006071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilosa",
+      "en": "Kilosa",
+      "slug": "kilosa"
+    },
+    "code": {
+      "id": "TZ1006071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1006",
+      "level": 2,
+      "name": {
+        "local": "Nyasa",
+        "en": "Nyasa",
+        "slug": "nyasa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1006",
+        "level": 2,
+        "name": {
+          "local": "Nyasa",
+          "en": "Nyasa",
+          "slug": "nyasa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.3",
+      "lon": "34.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1006051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kingerikiti",
+      "en": "Kingerikiti",
+      "slug": "kingerikiti"
+    },
+    "code": {
+      "id": "TZ1006051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1006",
+      "level": 2,
+      "name": {
+        "local": "Nyasa",
+        "en": "Nyasa",
+        "slug": "nyasa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1006",
+        "level": 2,
+        "name": {
+          "local": "Nyasa",
+          "en": "Nyasa",
+          "slug": "nyasa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.241",
+      "lon": "34.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1006011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Liparamba",
+      "en": "Liparamba",
+      "slug": "liparamba"
+    },
+    "code": {
+      "id": "TZ1006011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1006",
+      "level": 2,
+      "name": {
+        "local": "Nyasa",
+        "en": "Nyasa",
+        "slug": "nyasa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1006",
+        "level": 2,
+        "name": {
+          "local": "Nyasa",
+          "en": "Nyasa",
+          "slug": "nyasa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.365",
+      "lon": "35.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1006091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lipingo",
+      "en": "Lipingo",
+      "slug": "lipingo"
+    },
+    "code": {
+      "id": "TZ1006091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1006",
+      "level": 2,
+      "name": {
+        "local": "Nyasa",
+        "en": "Nyasa",
+        "slug": "nyasa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1006",
+        "level": 2,
+        "name": {
+          "local": "Nyasa",
+          "en": "Nyasa",
+          "slug": "nyasa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.151",
+      "lon": "34.77"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1006151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lituhi",
+      "en": "Lituhi",
+      "slug": "lituhi"
+    },
+    "code": {
+      "id": "TZ1006151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1006",
+      "level": 2,
+      "name": {
+        "local": "Nyasa",
+        "en": "Nyasa",
+        "slug": "nyasa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1006",
+        "level": 2,
+        "name": {
+          "local": "Nyasa",
+          "en": "Nyasa",
+          "slug": "nyasa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.525",
+      "lon": "34.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1006103",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Liuli",
+      "en": "Liuli",
+      "slug": "liuli"
+    },
+    "code": {
+      "id": "TZ1006103",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1006",
+      "level": 2,
+      "name": {
+        "local": "Nyasa",
+        "en": "Nyasa",
+        "slug": "nyasa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1006",
+        "level": 2,
+        "name": {
+          "local": "Nyasa",
+          "en": "Nyasa",
+          "slug": "nyasa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.099",
+      "lon": "34.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1006131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Liwundi",
+      "en": "Liwundi",
+      "slug": "liwundi"
+    },
+    "code": {
+      "id": "TZ1006131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1006",
+      "level": 2,
+      "name": {
+        "local": "Nyasa",
+        "en": "Nyasa",
+        "slug": "nyasa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1006",
+        "level": 2,
+        "name": {
+          "local": "Nyasa",
+          "en": "Nyasa",
+          "slug": "nyasa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.922",
+      "lon": "34.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1006061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luhangarasi",
+      "en": "Luhangarasi",
+      "slug": "luhangarasi"
+    },
+    "code": {
+      "id": "TZ1006061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1006",
+      "level": 2,
+      "name": {
+        "local": "Nyasa",
+        "en": "Nyasa",
+        "slug": "nyasa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1006",
+        "level": 2,
+        "name": {
+          "local": "Nyasa",
+          "en": "Nyasa",
+          "slug": "nyasa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.16",
+      "lon": "34.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1006141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbaha",
+      "en": "Mbaha",
+      "slug": "mbaha"
+    },
+    "code": {
+      "id": "TZ1006141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1006",
+      "level": 2,
+      "name": {
+        "local": "Nyasa",
+        "en": "Nyasa",
+        "slug": "nyasa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1006",
+        "level": 2,
+        "name": {
+          "local": "Nyasa",
+          "en": "Nyasa",
+          "slug": "nyasa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.667",
+      "lon": "34.665"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1006083",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbambabay",
+      "en": "Mbambabay",
+      "slug": "mbambabay"
+    },
+    "code": {
+      "id": "TZ1006083",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1006",
+      "level": 2,
+      "name": {
+        "local": "Nyasa",
+        "en": "Nyasa",
+        "slug": "nyasa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1006",
+        "level": 2,
+        "name": {
+          "local": "Nyasa",
+          "en": "Nyasa",
+          "slug": "nyasa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.257",
+      "lon": "34.807"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1006041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtipwili",
+      "en": "Mtipwili",
+      "slug": "mtipwili"
+    },
+    "code": {
+      "id": "TZ1006041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1006",
+      "level": 2,
+      "name": {
+        "local": "Nyasa",
+        "en": "Nyasa",
+        "slug": "nyasa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1006",
+        "level": 2,
+        "name": {
+          "local": "Nyasa",
+          "en": "Nyasa",
+          "slug": "nyasa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.325",
+      "lon": "34.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1006121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngumbo",
+      "en": "Ngumbo",
+      "slug": "ngumbo"
+    },
+    "code": {
+      "id": "TZ1006121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1006",
+      "level": 2,
+      "name": {
+        "local": "Nyasa",
+        "en": "Nyasa",
+        "slug": "nyasa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1006",
+        "level": 2,
+        "name": {
+          "local": "Nyasa",
+          "en": "Nyasa",
+          "slug": "nyasa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.791",
+      "lon": "34.715"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1006021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tingi",
+      "en": "Tingi",
+      "slug": "tingi"
+    },
+    "code": {
+      "id": "TZ1006021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1006",
+      "level": 2,
+      "name": {
+        "local": "Nyasa",
+        "en": "Nyasa",
+        "slug": "nyasa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1006",
+        "level": 2,
+        "name": {
+          "local": "Nyasa",
+          "en": "Nyasa",
+          "slug": "nyasa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.364",
+      "lon": "35.059"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

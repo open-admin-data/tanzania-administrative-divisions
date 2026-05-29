@@ -1,0 +1,47 @@
+{
+  "id": "TZ0207",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Longido",
+    "en": "Longido",
+    "slug": "longido"
+  },
+  "code": {
+    "id": "TZ0207",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ02",
+    "level": 1,
+    "name": {
+      "local": "Arusha",
+      "en": "Arusha",
+      "slug": "arusha"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ02",
+      "level": 1,
+      "name": {
+        "local": "Arusha",
+        "en": "Arusha",
+        "slug": "arusha"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 16
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-2.642",
+    "lon": "36.658"
+  },
+  "metadata": {},
+  "source": {}
+}

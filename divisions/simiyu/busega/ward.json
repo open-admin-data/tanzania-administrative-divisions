@@ -1,0 +1,704 @@
+[
+  {
+    "id": "TZ2405021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Badugu",
+      "en": "Badugu",
+      "slug": "badugu"
+    },
+    "code": {
+      "id": "TZ2405021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2405",
+      "level": 2,
+      "name": {
+        "local": "Busega",
+        "en": "Busega",
+        "slug": "busega"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2405",
+        "level": 2,
+        "name": {
+          "local": "Busega",
+          "en": "Busega",
+          "slug": "busega"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.458",
+      "lon": "33.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2405131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igalukilo",
+      "en": "Igalukilo",
+      "slug": "igalukilo"
+    },
+    "code": {
+      "id": "TZ2405131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2405",
+      "level": 2,
+      "name": {
+        "local": "Busega",
+        "en": "Busega",
+        "slug": "busega"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2405",
+        "level": 2,
+        "name": {
+          "local": "Busega",
+          "en": "Busega",
+          "slug": "busega"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.39",
+      "lon": "33.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2405063",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabita",
+      "en": "Kabita",
+      "slug": "kabita"
+    },
+    "code": {
+      "id": "TZ2405063",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2405",
+      "level": 2,
+      "name": {
+        "local": "Busega",
+        "en": "Busega",
+        "slug": "busega"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2405",
+        "level": 2,
+        "name": {
+          "local": "Busega",
+          "en": "Busega",
+          "slug": "busega"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.324",
+      "lon": "33.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2405073",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalemela",
+      "en": "Kalemela",
+      "slug": "kalemela"
+    },
+    "code": {
+      "id": "TZ2405073",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2405",
+      "level": 2,
+      "name": {
+        "local": "Busega",
+        "en": "Busega",
+        "slug": "busega"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2405",
+        "level": 2,
+        "name": {
+          "local": "Busega",
+          "en": "Busega",
+          "slug": "busega"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.308",
+      "lon": "33.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2405041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiloleli",
+      "en": "Kiloleli",
+      "slug": "kiloleli"
+    },
+    "code": {
+      "id": "TZ2405041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2405",
+      "level": 2,
+      "name": {
+        "local": "Busega",
+        "en": "Busega",
+        "slug": "busega"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2405",
+        "level": 2,
+        "name": {
+          "local": "Busega",
+          "en": "Busega",
+          "slug": "busega"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.444",
+      "lon": "33.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2405083",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lamadi",
+      "en": "Lamadi",
+      "slug": "lamadi"
+    },
+    "code": {
+      "id": "TZ2405083",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2405",
+      "level": 2,
+      "name": {
+        "local": "Busega",
+        "en": "Busega",
+        "slug": "busega"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2405",
+        "level": 2,
+        "name": {
+          "local": "Busega",
+          "en": "Busega",
+          "slug": "busega"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.237",
+      "lon": "33.875"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2405091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lutubiga",
+      "en": "Lutubiga",
+      "slug": "lutubiga"
+    },
+    "code": {
+      "id": "TZ2405091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2405",
+      "level": 2,
+      "name": {
+        "local": "Busega",
+        "en": "Busega",
+        "slug": "busega"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2405",
+        "level": 2,
+        "name": {
+          "local": "Busega",
+          "en": "Busega",
+          "slug": "busega"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.269",
+      "lon": "33.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2405121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malili",
+      "en": "Malili",
+      "slug": "malili"
+    },
+    "code": {
+      "id": "TZ2405121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2405",
+      "level": 2,
+      "name": {
+        "local": "Busega",
+        "en": "Busega",
+        "slug": "busega"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2405",
+        "level": 2,
+        "name": {
+          "local": "Busega",
+          "en": "Busega",
+          "slug": "busega"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.465",
+      "lon": "33.793"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2405101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkula",
+      "en": "Mkula",
+      "slug": "mkula"
+    },
+    "code": {
+      "id": "TZ2405101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2405",
+      "level": 2,
+      "name": {
+        "local": "Busega",
+        "en": "Busega",
+        "slug": "busega"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2405",
+        "level": 2,
+        "name": {
+          "local": "Busega",
+          "en": "Busega",
+          "slug": "busega"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.307",
+      "lon": "33.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2405051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwamanyili",
+      "en": "Mwamanyili",
+      "slug": "mwamanyili"
+    },
+    "code": {
+      "id": "TZ2405051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2405",
+      "level": 2,
+      "name": {
+        "local": "Busega",
+        "en": "Busega",
+        "slug": "busega"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2405",
+        "level": 2,
+        "name": {
+          "local": "Busega",
+          "en": "Busega",
+          "slug": "busega"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.395",
+      "lon": "33.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2405111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngasamo",
+      "en": "Ngasamo",
+      "slug": "ngasamo"
+    },
+    "code": {
+      "id": "TZ2405111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2405",
+      "level": 2,
+      "name": {
+        "local": "Busega",
+        "en": "Busega",
+        "slug": "busega"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2405",
+        "level": 2,
+        "name": {
+          "local": "Busega",
+          "en": "Busega",
+          "slug": "busega"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.481",
+      "lon": "33.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2405031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyaluhande",
+      "en": "Nyaluhande",
+      "slug": "nyaluhande"
+    },
+    "code": {
+      "id": "TZ2405031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2405",
+      "level": 2,
+      "name": {
+        "local": "Busega",
+        "en": "Busega",
+        "slug": "busega"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2405",
+        "level": 2,
+        "name": {
+          "local": "Busega",
+          "en": "Busega",
+          "slug": "busega"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.499",
+      "lon": "33.616"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2405011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shigala",
+      "en": "Shigala",
+      "slug": "shigala"
+    },
+    "code": {
+      "id": "TZ2405011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2405",
+      "level": 2,
+      "name": {
+        "local": "Busega",
+        "en": "Busega",
+        "slug": "busega"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2405",
+        "level": 2,
+        "name": {
+          "local": "Busega",
+          "en": "Busega",
+          "slug": "busega"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.368",
+      "lon": "33.69"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

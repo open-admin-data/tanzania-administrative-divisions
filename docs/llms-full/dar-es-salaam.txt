@@ -1,0 +1,384 @@
+# Dar-es-salaam — Tanzania Administrative Divisions
+
+> 3 districts, 90 wards
+> Code: TZ07
+> Coordinates: -6.872, 39.28
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Ilala
+
+Code: TZ0702, Coordinates: -6.941, 39.161
+Wards: 26
+
+#### Buguruni
+
+Code: TZ0702102, Coordinates: -6.83, 39.244
+
+#### Chanika
+
+Code: TZ0702222, Coordinates: -7.018, 39.081
+
+#### Gerezani
+
+Code: TZ0702132, Coordinates: -6.824, 39.274
+
+#### Gongolamboto
+
+Code: TZ0702242, Coordinates: -6.876, 39.149
+
+#### Ilala
+
+Code: TZ0702062, Coordinates: -6.825, 39.262
+
+#### Jangwani
+
+Code: TZ0702122, Coordinates: -6.814, 39.273
+
+#### Kariakoo
+
+Code: TZ0702112, Coordinates: -6.818, 39.274
+
+#### Kimanga
+
+Code: TZ0702262, Coordinates: -6.822, 39.194
+
+#### Kinyerezi
+
+Code: TZ0702052, Coordinates: -6.838, 39.15
+
+#### Kipawa
+
+Code: TZ0702092, Coordinates: -6.869, 39.199
+
+#### Kisutu
+
+Code: TZ0702142, Coordinates: -6.814, 39.284
+
+#### Kitunda
+
+Code: TZ0702212, Coordinates: -6.91, 39.209
+
+#### Kivukoni
+
+Code: TZ0702182, Coordinates: -6.806, 39.29
+
+#### Kivule
+
+Code: TZ0702232, Coordinates: -6.926, 39.182
+
+#### Kiwalani
+
+Code: TZ0702192, Coordinates: -6.857, 39.231
+
+#### Majohe
+
+Code: TZ0702252, Coordinates: -6.947, 39.112
+
+#### Mchafukoge
+
+Code: TZ0702152, Coordinates: -6.821, 39.281
+
+#### Mchikichini
+
+Code: TZ0702072, Coordinates: -6.816, 39.264
+
+#### Msongola
+
+Code: TZ0702032, Coordinates: -7.018, 39.142
+
+#### Pugu
+
+Code: TZ0702022, Coordinates: -6.894, 39.114
+
+#### Segerea
+
+Code: TZ0702202, Coordinates: -6.841, 39.197
+
+#### Tabata
+
+Code: TZ0702042, Coordinates: -6.828, 39.226
+
+#### Ukonga
+
+Code: TZ0702012, Coordinates: -6.875, 39.171
+
+#### Upanga Magharibi
+
+Code: TZ0702172, Coordinates: -6.801, 39.273
+
+#### Upanga Mashariki
+
+Code: TZ0702162, Coordinates: -6.805, 39.28
+
+#### Vingunguti
+
+Code: TZ0702082, Coordinates: -6.843, 39.229
+
+### Kinondoni
+
+Code: TZ0701, Coordinates: -6.719, 39.148
+Wards: 34
+
+#### Bunju
+
+Code: TZ0701182, Coordinates: -6.623, 39.135
+
+#### Goba
+
+Code: TZ0701142, Coordinates: -6.726, 39.149
+
+#### Hananasifu
+
+Code: TZ0701272, Coordinates: -6.795, 39.271
+
+#### Kawe
+
+Code: TZ0701152, Coordinates: -6.723, 39.238
+
+#### Kibamba
+
+Code: TZ0701132, Coordinates: -6.764, 39.034
+
+#### Kigogo
+
+Code: TZ0701092, Coordinates: -6.817, 39.244
+
+#### Kijitonyama
+
+Code: TZ0701232, Coordinates: -6.775, 39.235
+
+#### Kimara
+
+Code: TZ0701242, Coordinates: -6.8, 39.166
+
+#### Kinondoni
+
+Code: TZ0701072, Coordinates: -6.782, 39.271
+
+#### Kunduchi
+
+Code: TZ0701162, Coordinates: -6.659, 39.208
+
+#### Kwembe
+
+Code: TZ0701292, Coordinates: -6.809, 39.085
+
+#### Mabibo
+
+Code: TZ0701102, Coordinates: -6.807, 39.226
+
+#### Mabwepande
+
+Code: TZ0701332, Coordinates: -6.647, 39.089
+
+#### Magomeni
+
+Code: TZ0701012, Coordinates: -6.801, 39.261
+
+#### Makongo
+
+Code: TZ0701322, Coordinates: -6.755, 39.195
+
+#### Makuburi
+
+Code: TZ0701192, Coordinates: -6.805, 39.201
+
+#### Makumbusho
+
+Code: TZ0701212, Coordinates: -6.786, 39.25
+
+#### Makurumla
+
+Code: TZ0701022, Coordinates: -6.804, 39.241
+
+#### Manzese
+
+Code: TZ0701112, Coordinates: -6.794, 39.23
+
+#### Mbezi
+
+Code: TZ0701262, Coordinates: -6.741, 39.089
+
+#### Mbezi Juu
+
+Code: TZ0701312, Coordinates: -6.722, 39.204
+
+#### Mburahati
+
+Code: TZ0701202, Coordinates: -6.81, 39.243
+
+#### Mbweni
+
+Code: TZ0701172, Coordinates: -6.592, 39.139
+
+#### Mikocheni
+
+Code: TZ0701252, Coordinates: -6.761, 39.244
+
+#### Msasani
+
+Code: TZ0701062, Coordinates: -6.759, 39.264
+
+#### Msigani
+
+Code: TZ0701302, Coordinates: -6.805, 39.115
+
+#### Mwananyamala
+
+Code: TZ0701052, Coordinates: -6.787, 39.256
+
+#### Mzimuni
+
+Code: TZ0701082, Coordinates: -6.808, 39.257
+
+#### Ndugumbi
+
+Code: TZ0701032, Coordinates: -6.8, 39.246
+
+#### Saranga
+
+Code: TZ0701282, Coordinates: -6.792, 39.149
+
+#### Sinza
+
+Code: TZ0701222, Coordinates: -6.779, 39.221
+
+#### Tandale
+
+Code: TZ0701042, Coordinates: -6.791, 39.242
+
+#### Ubungo
+
+Code: TZ0701122, Coordinates: -6.784, 39.207
+
+#### Wazo
+
+Code: TZ0701342, Coordinates: -6.671, 39.161
+
+### Temeke
+
+Code: TZ0703, Coordinates: -6.996, 39.372
+Wards: 30
+
+#### Azimio
+
+Code: TZ0703172, Coordinates: -6.872, 39.264
+
+#### Buza
+
+Code: TZ0703292, Coordinates: -6.892, 39.242
+
+#### Chamazi
+
+Code: TZ0703082, Coordinates: -6.951, 39.217
+
+#### Chang&#39;ombe
+
+Code: TZ0703202, Coordinates: -6.84, 39.263
+
+#### Charambe
+
+Code: TZ0703102, Coordinates: -6.92, 39.253
+
+#### Keko
+
+Code: TZ0703152, Coordinates: -6.836, 39.274
+
+#### Kibada
+
+Code: TZ0703032, Coordinates: -6.89, 39.336
+
+#### Kiburugwa
+
+Code: TZ0703282, Coordinates: -6.903, 39.25
+
+#### Kigamboni
+
+Code: TZ0703012, Coordinates: -6.826, 39.308
+
+#### Kijichi
+
+Code: TZ0703262, Coordinates: -6.887, 39.291
+
+#### Kilakala
+
+Code: TZ0703302, Coordinates: -6.87, 39.243
+
+#### Kimbiji
+
+Code: TZ0703062, Coordinates: -6.997, 39.508
+
+#### Kisarawe II
+
+Code: TZ0703042, Coordinates: -6.967, 39.41
+
+#### Kurasini
+
+Code: TZ0703162, Coordinates: -6.842, 39.289
+
+#### Makangarawe
+
+Code: TZ0703222, Coordinates: -6.878, 39.247
+
+#### Mbagala
+
+Code: TZ0703072, Coordinates: -6.897, 39.261
+
+#### Mbagala Kuu
+
+Code: TZ0703212, Coordinates: -6.907, 39.283
+
+#### Mianzini
+
+Code: TZ0703272, Coordinates: -6.931, 39.26
+
+#### Miburani
+
+Code: TZ0703122, Coordinates: -6.851, 39.273
+
+#### Mjimwema
+
+Code: TZ0703242, Coordinates: -6.861, 39.355
+
+#### Mtoni
+
+Code: TZ0703142, Coordinates: -6.868, 39.281
+
+#### Pemba Mnazi
+
+Code: TZ0703232, Coordinates: -7.097, 39.47
+
+#### Sandali
+
+Code: TZ0703192, Coordinates: -6.854, 39.247
+
+#### Somangila
+
+Code: TZ0703052, Coordinates: -6.914, 39.446
+
+#### Tandika
+
+Code: TZ0703182, Coordinates: -6.865, 39.255
+
+#### Temeke
+
+Code: TZ0703132, Coordinates: -6.849, 39.254
+
+#### Toangoma
+
+Code: TZ0703112, Coordinates: -6.93, 39.313
+
+#### Tungi
+
+Code: TZ0703252, Coordinates: -6.833, 39.324
+
+#### Vijibweni
+
+Code: TZ0703022, Coordinates: -6.861, 39.318
+
+#### Yombo Vituka
+
+Code: TZ0703092, Coordinates: -6.878, 39.227
+

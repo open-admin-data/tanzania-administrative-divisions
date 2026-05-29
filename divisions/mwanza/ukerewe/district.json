@@ -1,0 +1,47 @@
+{
+  "id": "TZ1901",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ukerewe",
+    "en": "Ukerewe",
+    "slug": "ukerewe"
+  },
+  "code": {
+    "id": "TZ1901",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ19",
+    "level": 1,
+    "name": {
+      "local": "Mwanza",
+      "en": "Mwanza",
+      "slug": "mwanza"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ19",
+      "level": 1,
+      "name": {
+        "local": "Mwanza",
+        "en": "Mwanza",
+        "slug": "mwanza"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 24
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-1.921",
+    "lon": "33.104"
+  },
+  "metadata": {},
+  "source": {}
+}

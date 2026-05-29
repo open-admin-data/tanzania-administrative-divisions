@@ -1,0 +1,8 @@
+id,name.local,name.en,name.slug,code.id,children_count.ward,geo.lat,geo.lon
+TZ0206,Arusha,Arusha,arusha,TZ0206,21,-3.359,36.679
+TZ0203,Arusha Urban,Arusha Urban,arusha-urban,TZ0203,19,-3.448,36.675
+TZ0204,Karatu,Karatu,karatu,TZ0204,14,-3.487,35.362
+TZ0207,Longido,Longido,longido,TZ0207,16,-2.642,36.658
+TZ0202,Meru,Meru,meru,TZ0202,17,-3.323,36.906
+TZ0201,Monduli,Monduli,monduli,TZ0201,15,-3.452,36.235
+TZ0205,Ngorongoro,Ngorongoro,ngorongoro,TZ0205,21,-2.654,35.505

@@ -1,0 +1,1298 @@
+[
+  {
+    "id": "TZ1403111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bukumbi",
+      "en": "Bukumbi",
+      "slug": "bukumbi"
+    },
+    "code": {
+      "id": "TZ1403111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.488",
+      "lon": "32.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Goweko",
+      "en": "Goweko",
+      "slug": "goweko"
+    },
+    "code": {
+      "id": "TZ1403031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.266",
+      "lon": "33.179"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ibelamilundi",
+      "en": "Ibelamilundi",
+      "slug": "ibelamilundi"
+    },
+    "code": {
+      "id": "TZ1403241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.892",
+      "lon": "33.23"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ibiri",
+      "en": "Ibiri",
+      "slug": "ibiri"
+    },
+    "code": {
+      "id": "TZ1403101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.817",
+      "lon": "32.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igalula",
+      "en": "Igalula",
+      "slug": "igalula"
+    },
+    "code": {
+      "id": "TZ1403041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.273",
+      "lon": "32.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikongolo",
+      "en": "Ikongolo",
+      "slug": "ikongolo"
+    },
+    "code": {
+      "id": "TZ1403121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.772",
+      "lon": "32.875"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403053",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilolanguru",
+      "en": "Ilolanguru",
+      "slug": "ilolanguru"
+    },
+    "code": {
+      "id": "TZ1403053",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.117",
+      "lon": "32.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isikizya",
+      "en": "Isikizya",
+      "slug": "isikizya"
+    },
+    "code": {
+      "id": "TZ1403151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.871",
+      "lon": "33.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kigwa",
+      "en": "Kigwa",
+      "slug": "kigwa"
+    },
+    "code": {
+      "id": "TZ1403211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.13",
+      "lon": "33.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kizengi",
+      "en": "Kizengi",
+      "slug": "kizengi"
+    },
+    "code": {
+      "id": "TZ1403021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.339",
+      "lon": "33.579"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Loya",
+      "en": "Loya",
+      "slug": "loya"
+    },
+    "code": {
+      "id": "TZ1403171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.144",
+      "lon": "33.884"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lutende",
+      "en": "Lutende",
+      "slug": "lutende"
+    },
+    "code": {
+      "id": "TZ1403011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.953",
+      "lon": "33.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403063",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mabama",
+      "en": "Mabama",
+      "slug": "mabama"
+    },
+    "code": {
+      "id": "TZ1403063",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.201",
+      "lon": "32.514"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magiri",
+      "en": "Magiri",
+      "slug": "magiri"
+    },
+    "code": {
+      "id": "TZ1403141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.953",
+      "lon": "33.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Miswaki",
+      "en": "Miswaki",
+      "slug": "miswaki"
+    },
+    "code": {
+      "id": "TZ1403181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.892",
+      "lon": "33.753"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Miyenze",
+      "en": "Miyenze",
+      "slug": "miyenze"
+    },
+    "code": {
+      "id": "TZ1403221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.127",
+      "lon": "33.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndono",
+      "en": "Ndono",
+      "slug": "ndono"
+    },
+    "code": {
+      "id": "TZ1403071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.083",
+      "lon": "32.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nsimbo",
+      "en": "Nsimbo",
+      "slug": "nsimbo"
+    },
+    "code": {
+      "id": "TZ1403231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.023",
+      "lon": "33.143"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nsololo",
+      "en": "Nsololo",
+      "slug": "nsololo"
+    },
+    "code": {
+      "id": "TZ1403201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.384",
+      "lon": "33.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shitage",
+      "en": "Shitage",
+      "slug": "shitage"
+    },
+    "code": {
+      "id": "TZ1403161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.257",
+      "lon": "32.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tura",
+      "en": "Tura",
+      "slug": "tura"
+    },
+    "code": {
+      "id": "TZ1403191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.451",
+      "lon": "33.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ufuluma",
+      "en": "Ufuluma",
+      "slug": "ufuluma"
+    },
+    "code": {
+      "id": "TZ1403081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.894",
+      "lon": "32.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Upuge",
+      "en": "Upuge",
+      "slug": "upuge"
+    },
+    "code": {
+      "id": "TZ1403131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.879",
+      "lon": "32.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1403091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Usagari",
+      "en": "Usagari",
+      "slug": "usagari"
+    },
+    "code": {
+      "id": "TZ1403091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1403",
+      "level": 2,
+      "name": {
+        "local": "Uyui",
+        "en": "Uyui",
+        "slug": "uyui"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ14",
+        "level": 1,
+        "name": {
+          "local": "Tabora",
+          "en": "Tabora",
+          "slug": "tabora"
+        }
+      },
+      {
+        "id": "TZ1403",
+        "level": 2,
+        "name": {
+          "local": "Uyui",
+          "en": "Uyui",
+          "slug": "uyui"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.911",
+      "lon": "32.511"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

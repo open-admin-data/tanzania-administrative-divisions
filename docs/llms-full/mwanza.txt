@@ -1,0 +1,660 @@
+# Mwanza — Tanzania Administrative Divisions
+
+> 7 districts, 154 wards
+> Code: TZ19
+> Coordinates: -2.551, 32.861
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Ilemela
+
+Code: TZ1906, Coordinates: -2.41, 33.015
+Wards: 9
+
+#### Bugogwa
+
+Code: TZ1906082, Coordinates: -2.425, 32.972
+
+#### Buswelu
+
+Code: TZ1906012, Coordinates: -2.525, 32.995
+
+#### Ilemela
+
+Code: TZ1906072, Coordinates: -2.474, 32.957
+
+#### Kirumba
+
+Code: TZ1906042, Coordinates: -2.495, 32.887
+
+#### Kitangiri
+
+Code: TZ1906052, Coordinates: -2.486, 32.889
+
+#### Nyakato
+
+Code: TZ1906022, Coordinates: -2.516, 32.943
+
+#### Nyamanoro
+
+Code: TZ1906032, Coordinates: -2.489, 32.913
+
+#### Pasiansi
+
+Code: TZ1906062, Coordinates: -2.478, 32.907
+
+#### Sangabuye
+
+Code: TZ1906092, Coordinates: -2.359, 33.074
+
+### Kwimba
+
+Code: TZ1904, Coordinates: -3.038, 33.267
+Wards: 30
+
+#### Bugando
+
+Code: TZ1904261, Coordinates: -2.715, 33.462
+
+#### Bungulwa
+
+Code: TZ1904021, Coordinates: -2.773, 33.296
+
+#### Bupamwa
+
+Code: TZ1904211, Coordinates: -3.228, 33.042
+
+#### Fukalo
+
+Code: TZ1904221, Coordinates: -3.202, 33.129
+
+#### Hungumalwa
+
+Code: TZ1904171, Coordinates: -3.155, 33.251
+
+#### Igongwa
+
+Code: TZ1904241, Coordinates: -2.988, 33.234
+
+#### Ilula
+
+Code: TZ1904291, Coordinates: -3.264, 33.361
+
+#### Iseni
+
+Code: TZ1904081, Coordinates: -2.733, 33.53
+
+#### Kikubiji
+
+Code: TZ1904191, Coordinates: -3.354, 33.131
+
+#### Lyoma
+
+Code: TZ1904131, Coordinates: -3.017, 33.436
+
+#### Maligisu
+
+Code: TZ1904101, Coordinates: -2.815, 33.549
+
+#### Malya
+
+Code: TZ1904123, Coordinates: -2.965, 33.472
+
+#### Mantare
+
+Code: TZ1904041, Coordinates: -2.694, 33.251
+
+#### Mhande
+
+Code: TZ1904201, Coordinates: -3.304, 33.007
+
+#### Mwabomba
+
+Code: TZ1904061, Coordinates: -2.704, 33.359
+
+#### Mwagi
+
+Code: TZ1904071, Coordinates: -2.808, 33.371
+
+#### Mwakilambiti
+
+Code: TZ1904161, Coordinates: -3.182, 33.362
+
+#### Mwamala
+
+Code: TZ1904181, Coordinates: -3.187, 33.194
+
+#### Mwandu
+
+Code: TZ1904111, Coordinates: -2.88, 33.445
+
+#### Mwang&#39;halanga
+
+Code: TZ1904141, Coordinates: -3.039, 33.344
+
+#### Mwankulwe
+
+Code: TZ1904281, Coordinates: -3.132, 33.438
+
+#### Ng&#39;hundi
+
+Code: TZ1904231, Coordinates: -3.061, 33.244
+
+#### Ngudu
+
+Code: TZ1904252, Coordinates: -2.949, 33.351
+
+#### Ngulla
+
+Code: TZ1904051, Coordinates: -2.693, 33.295
+
+#### Nkalalo
+
+Code: TZ1904271, Coordinates: -2.758, 33.415
+
+#### Nyambiti
+
+Code: TZ1904091, Coordinates: -2.812, 33.43
+
+#### Nyamilama
+
+Code: TZ1904151, Coordinates: -3.099, 33.352
+
+#### Shilembo
+
+Code: TZ1904301, Coordinates: -3.293, 33.263
+
+#### Sumve
+
+Code: TZ1904031, Coordinates: -2.771, 33.211
+
+#### Walla
+
+Code: TZ1904011, Coordinates: -2.845, 33.327
+
+### Magu
+
+Code: TZ1902, Coordinates: -2.609, 33.401
+Wards: 18
+
+#### Bujashi
+
+Code: TZ1902021, Coordinates: -2.482, 33.075
+
+#### Bukandwe
+
+Code: TZ1902181, Coordinates: -2.563, 33.101
+
+#### Jinjimili
+
+Code: TZ1902151, Coordinates: -2.721, 33.718
+
+#### Kahangara
+
+Code: TZ1902081, Coordinates: -2.567, 33.344
+
+#### Kisesa
+
+Code: TZ1902013, Coordinates: -2.581, 33.059
+
+#### Kitongo Sim
+
+Code: TZ1902061, Coordinates: -2.546, 33.254
+
+#### Kongolo
+
+Code: TZ1902041, Coordinates: -2.481, 33.14
+
+#### Lubugu
+
+Code: TZ1902121, Coordinates: -2.533, 33.502
+
+#### Lutale
+
+Code: TZ1902031, Coordinates: -2.426, 33.096
+
+#### Magu Mjini
+
+Code: TZ1902172, Coordinates: -2.575, 33.442
+
+#### Mwamabanza
+
+Code: TZ1902101, Coordinates: -2.675, 33.409
+
+#### Mwamanga
+
+Code: TZ1902071, Coordinates: -2.601, 33.217
+
+#### Ng&#39;haya
+
+Code: TZ1902131, Coordinates: -2.625, 33.563
+
+#### Nkungulu
+
+Code: TZ1902141, Coordinates: -2.736, 33.624
+
+#### Nyanguge
+
+Code: TZ1902053, Coordinates: -2.553, 33.183
+
+#### Nyigogo
+
+Code: TZ1902091, Coordinates: -2.592, 33.403
+
+#### Shishani
+
+Code: TZ1902161, Coordinates: -2.782, 33.722
+
+#### Sukuma
+
+Code: TZ1902111, Coordinates: -2.637, 33.497
+
+### Misungwi
+
+Code: TZ1907, Coordinates: -2.954, 33.029
+Wards: 27
+
+#### Buhingo
+
+Code: TZ1907131, Coordinates: -3.059, 33.015
+
+#### Bulemeji
+
+Code: TZ1907011, Coordinates: -2.742, 32.991
+
+#### Busongo
+
+Code: TZ1907141, Coordinates: -3.106, 32.92
+
+#### Fella
+
+Code: TZ1907271, Coordinates: -2.647, 33.037
+
+#### Gulumungu
+
+Code: TZ1907231, Coordinates: -3.018, 32.935
+
+#### Idetemya
+
+Code: TZ1907021, Coordinates: -2.704, 32.931
+
+#### Igokelo
+
+Code: TZ1907071, Coordinates: -2.803, 33.019
+
+#### Ilalambogo
+
+Code: TZ1907211, Coordinates: -3.164, 32.837
+
+#### Ilujamate
+
+Code: TZ1907171, Coordinates: -3.058, 32.837
+
+#### Isesa
+
+Code: TZ1907221, Coordinates: -3.001, 32.854
+
+#### Kanyelele
+
+Code: TZ1907051, Coordinates: -2.646, 33.131
+
+#### Kasololo
+
+Code: TZ1907201, Coordinates: -2.94, 33.011
+
+#### Kijima
+
+Code: TZ1907111, Coordinates: -3.068, 33.121
+
+#### Koromije
+
+Code: TZ1907061, Coordinates: -2.687, 33.154
+
+#### Lubili
+
+Code: TZ1907161, Coordinates: -3.101, 32.804
+
+#### Mabuki
+
+Code: TZ1907241, Coordinates: -2.947, 33.162
+
+#### Mamaye
+
+Code: TZ1907261, Coordinates: -2.766, 33.112
+
+#### Masasi
+
+Code: TZ1907103, Coordinates: -2.995, 33.069
+
+#### Mbarika
+
+Code: TZ1907181, Coordinates: -2.88, 32.868
+
+#### Misungwi
+
+Code: TZ1907093, Coordinates: -2.851, 33.09
+
+#### Mondo
+
+Code: TZ1907251, Coordinates: -2.858, 33.226
+
+#### Mwaniko
+
+Code: TZ1907081, Coordinates: -2.868, 33.197
+
+#### Nhundulu
+
+Code: TZ1907151, Coordinates: -3.225, 32.871
+
+#### Shilalo
+
+Code: TZ1907121, Coordinates: -3.139, 33.033
+
+#### Sumbugu
+
+Code: TZ1907191, Coordinates: -2.911, 32.958
+
+#### Ukiriguru
+
+Code: TZ1907041, Coordinates: -2.703, 33.048
+
+#### Usagara
+
+Code: TZ1907033, Coordinates: -2.672, 32.983
+
+### Nyamagana
+
+Code: TZ1903, Coordinates: -2.576, 32.944
+Wards: 12
+
+#### Buhongwa
+
+Code: TZ1903102, Coordinates: -2.616, 32.951
+
+#### Butimba
+
+Code: TZ1903122, Coordinates: -2.573, 32.919
+
+#### Igogo
+
+Code: TZ1903022, Coordinates: -2.534, 32.908
+
+#### Igoma
+
+Code: TZ1903092, Coordinates: -2.584, 32.995
+
+#### Isamilo
+
+Code: TZ1903062, Coordinates: -2.507, 32.91
+
+#### Mahina
+
+Code: TZ1903082, Coordinates: -2.556, 32.942
+
+#### Mbugani
+
+Code: TZ1903072, Coordinates: -2.518, 32.918
+
+#### Mirongo
+
+Code: TZ1903052, Coordinates: -2.514, 32.902
+
+#### Mkolani
+
+Code: TZ1903112, Coordinates: -2.614, 32.908
+
+#### Mkuyuni
+
+Code: TZ1903012, Coordinates: -2.551, 32.913
+
+#### Nyamagana
+
+Code: TZ1903042, Coordinates: -2.522, 32.883
+
+#### Pamba
+
+Code: TZ1903032, Coordinates: -2.525, 32.911
+
+### Sengerema
+
+Code: TZ1905, Coordinates: -2.582, 32.405
+Wards: 34
+
+#### Bulyaheke
+
+Code: TZ1905261, Coordinates: -2.242, 32.228
+
+#### Bupandwa
+
+Code: TZ1905171, Coordinates: -2.404, 32.185
+
+#### Busisi
+
+Code: TZ1905081, Coordinates: -2.707, 32.814
+
+#### Buyagu
+
+Code: TZ1905091, Coordinates: -2.805, 32.777
+
+#### Buzilasoga
+
+Code: TZ1905241, Coordinates: -2.718, 32.468
+
+#### Chifumfu
+
+Code: TZ1905031, Coordinates: -2.4, 32.674
+
+#### Ibisabageni
+
+Code: TZ1905012, Coordinates: -2.655, 32.655
+
+#### Igalula
+
+Code: TZ1905101, Coordinates: -2.927, 32.728
+
+#### Igulumuki
+
+Code: TZ1905341, Coordinates: -2.648, 32.558
+
+#### Irenza
+
+Code: TZ1905271, Coordinates: -2.44, 32.328
+
+#### Kafunzo
+
+Code: TZ1905161, Coordinates: -2.458, 32.211
+
+#### Kagunga
+
+Code: TZ1905111, Coordinates: -2.867, 32.621
+
+#### Kalebezo
+
+Code: TZ1905141, Coordinates: -2.543, 32.351
+
+#### Kasenyi
+
+Code: TZ1905281, Coordinates: -2.516, 32.619
+
+#### Kasungamile
+
+Code: TZ1905051, Coordinates: -2.59, 32.702
+
+#### Katunguru
+
+Code: TZ1905041, Coordinates: -2.492, 32.71
+
+#### Katwe
+
+Code: TZ1905181, Coordinates: -2.425, 32.099
+
+#### Kazunzu
+
+Code: TZ1905201, Coordinates: -2.364, 32.305
+
+#### Kishinda
+
+Code: TZ1905331, Coordinates: -2.773, 32.696
+
+#### Lugata
+
+Code: TZ1905211, Coordinates: -2.333, 32.441
+
+#### Maisome
+
+Code: TZ1905191, Coordinates: -2.289, 32.007
+
+#### Mwambului
+
+Code: TZ1905292, Coordinates: -2.692, 32.643
+
+#### Nyakaliro
+
+Code: TZ1905221, Coordinates: -2.508, 32.405
+
+#### Nyakasasa
+
+Code: TZ1905231, Coordinates: -2.348, 32.523
+
+#### Nyakasunga
+
+Code: TZ1905131, Coordinates: -2.515, 32.488
+
+#### Nyamatongo
+
+Code: TZ1905061, Coordinates: -2.556, 32.802
+
+#### Nyamazugo
+
+Code: TZ1905021, Coordinates: -2.574, 32.59
+
+#### Nyampande
+
+Code: TZ1905321, Coordinates: -2.698, 32.753
+
+#### Nyampulukano
+
+Code: TZ1905312, Coordinates: -2.618, 32.662
+
+#### Nyanzenda
+
+Code: TZ1905251, Coordinates: -2.584, 32.462
+
+#### Nyatukala
+
+Code: TZ1905302, Coordinates: -2.658, 32.612
+
+#### Nyehunge
+
+Code: TZ1905151, Coordinates: -2.506, 32.272
+
+#### Sima
+
+Code: TZ1905121, Coordinates: -2.737, 32.572
+
+#### Tabaruka
+
+Code: TZ1905071, Coordinates: -2.688, 32.704
+
+### Ukerewe
+
+Code: TZ1901, Coordinates: -1.921, 33.104
+Wards: 24
+
+#### Bukanda
+
+Code: TZ1901071, Coordinates: -2.111, 33.038
+
+#### Bukindo
+
+Code: TZ1901171, Coordinates: -2.03, 33.108
+
+#### Bukiro
+
+Code: TZ1901231, Coordinates: -1.825, 33.085
+
+#### Bukongo
+
+Code: TZ1901053, Coordinates: -2.079, 33.101
+
+#### Bukungu
+
+Code: TZ1901211, Coordinates: -1.827, 33.021
+
+#### Bwiro
+
+Code: TZ1901101, Coordinates: -2.084, 32.867
+
+#### Bwisya
+
+Code: TZ1901201, Coordinates: -1.86, 33.044
+
+#### Igala
+
+Code: TZ1901091, Coordinates: -2.046, 32.939
+
+#### Ilangala
+
+Code: TZ1901121, Coordinates: -1.884, 32.872
+
+#### Irugwa
+
+Code: TZ1901241, Coordinates: -1.704, 33.38
+
+#### Kagera
+
+Code: TZ1901022, Coordinates: -2.1, 33.088
+
+#### Kagunguli
+
+Code: TZ1901161, Coordinates: -1.971, 33.124
+
+#### Kakerege
+
+Code: TZ1901041, Coordinates: -2.095, 33.06
+
+#### Mukituntu
+
+Code: TZ1901081, Coordinates: -2.061, 32.997
+
+#### Muriti
+
+Code: TZ1901113, Coordinates: -2.02, 32.898
+
+#### Murutunguru
+
+Code: TZ1901151, Coordinates: -2.006, 33.037
+
+#### Nakatunguru
+
+Code: TZ1901032, Coordinates: -2.103, 33.075
+
+#### Namagondo
+
+Code: TZ1901181, Coordinates: -2.057, 33.048
+
+#### Namilembe
+
+Code: TZ1901131, Coordinates: -1.957, 32.913
+
+#### Nansio
+
+Code: TZ1901012, Coordinates: -2.107, 33.094
+
+#### Nduruma
+
+Code: TZ1901141, Coordinates: -2.016, 32.978
+
+#### Ngoma
+
+Code: TZ1901191, Coordinates: -2.13, 33.145
+
+#### Nkilizya
+
+Code: TZ1901063, Coordinates: -2.096, 33.112
+
+#### Nyamanga
+
+Code: TZ1901221, Coordinates: -1.816, 33.042
+

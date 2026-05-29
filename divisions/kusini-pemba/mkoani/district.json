@@ -1,0 +1,47 @@
+{
+  "id": "TZ5502",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mkoani",
+    "en": "Mkoani",
+    "slug": "mkoani"
+  },
+  "code": {
+    "id": "TZ5502",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ55",
+    "level": 1,
+    "name": {
+      "local": "Kusini Pemba",
+      "en": "Kusini Pemba",
+      "slug": "kusini-pemba"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ55",
+      "level": 1,
+      "name": {
+        "local": "Kusini Pemba",
+        "en": "Kusini Pemba",
+        "slug": "kusini-pemba"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 33
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.384",
+    "lon": "39.686"
+  },
+  "metadata": {},
+  "source": {}
+}

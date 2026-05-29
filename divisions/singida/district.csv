@@ -1,0 +1,7 @@
+id,name.local,name.en,name.slug,code.id,children_count.ward,geo.lat,geo.lon
+TZ1305,Ikungi,Ikungi,ikungi,TZ1305,26,-5.124,34.55
+TZ1301,Iramba,Iramba,iramba,TZ1301,17,-4.386,34.243
+TZ1303,Manyoni,Manyoni,manyoni,TZ1303,30,-6.406,34.421
+TZ1306,Mkalama,Mkalama,mkalama,TZ1306,14,-4.212,34.747
+TZ1302,Singida,Singida,singida,TZ1302,21,-4.722,34.97
+TZ1304,Singida Urban,Singida Urban,singida-urban,TZ1304,16,-4.814,34.718

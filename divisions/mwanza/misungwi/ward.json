@@ -1,0 +1,1460 @@
+[
+  {
+    "id": "TZ1907131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Buhingo",
+      "en": "Buhingo",
+      "slug": "buhingo"
+    },
+    "code": {
+      "id": "TZ1907131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.059",
+      "lon": "33.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bulemeji",
+      "en": "Bulemeji",
+      "slug": "bulemeji"
+    },
+    "code": {
+      "id": "TZ1907011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.742",
+      "lon": "32.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Busongo",
+      "en": "Busongo",
+      "slug": "busongo"
+    },
+    "code": {
+      "id": "TZ1907141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.106",
+      "lon": "32.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Fella",
+      "en": "Fella",
+      "slug": "fella"
+    },
+    "code": {
+      "id": "TZ1907271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.647",
+      "lon": "33.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gulumungu",
+      "en": "Gulumungu",
+      "slug": "gulumungu"
+    },
+    "code": {
+      "id": "TZ1907231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.018",
+      "lon": "32.935"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Idetemya",
+      "en": "Idetemya",
+      "slug": "idetemya"
+    },
+    "code": {
+      "id": "TZ1907021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.704",
+      "lon": "32.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igokelo",
+      "en": "Igokelo",
+      "slug": "igokelo"
+    },
+    "code": {
+      "id": "TZ1907071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.803",
+      "lon": "33.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilalambogo",
+      "en": "Ilalambogo",
+      "slug": "ilalambogo"
+    },
+    "code": {
+      "id": "TZ1907211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.164",
+      "lon": "32.837"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilujamate",
+      "en": "Ilujamate",
+      "slug": "ilujamate"
+    },
+    "code": {
+      "id": "TZ1907171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.058",
+      "lon": "32.837"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isesa",
+      "en": "Isesa",
+      "slug": "isesa"
+    },
+    "code": {
+      "id": "TZ1907221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.001",
+      "lon": "32.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanyelele",
+      "en": "Kanyelele",
+      "slug": "kanyelele"
+    },
+    "code": {
+      "id": "TZ1907051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.646",
+      "lon": "33.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasololo",
+      "en": "Kasololo",
+      "slug": "kasololo"
+    },
+    "code": {
+      "id": "TZ1907201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.94",
+      "lon": "33.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kijima",
+      "en": "Kijima",
+      "slug": "kijima"
+    },
+    "code": {
+      "id": "TZ1907111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.068",
+      "lon": "33.121"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Koromije",
+      "en": "Koromije",
+      "slug": "koromije"
+    },
+    "code": {
+      "id": "TZ1907061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.687",
+      "lon": "33.154"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubili",
+      "en": "Lubili",
+      "slug": "lubili"
+    },
+    "code": {
+      "id": "TZ1907161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.101",
+      "lon": "32.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mabuki",
+      "en": "Mabuki",
+      "slug": "mabuki"
+    },
+    "code": {
+      "id": "TZ1907241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.947",
+      "lon": "33.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mamaye",
+      "en": "Mamaye",
+      "slug": "mamaye"
+    },
+    "code": {
+      "id": "TZ1907261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.766",
+      "lon": "33.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907103",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masasi",
+      "en": "Masasi",
+      "slug": "masasi"
+    },
+    "code": {
+      "id": "TZ1907103",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.995",
+      "lon": "33.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbarika",
+      "en": "Mbarika",
+      "slug": "mbarika"
+    },
+    "code": {
+      "id": "TZ1907181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.88",
+      "lon": "32.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907093",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Misungwi",
+      "en": "Misungwi",
+      "slug": "misungwi"
+    },
+    "code": {
+      "id": "TZ1907093",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.851",
+      "lon": "33.09"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mondo",
+      "en": "Mondo",
+      "slug": "mondo"
+    },
+    "code": {
+      "id": "TZ1907251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.858",
+      "lon": "33.226"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwaniko",
+      "en": "Mwaniko",
+      "slug": "mwaniko"
+    },
+    "code": {
+      "id": "TZ1907081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.868",
+      "lon": "33.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nhundulu",
+      "en": "Nhundulu",
+      "slug": "nhundulu"
+    },
+    "code": {
+      "id": "TZ1907151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.225",
+      "lon": "32.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shilalo",
+      "en": "Shilalo",
+      "slug": "shilalo"
+    },
+    "code": {
+      "id": "TZ1907121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.139",
+      "lon": "33.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sumbugu",
+      "en": "Sumbugu",
+      "slug": "sumbugu"
+    },
+    "code": {
+      "id": "TZ1907191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.911",
+      "lon": "32.958"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ukiriguru",
+      "en": "Ukiriguru",
+      "slug": "ukiriguru"
+    },
+    "code": {
+      "id": "TZ1907041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.703",
+      "lon": "33.048"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1907033",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Usagara",
+      "en": "Usagara",
+      "slug": "usagara"
+    },
+    "code": {
+      "id": "TZ1907033",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1907",
+      "level": 2,
+      "name": {
+        "local": "Misungwi",
+        "en": "Misungwi",
+        "slug": "misungwi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ19",
+        "level": 1,
+        "name": {
+          "local": "Mwanza",
+          "en": "Mwanza",
+          "slug": "mwanza"
+        }
+      },
+      {
+        "id": "TZ1907",
+        "level": 2,
+        "name": {
+          "local": "Misungwi",
+          "en": "Misungwi",
+          "slug": "misungwi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.672",
+      "lon": "32.983"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

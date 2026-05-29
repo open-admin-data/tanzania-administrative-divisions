@@ -1,0 +1,434 @@
+[
+  {
+    "id": "TZ2206071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kitandililo",
+      "en": "Kitandililo",
+      "slug": "kitandililo"
+    },
+    "code": {
+      "id": "TZ2206071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2206",
+      "level": 2,
+      "name": {
+        "local": "Makambako Township Authority",
+        "en": "Makambako Township Authority",
+        "slug": "makambako-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2206",
+        "level": 2,
+        "name": {
+          "local": "Makambako Township Authority",
+          "en": "Makambako Township Authority",
+          "slug": "makambako-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.863",
+      "lon": "35.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2206043",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lyamkena",
+      "en": "Lyamkena",
+      "slug": "lyamkena"
+    },
+    "code": {
+      "id": "TZ2206043",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2206",
+      "level": 2,
+      "name": {
+        "local": "Makambako Township Authority",
+        "en": "Makambako Township Authority",
+        "slug": "makambako-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2206",
+        "level": 2,
+        "name": {
+          "local": "Makambako Township Authority",
+          "en": "Makambako Township Authority",
+          "slug": "makambako-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.903",
+      "lon": "34.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2206061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mahongole",
+      "en": "Mahongole",
+      "slug": "mahongole"
+    },
+    "code": {
+      "id": "TZ2206061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2206",
+      "level": 2,
+      "name": {
+        "local": "Makambako Township Authority",
+        "en": "Makambako Township Authority",
+        "slug": "makambako-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2206",
+        "level": 2,
+        "name": {
+          "local": "Makambako Township Authority",
+          "en": "Makambako Township Authority",
+          "slug": "makambako-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.939",
+      "lon": "35.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2206022",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mjimwema",
+      "en": "Mjimwema",
+      "slug": "mjimwema"
+    },
+    "code": {
+      "id": "TZ2206022",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2206",
+      "level": 2,
+      "name": {
+        "local": "Makambako Township Authority",
+        "en": "Makambako Township Authority",
+        "slug": "makambako-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2206",
+        "level": 2,
+        "name": {
+          "local": "Makambako Township Authority",
+          "en": "Makambako Township Authority",
+          "slug": "makambako-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.865",
+      "lon": "34.837"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2206031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mlowa",
+      "en": "Mlowa",
+      "slug": "mlowa"
+    },
+    "code": {
+      "id": "TZ2206031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2206",
+      "level": 2,
+      "name": {
+        "local": "Makambako Township Authority",
+        "en": "Makambako Township Authority",
+        "slug": "makambako-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2206",
+        "level": 2,
+        "name": {
+          "local": "Makambako Township Authority",
+          "en": "Makambako Township Authority",
+          "slug": "makambako-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.851",
+      "lon": "34.887"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2206052",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwembetogwa",
+      "en": "Mwembetogwa",
+      "slug": "mwembetogwa"
+    },
+    "code": {
+      "id": "TZ2206052",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2206",
+      "level": 2,
+      "name": {
+        "local": "Makambako Township Authority",
+        "en": "Makambako Township Authority",
+        "slug": "makambako-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2206",
+        "level": 2,
+        "name": {
+          "local": "Makambako Township Authority",
+          "en": "Makambako Township Authority",
+          "slug": "makambako-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.84",
+      "lon": "34.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2206013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ubena",
+      "en": "Ubena",
+      "slug": "ubena"
+    },
+    "code": {
+      "id": "TZ2206013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2206",
+      "level": 2,
+      "name": {
+        "local": "Makambako Township Authority",
+        "en": "Makambako Township Authority",
+        "slug": "makambako-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2206",
+        "level": 2,
+        "name": {
+          "local": "Makambako Township Authority",
+          "en": "Makambako Township Authority",
+          "slug": "makambako-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.83",
+      "lon": "34.844"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2206081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Utengule",
+      "en": "Utengule",
+      "slug": "utengule"
+    },
+    "code": {
+      "id": "TZ2206081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2206",
+      "level": 2,
+      "name": {
+        "local": "Makambako Township Authority",
+        "en": "Makambako Township Authority",
+        "slug": "makambako-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2206",
+        "level": 2,
+        "name": {
+          "local": "Makambako Township Authority",
+          "en": "Makambako Township Authority",
+          "slug": "makambako-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.959",
+      "lon": "34.763"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

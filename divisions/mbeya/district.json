@@ -1,0 +1,284 @@
+[
+  {
+    "id": "TZ1201",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chunya",
+      "en": "Chunya",
+      "slug": "chunya"
+    },
+    "code": {
+      "id": "TZ1201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ12",
+      "level": 1,
+      "name": {
+        "local": "Mbeya",
+        "en": "Mbeya",
+        "slug": "mbeya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.806",
+      "lon": "33.582"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1203",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kyela",
+      "en": "Kyela",
+      "slug": "kyela"
+    },
+    "code": {
+      "id": "TZ1203",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ12",
+      "level": 1,
+      "name": {
+        "local": "Mbeya",
+        "en": "Mbeya",
+        "slug": "mbeya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.544",
+      "lon": "33.879"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1207",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mbarali",
+      "en": "Mbarali",
+      "slug": "mbarali"
+    },
+    "code": {
+      "id": "TZ1207",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ12",
+      "level": 1,
+      "name": {
+        "local": "Mbeya",
+        "en": "Mbeya",
+        "slug": "mbeya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.278",
+      "lon": "34.259"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1202",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mbeya",
+      "en": "Mbeya",
+      "slug": "mbeya"
+    },
+    "code": {
+      "id": "TZ1202",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ12",
+      "level": 1,
+      "name": {
+        "local": "Mbeya",
+        "en": "Mbeya",
+        "slug": "mbeya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 25
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.971",
+      "lon": "33.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mbeya Urban",
+      "en": "Mbeya Urban",
+      "slug": "mbeya-urban"
+    },
+    "code": {
+      "id": "TZ1208",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ12",
+      "level": 1,
+      "name": {
+        "local": "Mbeya",
+        "en": "Mbeya",
+        "slug": "mbeya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 36
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.905",
+      "lon": "33.475"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1204",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rungwe",
+      "en": "Rungwe",
+      "slug": "rungwe"
+    },
+    "code": {
+      "id": "TZ1204",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ12",
+      "level": 1,
+      "name": {
+        "local": "Mbeya",
+        "en": "Mbeya",
+        "slug": "mbeya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 37
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.236",
+      "lon": "33.706"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

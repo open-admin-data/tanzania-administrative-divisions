@@ -1,0 +1,47 @@
+{
+  "id": "TZ0102",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mpwapwa",
+    "en": "Mpwapwa",
+    "slug": "mpwapwa"
+  },
+  "code": {
+    "id": "TZ0102",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ01",
+    "level": 1,
+    "name": {
+      "local": "Dodoma",
+      "en": "Dodoma",
+      "slug": "dodoma"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ01",
+      "level": 1,
+      "name": {
+        "local": "Dodoma",
+        "en": "Dodoma",
+        "slug": "dodoma"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 30
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-6.763",
+    "lon": "36.262"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,704 @@
+[
+  {
+    "id": "TZ0405061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bushiri",
+      "en": "Bushiri",
+      "slug": "bushiri"
+    },
+    "code": {
+      "id": "TZ0405061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0405",
+      "level": 2,
+      "name": {
+        "local": "Pangani",
+        "en": "Pangani",
+        "slug": "pangani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0405",
+        "level": 2,
+        "name": {
+          "local": "Pangani",
+          "en": "Pangani",
+          "slug": "pangani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.343",
+      "lon": "38.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0405031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bweni",
+      "en": "Bweni",
+      "slug": "bweni"
+    },
+    "code": {
+      "id": "TZ0405031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0405",
+      "level": 2,
+      "name": {
+        "local": "Pangani",
+        "en": "Pangani",
+        "slug": "pangani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0405",
+        "level": 2,
+        "name": {
+          "local": "Pangani",
+          "en": "Pangani",
+          "slug": "pangani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.452",
+      "lon": "38.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0405051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kimang'a",
+      "en": "Kimang'a",
+      "slug": "kimanga"
+    },
+    "code": {
+      "id": "TZ0405051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0405",
+      "level": 2,
+      "name": {
+        "local": "Pangani",
+        "en": "Pangani",
+        "slug": "pangani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0405",
+        "level": 2,
+        "name": {
+          "local": "Pangani",
+          "en": "Pangani",
+          "slug": "pangani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.376",
+      "lon": "39.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0405091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kipumbwi",
+      "en": "Kipumbwi",
+      "slug": "kipumbwi"
+    },
+    "code": {
+      "id": "TZ0405091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0405",
+      "level": 2,
+      "name": {
+        "local": "Pangani",
+        "en": "Pangani",
+        "slug": "pangani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0405",
+        "level": 2,
+        "name": {
+          "local": "Pangani",
+          "en": "Pangani",
+          "slug": "pangani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.638",
+      "lon": "38.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0405041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Madanga",
+      "en": "Madanga",
+      "slug": "madanga"
+    },
+    "code": {
+      "id": "TZ0405041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0405",
+      "level": 2,
+      "name": {
+        "local": "Pangani",
+        "en": "Pangani",
+        "slug": "pangani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0405",
+        "level": 2,
+        "name": {
+          "local": "Pangani",
+          "en": "Pangani",
+          "slug": "pangani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.363",
+      "lon": "38.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0405101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mikunguni",
+      "en": "Mikunguni",
+      "slug": "mikunguni"
+    },
+    "code": {
+      "id": "TZ0405101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0405",
+      "level": 2,
+      "name": {
+        "local": "Pangani",
+        "en": "Pangani",
+        "slug": "pangani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0405",
+        "level": 2,
+        "name": {
+          "local": "Pangani",
+          "en": "Pangani",
+          "slug": "pangani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.555",
+      "lon": "38.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0405131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkalamo",
+      "en": "Mkalamo",
+      "slug": "mkalamo"
+    },
+    "code": {
+      "id": "TZ0405131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0405",
+      "level": 2,
+      "name": {
+        "local": "Pangani",
+        "en": "Pangani",
+        "slug": "pangani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0405",
+        "level": 2,
+        "name": {
+          "local": "Pangani",
+          "en": "Pangani",
+          "slug": "pangani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.76",
+      "lon": "38.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0405121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkwaja",
+      "en": "Mkwaja",
+      "slug": "mkwaja"
+    },
+    "code": {
+      "id": "TZ0405121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0405",
+      "level": 2,
+      "name": {
+        "local": "Pangani",
+        "en": "Pangani",
+        "slug": "pangani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0405",
+        "level": 2,
+        "name": {
+          "local": "Pangani",
+          "en": "Pangani",
+          "slug": "pangani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.805",
+      "lon": "38.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0405071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwera",
+      "en": "Mwera",
+      "slug": "mwera"
+    },
+    "code": {
+      "id": "TZ0405071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0405",
+      "level": 2,
+      "name": {
+        "local": "Pangani",
+        "en": "Pangani",
+        "slug": "pangani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0405",
+        "level": 2,
+        "name": {
+          "local": "Pangani",
+          "en": "Pangani",
+          "slug": "pangani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.516",
+      "lon": "38.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0405022",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Pangani Magharibi",
+      "en": "Pangani Magharibi",
+      "slug": "pangani-magharibi"
+    },
+    "code": {
+      "id": "TZ0405022",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0405",
+      "level": 2,
+      "name": {
+        "local": "Pangani",
+        "en": "Pangani",
+        "slug": "pangani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0405",
+        "level": 2,
+        "name": {
+          "local": "Pangani",
+          "en": "Pangani",
+          "slug": "pangani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.414",
+      "lon": "38.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0405013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Pangani Mashariki",
+      "en": "Pangani Mashariki",
+      "slug": "pangani-mashariki"
+    },
+    "code": {
+      "id": "TZ0405013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0405",
+      "level": 2,
+      "name": {
+        "local": "Pangani",
+        "en": "Pangani",
+        "slug": "pangani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0405",
+        "level": 2,
+        "name": {
+          "local": "Pangani",
+          "en": "Pangani",
+          "slug": "pangani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.417",
+      "lon": "38.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0405081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tungamaa",
+      "en": "Tungamaa",
+      "slug": "tungamaa"
+    },
+    "code": {
+      "id": "TZ0405081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0405",
+      "level": 2,
+      "name": {
+        "local": "Pangani",
+        "en": "Pangani",
+        "slug": "pangani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0405",
+        "level": 2,
+        "name": {
+          "local": "Pangani",
+          "en": "Pangani",
+          "slug": "pangani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.496",
+      "lon": "38.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0405111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ubangaa",
+      "en": "Ubangaa",
+      "slug": "ubangaa"
+    },
+    "code": {
+      "id": "TZ0405111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0405",
+      "level": 2,
+      "name": {
+        "local": "Pangani",
+        "en": "Pangani",
+        "slug": "pangani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0405",
+        "level": 2,
+        "name": {
+          "local": "Pangani",
+          "en": "Pangani",
+          "slug": "pangani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.43",
+      "lon": "38.833"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "TZ2505",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chato",
+    "en": "Chato",
+    "slug": "chato"
+  },
+  "code": {
+    "id": "TZ2505",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ25",
+    "level": 1,
+    "name": {
+      "local": "Geita",
+      "en": "Geita",
+      "slug": "geita"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ25",
+      "level": 1,
+      "name": {
+        "local": "Geita",
+        "en": "Geita",
+        "slug": "geita"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 22
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-2.845",
+    "lon": "31.667"
+  },
+  "metadata": {},
+  "source": {}
+}

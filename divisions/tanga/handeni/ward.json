@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "TZ0406131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabuku",
+      "en": "Kabuku",
+      "slug": "kabuku"
+    },
+    "code": {
+      "id": "TZ0406131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0406",
+      "level": 2,
+      "name": {
+        "local": "Handeni",
+        "en": "Handeni",
+        "slug": "handeni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0406",
+        "level": 2,
+        "name": {
+          "local": "Handeni",
+          "en": "Handeni",
+          "slug": "handeni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.525",
+      "lon": "38.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0406191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabuku ndani",
+      "en": "Kabuku ndani",
+      "slug": "kabuku-ndani"
+    },
+    "code": {
+      "id": "TZ0406191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0406",
+      "level": 2,
+      "name": {
+        "local": "Handeni",
+        "en": "Handeni",
+        "slug": "handeni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0406",
+        "level": 2,
+        "name": {
+          "local": "Handeni",
+          "en": "Handeni",
+          "slug": "handeni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.579",
+      "lon": "38.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0406071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kang'ata",
+      "en": "Kang'ata",
+      "slug": "kangata"
+    },
+    "code": {
+      "id": "TZ0406071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0406",
+      "level": 2,
+      "name": {
+        "local": "Handeni",
+        "en": "Handeni",
+        "slug": "handeni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0406",
+        "level": 2,
+        "name": {
+          "local": "Handeni",
+          "en": "Handeni",
+          "slug": "handeni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.737",
+      "lon": "37.878"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0406121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiva",
+      "en": "Kiva",
+      "slug": "kiva"
+    },
+    "code": {
+      "id": "TZ0406121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0406",
+      "level": 2,
+      "name": {
+        "local": "Handeni",
+        "en": "Handeni",
+        "slug": "handeni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0406",
+        "level": 2,
+        "name": {
+          "local": "Handeni",
+          "en": "Handeni",
+          "slug": "handeni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.465",
+      "lon": "38.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0406171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Komkonga",
+      "en": "Komkonga",
+      "slug": "komkonga"
+    },
+    "code": {
+      "id": "TZ0406171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0406",
+      "level": 2,
+      "name": {
+        "local": "Handeni",
+        "en": "Handeni",
+        "slug": "handeni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0406",
+        "level": 2,
+        "name": {
+          "local": "Handeni",
+          "en": "Handeni",
+          "slug": "handeni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.587",
+      "lon": "38.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0406091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwachaga",
+      "en": "Kwachaga",
+      "slug": "kwachaga"
+    },
+    "code": {
+      "id": "TZ0406091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0406",
+      "level": 2,
+      "name": {
+        "local": "Handeni",
+        "en": "Handeni",
+        "slug": "handeni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0406",
+        "level": 2,
+        "name": {
+          "local": "Handeni",
+          "en": "Handeni",
+          "slug": "handeni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.643",
+      "lon": "38.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0406061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwaluguru",
+      "en": "Kwaluguru",
+      "slug": "kwaluguru"
+    },
+    "code": {
+      "id": "TZ0406061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0406",
+      "level": 2,
+      "name": {
+        "local": "Handeni",
+        "en": "Handeni",
+        "slug": "handeni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0406",
+        "level": 2,
+        "name": {
+          "local": "Handeni",
+          "en": "Handeni",
+          "slug": "handeni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.576",
+      "lon": "38.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0406141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwamatuku",
+      "en": "Kwamatuku",
+      "slug": "kwamatuku"
+    },
+    "code": {
+      "id": "TZ0406141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0406",
+      "level": 2,
+      "name": {
+        "local": "Handeni",
+        "en": "Handeni",
+        "slug": "handeni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0406",
+        "level": 2,
+        "name": {
+          "local": "Handeni",
+          "en": "Handeni",
+          "slug": "handeni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.313",
+      "lon": "38.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0406201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwamgwe",
+      "en": "Kwamgwe",
+      "slug": "kwamgwe"
+    },
+    "code": {
+      "id": "TZ0406201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0406",
+      "level": 2,
+      "name": {
+        "local": "Handeni",
+        "en": "Handeni",
+        "slug": "handeni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0406",
+        "level": 2,
+        "name": {
+          "local": "Handeni",
+          "en": "Handeni",
+          "slug": "handeni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.397",
+      "lon": "38.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0406081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwamkonje",
+      "en": "Kwamkonje",
+      "slug": "kwamkonje"
+    },
+    "code": {
+      "id": "TZ0406081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0406",
+      "level": 2,
+      "name": {
+        "local": "Handeni",
+        "en": "Handeni",
+        "slug": "handeni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0406",
+        "level": 2,
+        "name": {
+          "local": "Handeni",
+          "en": "Handeni",
+          "slug": "handeni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.551",
+      "lon": "38.229"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0406041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwamsisi",
+      "en": "Kwamsisi",
+      "slug": "kwamsisi"
+    },
+    "code": {
+      "id": "TZ0406041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0406",
+      "level": 2,
+      "name": {
+        "local": "Handeni",
+        "en": "Handeni",
+        "slug": "handeni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0406",
+        "level": 2,
+        "name": {
+          "local": "Handeni",
+          "en": "Handeni",
+          "slug": "handeni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.886",
+      "lon": "38.556"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0406051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwasunga",
+      "en": "Kwasunga",
+      "slug": "kwasunga"
+    },
+    "code": {
+      "id": "TZ0406051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0406",
+      "level": 2,
+      "name": {
+        "local": "Handeni",
+        "en": "Handeni",
+        "slug": "handeni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0406",
+        "level": 2,
+        "name": {
+          "local": "Handeni",
+          "en": "Handeni",
+          "slug": "handeni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.926",
+      "lon": "38.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0406151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwedizinga",
+      "en": "Kwedizinga",
+      "slug": "kwedizinga"
+    },
+    "code": {
+      "id": "TZ0406151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0406",
+      "level": 2,
+      "name": {
+        "local": "Handeni",
+        "en": "Handeni",
+        "slug": "handeni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0406",
+        "level": 2,
+        "name": {
+          "local": "Handeni",
+          "en": "Handeni",
+          "slug": "handeni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.433",
+      "lon": "38.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0406031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mazingara",
+      "en": "Mazingara",
+      "slug": "mazingara"
+    },
+    "code": {
+      "id": "TZ0406031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0406",
+      "level": 2,
+      "name": {
+        "local": "Handeni",
+        "en": "Handeni",
+        "slug": "handeni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0406",
+        "level": 2,
+        "name": {
+          "local": "Handeni",
+          "en": "Handeni",
+          "slug": "handeni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.758",
+      "lon": "38.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0406161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mgambo",
+      "en": "Mgambo",
+      "slug": "mgambo"
+    },
+    "code": {
+      "id": "TZ0406161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0406",
+      "level": 2,
+      "name": {
+        "local": "Handeni",
+        "en": "Handeni",
+        "slug": "handeni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0406",
+        "level": 2,
+        "name": {
+          "local": "Handeni",
+          "en": "Handeni",
+          "slug": "handeni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.59",
+      "lon": "38.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0406111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Misima",
+      "en": "Misima",
+      "slug": "misima"
+    },
+    "code": {
+      "id": "TZ0406111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0406",
+      "level": 2,
+      "name": {
+        "local": "Handeni",
+        "en": "Handeni",
+        "slug": "handeni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0406",
+        "level": 2,
+        "name": {
+          "local": "Handeni",
+          "en": "Handeni",
+          "slug": "handeni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.184",
+      "lon": "38.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0406181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkata",
+      "en": "Mkata",
+      "slug": "mkata"
+    },
+    "code": {
+      "id": "TZ0406181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0406",
+      "level": 2,
+      "name": {
+        "local": "Handeni",
+        "en": "Handeni",
+        "slug": "handeni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0406",
+        "level": 2,
+        "name": {
+          "local": "Handeni",
+          "en": "Handeni",
+          "slug": "handeni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.787",
+      "lon": "38.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0406021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndolwa",
+      "en": "Ndolwa",
+      "slug": "ndolwa"
+    },
+    "code": {
+      "id": "TZ0406021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0406",
+      "level": 2,
+      "name": {
+        "local": "Handeni",
+        "en": "Handeni",
+        "slug": "handeni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0406",
+        "level": 2,
+        "name": {
+          "local": "Handeni",
+          "en": "Handeni",
+          "slug": "handeni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.53",
+      "lon": "38.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0406011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Segera",
+      "en": "Segera",
+      "slug": "segera"
+    },
+    "code": {
+      "id": "TZ0406011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0406",
+      "level": 2,
+      "name": {
+        "local": "Handeni",
+        "en": "Handeni",
+        "slug": "handeni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0406",
+        "level": 2,
+        "name": {
+          "local": "Handeni",
+          "en": "Handeni",
+          "slug": "handeni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.292",
+      "lon": "38.511"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0406101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sindeni",
+      "en": "Sindeni",
+      "slug": "sindeni"
+    },
+    "code": {
+      "id": "TZ0406101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0406",
+      "level": 2,
+      "name": {
+        "local": "Handeni",
+        "en": "Handeni",
+        "slug": "handeni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0406",
+        "level": 2,
+        "name": {
+          "local": "Handeni",
+          "en": "Handeni",
+          "slug": "handeni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.338",
+      "lon": "38.275"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

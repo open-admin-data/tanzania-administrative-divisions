@@ -1,0 +1,406 @@
+# Iringa — Tanzania Administrative Divisions
+
+> 5 districts, 93 wards
+> Code: TZ11
+> Coordinates: -7.964, 35.519
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Iringa
+
+Code: TZ1101, Coordinates: -7.564, 35.197
+Wards: 25
+
+#### Idodi
+
+Code: TZ1101131, Coordinates: -7.388, 34.738
+
+#### Ifunda
+
+Code: TZ1101083, Coordinates: -8.136, 35.466
+
+#### Ilolo Mpya
+
+Code: TZ1101161, Coordinates: -7.482, 35.547
+
+#### Itunundu
+
+Code: TZ1101151, Coordinates: -7.196, 35.59
+
+#### Izazi
+
+Code: TZ1101191, Coordinates: -7.239, 35.736
+
+#### Kalenga
+
+Code: TZ1101013, Coordinates: -7.834, 35.602
+
+#### Kihorogota
+
+Code: TZ1101181, Coordinates: -7.48, 35.856
+
+#### Kiwere
+
+Code: TZ1101021, Coordinates: -7.627, 35.614
+
+#### Luhota
+
+Code: TZ1101221, Coordinates: -7.854, 35.732
+
+#### Lumuli
+
+Code: TZ1101091, Coordinates: -8.064, 35.379
+
+#### Lyamgungwe
+
+Code: TZ1101231, Coordinates: -7.978, 35.645
+
+#### Maboga
+
+Code: TZ1101101, Coordinates: -7.949, 35.309
+
+#### Maguliwa
+
+Code: TZ1101061, Coordinates: -7.958, 35.737
+
+#### Mahuninga
+
+Code: TZ1101121, Coordinates: -7.941, 34.975
+
+#### Malenga Makali
+
+Code: TZ1101201, Coordinates: -7.278, 36.041
+
+#### Mgama
+
+Code: TZ1101071, Coordinates: -8.067, 35.561
+
+#### Migoli
+
+Code: TZ1101253, Coordinates: -7.152, 35.829
+
+#### Mlenge
+
+Code: TZ1101241, Coordinates: -7.213, 35.347
+
+#### Mlowa
+
+Code: TZ1101141, Coordinates: -7.648, 35.368
+
+#### Mseke
+
+Code: TZ1101053, Coordinates: -7.905, 35.558
+
+#### Nduli
+
+Code: TZ1101171, Coordinates: -7.586, 35.798
+
+#### Nyang&#39;oro
+
+Code: TZ1101211, Coordinates: -7.431, 35.729
+
+#### Nzihi
+
+Code: TZ1101031, Coordinates: -7.719, 35.511
+
+#### Ulanda
+
+Code: TZ1101041, Coordinates: -7.799, 35.513
+
+#### Wasa
+
+Code: TZ1101111, Coordinates: -8.119, 35.15
+
+### Iringa Urban
+
+Code: TZ1103, Coordinates: -7.748, 35.702
+Wards: 16
+
+#### Gangilonga
+
+Code: TZ1103032, Coordinates: -7.772, 35.704
+
+#### Ilala
+
+Code: TZ1103122, Coordinates: -7.77, 35.689
+
+#### Isakalilo
+
+Code: TZ1103152, Coordinates: -7.764, 35.629
+
+#### Kihesa
+
+Code: TZ1103012, Coordinates: -7.746, 35.719
+
+#### Kitanzini
+
+Code: TZ1103042, Coordinates: -7.786, 35.695
+
+#### Kitwiru
+
+Code: TZ1103142, Coordinates: -7.82, 35.678
+
+#### Kwakilosa
+
+Code: TZ1103102, Coordinates: -7.778, 35.683
+
+#### Makorongoni
+
+Code: TZ1103112, Coordinates: -7.777, 35.69
+
+#### Mivinjeni
+
+Code: TZ1103072, Coordinates: -7.781, 35.69
+
+#### Mkwawa
+
+Code: TZ1103132, Coordinates: -7.742, 35.657
+
+#### Mlandege
+
+Code: TZ1103082, Coordinates: -7.789, 35.682
+
+#### Mshindo
+
+Code: TZ1103062, Coordinates: -7.786, 35.689
+
+#### Mtwivila
+
+Code: TZ1103022, Coordinates: -7.731, 35.686
+
+#### Mwangata
+
+Code: TZ1103092, Coordinates: -7.768, 35.661
+
+#### Nduli
+
+Code: TZ1103162, Coordinates: -7.701, 35.727
+
+#### Ruaha
+
+Code: TZ1103052, Coordinates: -7.767, 35.758
+
+### Kilolo
+
+Code: TZ1104, Coordinates: -7.785, 36.216
+Wards: 22
+
+#### Boma la Ng&#39;ombe
+
+Code: TZ1104111, Coordinates: -8.222, 35.854
+
+#### Dabaga
+
+Code: TZ1104081, Coordinates: -8.071, 35.943
+
+#### Ibumu
+
+Code: TZ1104201, Coordinates: -7.403, 36.065
+
+#### Idete
+
+Code: TZ1104121, Coordinates: -8.163, 36.014
+
+#### Ihimbo
+
+Code: TZ1104161, Coordinates: -7.943, 35.86
+
+#### Ilula
+
+Code: TZ1104033, Coordinates: -7.671, 36.103
+
+#### Image
+
+Code: TZ1104011, Coordinates: -7.583, 36.103
+
+#### Irole
+
+Code: TZ1104021, Coordinates: -7.735, 35.919
+
+#### Kimala
+
+Code: TZ1104221, Coordinates: -8.193, 36.187
+
+#### Lugalo
+
+Code: TZ1104171, Coordinates: -7.721, 35.955
+
+#### Mahenge
+
+Code: TZ1104061, Coordinates: -7.44, 36.305
+
+#### Masisiwe
+
+Code: TZ1104131, Coordinates: -8.309, 35.944
+
+#### Mlafu
+
+Code: TZ1104191, Coordinates: -7.784, 36.11
+
+#### Mtitu
+
+Code: TZ1104071, Coordinates: -7.993, 35.833
+
+#### Ng&#39;ang&#39;ange
+
+Code: TZ1104151, Coordinates: -8.179, 35.926
+
+#### Ng&#39;uruhe
+
+Code: TZ1104141, Coordinates: -8.135, 35.797
+
+#### Nyalumbu
+
+Code: TZ1104183, Coordinates: -7.669, 36.017
+
+#### Ruaha Mbuyuni
+
+Code: TZ1104211, Coordinates: -7.511, 36.584
+
+#### Udekwa
+
+Code: TZ1104051, Coordinates: -7.843, 36.497
+
+#### Uhambingeto
+
+Code: TZ1104041, Coordinates: -7.575, 35.98
+
+#### Ukumbi
+
+Code: TZ1104091, Coordinates: -8.095, 35.677
+
+#### Ukwega
+
+Code: TZ1104101, Coordinates: -7.936, 36.146
+
+### Mafinga Township Authority
+
+Code: TZ1105, Coordinates: -8.362, 35.273
+Wards: 3
+
+#### Boma
+
+Code: TZ1105022, Coordinates: -8.283, 35.291
+
+#### Kinyanambo
+
+Code: TZ1105032, Coordinates: -8.263, 35.318
+
+#### Sao Hill
+
+Code: TZ1105012, Coordinates: -8.384, 35.256
+
+### Mufindi
+
+Code: TZ1102, Coordinates: -8.57, 35.333
+Wards: 27
+
+#### Bumilayinga
+
+Code: TZ1102161, Coordinates: -8.393, 35.081
+
+#### Idunda
+
+Code: TZ1102091, Coordinates: -8.639, 34.805
+
+#### Ifwagi
+
+Code: TZ1102201, Coordinates: -8.405, 35.397
+
+#### Igombavanu
+
+Code: TZ1102151, Coordinates: -8.238, 35.113
+
+#### Igowole
+
+Code: TZ1102053, Coordinates: -8.567, 35.112
+
+#### Ihalimba
+
+Code: TZ1102221, Coordinates: -8.304, 35.559
+
+#### Ihanu
+
+Code: TZ1102261, Coordinates: -8.555, 35.627
+
+#### Ihowanza
+
+Code: TZ1102121, Coordinates: -8.508, 34.767
+
+#### Ikweha
+
+Code: TZ1102131, Coordinates: -8.322, 34.903
+
+#### Isalavanu
+
+Code: TZ1102181, Coordinates: -8.207, 35.257
+
+#### Itandula
+
+Code: TZ1102071, Coordinates: -8.737, 34.946
+
+#### Kasanga
+
+Code: TZ1102041, Coordinates: -8.668, 35.111
+
+#### Kibengu
+
+Code: TZ1102231, Coordinates: -8.304, 35.772
+
+#### Kiyowela
+
+Code: TZ1102011, Coordinates: -8.869, 35.226
+
+#### Luhanga
+
+Code: TZ1102271, Coordinates: -8.593, 35.481
+
+#### Makungu
+
+Code: TZ1102023, Coordinates: -8.718, 35.339
+
+#### Malangali
+
+Code: TZ1102103, Coordinates: -8.555, 34.862
+
+#### Mapanda
+
+Code: TZ1102241, Coordinates: -8.502, 35.77
+
+#### Mbalamaziwa
+
+Code: TZ1102081, Coordinates: -8.588, 34.961
+
+#### Mdabulo
+
+Code: TZ1102211, Coordinates: -8.475, 35.532
+
+#### Mninga
+
+Code: TZ1102031, Coordinates: -8.604, 35.236
+
+#### Mpanga
+
+Code: TZ1102251, Coordinates: -8.691, 35.676
+
+#### Mtambula
+
+Code: TZ1102061, Coordinates: -8.707, 35.011
+
+#### Mtwango
+
+Code: TZ1102173, Coordinates: -8.57, 35.331
+
+#### Nyololo
+
+Code: TZ1102113, Coordinates: -8.463, 34.952
+
+#### Rungemba
+
+Code: TZ1102191, Coordinates: -8.231, 35.414
+
+#### Sadani
+
+Code: TZ1102141, Coordinates: -8.192, 34.951
+

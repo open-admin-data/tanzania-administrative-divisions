@@ -1,0 +1,237 @@
+[
+  {
+    "id": "TZ2605",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ileje",
+      "en": "Ileje",
+      "slug": "ileje"
+    },
+    "code": {
+      "id": "TZ2605",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ26",
+      "level": 1,
+      "name": {
+        "local": "Songwe",
+        "en": "Songwe",
+        "slug": "songwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 18
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.39",
+      "lon": "33.282"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2606",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mbozi",
+      "en": "Mbozi",
+      "slug": "mbozi"
+    },
+    "code": {
+      "id": "TZ2606",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ26",
+      "level": 1,
+      "name": {
+        "local": "Songwe",
+        "en": "Songwe",
+        "slug": "songwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 18
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.972",
+      "lon": "32.884"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2609",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Momba",
+      "en": "Momba",
+      "slug": "momba"
+    },
+    "code": {
+      "id": "TZ2609",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ26",
+      "level": 1,
+      "name": {
+        "local": "Songwe",
+        "en": "Songwe",
+        "slug": "songwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.789",
+      "lon": "32.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2601",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Songwe",
+      "en": "Songwe",
+      "slug": "songwe"
+    },
+    "code": {
+      "id": "TZ2601",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ26",
+      "level": 1,
+      "name": {
+        "local": "Songwe",
+        "en": "Songwe",
+        "slug": "songwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.825",
+      "lon": "32.637"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2610",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tunduma",
+      "en": "Tunduma",
+      "slug": "tunduma"
+    },
+    "code": {
+      "id": "TZ2610",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ26",
+      "level": 1,
+      "name": {
+        "local": "Songwe",
+        "en": "Songwe",
+        "slug": "songwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ26",
+        "level": 1,
+        "name": {
+          "local": "Songwe",
+          "en": "Songwe",
+          "slug": "songwe"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.303",
+      "lon": "32.802"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

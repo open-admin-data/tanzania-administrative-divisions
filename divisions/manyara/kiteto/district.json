@@ -1,0 +1,47 @@
+{
+  "id": "TZ2105",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kiteto",
+    "en": "Kiteto",
+    "slug": "kiteto"
+  },
+  "code": {
+    "id": "TZ2105",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ21",
+    "level": 1,
+    "name": {
+      "local": "Manyara",
+      "en": "Manyara",
+      "slug": "manyara"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ21",
+      "level": 1,
+      "name": {
+        "local": "Manyara",
+        "en": "Manyara",
+        "slug": "manyara"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 19
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.194",
+    "lon": "36.817"
+  },
+  "metadata": {},
+  "source": {}
+}

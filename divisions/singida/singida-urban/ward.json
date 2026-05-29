@@ -1,0 +1,866 @@
+[
+  {
+    "id": "TZ1304102",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ipembe",
+      "en": "Ipembe",
+      "slug": "ipembe"
+    },
+    "code": {
+      "id": "TZ1304102",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1304",
+      "level": 2,
+      "name": {
+        "local": "Singida Urban",
+        "en": "Singida Urban",
+        "slug": "singida-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1304",
+        "level": 2,
+        "name": {
+          "local": "Singida Urban",
+          "en": "Singida Urban",
+          "slug": "singida-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.823",
+      "lon": "34.747"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1304092",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kindai",
+      "en": "Kindai",
+      "slug": "kindai"
+    },
+    "code": {
+      "id": "TZ1304092",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1304",
+      "level": 2,
+      "name": {
+        "local": "Singida Urban",
+        "en": "Singida Urban",
+        "slug": "singida-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1304",
+        "level": 2,
+        "name": {
+          "local": "Singida Urban",
+          "en": "Singida Urban",
+          "slug": "singida-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.85",
+      "lon": "34.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1304042",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Majengo",
+      "en": "Majengo",
+      "slug": "majengo"
+    },
+    "code": {
+      "id": "TZ1304042",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1304",
+      "level": 2,
+      "name": {
+        "local": "Singida Urban",
+        "en": "Singida Urban",
+        "slug": "singida-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1304",
+        "level": 2,
+        "name": {
+          "local": "Singida Urban",
+          "en": "Singida Urban",
+          "slug": "singida-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.829",
+      "lon": "34.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1304131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mandewa",
+      "en": "Mandewa",
+      "slug": "mandewa"
+    },
+    "code": {
+      "id": "TZ1304131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1304",
+      "level": 2,
+      "name": {
+        "local": "Singida Urban",
+        "en": "Singida Urban",
+        "slug": "singida-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1304",
+        "level": 2,
+        "name": {
+          "local": "Singida Urban",
+          "en": "Singida Urban",
+          "slug": "singida-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.799",
+      "lon": "34.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1304142",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Minga",
+      "en": "Minga",
+      "slug": "minga"
+    },
+    "code": {
+      "id": "TZ1304142",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1304",
+      "level": 2,
+      "name": {
+        "local": "Singida Urban",
+        "en": "Singida Urban",
+        "slug": "singida-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1304",
+        "level": 2,
+        "name": {
+          "local": "Singida Urban",
+          "en": "Singida Urban",
+          "slug": "singida-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.816",
+      "lon": "34.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1304152",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Misuna",
+      "en": "Misuna",
+      "slug": "misuna"
+    },
+    "code": {
+      "id": "TZ1304152",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1304",
+      "level": 2,
+      "name": {
+        "local": "Singida Urban",
+        "en": "Singida Urban",
+        "slug": "singida-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1304",
+        "level": 2,
+        "name": {
+          "local": "Singida Urban",
+          "en": "Singida Urban",
+          "slug": "singida-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.849",
+      "lon": "34.771"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1304032",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mitunduru",
+      "en": "Mitunduru",
+      "slug": "mitunduru"
+    },
+    "code": {
+      "id": "TZ1304032",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1304",
+      "level": 2,
+      "name": {
+        "local": "Singida Urban",
+        "en": "Singida Urban",
+        "slug": "singida-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1304",
+        "level": 2,
+        "name": {
+          "local": "Singida Urban",
+          "en": "Singida Urban",
+          "slug": "singida-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.794",
+      "lon": "34.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1304081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtamaa",
+      "en": "Mtamaa",
+      "slug": "mtamaa"
+    },
+    "code": {
+      "id": "TZ1304081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1304",
+      "level": 2,
+      "name": {
+        "local": "Singida Urban",
+        "en": "Singida Urban",
+        "slug": "singida-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1304",
+        "level": 2,
+        "name": {
+          "local": "Singida Urban",
+          "en": "Singida Urban",
+          "slug": "singida-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.928",
+      "lon": "34.627"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1304011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtipa",
+      "en": "Mtipa",
+      "slug": "mtipa"
+    },
+    "code": {
+      "id": "TZ1304011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1304",
+      "level": 2,
+      "name": {
+        "local": "Singida Urban",
+        "en": "Singida Urban",
+        "slug": "singida-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1304",
+        "level": 2,
+        "name": {
+          "local": "Singida Urban",
+          "en": "Singida Urban",
+          "slug": "singida-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.718",
+      "lon": "34.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1304022",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mughanga",
+      "en": "Mughanga",
+      "slug": "mughanga"
+    },
+    "code": {
+      "id": "TZ1304022",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1304",
+      "level": 2,
+      "name": {
+        "local": "Singida Urban",
+        "en": "Singida Urban",
+        "slug": "singida-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1304",
+        "level": 2,
+        "name": {
+          "local": "Singida Urban",
+          "en": "Singida Urban",
+          "slug": "singida-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.818",
+      "lon": "34.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1304061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mungu maji",
+      "en": "Mungu maji",
+      "slug": "mungu-maji"
+    },
+    "code": {
+      "id": "TZ1304061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1304",
+      "level": 2,
+      "name": {
+        "local": "Singida Urban",
+        "en": "Singida Urban",
+        "slug": "singida-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1304",
+        "level": 2,
+        "name": {
+          "local": "Singida Urban",
+          "en": "Singida Urban",
+          "slug": "singida-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.856",
+      "lon": "34.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1304121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwankoko",
+      "en": "Mwankoko",
+      "slug": "mwankoko"
+    },
+    "code": {
+      "id": "TZ1304121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1304",
+      "level": 2,
+      "name": {
+        "local": "Singida Urban",
+        "en": "Singida Urban",
+        "slug": "singida-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1304",
+        "level": 2,
+        "name": {
+          "local": "Singida Urban",
+          "en": "Singida Urban",
+          "slug": "singida-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.88",
+      "lon": "34.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1304161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uhamaka",
+      "en": "Uhamaka",
+      "slug": "uhamaka"
+    },
+    "code": {
+      "id": "TZ1304161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1304",
+      "level": 2,
+      "name": {
+        "local": "Singida Urban",
+        "en": "Singida Urban",
+        "slug": "singida-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1304",
+        "level": 2,
+        "name": {
+          "local": "Singida Urban",
+          "en": "Singida Urban",
+          "slug": "singida-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.764",
+      "lon": "34.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1304051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Umyambwa",
+      "en": "Umyambwa",
+      "slug": "umyambwa"
+    },
+    "code": {
+      "id": "TZ1304051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1304",
+      "level": 2,
+      "name": {
+        "local": "Singida Urban",
+        "en": "Singida Urban",
+        "slug": "singida-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1304",
+        "level": 2,
+        "name": {
+          "local": "Singida Urban",
+          "en": "Singida Urban",
+          "slug": "singida-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.814",
+      "lon": "34.828"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1304071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Unyamikumbi",
+      "en": "Unyamikumbi",
+      "slug": "unyamikumbi"
+    },
+    "code": {
+      "id": "TZ1304071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1304",
+      "level": 2,
+      "name": {
+        "local": "Singida Urban",
+        "en": "Singida Urban",
+        "slug": "singida-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1304",
+        "level": 2,
+        "name": {
+          "local": "Singida Urban",
+          "en": "Singida Urban",
+          "slug": "singida-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.891",
+      "lon": "34.796"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1304112",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Utemini",
+      "en": "Utemini",
+      "slug": "utemini"
+    },
+    "code": {
+      "id": "TZ1304112",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1304",
+      "level": 2,
+      "name": {
+        "local": "Singida Urban",
+        "en": "Singida Urban",
+        "slug": "singida-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1304",
+        "level": 2,
+        "name": {
+          "local": "Singida Urban",
+          "en": "Singida Urban",
+          "slug": "singida-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.81",
+      "lon": "34.737"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

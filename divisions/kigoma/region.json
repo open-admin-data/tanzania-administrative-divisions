@@ -1,0 +1,30 @@
+{
+  "id": "TZ16",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Kigoma",
+    "en": "Kigoma",
+    "slug": "kigoma"
+  },
+  "code": {
+    "id": "TZ16",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 8,
+    "ward": 111
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-4.699",
+    "lon": "30.541"
+  },
+  "metadata": {},
+  "source": {}
+}

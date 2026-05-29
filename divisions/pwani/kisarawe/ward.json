@@ -1,0 +1,812 @@
+[
+  {
+    "id": "TZ0603091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Cholesamvula",
+      "en": "Cholesamvula",
+      "slug": "cholesamvula"
+    },
+    "code": {
+      "id": "TZ0603091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0603",
+      "level": 2,
+      "name": {
+        "local": "Kisarawe",
+        "en": "Kisarawe",
+        "slug": "kisarawe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0603",
+        "level": 2,
+        "name": {
+          "local": "Kisarawe",
+          "en": "Kisarawe",
+          "slug": "kisarawe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.245",
+      "lon": "38.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0603041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibuta",
+      "en": "Kibuta",
+      "slug": "kibuta"
+    },
+    "code": {
+      "id": "TZ0603041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0603",
+      "level": 2,
+      "name": {
+        "local": "Kisarawe",
+        "en": "Kisarawe",
+        "slug": "kisarawe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0603",
+        "level": 2,
+        "name": {
+          "local": "Kisarawe",
+          "en": "Kisarawe",
+          "slug": "kisarawe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.111",
+      "lon": "38.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0603153",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiluvya",
+      "en": "Kiluvya",
+      "slug": "kiluvya"
+    },
+    "code": {
+      "id": "TZ0603153",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0603",
+      "level": 2,
+      "name": {
+        "local": "Kisarawe",
+        "en": "Kisarawe",
+        "slug": "kisarawe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0603",
+        "level": 2,
+        "name": {
+          "local": "Kisarawe",
+          "en": "Kisarawe",
+          "slug": "kisarawe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.83",
+      "lon": "39.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0603013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisarawe",
+      "en": "Kisarawe",
+      "slug": "kisarawe"
+    },
+    "code": {
+      "id": "TZ0603013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0603",
+      "level": 2,
+      "name": {
+        "local": "Kisarawe",
+        "en": "Kisarawe",
+        "slug": "kisarawe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0603",
+        "level": 2,
+        "name": {
+          "local": "Kisarawe",
+          "en": "Kisarawe",
+          "slug": "kisarawe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.923",
+      "lon": "38.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0603121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kurui",
+      "en": "Kurui",
+      "slug": "kurui"
+    },
+    "code": {
+      "id": "TZ0603121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0603",
+      "level": 2,
+      "name": {
+        "local": "Kisarawe",
+        "en": "Kisarawe",
+        "slug": "kisarawe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0603",
+        "level": 2,
+        "name": {
+          "local": "Kisarawe",
+          "en": "Kisarawe",
+          "slug": "kisarawe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.048",
+      "lon": "38.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0603111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mafizi",
+      "en": "Mafizi",
+      "slug": "mafizi"
+    },
+    "code": {
+      "id": "TZ0603111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0603",
+      "level": 2,
+      "name": {
+        "local": "Kisarawe",
+        "en": "Kisarawe",
+        "slug": "kisarawe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0603",
+        "level": 2,
+        "name": {
+          "local": "Kisarawe",
+          "en": "Kisarawe",
+          "slug": "kisarawe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.1",
+      "lon": "38.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0603063",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maneromango",
+      "en": "Maneromango",
+      "slug": "maneromango"
+    },
+    "code": {
+      "id": "TZ0603063",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0603",
+      "level": 2,
+      "name": {
+        "local": "Kisarawe",
+        "en": "Kisarawe",
+        "slug": "kisarawe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0603",
+        "level": 2,
+        "name": {
+          "local": "Kisarawe",
+          "en": "Kisarawe",
+          "slug": "kisarawe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.216",
+      "lon": "38.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0603081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Marui",
+      "en": "Marui",
+      "slug": "marui"
+    },
+    "code": {
+      "id": "TZ0603081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0603",
+      "level": 2,
+      "name": {
+        "local": "Kisarawe",
+        "en": "Kisarawe",
+        "slug": "kisarawe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0603",
+        "level": 2,
+        "name": {
+          "local": "Kisarawe",
+          "en": "Kisarawe",
+          "slug": "kisarawe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.45",
+      "lon": "38.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0603051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Marumbo",
+      "en": "Marumbo",
+      "slug": "marumbo"
+    },
+    "code": {
+      "id": "TZ0603051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0603",
+      "level": 2,
+      "name": {
+        "local": "Kisarawe",
+        "en": "Kisarawe",
+        "slug": "kisarawe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0603",
+        "level": 2,
+        "name": {
+          "local": "Kisarawe",
+          "en": "Kisarawe",
+          "slug": "kisarawe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.111",
+      "lon": "38.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0603031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masaki",
+      "en": "Masaki",
+      "slug": "masaki"
+    },
+    "code": {
+      "id": "TZ0603031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0603",
+      "level": 2,
+      "name": {
+        "local": "Kisarawe",
+        "en": "Kisarawe",
+        "slug": "kisarawe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0603",
+        "level": 2,
+        "name": {
+          "local": "Kisarawe",
+          "en": "Kisarawe",
+          "slug": "kisarawe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.028",
+      "lon": "38.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0603073",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msanga",
+      "en": "Msanga",
+      "slug": "msanga"
+    },
+    "code": {
+      "id": "TZ0603073",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0603",
+      "level": 2,
+      "name": {
+        "local": "Kisarawe",
+        "en": "Kisarawe",
+        "slug": "kisarawe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0603",
+        "level": 2,
+        "name": {
+          "local": "Kisarawe",
+          "en": "Kisarawe",
+          "slug": "kisarawe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.285",
+      "lon": "38.771"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0603021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msimbu",
+      "en": "Msimbu",
+      "slug": "msimbu"
+    },
+    "code": {
+      "id": "TZ0603021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0603",
+      "level": 2,
+      "name": {
+        "local": "Kisarawe",
+        "en": "Kisarawe",
+        "slug": "kisarawe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0603",
+        "level": 2,
+        "name": {
+          "local": "Kisarawe",
+          "en": "Kisarawe",
+          "slug": "kisarawe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.076",
+      "lon": "39.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0603131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mzenga",
+      "en": "Mzenga",
+      "slug": "mzenga"
+    },
+    "code": {
+      "id": "TZ0603131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0603",
+      "level": 2,
+      "name": {
+        "local": "Kisarawe",
+        "en": "Kisarawe",
+        "slug": "kisarawe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0603",
+        "level": 2,
+        "name": {
+          "local": "Kisarawe",
+          "en": "Kisarawe",
+          "slug": "kisarawe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.953",
+      "lon": "38.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0603141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Vihingo",
+      "en": "Vihingo",
+      "slug": "vihingo"
+    },
+    "code": {
+      "id": "TZ0603141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0603",
+      "level": 2,
+      "name": {
+        "local": "Kisarawe",
+        "en": "Kisarawe",
+        "slug": "kisarawe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0603",
+        "level": 2,
+        "name": {
+          "local": "Kisarawe",
+          "en": "Kisarawe",
+          "slug": "kisarawe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.888",
+      "lon": "38.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0603101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Vikumbulu",
+      "en": "Vikumbulu",
+      "slug": "vikumbulu"
+    },
+    "code": {
+      "id": "TZ0603101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0603",
+      "level": 2,
+      "name": {
+        "local": "Kisarawe",
+        "en": "Kisarawe",
+        "slug": "kisarawe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0603",
+        "level": 2,
+        "name": {
+          "local": "Kisarawe",
+          "en": "Kisarawe",
+          "slug": "kisarawe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.441",
+      "lon": "38.491"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

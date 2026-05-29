@@ -1,0 +1,596 @@
+[
+  {
+    "id": "TZ2204111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Idamba",
+      "en": "Idamba",
+      "slug": "idamba"
+    },
+    "code": {
+      "id": "TZ2204111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2204",
+      "level": 2,
+      "name": {
+        "local": "Njombe",
+        "en": "Njombe",
+        "slug": "njombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2204",
+        "level": 2,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.48",
+      "lon": "35.265"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2204021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igongolo",
+      "en": "Igongolo",
+      "slug": "igongolo"
+    },
+    "code": {
+      "id": "TZ2204021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2204",
+      "level": 2,
+      "name": {
+        "local": "Njombe",
+        "en": "Njombe",
+        "slug": "njombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2204",
+        "level": 2,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.977",
+      "lon": "34.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2204091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikondo",
+      "en": "Ikondo",
+      "slug": "ikondo"
+    },
+    "code": {
+      "id": "TZ2204091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2204",
+      "level": 2,
+      "name": {
+        "local": "Njombe",
+        "en": "Njombe",
+        "slug": "njombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2204",
+        "level": 2,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.1",
+      "lon": "35.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2204051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikuna",
+      "en": "Ikuna",
+      "slug": "ikuna"
+    },
+    "code": {
+      "id": "TZ2204051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2204",
+      "level": 2,
+      "name": {
+        "local": "Njombe",
+        "en": "Njombe",
+        "slug": "njombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2204",
+        "level": 2,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.188",
+      "lon": "34.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2204031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kichiwa",
+      "en": "Kichiwa",
+      "slug": "kichiwa"
+    },
+    "code": {
+      "id": "TZ2204031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2204",
+      "level": 2,
+      "name": {
+        "local": "Njombe",
+        "en": "Njombe",
+        "slug": "njombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2204",
+        "level": 2,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.09",
+      "lon": "34.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2204061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kidegembye",
+      "en": "Kidegembye",
+      "slug": "kidegembye"
+    },
+    "code": {
+      "id": "TZ2204061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2204",
+      "level": 2,
+      "name": {
+        "local": "Njombe",
+        "en": "Njombe",
+        "slug": "njombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2204",
+        "level": 2,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.27",
+      "lon": "35.045"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2204083",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lupembe",
+      "en": "Lupembe",
+      "slug": "lupembe"
+    },
+    "code": {
+      "id": "TZ2204083",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2204",
+      "level": 2,
+      "name": {
+        "local": "Njombe",
+        "en": "Njombe",
+        "slug": "njombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2204",
+        "level": 2,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.253",
+      "lon": "35.275"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2204073",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matembwe",
+      "en": "Matembwe",
+      "slug": "matembwe"
+    },
+    "code": {
+      "id": "TZ2204073",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2204",
+      "level": 2,
+      "name": {
+        "local": "Njombe",
+        "en": "Njombe",
+        "slug": "njombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2204",
+        "level": 2,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.273",
+      "lon": "35.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2204101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mfriga",
+      "en": "Mfriga",
+      "slug": "mfriga"
+    },
+    "code": {
+      "id": "TZ2204101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2204",
+      "level": 2,
+      "name": {
+        "local": "Njombe",
+        "en": "Njombe",
+        "slug": "njombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2204",
+        "level": 2,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.35",
+      "lon": "35.409"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2204013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtwango",
+      "en": "Mtwango",
+      "slug": "mtwango"
+    },
+    "code": {
+      "id": "TZ2204013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2204",
+      "level": 2,
+      "name": {
+        "local": "Njombe",
+        "en": "Njombe",
+        "slug": "njombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2204",
+        "level": 2,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.023",
+      "lon": "34.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2204041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ninga",
+      "en": "Ninga",
+      "slug": "ninga"
+    },
+    "code": {
+      "id": "TZ2204041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2204",
+      "level": 2,
+      "name": {
+        "local": "Njombe",
+        "en": "Njombe",
+        "slug": "njombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2204",
+        "level": 2,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.096",
+      "lon": "35.05"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

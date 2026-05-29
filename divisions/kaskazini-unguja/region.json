@@ -1,0 +1,30 @@
+{
+  "id": "TZ51",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Kaskazini Unguja",
+    "en": "Kaskazini Unguja",
+    "slug": "kaskazini-unguja"
+  },
+  "code": {
+    "id": "TZ51",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 2,
+    "ward": 65
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.881",
+    "lon": "39.291"
+  },
+  "metadata": {},
+  "source": {}
+}

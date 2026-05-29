@@ -1,0 +1,434 @@
+[
+  {
+    "id": "TZ0409072",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilole",
+      "en": "Kilole",
+      "slug": "kilole"
+    },
+    "code": {
+      "id": "TZ0409072",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0409",
+      "level": 2,
+      "name": {
+        "local": "Korogwe Township Authority",
+        "en": "Korogwe Township Authority",
+        "slug": "korogwe-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0409",
+        "level": 2,
+        "name": {
+          "local": "Korogwe Township Authority",
+          "en": "Korogwe Township Authority",
+          "slug": "korogwe-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.184",
+      "lon": "38.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0409041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwamndolwa",
+      "en": "Kwamndolwa",
+      "slug": "kwamndolwa"
+    },
+    "code": {
+      "id": "TZ0409041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0409",
+      "level": 2,
+      "name": {
+        "local": "Korogwe Township Authority",
+        "en": "Korogwe Township Authority",
+        "slug": "korogwe-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0409",
+        "level": 2,
+        "name": {
+          "local": "Korogwe Township Authority",
+          "en": "Korogwe Township Authority",
+          "slug": "korogwe-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.087",
+      "lon": "38.512"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0409081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwamsisi",
+      "en": "Kwamsisi",
+      "slug": "kwamsisi"
+    },
+    "code": {
+      "id": "TZ0409081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0409",
+      "level": 2,
+      "name": {
+        "local": "Korogwe Township Authority",
+        "en": "Korogwe Township Authority",
+        "slug": "korogwe-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0409",
+        "level": 2,
+        "name": {
+          "local": "Korogwe Township Authority",
+          "en": "Korogwe Township Authority",
+          "slug": "korogwe-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.213",
+      "lon": "38.508"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0409032",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magunga",
+      "en": "Magunga",
+      "slug": "magunga"
+    },
+    "code": {
+      "id": "TZ0409032",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0409",
+      "level": 2,
+      "name": {
+        "local": "Korogwe Township Authority",
+        "en": "Korogwe Township Authority",
+        "slug": "korogwe-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0409",
+        "level": 2,
+        "name": {
+          "local": "Korogwe Township Authority",
+          "en": "Korogwe Township Authority",
+          "slug": "korogwe-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.129",
+      "lon": "38.464"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0409062",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Manundu",
+      "en": "Manundu",
+      "slug": "manundu"
+    },
+    "code": {
+      "id": "TZ0409062",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0409",
+      "level": 2,
+      "name": {
+        "local": "Korogwe Township Authority",
+        "en": "Korogwe Township Authority",
+        "slug": "korogwe-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0409",
+        "level": 2,
+        "name": {
+          "local": "Korogwe Township Authority",
+          "en": "Korogwe Township Authority",
+          "slug": "korogwe-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.154",
+      "lon": "38.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0409022",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtonga",
+      "en": "Mtonga",
+      "slug": "mtonga"
+    },
+    "code": {
+      "id": "TZ0409022",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0409",
+      "level": 2,
+      "name": {
+        "local": "Korogwe Township Authority",
+        "en": "Korogwe Township Authority",
+        "slug": "korogwe-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0409",
+        "level": 2,
+        "name": {
+          "local": "Korogwe Township Authority",
+          "en": "Korogwe Township Authority",
+          "slug": "korogwe-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.138",
+      "lon": "38.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0409013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngombezi",
+      "en": "Ngombezi",
+      "slug": "ngombezi"
+    },
+    "code": {
+      "id": "TZ0409013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0409",
+      "level": 2,
+      "name": {
+        "local": "Korogwe Township Authority",
+        "en": "Korogwe Township Authority",
+        "slug": "korogwe-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0409",
+        "level": 2,
+        "name": {
+          "local": "Korogwe Township Authority",
+          "en": "Korogwe Township Authority",
+          "slug": "korogwe-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.174",
+      "lon": "38.413"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0409052",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Old Korogwe",
+      "en": "Old Korogwe",
+      "slug": "old-korogwe"
+    },
+    "code": {
+      "id": "TZ0409052",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0409",
+      "level": 2,
+      "name": {
+        "local": "Korogwe Township Authority",
+        "en": "Korogwe Township Authority",
+        "slug": "korogwe-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0409",
+        "level": 2,
+        "name": {
+          "local": "Korogwe Township Authority",
+          "en": "Korogwe Township Authority",
+          "slug": "korogwe-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.145",
+      "lon": "38.495"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

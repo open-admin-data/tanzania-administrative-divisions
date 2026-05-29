@@ -1,0 +1,660 @@
+# Mara — Tanzania Administrative Divisions
+
+> 7 districts, 154 wards
+> Code: TZ20
+> Coordinates: -1.762, 34.234
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Bunda
+
+Code: TZ2004, Coordinates: -2.036, 33.763
+Wards: 28
+
+#### Balili
+
+Code: TZ2004243, Coordinates: -2.056, 33.878
+
+#### Bunda Mjini
+
+Code: TZ2004093, Coordinates: -2.014, 33.878
+
+#### Bunda Stoo
+
+Code: TZ2004253, Coordinates: -2.056, 33.835
+
+#### Butimba
+
+Code: TZ2004111, Coordinates: -2.124, 33.636
+
+#### Chitengule
+
+Code: TZ2004221, Coordinates: -2.105, 33.423
+
+#### Guta
+
+Code: TZ2004101, Coordinates: -2.044, 33.716
+
+#### Hunyari
+
+Code: TZ2004051, Coordinates: -2.114, 34.144
+
+#### Igundu
+
+Code: TZ2004161, Coordinates: -2.057, 33.343
+
+#### Iramba
+
+Code: TZ2004171, Coordinates: -2.008, 33.419
+
+#### Kabasa
+
+Code: TZ2004201, Coordinates: -1.948, 33.829
+
+#### Kasuguti
+
+Code: TZ2004231, Coordinates: -2.107, 33.608
+
+#### Ketare
+
+Code: TZ2004281, Coordinates: -1.872, 34.067
+
+#### Kibara
+
+Code: TZ2004133, Coordinates: -2.174, 33.445
+
+#### Kisorya
+
+Code: TZ2004151, Coordinates: -2.113, 33.23
+
+#### Kunzugu
+
+Code: TZ2004081, Coordinates: -2.115, 33.904
+
+#### Mcharo
+
+Code: TZ2004061, Coordinates: -2.085, 33.998
+
+#### Mihingo
+
+Code: TZ2004031, Coordinates: -1.841, 34.235
+
+#### Mugeta
+
+Code: TZ2004041, Coordinates: -1.948, 34.223
+
+#### Namhula
+
+Code: TZ2004181, Coordinates: -2.055, 33.498
+
+#### Nampindi
+
+Code: TZ2004211, Coordinates: -2.072, 33.256
+
+#### Nansimo
+
+Code: TZ2004141, Coordinates: -2.174, 33.332
+
+#### Neruma
+
+Code: TZ2004121, Coordinates: -2.125, 33.506
+
+#### Nyamang&#39;uta
+
+Code: TZ2004271, Coordinates: -1.958, 34.008
+
+#### Nyamuswa
+
+Code: TZ2004013, Coordinates: -1.894, 34.034
+
+#### Nyasura
+
+Code: TZ2004263, Coordinates: -1.988, 33.862
+
+#### Salama
+
+Code: TZ2004021, Coordinates: -1.868, 34.125
+
+#### Sazira
+
+Code: TZ2004071, Coordinates: -1.987, 33.906
+
+#### Wariku
+
+Code: TZ2004191, Coordinates: -1.93, 33.787
+
+### Butiam
+
+Code: TZ2007, Coordinates: -1.67, 33.96
+Wards: 20
+
+#### Bisumwa
+
+Code: TZ2007171, Coordinates: -1.593, 33.812
+
+#### Buhemba
+
+Code: TZ2007051, Coordinates: -1.735, 34.084
+
+#### Bukabwa
+
+Code: TZ2007181, Coordinates: -1.58, 33.964
+
+#### Buruma
+
+Code: TZ2007121, Coordinates: -1.676, 33.838
+
+#### Busegwe
+
+Code: TZ2007201, Coordinates: -1.705, 33.927
+
+#### Buswahili
+
+Code: TZ2007021, Coordinates: -1.591, 34.21
+
+#### Butiama
+
+Code: TZ2007083, Coordinates: -1.786, 33.965
+
+#### Butuguri
+
+Code: TZ2007191, Coordinates: -1.665, 33.938
+
+#### Bwiregi
+
+Code: TZ2007011, Coordinates: -1.592, 34.067
+
+#### Etaro
+
+Code: TZ2007141, Coordinates: -1.456, 33.683
+
+#### Kukirango
+
+Code: TZ2007113, Coordinates: -1.758, 33.83
+
+#### Kyanyari
+
+Code: TZ2007101, Coordinates: -1.851, 33.833
+
+#### Masaba
+
+Code: TZ2007091, Coordinates: -1.884, 33.939
+
+#### Mirwa
+
+Code: TZ2007061, Coordinates: -1.773, 34.115
+
+#### Muriaza
+
+Code: TZ2007071, Coordinates: -1.706, 34.033
+
+#### Nyakatende
+
+Code: TZ2007131, Coordinates: -1.613, 33.698
+
+#### Nyamimange
+
+Code: TZ2007031, Coordinates: -1.646, 34.123
+
+#### Nyankanga
+
+Code: TZ2007161, Coordinates: -1.567, 33.892
+
+#### Nyegina
+
+Code: TZ2007151, Coordinates: -1.547, 33.735
+
+#### Sirorisimba
+
+Code: TZ2007041, Coordinates: -1.733, 34.184
+
+### Musoma
+
+Code: TZ2003, Coordinates: -1.825, 33.532
+Wards: 14
+
+#### Bugwema
+
+Code: TZ2003071, Coordinates: -1.958, 33.594
+
+#### Bukima
+
+Code: TZ2003051, Coordinates: -1.844, 33.422
+
+#### Bukumi
+
+Code: TZ2003011, Coordinates: -1.916, 33.334
+
+#### Bulinga
+
+Code: TZ2003041, Coordinates: -1.82, 33.383
+
+#### Busambara
+
+Code: TZ2003131, Coordinates: -1.743, 33.657
+
+#### Bwasi
+
+Code: TZ2003031, Coordinates: -1.844, 33.357
+
+#### Kiriba
+
+Code: TZ2003121, Coordinates: -1.674, 33.596
+
+#### Makojo
+
+Code: TZ2003021, Coordinates: -1.885, 33.368
+
+#### Mugango
+
+Code: TZ2003143, Coordinates: -1.69, 33.702
+
+#### Murangi
+
+Code: TZ2003061, Coordinates: -1.879, 33.512
+
+#### Nyambono
+
+Code: TZ2003091, Coordinates: -1.893, 33.69
+
+#### Nyamrandirira
+
+Code: TZ2003081, Coordinates: -1.82, 33.571
+
+#### Suguti
+
+Code: TZ2003101, Coordinates: -1.828, 33.687
+
+#### Tegeruka
+
+Code: TZ2003111, Coordinates: -1.776, 33.732
+
+### Musoma Urban
+
+Code: TZ2005, Coordinates: -1.521, 33.796
+Wards: 13
+
+#### Buhare
+
+Code: TZ2005122, Coordinates: -1.526, 33.771
+
+#### Bweri
+
+Code: TZ2005062, Coordinates: -1.535, 33.829
+
+#### Iringo
+
+Code: TZ2005032, Coordinates: -1.496, 33.814
+
+#### Kamunyonge
+
+Code: TZ2005092, Coordinates: -1.5, 33.799
+
+#### Kigera
+
+Code: TZ2005082, Coordinates: -1.541, 33.795
+
+#### Kitaji
+
+Code: TZ2005042, Coordinates: -1.5, 33.807
+
+#### Makoko
+
+Code: TZ2005132, Coordinates: -1.502, 33.76
+
+#### Mukendo
+
+Code: TZ2005012, Coordinates: -1.484, 33.804
+
+#### Mwigobero
+
+Code: TZ2005022, Coordinates: -1.494, 33.81
+
+#### Mwisenge
+
+Code: TZ2005112, Coordinates: -1.5, 33.789
+
+#### Nyakato
+
+Code: TZ2005072, Coordinates: -1.516, 33.811
+
+#### Nyamatare
+
+Code: TZ2005102, Coordinates: -1.51, 33.795
+
+#### Nyasho
+
+Code: TZ2005052, Coordinates: -1.507, 33.802
+
+### Rorya
+
+Code: TZ2006, Coordinates: -1.299, 34.07
+Wards: 21
+
+#### Bukura
+
+Code: TZ2006081, Coordinates: -1.116, 34.103
+
+#### Bukwe
+
+Code: TZ2006151, Coordinates: -1.352, 34.263
+
+#### Goribe
+
+Code: TZ2006121, Coordinates: -1.168, 34.25
+
+#### Ikoma
+
+Code: TZ2006131, Coordinates: -1.177, 34.318
+
+#### Kigunga
+
+Code: TZ2006011, Coordinates: -1.292, 34.083
+
+#### Kirogo
+
+Code: TZ2006021, Coordinates: -1.329, 34
+
+#### Kisumwa
+
+Code: TZ2006181, Coordinates: -1.484, 34.089
+
+#### Kitembe
+
+Code: TZ2006101, Coordinates: -1.192, 34.179
+
+#### Komuge
+
+Code: TZ2006191, Coordinates: -1.454, 33.941
+
+#### Koryo
+
+Code: TZ2006143, Coordinates: -1.313, 34.209
+
+#### Kyang&#39;ombe
+
+Code: TZ2006211, Coordinates: -1.373, 33.889
+
+#### Mirare
+
+Code: TZ2006111, Coordinates: -1.262, 34.18
+
+#### Mkoma
+
+Code: TZ2006063, Coordinates: -1.184, 34.069
+
+#### Nyahongo
+
+Code: TZ2006051, Coordinates: -1.216, 34.016
+
+#### Nyamagaro
+
+Code: TZ2006041, Coordinates: -1.244, 33.908
+
+#### Nyamtinga
+
+Code: TZ2006031, Coordinates: -1.244, 33.968
+
+#### Nyamunga
+
+Code: TZ2006201, Coordinates: -1.431, 33.829
+
+#### Nyathorogo
+
+Code: TZ2006161, Coordinates: -1.377, 34.123
+
+#### Rabour
+
+Code: TZ2006171, Coordinates: -1.438, 34.027
+
+#### Roche
+
+Code: TZ2006091, Coordinates: -1.107, 34.174
+
+#### Tai
+
+Code: TZ2006071, Coordinates: -1.129, 34.042
+
+### Serengeti
+
+Code: TZ2002, Coordinates: -1.957, 34.741
+Wards: 28
+
+#### Busawe
+
+Code: TZ2002021, Coordinates: -1.565, 34.412
+
+#### Geitasamo
+
+Code: TZ2002261, Coordinates: -1.788, 34.667
+
+#### Ikoma
+
+Code: TZ2002101, Coordinates: -2.209, 34.741
+
+#### Issenye
+
+Code: TZ2002123, Coordinates: -2.077, 34.312
+
+#### Kebanchabancha
+
+Code: TZ2002041, Coordinates: -1.698, 34.536
+
+#### Kenyamonta
+
+Code: TZ2002011, Coordinates: -1.601, 34.309
+
+#### Kisaka
+
+Code: TZ2002031, Coordinates: -1.552, 34.471
+
+#### Kisangura
+
+Code: TZ2002081, Coordinates: -1.828, 34.757
+
+#### Kyambahi
+
+Code: TZ2002171, Coordinates: -1.945, 34.591
+
+#### Machochwe
+
+Code: TZ2002071, Coordinates: -1.57, 34.826
+
+#### Magange
+
+Code: TZ2002201, Coordinates: -1.738, 34.323
+
+#### Majimoto
+
+Code: TZ2002191, Coordinates: -1.569, 34.351
+
+#### Manchira
+
+Code: TZ2002161, Coordinates: -1.937, 34.713
+
+#### Mbalibali
+
+Code: TZ2002241, Coordinates: -1.687, 34.948
+
+#### Morotonga
+
+Code: TZ2002273, Coordinates: -1.864, 34.677
+
+#### Mosongo
+
+Code: TZ2002221, Coordinates: -1.88, 34.47
+
+#### Mugumu
+
+Code: TZ2002092, Coordinates: -1.832, 34.658
+
+#### Natta
+
+Code: TZ2002111, Coordinates: -2.086, 34.502
+
+#### Nyamatare
+
+Code: TZ2002181, Coordinates: -1.797, 34.463
+
+#### Nyambureti
+
+Code: TZ2002141, Coordinates: -1.823, 34.345
+
+#### Nyamoko
+
+Code: TZ2002151, Coordinates: -1.807, 34.574
+
+#### Nyansurura
+
+Code: TZ2002211, Coordinates: -1.629, 34.603
+
+#### Rigicha
+
+Code: TZ2002131, Coordinates: -1.924, 34.357
+
+#### Ring&#39;wani
+
+Code: TZ2002051, Coordinates: -1.7, 34.456
+
+#### Rung&#39;abure
+
+Code: TZ2002061, Coordinates: -1.716, 34.608
+
+#### Sedeco
+
+Code: TZ2002231, Coordinates: -1.923, 34.983
+
+#### Stendi Kuu
+
+Code: TZ2002252, Coordinates: -1.837, 34.686
+
+#### Uwanja wa Ndege
+
+Code: TZ2002281, Coordinates: -1.865, 34.62
+
+### Tarime
+
+Code: TZ2001, Coordinates: -1.396, 34.474
+Wards: 30
+
+#### Binagi
+
+Code: TZ2001141, Coordinates: -1.34, 34.46
+
+#### Bomani
+
+Code: TZ2001162, Coordinates: -1.348, 34.37
+
+#### Bumera
+
+Code: TZ2001201, Coordinates: -1.282, 34.299
+
+#### Genyange
+
+Code: TZ2001281, Coordinates: -1.334, 34.591
+
+#### Gorong&#39;a
+
+Code: TZ2001101, Coordinates: -1.456, 34.679
+
+#### Itiryo
+
+Code: TZ2001301, Coordinates: -1.389, 34.684
+
+#### Kemambo
+
+Code: TZ2001121, Coordinates: -1.511, 34.571
+
+#### Kentare
+
+Code: TZ2001251, Coordinates: -1.355, 34.432
+
+#### Kibasuka
+
+Code: TZ2001131, Coordinates: -1.441, 34.467
+
+#### Kiore
+
+Code: TZ2001221, Coordinates: -1.436, 34.333
+
+#### Komaswa
+
+Code: TZ2001211, Coordinates: -1.436, 34.208
+
+#### Manga
+
+Code: TZ2001191, Coordinates: -1.428, 34.285
+
+#### Matongo
+
+Code: TZ2001183, Coordinates: -1.475, 34.473
+
+#### Mbogi
+
+Code: TZ2001271, Coordinates: -1.304, 34.548
+
+#### Muriba
+
+Code: TZ2001081, Coordinates: -1.385, 34.64
+
+#### Mwema
+
+Code: TZ2001021, Coordinates: -1.236, 34.401
+
+#### Nyakonga
+
+Code: TZ2001051, Coordinates: -1.355, 34.544
+
+#### Nyamaranga
+
+Code: TZ2001261, Coordinates: -1.27, 34.457
+
+#### Nyamisangura
+
+Code: TZ2001242, Coordinates: -1.331, 34.369
+
+#### Nyamwaga
+
+Code: TZ2001071, Coordinates: -1.382, 34.599
+
+#### Nyandoto
+
+Code: TZ2001171, Coordinates: -1.324, 34.342
+
+#### Nyansicha
+
+Code: TZ2001291, Coordinates: -1.355, 34.644
+
+#### Nyanungu
+
+Code: TZ2001091, Coordinates: -1.409, 34.741
+
+#### Nyarero
+
+Code: TZ2001061, Coordinates: -1.359, 34.52
+
+#### Nyarokoba
+
+Code: TZ2001111, Coordinates: -1.501, 34.63
+
+#### Pemba
+
+Code: TZ2001041, Coordinates: -1.295, 34.507
+
+#### Sabasaba
+
+Code: TZ2001232, Coordinates: -1.336, 34.385
+
+#### Sirari
+
+Code: TZ2001033, Coordinates: -1.248, 34.473
+
+#### Susuni
+
+Code: TZ2001011, Coordinates: -1.234, 34.345
+
+#### Turwa
+
+Code: TZ2001153, Coordinates: -1.344, 34.404
+

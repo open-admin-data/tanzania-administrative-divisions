@@ -1,0 +1,8 @@
+id,name.local,name.en,name.slug,code.id,children_count.ward,geo.lat,geo.lon
+TZ2004,Bunda,Bunda,bunda,TZ2004,28,-2.036,33.763
+TZ2007,Butiam,Butiam,butiam,TZ2007,20,-1.67,33.96
+TZ2003,Musoma,Musoma,musoma,TZ2003,14,-1.825,33.532
+TZ2005,Musoma Urban,Musoma Urban,musoma-urban,TZ2005,13,-1.521,33.796
+TZ2006,Rorya,Rorya,rorya,TZ2006,21,-1.299,34.07
+TZ2002,Serengeti,Serengeti,serengeti,TZ2002,28,-1.957,34.741
+TZ2001,Tarime,Tarime,tarime,TZ2001,30,-1.396,34.474

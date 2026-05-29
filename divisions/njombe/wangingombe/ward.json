@@ -1,0 +1,920 @@
+[
+  {
+    "id": "TZ2202091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igima",
+      "en": "Igima",
+      "slug": "igima"
+    },
+    "code": {
+      "id": "TZ2202091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2202",
+      "level": 2,
+      "name": {
+        "local": "Wanging'ombe",
+        "en": "Wanging'ombe",
+        "slug": "wangingombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2202",
+        "level": 2,
+        "name": {
+          "local": "Wanging'ombe",
+          "en": "Wanging'ombe",
+          "slug": "wangingombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.197",
+      "lon": "34.735"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2202141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igosi",
+      "en": "Igosi",
+      "slug": "igosi"
+    },
+    "code": {
+      "id": "TZ2202141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2202",
+      "level": 2,
+      "name": {
+        "local": "Wanging'ombe",
+        "en": "Wanging'ombe",
+        "slug": "wangingombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2202",
+        "level": 2,
+        "name": {
+          "local": "Wanging'ombe",
+          "en": "Wanging'ombe",
+          "slug": "wangingombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.285",
+      "lon": "34.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2202071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igwachanya",
+      "en": "Igwachanya",
+      "slug": "igwachanya"
+    },
+    "code": {
+      "id": "TZ2202071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2202",
+      "level": 2,
+      "name": {
+        "local": "Wanging'ombe",
+        "en": "Wanging'ombe",
+        "slug": "wangingombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2202",
+        "level": 2,
+        "name": {
+          "local": "Wanging'ombe",
+          "en": "Wanging'ombe",
+          "slug": "wangingombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.038",
+      "lon": "34.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2202043",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilembula",
+      "en": "Ilembula",
+      "slug": "ilembula"
+    },
+    "code": {
+      "id": "TZ2202043",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2202",
+      "level": 2,
+      "name": {
+        "local": "Wanging'ombe",
+        "en": "Wanging'ombe",
+        "slug": "wangingombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2202",
+        "level": 2,
+        "name": {
+          "local": "Wanging'ombe",
+          "en": "Wanging'ombe",
+          "slug": "wangingombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.918",
+      "lon": "34.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2202101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Imalinyi",
+      "en": "Imalinyi",
+      "slug": "imalinyi"
+    },
+    "code": {
+      "id": "TZ2202101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2202",
+      "level": 2,
+      "name": {
+        "local": "Wanging'ombe",
+        "en": "Wanging'ombe",
+        "slug": "wangingombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2202",
+        "level": 2,
+        "name": {
+          "local": "Wanging'ombe",
+          "en": "Wanging'ombe",
+          "slug": "wangingombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.186",
+      "lon": "34.609"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2202161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kidugala",
+      "en": "Kidugala",
+      "slug": "kidugala"
+    },
+    "code": {
+      "id": "TZ2202161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2202",
+      "level": 2,
+      "name": {
+        "local": "Wanging'ombe",
+        "en": "Wanging'ombe",
+        "slug": "wangingombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2202",
+        "level": 2,
+        "name": {
+          "local": "Wanging'ombe",
+          "en": "Wanging'ombe",
+          "slug": "wangingombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.144",
+      "lon": "34.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2202021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kijombe",
+      "en": "Kijombe",
+      "slug": "kijombe"
+    },
+    "code": {
+      "id": "TZ2202021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2202",
+      "level": 2,
+      "name": {
+        "local": "Wanging'ombe",
+        "en": "Wanging'ombe",
+        "slug": "wangingombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2202",
+        "level": 2,
+        "name": {
+          "local": "Wanging'ombe",
+          "en": "Wanging'ombe",
+          "slug": "wangingombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.744",
+      "lon": "34.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2202131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kipengere",
+      "en": "Kipengere",
+      "slug": "kipengere"
+    },
+    "code": {
+      "id": "TZ2202131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2202",
+      "level": 2,
+      "name": {
+        "local": "Wanging'ombe",
+        "en": "Wanging'ombe",
+        "slug": "wangingombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2202",
+        "level": 2,
+        "name": {
+          "local": "Wanging'ombe",
+          "en": "Wanging'ombe",
+          "slug": "wangingombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.321",
+      "lon": "34.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2202171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luduga",
+      "en": "Luduga",
+      "slug": "luduga"
+    },
+    "code": {
+      "id": "TZ2202171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2202",
+      "level": 2,
+      "name": {
+        "local": "Wanging'ombe",
+        "en": "Wanging'ombe",
+        "slug": "wangingombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2202",
+        "level": 2,
+        "name": {
+          "local": "Wanging'ombe",
+          "en": "Wanging'ombe",
+          "slug": "wangingombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.97",
+      "lon": "34.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2202121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makoga",
+      "en": "Makoga",
+      "slug": "makoga"
+    },
+    "code": {
+      "id": "TZ2202121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2202",
+      "level": 2,
+      "name": {
+        "local": "Wanging'ombe",
+        "en": "Wanging'ombe",
+        "slug": "wangingombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2202",
+        "level": 2,
+        "name": {
+          "local": "Wanging'ombe",
+          "en": "Wanging'ombe",
+          "slug": "wangingombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.327",
+      "lon": "34.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2202081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mdandu",
+      "en": "Mdandu",
+      "slug": "mdandu"
+    },
+    "code": {
+      "id": "TZ2202081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2202",
+      "level": 2,
+      "name": {
+        "local": "Wanging'ombe",
+        "en": "Wanging'ombe",
+        "slug": "wangingombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2202",
+        "level": 2,
+        "name": {
+          "local": "Wanging'ombe",
+          "en": "Wanging'ombe",
+          "slug": "wangingombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.107",
+      "lon": "34.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2202011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Saja",
+      "en": "Saja",
+      "slug": "saja"
+    },
+    "code": {
+      "id": "TZ2202011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2202",
+      "level": 2,
+      "name": {
+        "local": "Wanging'ombe",
+        "en": "Wanging'ombe",
+        "slug": "wangingombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2202",
+        "level": 2,
+        "name": {
+          "local": "Wanging'ombe",
+          "en": "Wanging'ombe",
+          "slug": "wangingombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.741",
+      "lon": "34.772"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2202051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uhambule",
+      "en": "Uhambule",
+      "slug": "uhambule"
+    },
+    "code": {
+      "id": "TZ2202051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2202",
+      "level": 2,
+      "name": {
+        "local": "Wanging'ombe",
+        "en": "Wanging'ombe",
+        "slug": "wangingombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2202",
+        "level": 2,
+        "name": {
+          "local": "Wanging'ombe",
+          "en": "Wanging'ombe",
+          "slug": "wangingombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.889",
+      "lon": "34.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2202111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ulembwe",
+      "en": "Ulembwe",
+      "slug": "ulembwe"
+    },
+    "code": {
+      "id": "TZ2202111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2202",
+      "level": 2,
+      "name": {
+        "local": "Wanging'ombe",
+        "en": "Wanging'ombe",
+        "slug": "wangingombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2202",
+        "level": 2,
+        "name": {
+          "local": "Wanging'ombe",
+          "en": "Wanging'ombe",
+          "slug": "wangingombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.328",
+      "lon": "34.628"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2202061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Usuka",
+      "en": "Usuka",
+      "slug": "usuka"
+    },
+    "code": {
+      "id": "TZ2202061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2202",
+      "level": 2,
+      "name": {
+        "local": "Wanging'ombe",
+        "en": "Wanging'ombe",
+        "slug": "wangingombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2202",
+        "level": 2,
+        "name": {
+          "local": "Wanging'ombe",
+          "en": "Wanging'ombe",
+          "slug": "wangingombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.978",
+      "lon": "34.651"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2202151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Wangama",
+      "en": "Wangama",
+      "slug": "wangama"
+    },
+    "code": {
+      "id": "TZ2202151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2202",
+      "level": 2,
+      "name": {
+        "local": "Wanging'ombe",
+        "en": "Wanging'ombe",
+        "slug": "wangingombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2202",
+        "level": 2,
+        "name": {
+          "local": "Wanging'ombe",
+          "en": "Wanging'ombe",
+          "slug": "wangingombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.193",
+      "lon": "34.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2202033",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Wanging'ombe",
+      "en": "Wanging'ombe",
+      "slug": "wangingombe"
+    },
+    "code": {
+      "id": "TZ2202033",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2202",
+      "level": 2,
+      "name": {
+        "local": "Wanging'ombe",
+        "en": "Wanging'ombe",
+        "slug": "wangingombe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ22",
+        "level": 1,
+        "name": {
+          "local": "Njombe",
+          "en": "Njombe",
+          "slug": "njombe"
+        }
+      },
+      {
+        "id": "TZ2202",
+        "level": 2,
+        "name": {
+          "local": "Wanging'ombe",
+          "en": "Wanging'ombe",
+          "slug": "wangingombe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.844",
+      "lon": "34.686"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

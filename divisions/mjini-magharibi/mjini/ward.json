@@ -1,0 +1,2432 @@
+[
+  {
+    "id": "TZ5302152",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Amani",
+      "en": "Amani",
+      "slug": "amani"
+    },
+    "code": {
+      "id": "TZ5302152",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.163",
+      "lon": "39.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302122",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chumbuni",
+      "en": "Chumbuni",
+      "slug": "chumbuni"
+    },
+    "code": {
+      "id": "TZ5302122",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.152",
+      "lon": "39.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302082",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gulioni",
+      "en": "Gulioni",
+      "slug": "gulioni"
+    },
+    "code": {
+      "id": "TZ5302082",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.158",
+      "lon": "39.203"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302352",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Jang'ombe",
+      "en": "Jang'ombe",
+      "slug": "jangombe"
+    },
+    "code": {
+      "id": "TZ5302352",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.174",
+      "lon": "39.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302402",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Karakana",
+      "en": "Karakana",
+      "slug": "karakana"
+    },
+    "code": {
+      "id": "TZ5302402",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.145",
+      "lon": "39.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302362",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kidongo Chekundu",
+      "en": "Kidongo Chekundu",
+      "slug": "kidongo-chekundu"
+    },
+    "code": {
+      "id": "TZ5302362",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.169",
+      "lon": "39.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302242",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kikwajuni Bondeni",
+      "en": "Kikwajuni Bondeni",
+      "slug": "kikwajuni-bondeni"
+    },
+    "code": {
+      "id": "TZ5302242",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.168",
+      "lon": "39.195"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302232",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kikwajuni Juu",
+      "en": "Kikwajuni Juu",
+      "slug": "kikwajuni-juu"
+    },
+    "code": {
+      "id": "TZ5302232",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.17",
+      "lon": "39.195"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302412",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilimahewa Bondeni",
+      "en": "Kilimahewa Bondeni",
+      "slug": "kilimahewa-bondeni"
+    },
+    "code": {
+      "id": "TZ5302412",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.16",
+      "lon": "39.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302142",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilimahewa Juu",
+      "en": "Kilimahewa Juu",
+      "slug": "kilimahewa-juu"
+    },
+    "code": {
+      "id": "TZ5302142",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.161",
+      "lon": "39.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302212",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilimani",
+      "en": "Kilimani",
+      "slug": "kilimani"
+    },
+    "code": {
+      "id": "TZ5302212",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.183",
+      "lon": "39.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302032",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiponda",
+      "en": "Kiponda",
+      "slug": "kiponda"
+    },
+    "code": {
+      "id": "TZ5302032",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.16",
+      "lon": "39.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302252",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisima Majongoo",
+      "en": "Kisima Majongoo",
+      "slug": "kisima-majongoo"
+    },
+    "code": {
+      "id": "TZ5302252",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.167",
+      "lon": "39.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302452",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisiwandui",
+      "en": "Kisiwandui",
+      "slug": "kisiwandui"
+    },
+    "code": {
+      "id": "TZ5302452",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.166",
+      "lon": "39.196"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302422",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwa Wazee",
+      "en": "Kwa Wazee",
+      "slug": "kwa-wazee"
+    },
+    "code": {
+      "id": "TZ5302422",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.167",
+      "lon": "39.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302302",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwaalimsha",
+      "en": "Kwaalimsha",
+      "slug": "kwaalimsha"
+    },
+    "code": {
+      "id": "TZ5302302",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.164",
+      "lon": "39.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302392",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwaalinatu",
+      "en": "Kwaalinatu",
+      "slug": "kwaalinatu"
+    },
+    "code": {
+      "id": "TZ5302392",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.17",
+      "lon": "39.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302382",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwahani",
+      "en": "Kwahani",
+      "slug": "kwahani"
+    },
+    "code": {
+      "id": "TZ5302382",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.167",
+      "lon": "39.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302132",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwamtipura",
+      "en": "Kwamtipura",
+      "slug": "kwamtipura"
+    },
+    "code": {
+      "id": "TZ5302132",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.157",
+      "lon": "39.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302182",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magomeni",
+      "en": "Magomeni",
+      "slug": "magomeni"
+    },
+    "code": {
+      "id": "TZ5302182",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.177",
+      "lon": "39.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302092",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makadara",
+      "en": "Makadara",
+      "slug": "makadara"
+    },
+    "code": {
+      "id": "TZ5302092",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.158",
+      "lon": "39.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302042",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malindi",
+      "en": "Malindi",
+      "slug": "malindi"
+    },
+    "code": {
+      "id": "TZ5302042",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.158",
+      "lon": "39.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302372",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matarumbeta",
+      "en": "Matarumbeta",
+      "slug": "matarumbeta"
+    },
+    "code": {
+      "id": "TZ5302372",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.172",
+      "lon": "39.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302052",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mchangani",
+      "en": "Mchangani",
+      "slug": "mchangani"
+    },
+    "code": {
+      "id": "TZ5302052",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.16",
+      "lon": "39.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302442",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Meya",
+      "en": "Meya",
+      "slug": "meya"
+    },
+    "code": {
+      "id": "TZ5302442",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.175",
+      "lon": "39.215"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302222",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Miembeni",
+      "en": "Miembeni",
+      "slug": "miembeni"
+    },
+    "code": {
+      "id": "TZ5302222",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.173",
+      "lon": "39.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302432",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Migombani",
+      "en": "Migombani",
+      "slug": "migombani"
+    },
+    "code": {
+      "id": "TZ5302432",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.188",
+      "lon": "39.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302312",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mikunguni",
+      "en": "Mikunguni",
+      "slug": "mikunguni"
+    },
+    "code": {
+      "id": "TZ5302312",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.163",
+      "lon": "39.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302322",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkele",
+      "en": "Mkele",
+      "slug": "mkele"
+    },
+    "code": {
+      "id": "TZ5302322",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.161",
+      "lon": "39.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302022",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkunazini",
+      "en": "Mkunazini",
+      "slug": "mkunazini"
+    },
+    "code": {
+      "id": "TZ5302022",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.165",
+      "lon": "39.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302062",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mlandege",
+      "en": "Mlandege",
+      "slug": "mlandege"
+    },
+    "code": {
+      "id": "TZ5302062",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.162",
+      "lon": "39.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302192",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpendae",
+      "en": "Mpendae",
+      "slug": "mpendae"
+    },
+    "code": {
+      "id": "TZ5302192",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.184",
+      "lon": "39.215"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302282",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muembeshauri",
+      "en": "Muembeshauri",
+      "slug": "muembeshauri"
+    },
+    "code": {
+      "id": "TZ5302282",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.167",
+      "lon": "39.201"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302272",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muembetanga",
+      "en": "Muembetanga",
+      "slug": "muembetanga"
+    },
+    "code": {
+      "id": "TZ5302272",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.164",
+      "lon": "39.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302332",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muungano",
+      "en": "Muungano",
+      "slug": "muungano"
+    },
+    "code": {
+      "id": "TZ5302332",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.166",
+      "lon": "39.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302112",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwembe Makumbi",
+      "en": "Mwembe Makumbi",
+      "slug": "mwembe-makumbi"
+    },
+    "code": {
+      "id": "TZ5302112",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.147",
+      "lon": "39.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302072",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwembeladu",
+      "en": "Mwembeladu",
+      "slug": "mwembeladu"
+    },
+    "code": {
+      "id": "TZ5302072",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.163",
+      "lon": "39.203"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302162",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyerere",
+      "en": "Nyerere",
+      "slug": "nyerere"
+    },
+    "code": {
+      "id": "TZ5302162",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.173",
+      "lon": "39.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302292",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rahaleo",
+      "en": "Rahaleo",
+      "slug": "rahaleo"
+    },
+    "code": {
+      "id": "TZ5302292",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.164",
+      "lon": "39.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302172",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sebleni",
+      "en": "Sebleni",
+      "slug": "sebleni"
+    },
+    "code": {
+      "id": "TZ5302172",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.166",
+      "lon": "39.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302012",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shangani",
+      "en": "Shangani",
+      "slug": "shangani"
+    },
+    "code": {
+      "id": "TZ5302012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.166",
+      "lon": "39.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302102",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shaurimoyo",
+      "en": "Shaurimoyo",
+      "slug": "shaurimoyo"
+    },
+    "code": {
+      "id": "TZ5302102",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.156",
+      "lon": "39.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302342",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sogea",
+      "en": "Sogea",
+      "slug": "sogea"
+    },
+    "code": {
+      "id": "TZ5302342",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.17",
+      "lon": "39.215"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302202",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Urusi",
+      "en": "Urusi",
+      "slug": "urusi"
+    },
+    "code": {
+      "id": "TZ5302202",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.179",
+      "lon": "39.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5302262",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Vikokotoni",
+      "en": "Vikokotoni",
+      "slug": "vikokotoni"
+    },
+    "code": {
+      "id": "TZ5302262",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5302",
+      "level": 2,
+      "name": {
+        "local": "Mjini",
+        "en": "Mjini",
+        "slug": "mjini"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ53",
+        "level": 1,
+        "name": {
+          "local": "Mjini Magharibi",
+          "en": "Mjini Magharibi",
+          "slug": "mjini-magharibi"
+        }
+      },
+      {
+        "id": "TZ5302",
+        "level": 2,
+        "name": {
+          "local": "Mjini",
+          "en": "Mjini",
+          "slug": "mjini"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.163",
+      "lon": "39.196"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

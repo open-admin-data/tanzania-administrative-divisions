@@ -1,0 +1,800 @@
+# Dodoma — Tanzania Administrative Divisions
+
+> 7 districts, 189 wards
+> Code: TZ01
+> Coordinates: -5.845, 36.008
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Bahi
+
+Code: TZ0106, Coordinates: -6.167, 35.567
+Wards: 20
+
+#### Babayu
+
+Code: TZ0106031, Coordinates: -5.701, 35.674
+
+#### Bahi
+
+Code: TZ0106071, Coordinates: -5.895, 35.288
+
+#### Chali
+
+Code: TZ0106141, Coordinates: -6.271, 35.259
+
+#### Chibelela
+
+Code: TZ0106181, Coordinates: -6.392, 35.679
+
+#### Chikola
+
+Code: TZ0106121, Coordinates: -6.139, 35.327
+
+#### Chipanga
+
+Code: TZ0106131, Coordinates: -6.258, 35.388
+
+#### Ibihwa
+
+Code: TZ0106091, Coordinates: -5.957, 35.44
+
+#### Ibugule
+
+Code: TZ0106171, Coordinates: -6.387, 35.534
+
+#### Ilindi
+
+Code: TZ0106101, Coordinates: -5.92, 35.537
+
+#### Kigwe
+
+Code: TZ0106111, Coordinates: -6.142, 35.494
+
+#### Lamaiti
+
+Code: TZ0106021, Coordinates: -5.761, 35.492
+
+#### Makanda
+
+Code: TZ0106011, Coordinates: -5.761, 35.38
+
+#### Mpalanga
+
+Code: TZ0106161, Coordinates: -6.313, 35.494
+
+#### Mpamantwa
+
+Code: TZ0106081, Coordinates: -5.951, 35.316
+
+#### Msisi
+
+Code: TZ0106051, Coordinates: -5.806, 35.65
+
+#### Mtitaa
+
+Code: TZ0106201, Coordinates: -6.46, 35.54
+
+#### Mundemu
+
+Code: TZ0106061, Coordinates: -5.921, 35.664
+
+#### Mwitikira
+
+Code: TZ0106191, Coordinates: -6.587, 35.655
+
+#### Nondwa
+
+Code: TZ0106151, Coordinates: -6.527, 35.323
+
+#### Zanka
+
+Code: TZ0106041, Coordinates: -5.773, 35.85
+
+### Chamwino
+
+Code: TZ0104, Coordinates: -6.232, 35.678
+Wards: 32
+
+#### Buigiri
+
+Code: TZ0104083, Coordinates: -6.125, 36.072
+
+#### Chiboli
+
+Code: TZ0104301, Coordinates: -6.901, 35.815
+
+#### Chilonwa
+
+Code: TZ0104071, Coordinates: -6.017, 36.138
+
+#### Chinugulu
+
+Code: TZ0104261, Coordinates: -6.895, 35.417
+
+#### Dabalo
+
+Code: TZ0104041, Coordinates: -5.767, 36.106
+
+#### Fufu
+
+Code: TZ0104221, Coordinates: -6.747, 35.947
+
+#### Handali
+
+Code: TZ0104161, Coordinates: -6.326, 36.021
+
+#### Haneti
+
+Code: TZ0104011, Coordinates: -5.539, 35.867
+
+#### Huzi
+
+Code: TZ0104281, Coordinates: -6.649, 35.476
+
+#### Idifu
+
+Code: TZ0104181, Coordinates: -6.439, 36.012
+
+#### Igandu
+
+Code: TZ0104131, Coordinates: -6.39, 36.122
+
+#### Ikowa
+
+Code: TZ0104111, Coordinates: -6.22, 36.162
+
+#### Iringamvumi
+
+Code: TZ0104201, Coordinates: -6.497, 35.95
+
+#### Itiso
+
+Code: TZ0104031, Coordinates: -5.661, 35.984
+
+#### Loje
+
+Code: TZ0104291, Coordinates: -6.861, 35.962
+
+#### Majeleko
+
+Code: TZ0104091, Coordinates: -6.064, 36.203
+
+#### Makang&#39;wa
+
+Code: TZ0104191, Coordinates: -6.491, 35.849
+
+#### Manchali
+
+Code: TZ0104101, Coordinates: -6.175, 36.198
+
+#### Manda
+
+Code: TZ0104271, Coordinates: -6.85, 35.233
+
+#### Manzase
+
+Code: TZ0104211, Coordinates: -6.677, 35.865
+
+#### Membe
+
+Code: TZ0104051, Coordinates: -5.909, 36.193
+
+#### Mlowa Bwawani
+
+Code: TZ0104231, Coordinates: -6.644, 35.795
+
+#### Mpwayungu
+
+Code: TZ0104241, Coordinates: -6.692, 35.589
+
+#### Msamalo
+
+Code: TZ0104121, Coordinates: -6.254, 36.123
+
+#### Msanga
+
+Code: TZ0104061, Coordinates: -6.002, 36.058
+
+#### Muungano
+
+Code: TZ0104141, Coordinates: -6.306, 35.879
+
+#### Mvumi Makulu
+
+Code: TZ0104151, Coordinates: -6.353, 35.841
+
+#### Mvumi Mission
+
+Code: TZ0104173, Coordinates: -6.375, 35.934
+
+#### Nghambaku
+
+Code: TZ0104251, Coordinates: -6.927, 35.683
+
+#### Nhinhi
+
+Code: TZ0104311, Coordinates: -6.536, 35.756
+
+#### Segala
+
+Code: TZ0104021, Coordinates: -5.534, 36.195
+
+#### Zajilwa
+
+Code: TZ0104321, Coordinates: -5.473, 36.097
+
+### Chemba
+
+Code: TZ0107, Coordinates: -5.27, 35.695
+Wards: 20
+
+#### Chandama
+
+Code: TZ0107111, Coordinates: -5.162, 36.162
+
+#### Chemba
+
+Code: TZ0107131, Coordinates: -5.299, 35.944
+
+#### Churuku
+
+Code: TZ0107051, Coordinates: -5.012, 36.144
+
+#### Dalai
+
+Code: TZ0107081, Coordinates: -5.007, 35.995
+
+#### Farkwa
+
+Code: TZ0107161, Coordinates: -5.405, 35.515
+
+#### Goima
+
+Code: TZ0107121, Coordinates: -5.12, 35.979
+
+#### Gwandi
+
+Code: TZ0107151, Coordinates: -5.382, 35.725
+
+#### Jangalo
+
+Code: TZ0107091, Coordinates: -5.015, 36.249
+
+#### Kimaha
+
+Code: TZ0107041, Coordinates: -5.331, 36.137
+
+#### Kwamtoro
+
+Code: TZ0107191, Coordinates: -5.19, 35.501
+
+#### Lalta
+
+Code: TZ0107201, Coordinates: -5.033, 35.349
+
+#### Makorongo
+
+Code: TZ0107011, Coordinates: -5.561, 35.543
+
+#### Mondo
+
+Code: TZ0107071, Coordinates: -5.002, 35.882
+
+#### Mpendo
+
+Code: TZ0107171, Coordinates: -5.568, 35.328
+
+#### Mrijo
+
+Code: TZ0107103, Coordinates: -5.177, 36.259
+
+#### Msaada
+
+Code: TZ0107031, Coordinates: -5.332, 36.248
+
+#### Ovada
+
+Code: TZ0107021, Coordinates: -5.185, 35.21
+
+#### Paranga
+
+Code: TZ0107141, Coordinates: -5.133, 35.812
+
+#### Sanzawa
+
+Code: TZ0107181, Coordinates: -5.369, 35.318
+
+#### Songoro
+
+Code: TZ0107061, Coordinates: -5.119, 36.073
+
+### Dodoma Urban
+
+Code: TZ0105, Coordinates: -6.146, 35.807
+Wards: 37
+
+#### Chahwa
+
+Code: TZ0105351, Coordinates: -6.064, 35.939
+
+#### Chamwino
+
+Code: TZ0105032, Coordinates: -6.161, 35.737
+
+#### Chang&#39;ombe
+
+Code: TZ0105332, Coordinates: -6.145, 35.736
+
+#### Chigongwe
+
+Code: TZ0105322, Coordinates: -6.043, 35.538
+
+#### Chihanga
+
+Code: TZ0105091, Coordinates: -5.93, 35.863
+
+#### Dom-Makulu
+
+Code: TZ0105131, Coordinates: -6.178, 35.809
+
+#### Hazina
+
+Code: TZ0105252, Coordinates: -6.177, 35.719
+
+#### Hombolo
+
+Code: TZ0105101, Coordinates: -5.915, 36.006
+
+#### Ipagala
+
+Code: TZ0105372, Coordinates: -6.145, 35.781
+
+#### Ipala
+
+Code: TZ0105111, Coordinates: -6.017, 35.934
+
+#### Iyumbu
+
+Code: TZ0105341, Coordinates: -6.195, 35.837
+
+#### Kikombo
+
+Code: TZ0105151, Coordinates: -6.226, 35.991
+
+#### Kikuyu Kaskazini
+
+Code: TZ0105212, Coordinates: -6.193, 35.719
+
+#### Kikuyu Kusini
+
+Code: TZ0105202, Coordinates: -6.203, 35.729
+
+#### Kilimani
+
+Code: TZ0105192, Coordinates: -6.192, 35.746
+
+#### Kiwanja cha ndege
+
+Code: TZ0105042, Coordinates: -6.159, 35.749
+
+#### Kizota
+
+Code: TZ0105282, Coordinates: -6.128, 35.695
+
+#### Madukani
+
+Code: TZ0105262, Coordinates: -6.179, 35.742
+
+#### Majengo
+
+Code: TZ0105272, Coordinates: -6.175, 35.738
+
+#### Makole
+
+Code: TZ0105052, Coordinates: -6.162, 35.762
+
+#### Makutupora
+
+Code: TZ0105081, Coordinates: -5.957, 35.756
+
+#### Mbabala
+
+Code: TZ0105231, Coordinates: -6.302, 35.624
+
+#### Mbalawala
+
+Code: TZ0105301, Coordinates: -6.013, 35.648
+
+#### Miyuji
+
+Code: TZ0105062, Coordinates: -6.124, 35.78
+
+#### Mkonze
+
+Code: TZ0105221, Coordinates: -6.222, 35.684
+
+#### Mnadani
+
+Code: TZ0105362, Coordinates: -6.107, 35.712
+
+#### Mpunguzi
+
+Code: TZ0105171, Coordinates: -6.367, 35.756
+
+#### Msalato
+
+Code: TZ0105071, Coordinates: -6.07, 35.758
+
+#### Mtumba
+
+Code: TZ0105141, Coordinates: -6.143, 35.931
+
+#### Nala
+
+Code: TZ0105291, Coordinates: -6.089, 35.605
+
+#### Ngh&#39;ongh&#39;onha
+
+Code: TZ0105161, Coordinates: -6.231, 35.867
+
+#### Ntyuka
+
+Code: TZ0105311, Coordinates: -6.228, 35.758
+
+#### Nzuguni
+
+Code: TZ0105121, Coordinates: -6.097, 35.857
+
+#### Tambukareli
+
+Code: TZ0105182, Coordinates: -6.181, 35.76
+
+#### Uhuru
+
+Code: TZ0105022, Coordinates: -6.174, 35.743
+
+#### Viwandani
+
+Code: TZ0105012, Coordinates: -6.174, 35.749
+
+#### Zuzu
+
+Code: TZ0105241, Coordinates: -6.206, 35.614
+
+### Kondoa
+
+Code: TZ0101, Coordinates: -4.78, 35.887
+Wards: 28
+
+#### Bereko
+
+Code: TZ0101091, Coordinates: -4.439, 35.768
+
+#### Bolisa
+
+Code: TZ0101161, Coordinates: -4.832, 35.801
+
+#### Bumbuta
+
+Code: TZ0101011, Coordinates: -4.613, 36.034
+
+#### Busi
+
+Code: TZ0101031, Coordinates: -4.7, 36.169
+
+#### Changaa
+
+Code: TZ0101251, Coordinates: -4.805, 35.708
+
+#### Chemchem
+
+Code: TZ0101142, Coordinates: -4.924, 35.784
+
+#### Haubi
+
+Code: TZ0101041, Coordinates: -4.81, 35.975
+
+#### Hondo mairo
+
+Code: TZ0101151, Coordinates: -4.773, 35.593
+
+#### Itaswi
+
+Code: TZ0101201, Coordinates: -4.505, 36.136
+
+#### Itololo
+
+Code: TZ0101191, Coordinates: -4.523, 35.815
+
+#### Kalamba
+
+Code: TZ0101051, Coordinates: -4.875, 35.923
+
+#### Kikilo
+
+Code: TZ0101081, Coordinates: -4.551, 35.686
+
+#### Kikore
+
+Code: TZ0101111, Coordinates: -4.374, 35.906
+
+#### Kilimani
+
+Code: TZ0101133, Coordinates: -4.891, 35.824
+
+#### Kingale
+
+Code: TZ0101221, Coordinates: -5.112, 35.673
+
+#### Kinyasi
+
+Code: TZ0101171, Coordinates: -4.707, 36.058
+
+#### Kisese
+
+Code: TZ0101101, Coordinates: -4.49, 35.868
+
+#### Kolo
+
+Code: TZ0101241, Coordinates: -4.768, 35.84
+
+#### Kondoa mjini
+
+Code: TZ0101232, Coordinates: -4.887, 35.767
+
+#### Kwadelo
+
+Code: TZ0101061, Coordinates: -4.907, 36.197
+
+#### Masange
+
+Code: TZ0101071, Coordinates: -4.575, 35.835
+
+#### Mnenia
+
+Code: TZ0101271, Coordinates: -4.644, 35.856
+
+#### Pahi
+
+Code: TZ0101021, Coordinates: -4.678, 35.935
+
+#### Salanka
+
+Code: TZ0101181, Coordinates: -4.526, 35.73
+
+#### Serya
+
+Code: TZ0101121, Coordinates: -4.943, 35.596
+
+#### Soera
+
+Code: TZ0101281, Coordinates: -4.651, 35.775
+
+#### Suruke
+
+Code: TZ0101211, Coordinates: -4.959, 35.762
+
+#### Thawi
+
+Code: TZ0101261, Coordinates: -4.676, 35.695
+
+### Kongwa
+
+Code: TZ0103, Coordinates: -5.974, 36.607
+Wards: 22
+
+#### Chamkoroma
+
+Code: TZ0103141, Coordinates: -6.353, 36.669
+
+#### Chitego
+
+Code: TZ0103161, Coordinates: -5.645, 36.337
+
+#### Chiwe
+
+Code: TZ0103201, Coordinates: -6.171, 36.752
+
+#### Hogoro
+
+Code: TZ0103031, Coordinates: -5.924, 36.383
+
+#### Iduo
+
+Code: TZ0103101, Coordinates: -6.247, 36.658
+
+#### Kibaigwa
+
+Code: TZ0103123, Coordinates: -6.103, 36.65
+
+#### Kongwa
+
+Code: TZ0103013, Coordinates: -6.2, 36.403
+
+#### Lenjulu
+
+Code: TZ0103211, Coordinates: -6.017, 36.839
+
+#### Makawa
+
+Code: TZ0103151, Coordinates: -5.758, 36.515
+
+#### Matongoro
+
+Code: TZ0103171, Coordinates: -5.799, 36.471
+
+#### Mkoka
+
+Code: TZ0103051, Coordinates: -5.804, 36.376
+
+#### Mlali
+
+Code: TZ0103091, Coordinates: -6.278, 36.743
+
+#### Mtanana
+
+Code: TZ0103071, Coordinates: -6.023, 36.468
+
+#### Nghumbi
+
+Code: TZ0103221, Coordinates: -6.326, 36.798
+
+#### Ngomai
+
+Code: TZ0103181, Coordinates: -5.923, 36.607
+
+#### Njoge
+
+Code: TZ0103061, Coordinates: -5.927, 36.676
+
+#### Pandambili
+
+Code: TZ0103081, Coordinates: -6.083, 36.733
+
+#### Sagara
+
+Code: TZ0103111, Coordinates: -6.221, 36.576
+
+#### Sejeli
+
+Code: TZ0103021, Coordinates: -6.049, 36.33
+
+#### Songambele
+
+Code: TZ0103191, Coordinates: -5.852, 36.416
+
+#### Ugogoni
+
+Code: TZ0103133, Coordinates: -6.188, 36.432
+
+#### Zoissa
+
+Code: TZ0103041, Coordinates: -5.679, 36.406
+
+### Mpwapwa
+
+Code: TZ0102, Coordinates: -6.763, 36.262
+Wards: 30
+
+#### Berege
+
+Code: TZ0102141, Coordinates: -6.507, 36.283
+
+#### Chipogoro
+
+Code: TZ0102291, Coordinates: -6.842, 36.048
+
+#### Chitemo
+
+Code: TZ0102221, Coordinates: -6.558, 36.202
+
+#### Chunyu
+
+Code: TZ0102151, Coordinates: -6.347, 36.279
+
+#### Galigali
+
+Code: TZ0102271, Coordinates: -6.996, 36.527
+
+#### Godegode
+
+Code: TZ0102171, Coordinates: -6.573, 36.579
+
+#### Gulwe
+
+Code: TZ0102201, Coordinates: -6.449, 36.399
+
+#### Ipera
+
+Code: TZ0102091, Coordinates: -7.113, 36.423
+
+#### Iwondo
+
+Code: TZ0102231, Coordinates: -6.635, 36.045
+
+#### Kibakwe
+
+Code: TZ0102053, Coordinates: -6.688, 36.42
+
+#### Kimagai
+
+Code: TZ0102041, Coordinates: -6.506, 36.556
+
+#### Kingiti
+
+Code: TZ0102241, Coordinates: -6.591, 36.395
+
+#### Lufu
+
+Code: TZ0102251, Coordinates: -6.824, 36.485
+
+#### Luhundwa
+
+Code: TZ0102071, Coordinates: -6.793, 36.442
+
+#### Lumuma
+
+Code: TZ0102061, Coordinates: -6.778, 36.614
+
+#### Lupeta
+
+Code: TZ0102191, Coordinates: -6.394, 36.563
+
+#### Malolo
+
+Code: TZ0102301, Coordinates: -7.288, 36.417
+
+#### Massa
+
+Code: TZ0102081, Coordinates: -6.988, 36.392
+
+#### Matomondo
+
+Code: TZ0102031, Coordinates: -6.476, 36.672
+
+#### Mazae
+
+Code: TZ0102011, Coordinates: -6.318, 36.412
+
+#### Mbuga
+
+Code: TZ0102161, Coordinates: -6.954, 36.596
+
+#### Mima
+
+Code: TZ0102131, Coordinates: -6.595, 36.076
+
+#### Mlunduzi
+
+Code: TZ0102111, Coordinates: -6.825, 36.169
+
+#### Mpwapwa
+
+Code: TZ0102183, Coordinates: -6.332, 36.5
+
+#### Mtera
+
+Code: TZ0102281, Coordinates: -7.038, 35.96
+
+#### Nghambi
+
+Code: TZ0102211, Coordinates: -6.207, 36.311
+
+#### Pwaga
+
+Code: TZ0102261, Coordinates: -6.72, 36.588
+
+#### Rudi
+
+Code: TZ0102101, Coordinates: -7.04, 36.207
+
+#### Vingh&#39;awe
+
+Code: TZ0102023, Coordinates: -6.402, 36.49
+
+#### Wotta
+
+Code: TZ0102121, Coordinates: -6.737, 36.287
+

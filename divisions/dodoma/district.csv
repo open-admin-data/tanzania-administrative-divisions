@@ -1,0 +1,8 @@
+id,name.local,name.en,name.slug,code.id,children_count.ward,geo.lat,geo.lon
+TZ0106,Bahi,Bahi,bahi,TZ0106,20,-6.167,35.567
+TZ0104,Chamwino,Chamwino,chamwino,TZ0104,32,-6.232,35.678
+TZ0107,Chemba,Chemba,chemba,TZ0107,20,-5.27,35.695
+TZ0105,Dodoma Urban,Dodoma Urban,dodoma-urban,TZ0105,37,-6.146,35.807
+TZ0101,Kondoa,Kondoa,kondoa,TZ0101,28,-4.78,35.887
+TZ0103,Kongwa,Kongwa,kongwa,TZ0103,22,-5.974,36.607
+TZ0102,Mpwapwa,Mpwapwa,mpwapwa,TZ0102,30,-6.763,36.262

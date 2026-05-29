@@ -1,0 +1,535 @@
+# Singida — Tanzania Administrative Divisions
+
+> 6 districts, 124 wards
+> Code: TZ13
+> Coordinates: -5.668, 34.421
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Ikungi
+
+Code: TZ1305, Coordinates: -5.124, 34.55
+Wards: 26
+
+#### Dung&#39;unyi
+
+Code: TZ1305091, Coordinates: -5.089, 34.803
+
+#### Ighombwe
+
+Code: TZ1305231, Coordinates: -4.988, 34.243
+
+#### Iglansoni
+
+Code: TZ1305151, Coordinates: -5.375, 34.417
+
+#### Ihanja
+
+Code: TZ1305171, Coordinates: -5.065, 34.606
+
+#### Ikungi
+
+Code: TZ1305143, Coordinates: -5.192, 34.724
+
+#### Irisya
+
+Code: TZ1305261, Coordinates: -4.672, 34.596
+
+#### Iseke
+
+Code: TZ1305161, Coordinates: -5.076, 34.666
+
+#### Issuna
+
+Code: TZ1305121, Coordinates: -5.363, 34.744
+
+#### Iyumbu
+
+Code: TZ1305201, Coordinates: -5.187, 34.212
+
+#### Kikio
+
+Code: TZ1305051, Coordinates: -4.979, 35.06
+
+#### Kituntu
+
+Code: TZ1305021, Coordinates: -4.978, 34.731
+
+#### Lighwa
+
+Code: TZ1305061, Coordinates: -5.075, 34.907
+
+#### Mang&#39;onyi
+
+Code: TZ1305101, Coordinates: -5.285, 34.98
+
+#### Mgungira
+
+Code: TZ1305211, Coordinates: -4.957, 33.997
+
+#### Minyughe
+
+Code: TZ1305181, Coordinates: -5.046, 34.44
+
+#### Misughaa
+
+Code: TZ1305071, Coordinates: -5.109, 35.05
+
+#### Mkiwa
+
+Code: TZ1305111, Coordinates: -5.542, 34.73
+
+#### Mtunduru
+
+Code: TZ1305241, Coordinates: -4.852, 34.498
+
+#### Muhintiri
+
+Code: TZ1305191, Coordinates: -5.186, 34.561
+
+#### Mungaa
+
+Code: TZ1305033, Coordinates: -4.987, 34.873
+
+#### Mwaru
+
+Code: TZ1305221, Coordinates: -4.767, 34.121
+
+#### Ntuntu
+
+Code: TZ1305081, Coordinates: -5.126, 34.993
+
+#### Puma
+
+Code: TZ1305013, Coordinates: -5.011, 34.791
+
+#### Sepuka
+
+Code: TZ1305251, Coordinates: -4.736, 34.563
+
+#### Siuyu
+
+Code: TZ1305041, Coordinates: -4.904, 34.916
+
+#### Unyahati
+
+Code: TZ1305131, Coordinates: -5.195, 34.827
+
+### Iramba
+
+Code: TZ1301, Coordinates: -4.386, 34.243
+Wards: 17
+
+#### Kaselya
+
+Code: TZ1301161, Coordinates: -4.673, 34.503
+
+#### Kidaru
+
+Code: TZ1301081, Coordinates: -4.053, 34.452
+
+#### Kinampanda
+
+Code: TZ1301111, Coordinates: -4.429, 34.492
+
+#### Kiomboi
+
+Code: TZ1301103, Coordinates: -4.301, 34.371
+
+#### Kisiriri
+
+Code: TZ1301091, Coordinates: -4.195, 34.405
+
+#### Kyengege
+
+Code: TZ1301131, Coordinates: -4.466, 34.457
+
+#### Mbelekese
+
+Code: TZ1301151, Coordinates: -4.634, 34.443
+
+#### Mgongo
+
+Code: TZ1301041, Coordinates: -4.348, 34.12
+
+#### Mtekente
+
+Code: TZ1301021, Coordinates: -4.549, 34.118
+
+#### Mtoa
+
+Code: TZ1301031, Coordinates: -4.448, 34.134
+
+#### Ndago
+
+Code: TZ1301143, Coordinates: -4.63, 34.323
+
+#### Ndulungu
+
+Code: TZ1301171, Coordinates: -4.78, 34.393
+
+#### Ntwike
+
+Code: TZ1301061, Coordinates: -4.174, 34.204
+
+#### Shelui
+
+Code: TZ1301053, Coordinates: -4.322, 34.221
+
+#### Tulya
+
+Code: TZ1301071, Coordinates: -4.1, 34.314
+
+#### Ulemo
+
+Code: TZ1301121, Coordinates: -4.448, 34.348
+
+#### Urughu
+
+Code: TZ1301011, Coordinates: -4.669, 34.078
+
+### Manyoni
+
+Code: TZ1303, Coordinates: -6.406, 34.421
+Wards: 30
+
+#### Aghondi
+
+Code: TZ1303211, Coordinates: -5.718, 34.705
+
+#### Chikola
+
+Code: TZ1303111, Coordinates: -6.064, 34.806
+
+#### Chikuyu
+
+Code: TZ1303041, Coordinates: -5.898, 35.054
+
+#### Heka
+
+Code: TZ1303121, Coordinates: -6.142, 34.724
+
+#### Idodyandole
+
+Code: TZ1303101, Coordinates: -5.912, 34.757
+
+#### Ipande
+
+Code: TZ1303191, Coordinates: -5.923, 34.54
+
+#### Isseke
+
+Code: TZ1303151, Coordinates: -6.621, 34.915
+
+#### Itigi Majengo
+
+Code: TZ1303303, Coordinates: -5.686, 34.482
+
+#### Itigi Mjini
+
+Code: TZ1303183, Coordinates: -5.713, 34.479
+
+#### Kintinku
+
+Code: TZ1303063, Coordinates: -5.846, 35.219
+
+#### Kitaraka
+
+Code: TZ1303291, Coordinates: -5.902, 34.307
+
+#### Majiri
+
+Code: TZ1303081, Coordinates: -6.041, 35.028
+
+#### Makanda
+
+Code: TZ1303051, Coordinates: -5.692, 35.254
+
+#### Makuru
+
+Code: TZ1303031, Coordinates: -5.47, 35.057
+
+#### Makutupora
+
+Code: TZ1303251, Coordinates: -5.677, 35.098
+
+#### Manyoni
+
+Code: TZ1303013, Coordinates: -5.741, 34.882
+
+#### Mgandu
+
+Code: TZ1303171, Coordinates: -6.025, 34.202
+
+#### Mitundu
+
+Code: TZ1303283, Coordinates: -6.054, 34.052
+
+#### Mkwese
+
+Code: TZ1303221, Coordinates: -5.564, 34.835
+
+#### Muhalala
+
+Code: TZ1303231, Coordinates: -5.814, 34.885
+
+#### Mvumi
+
+Code: TZ1303071, Coordinates: -6.006, 35.156
+
+#### Mwamagembe
+
+Code: TZ1303271, Coordinates: -6.615, 34.217
+
+#### Nkonko
+
+Code: TZ1303131, Coordinates: -6.335, 34.856
+
+#### Rungwa
+
+Code: TZ1303161, Coordinates: -7.147, 34.081
+
+#### Sanjaranda
+
+Code: TZ1303201, Coordinates: -5.645, 34.54
+
+#### Sanza
+
+Code: TZ1303141, Coordinates: -6.321, 35.134
+
+#### Saranda
+
+Code: TZ1303241, Coordinates: -5.679, 35.052
+
+#### Sasajila
+
+Code: TZ1303091, Coordinates: -5.936, 34.951
+
+#### Sasilo
+
+Code: TZ1303261, Coordinates: -6.252, 34.695
+
+#### Solya
+
+Code: TZ1303023, Coordinates: -5.839, 34.936
+
+### Mkalama
+
+Code: TZ1306, Coordinates: -4.212, 34.747
+Wards: 14
+
+#### Gumanga
+
+Code: TZ1306061, Coordinates: -4.235, 34.602
+
+#### Ibaga
+
+Code: TZ1306053, Coordinates: -4.099, 34.646
+
+#### Iguguno
+
+Code: TZ1306113, Coordinates: -4.538, 34.624
+
+#### Ilunda
+
+Code: TZ1306091, Coordinates: -4.386, 34.807
+
+#### Kikhonda
+
+Code: TZ1306141, Coordinates: -4.454, 34.737
+
+#### Kinyangiri
+
+Code: TZ1306101, Coordinates: -4.428, 34.636
+
+#### Matongo
+
+Code: TZ1306131, Coordinates: -4.07, 34.746
+
+#### Miganga
+
+Code: TZ1306121, Coordinates: -4.237, 34.719
+
+#### Mpambala
+
+Code: TZ1306011, Coordinates: -4.036, 34.562
+
+#### Msingi
+
+Code: TZ1306071, Coordinates: -4.351, 34.596
+
+#### Mwanga
+
+Code: TZ1306031, Coordinates: -4.233, 34.861
+
+#### Mwangeza
+
+Code: TZ1306021, Coordinates: -3.988, 34.799
+
+#### Nduguti
+
+Code: TZ1306081, Coordinates: -4.308, 34.746
+
+#### Nkinto
+
+Code: TZ1306041, Coordinates: -4.161, 34.771
+
+### Singida
+
+Code: TZ1302, Coordinates: -4.722, 34.97
+Wards: 21
+
+#### Ikhanoda
+
+Code: TZ1302031, Coordinates: -4.56, 34.954
+
+#### Ilongero
+
+Code: TZ1302163, Coordinates: -4.668, 34.865
+
+#### Itaja
+
+Code: TZ1302071, Coordinates: -4.703, 35.063
+
+#### Kijota
+
+Code: TZ1302181, Coordinates: -4.6, 34.825
+
+#### Kinyagigi
+
+Code: TZ1302121, Coordinates: -4.717, 34.932
+
+#### Kinyeto
+
+Code: TZ1302141, Coordinates: -4.774, 34.864
+
+#### Maghojoa
+
+Code: TZ1302061, Coordinates: -4.653, 35.008
+
+#### Makuro
+
+Code: TZ1302021, Coordinates: -4.531, 34.93
+
+#### Merya
+
+Code: TZ1302131, Coordinates: -4.68, 34.957
+
+#### Mgori
+
+Code: TZ1302101, Coordinates: -4.844, 34.976
+
+#### Mrama
+
+Code: TZ1302171, Coordinates: -4.68, 34.896
+
+#### Msange
+
+Code: TZ1302051, Coordinates: -4.645, 35.071
+
+#### Msisi
+
+Code: TZ1302211, Coordinates: -4.638, 34.663
+
+#### Mtinko
+
+Code: TZ1302191, Coordinates: -4.516, 34.818
+
+#### Mudida
+
+Code: TZ1302011, Coordinates: -4.461, 34.896
+
+#### Mughamo
+
+Code: TZ1302111, Coordinates: -4.807, 34.919
+
+#### Mughunga
+
+Code: TZ1302091, Coordinates: -4.903, 35.185
+
+#### Mwasauya
+
+Code: TZ1302041, Coordinates: -4.566, 35.012
+
+#### Ngimu
+
+Code: TZ1302081, Coordinates: -4.77, 35.091
+
+#### Ntonge
+
+Code: TZ1302151, Coordinates: -4.707, 34.798
+
+#### Ughandi
+
+Code: TZ1302201, Coordinates: -4.589, 34.729
+
+### Singida Urban
+
+Code: TZ1304, Coordinates: -4.814, 34.718
+Wards: 16
+
+#### Ipembe
+
+Code: TZ1304102, Coordinates: -4.823, 34.747
+
+#### Kindai
+
+Code: TZ1304092, Coordinates: -4.85, 34.749
+
+#### Majengo
+
+Code: TZ1304042, Coordinates: -4.829, 34.755
+
+#### Mandewa
+
+Code: TZ1304131, Coordinates: -4.799, 34.711
+
+#### Minga
+
+Code: TZ1304142, Coordinates: -4.816, 34.769
+
+#### Misuna
+
+Code: TZ1304152, Coordinates: -4.849, 34.771
+
+#### Mitunduru
+
+Code: TZ1304032, Coordinates: -4.794, 34.764
+
+#### Mtamaa
+
+Code: TZ1304081, Coordinates: -4.928, 34.627
+
+#### Mtipa
+
+Code: TZ1304011, Coordinates: -4.718, 34.741
+
+#### Mughanga
+
+Code: TZ1304022, Coordinates: -4.818, 34.748
+
+#### Mungu maji
+
+Code: TZ1304061, Coordinates: -4.856, 34.799
+
+#### Mwankoko
+
+Code: TZ1304121, Coordinates: -4.88, 34.648
+
+#### Uhamaka
+
+Code: TZ1304161, Coordinates: -4.764, 34.663
+
+#### Umyambwa
+
+Code: TZ1304051, Coordinates: -4.814, 34.828
+
+#### Unyamikumbi
+
+Code: TZ1304071, Coordinates: -4.891, 34.796
+
+#### Utemini
+
+Code: TZ1304112, Coordinates: -4.81, 34.737
+

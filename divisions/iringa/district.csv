@@ -1,0 +1,6 @@
+id,name.local,name.en,name.slug,code.id,children_count.ward,geo.lat,geo.lon
+TZ1101,Iringa,Iringa,iringa,TZ1101,25,-7.564,35.197
+TZ1103,Iringa Urban,Iringa Urban,iringa-urban,TZ1103,16,-7.748,35.702
+TZ1104,Kilolo,Kilolo,kilolo,TZ1104,22,-7.785,36.216
+TZ1105,Mafinga Township Authority,Mafinga Township Authority,mafinga-township-authority,TZ1105,3,-8.362,35.273
+TZ1102,Mufindi,Mufindi,mufindi,TZ1102,27,-8.57,35.333

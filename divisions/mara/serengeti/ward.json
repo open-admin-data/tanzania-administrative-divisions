@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "TZ2002021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Busawe",
+      "en": "Busawe",
+      "slug": "busawe"
+    },
+    "code": {
+      "id": "TZ2002021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.565",
+      "lon": "34.412"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Geitasamo",
+      "en": "Geitasamo",
+      "slug": "geitasamo"
+    },
+    "code": {
+      "id": "TZ2002261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.788",
+      "lon": "34.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikoma",
+      "en": "Ikoma",
+      "slug": "ikoma"
+    },
+    "code": {
+      "id": "TZ2002101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.209",
+      "lon": "34.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002123",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Issenye",
+      "en": "Issenye",
+      "slug": "issenye"
+    },
+    "code": {
+      "id": "TZ2002123",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.077",
+      "lon": "34.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kebanchabancha",
+      "en": "Kebanchabancha",
+      "slug": "kebanchabancha"
+    },
+    "code": {
+      "id": "TZ2002041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.698",
+      "lon": "34.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kenyamonta",
+      "en": "Kenyamonta",
+      "slug": "kenyamonta"
+    },
+    "code": {
+      "id": "TZ2002011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.601",
+      "lon": "34.309"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisaka",
+      "en": "Kisaka",
+      "slug": "kisaka"
+    },
+    "code": {
+      "id": "TZ2002031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.552",
+      "lon": "34.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisangura",
+      "en": "Kisangura",
+      "slug": "kisangura"
+    },
+    "code": {
+      "id": "TZ2002081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.828",
+      "lon": "34.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kyambahi",
+      "en": "Kyambahi",
+      "slug": "kyambahi"
+    },
+    "code": {
+      "id": "TZ2002171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.945",
+      "lon": "34.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Machochwe",
+      "en": "Machochwe",
+      "slug": "machochwe"
+    },
+    "code": {
+      "id": "TZ2002071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.57",
+      "lon": "34.826"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magange",
+      "en": "Magange",
+      "slug": "magange"
+    },
+    "code": {
+      "id": "TZ2002201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.738",
+      "lon": "34.323"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Majimoto",
+      "en": "Majimoto",
+      "slug": "majimoto"
+    },
+    "code": {
+      "id": "TZ2002191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.569",
+      "lon": "34.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Manchira",
+      "en": "Manchira",
+      "slug": "manchira"
+    },
+    "code": {
+      "id": "TZ2002161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.937",
+      "lon": "34.713"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbalibali",
+      "en": "Mbalibali",
+      "slug": "mbalibali"
+    },
+    "code": {
+      "id": "TZ2002241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.687",
+      "lon": "34.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002273",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Morotonga",
+      "en": "Morotonga",
+      "slug": "morotonga"
+    },
+    "code": {
+      "id": "TZ2002273",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.864",
+      "lon": "34.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mosongo",
+      "en": "Mosongo",
+      "slug": "mosongo"
+    },
+    "code": {
+      "id": "TZ2002221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.88",
+      "lon": "34.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002092",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mugumu",
+      "en": "Mugumu",
+      "slug": "mugumu"
+    },
+    "code": {
+      "id": "TZ2002092",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.832",
+      "lon": "34.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Natta",
+      "en": "Natta",
+      "slug": "natta"
+    },
+    "code": {
+      "id": "TZ2002111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.086",
+      "lon": "34.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamatare",
+      "en": "Nyamatare",
+      "slug": "nyamatare"
+    },
+    "code": {
+      "id": "TZ2002181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.797",
+      "lon": "34.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyambureti",
+      "en": "Nyambureti",
+      "slug": "nyambureti"
+    },
+    "code": {
+      "id": "TZ2002141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.823",
+      "lon": "34.345"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamoko",
+      "en": "Nyamoko",
+      "slug": "nyamoko"
+    },
+    "code": {
+      "id": "TZ2002151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.807",
+      "lon": "34.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyansurura",
+      "en": "Nyansurura",
+      "slug": "nyansurura"
+    },
+    "code": {
+      "id": "TZ2002211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.629",
+      "lon": "34.603"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rigicha",
+      "en": "Rigicha",
+      "slug": "rigicha"
+    },
+    "code": {
+      "id": "TZ2002131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.924",
+      "lon": "34.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ring'wani",
+      "en": "Ring'wani",
+      "slug": "ringwani"
+    },
+    "code": {
+      "id": "TZ2002051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.7",
+      "lon": "34.456"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rung'abure",
+      "en": "Rung'abure",
+      "slug": "rungabure"
+    },
+    "code": {
+      "id": "TZ2002061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.716",
+      "lon": "34.608"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sedeco",
+      "en": "Sedeco",
+      "slug": "sedeco"
+    },
+    "code": {
+      "id": "TZ2002231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.923",
+      "lon": "34.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002252",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Stendi Kuu",
+      "en": "Stendi Kuu",
+      "slug": "stendi-kuu"
+    },
+    "code": {
+      "id": "TZ2002252",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.837",
+      "lon": "34.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2002281",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uwanja wa Ndege",
+      "en": "Uwanja wa Ndege",
+      "slug": "uwanja-wa-ndege"
+    },
+    "code": {
+      "id": "TZ2002281",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2002",
+      "level": 2,
+      "name": {
+        "local": "Serengeti",
+        "en": "Serengeti",
+        "slug": "serengeti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2002",
+        "level": 2,
+        "name": {
+          "local": "Serengeti",
+          "en": "Serengeti",
+          "slug": "serengeti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.865",
+      "lon": "34.62"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

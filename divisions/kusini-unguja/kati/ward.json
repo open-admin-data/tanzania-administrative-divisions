@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "TZ5201141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bambi",
+      "en": "Bambi",
+      "slug": "bambi"
+    },
+    "code": {
+      "id": "TZ5201141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.072",
+      "lon": "39.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Binguni",
+      "en": "Binguni",
+      "slug": "binguni"
+    },
+    "code": {
+      "id": "TZ5201271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.172",
+      "lon": "39.327"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201291",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bungi",
+      "en": "Bungi",
+      "slug": "bungi"
+    },
+    "code": {
+      "id": "TZ5201291",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.25",
+      "lon": "39.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201341",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Charawe",
+      "en": "Charawe",
+      "slug": "charawe"
+    },
+    "code": {
+      "id": "TZ5201341",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.215",
+      "lon": "39.429"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201281",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Cheju",
+      "en": "Cheju",
+      "slug": "cheju"
+    },
+    "code": {
+      "id": "TZ5201281",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.215",
+      "lon": "39.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chwaka",
+      "en": "Chwaka",
+      "slug": "chwaka"
+    },
+    "code": {
+      "id": "TZ5201211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.169",
+      "lon": "39.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dunga Bweni",
+      "en": "Dunga Bweni",
+      "slug": "dunga-bweni"
+    },
+    "code": {
+      "id": "TZ5201013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.116",
+      "lon": "39.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dunga Kiembeni",
+      "en": "Dunga Kiembeni",
+      "slug": "dunga-kiembeni"
+    },
+    "code": {
+      "id": "TZ5201181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.146",
+      "lon": "39.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ghana",
+      "en": "Ghana",
+      "slug": "ghana"
+    },
+    "code": {
+      "id": "TZ5201081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.041",
+      "lon": "39.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Jendele",
+      "en": "Jendele",
+      "slug": "jendele"
+    },
+    "code": {
+      "id": "TZ5201201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.171",
+      "lon": "39.38"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201253",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Jumbi",
+      "en": "Jumbi",
+      "slug": "jumbi"
+    },
+    "code": {
+      "id": "TZ5201253",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.197",
+      "lon": "39.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiboje Mkwajuni",
+      "en": "Kiboje Mkwajuni",
+      "slug": "kiboje-mkwajuni"
+    },
+    "code": {
+      "id": "TZ5201071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.086",
+      "lon": "39.309"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiboje Muembeshauri",
+      "en": "Kiboje Muembeshauri",
+      "slug": "kiboje-muembeshauri"
+    },
+    "code": {
+      "id": "TZ5201051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.064",
+      "lon": "39.302"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kidimni",
+      "en": "Kidimni",
+      "slug": "kidimni"
+    },
+    "code": {
+      "id": "TZ5201031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.118",
+      "lon": "39.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201311",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kikungwi",
+      "en": "Kikungwi",
+      "slug": "kikungwi"
+    },
+    "code": {
+      "id": "TZ5201311",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.285",
+      "lon": "39.352"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201093",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Koani",
+      "en": "Koani",
+      "slug": "koani"
+    },
+    "code": {
+      "id": "TZ5201093",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.129",
+      "lon": "39.281"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Machui",
+      "en": "Machui",
+      "slug": "machui"
+    },
+    "code": {
+      "id": "TZ5201041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.102",
+      "lon": "39.284"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Marumbi",
+      "en": "Marumbi",
+      "slug": "marumbi"
+    },
+    "code": {
+      "id": "TZ5201221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.133",
+      "lon": "39.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mchangani",
+      "en": "Mchangani",
+      "slug": "mchangani"
+    },
+    "code": {
+      "id": "TZ5201171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.039",
+      "lon": "39.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mgeni Haji",
+      "en": "Mgeni Haji",
+      "slug": "mgeni-haji"
+    },
+    "code": {
+      "id": "TZ5201101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.092",
+      "lon": "39.327"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201361",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Michamvi",
+      "en": "Michamvi",
+      "slug": "michamvi"
+    },
+    "code": {
+      "id": "TZ5201361",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.15",
+      "lon": "39.509"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mitakawani",
+      "en": "Mitakawani",
+      "slug": "mitakawani"
+    },
+    "code": {
+      "id": "TZ5201121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.067",
+      "lon": "39.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Miwani",
+      "en": "Miwani",
+      "slug": "miwani"
+    },
+    "code": {
+      "id": "TZ5201061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.08",
+      "lon": "39.291"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201371",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpapa",
+      "en": "Mpapa",
+      "slug": "mpapa"
+    },
+    "code": {
+      "id": "TZ5201371",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.1",
+      "lon": "39.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndijani Mseweni",
+      "en": "Ndijani Mseweni",
+      "slug": "ndijani-mseweni"
+    },
+    "code": {
+      "id": "TZ5201191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.195",
+      "lon": "39.345"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201391",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndijani Muembe Punda",
+      "en": "Ndijani Muembe Punda",
+      "slug": "ndijani-muembe-punda"
+    },
+    "code": {
+      "id": "TZ5201391",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.167",
+      "lon": "39.349"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201331",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ng'ambwa",
+      "en": "Ng'ambwa",
+      "slug": "ngambwa"
+    },
+    "code": {
+      "id": "TZ5201331",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.365",
+      "lon": "39.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Pagali",
+      "en": "Pagali",
+      "slug": "pagali"
+    },
+    "code": {
+      "id": "TZ5201151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.099",
+      "lon": "39.369"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Pongwe",
+      "en": "Pongwe",
+      "slug": "pongwe"
+    },
+    "code": {
+      "id": "TZ5201241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.046",
+      "lon": "39.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201401",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tindini",
+      "en": "Tindini",
+      "slug": "tindini"
+    },
+    "code": {
+      "id": "TZ5201401",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.301",
+      "lon": "39.371"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tunduni",
+      "en": "Tunduni",
+      "slug": "tunduni"
+    },
+    "code": {
+      "id": "TZ5201131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.056",
+      "lon": "39.336"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tunguu",
+      "en": "Tunguu",
+      "slug": "tunguu"
+    },
+    "code": {
+      "id": "TZ5201261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.21",
+      "lon": "39.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ubago",
+      "en": "Ubago",
+      "slug": "ubago"
+    },
+    "code": {
+      "id": "TZ5201021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.154",
+      "lon": "39.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201351",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ukongoroni",
+      "en": "Ukongoroni",
+      "slug": "ukongoroni"
+    },
+    "code": {
+      "id": "TZ5201351",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.216",
+      "lon": "39.464"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Umbuji",
+      "en": "Umbuji",
+      "slug": "umbuji"
+    },
+    "code": {
+      "id": "TZ5201161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.13",
+      "lon": "39.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201381",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Unguja Ukuu Kaebona",
+      "en": "Unguja Ukuu Kaebona",
+      "slug": "unguja-ukuu-kaebona"
+    },
+    "code": {
+      "id": "TZ5201381",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.274",
+      "lon": "39.373"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201301",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Unguja Ukuu Kaepwani",
+      "en": "Unguja Ukuu Kaepwani",
+      "slug": "unguja-ukuu-kaepwani"
+    },
+    "code": {
+      "id": "TZ5201301",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.314",
+      "lon": "39.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uroa",
+      "en": "Uroa",
+      "slug": "uroa"
+    },
+    "code": {
+      "id": "TZ5201231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.094",
+      "lon": "39.412"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201321",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uzi",
+      "en": "Uzi",
+      "slug": "uzi"
+    },
+    "code": {
+      "id": "TZ5201321",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.325",
+      "lon": "39.394"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5201111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uzini",
+      "en": "Uzini",
+      "slug": "uzini"
+    },
+    "code": {
+      "id": "TZ5201111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5201",
+      "level": 2,
+      "name": {
+        "local": "Kati",
+        "en": "Kati",
+        "slug": "kati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ52",
+        "level": 1,
+        "name": {
+          "local": "Kusini Unguja",
+          "en": "Kusini Unguja",
+          "slug": "kusini-unguja"
+        }
+      },
+      {
+        "id": "TZ5201",
+        "level": 2,
+        "name": {
+          "local": "Kati",
+          "en": "Kati",
+          "slug": "kati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.077",
+      "lon": "39.333"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

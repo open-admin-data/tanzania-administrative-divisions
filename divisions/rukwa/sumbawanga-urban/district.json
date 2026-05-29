@@ -1,0 +1,47 @@
+{
+  "id": "TZ1504",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sumbawanga Urban",
+    "en": "Sumbawanga Urban",
+    "slug": "sumbawanga-urban"
+  },
+  "code": {
+    "id": "TZ1504",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ15",
+    "level": 1,
+    "name": {
+      "local": "Rukwa",
+      "en": "Rukwa",
+      "slug": "rukwa"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ15",
+      "level": 1,
+      "name": {
+        "local": "Rukwa",
+        "en": "Rukwa",
+        "slug": "rukwa"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.975",
+    "lon": "31.629"
+  },
+  "metadata": {},
+  "source": {}
+}

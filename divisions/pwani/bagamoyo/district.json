@@ -1,0 +1,47 @@
+{
+  "id": "TZ0601",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bagamoyo",
+    "en": "Bagamoyo",
+    "slug": "bagamoyo"
+  },
+  "code": {
+    "id": "TZ0601",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ06",
+    "level": 1,
+    "name": {
+      "local": "Pwani",
+      "en": "Pwani",
+      "slug": "pwani"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ06",
+      "level": 1,
+      "name": {
+        "local": "Pwani",
+        "en": "Pwani",
+        "slug": "pwani"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 22
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-6.309",
+    "lon": "38.46"
+  },
+  "metadata": {},
+  "source": {}
+}

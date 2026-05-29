@@ -1,0 +1,1298 @@
+[
+  {
+    "id": "TZ0504181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Biro",
+      "en": "Biro",
+      "slug": "biro"
+    },
+    "code": {
+      "id": "TZ0504181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.908",
+      "lon": "35.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chirombola",
+      "en": "Chirombola",
+      "slug": "chirombola"
+    },
+    "code": {
+      "id": "TZ0504091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.898",
+      "lon": "36.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Euga",
+      "en": "Euga",
+      "slug": "euga"
+    },
+    "code": {
+      "id": "TZ0504111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.994",
+      "lon": "36.734"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilonga",
+      "en": "Ilonga",
+      "slug": "ilonga"
+    },
+    "code": {
+      "id": "TZ0504151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.414",
+      "lon": "36.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iragua",
+      "en": "Iragua",
+      "slug": "iragua"
+    },
+    "code": {
+      "id": "TZ0504241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.498",
+      "lon": "36.415"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isongo",
+      "en": "Isongo",
+      "slug": "isongo"
+    },
+    "code": {
+      "id": "TZ0504071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.762",
+      "lon": "36.715"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itete",
+      "en": "Itete",
+      "slug": "itete"
+    },
+    "code": {
+      "id": "TZ0504231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.608",
+      "lon": "36.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kichangani",
+      "en": "Kichangani",
+      "slug": "kichangani"
+    },
+    "code": {
+      "id": "TZ0504031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.497",
+      "lon": "36.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilosa kwa Mpepo",
+      "en": "Kilosa kwa Mpepo",
+      "slug": "kilosa-kwa-mpepo"
+    },
+    "code": {
+      "id": "TZ0504161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.51",
+      "lon": "36.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukande",
+      "en": "Lukande",
+      "slug": "lukande"
+    },
+    "code": {
+      "id": "TZ0504131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.715",
+      "lon": "37.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504023",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lupiro",
+      "en": "Lupiro",
+      "slug": "lupiro"
+    },
+    "code": {
+      "id": "TZ0504023",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.421",
+      "lon": "36.758"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504062",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mahenge",
+      "en": "Mahenge",
+      "slug": "mahenge"
+    },
+    "code": {
+      "id": "TZ0504062",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.702",
+      "lon": "36.68"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504193",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malinyi",
+      "en": "Malinyi",
+      "slug": "malinyi"
+    },
+    "code": {
+      "id": "TZ0504193",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.856",
+      "lon": "36.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbuga",
+      "en": "Mbuga",
+      "slug": "mbuga"
+    },
+    "code": {
+      "id": "TZ0504141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.283",
+      "lon": "37.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Minepa",
+      "en": "Minepa",
+      "slug": "minepa"
+    },
+    "code": {
+      "id": "TZ0504011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.267",
+      "lon": "36.753"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msogezi",
+      "en": "Msogezi",
+      "slug": "msogezi"
+    },
+    "code": {
+      "id": "TZ0504041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.635",
+      "lon": "36.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504223",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtimbira",
+      "en": "Mtimbira",
+      "slug": "mtimbira"
+    },
+    "code": {
+      "id": "TZ0504223",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.779",
+      "lon": "36.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504123",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwaya",
+      "en": "Mwaya",
+      "slug": "mwaya"
+    },
+    "code": {
+      "id": "TZ0504123",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.952",
+      "lon": "36.794"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngoheranga",
+      "en": "Ngoheranga",
+      "slug": "ngoheranga"
+    },
+    "code": {
+      "id": "TZ0504171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.059",
+      "lon": "36.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ruaha",
+      "en": "Ruaha",
+      "slug": "ruaha"
+    },
+    "code": {
+      "id": "TZ0504081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.892",
+      "lon": "36.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sali",
+      "en": "Sali",
+      "slug": "sali"
+    },
+    "code": {
+      "id": "TZ0504101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.986",
+      "lon": "36.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sofi",
+      "en": "Sofi",
+      "slug": "sofi"
+    },
+    "code": {
+      "id": "TZ0504201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.871",
+      "lon": "36.265"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Usangule",
+      "en": "Usangule",
+      "slug": "usangule"
+    },
+    "code": {
+      "id": "TZ0504211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.736",
+      "lon": "36.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0504053",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Vigoi",
+      "en": "Vigoi",
+      "slug": "vigoi"
+    },
+    "code": {
+      "id": "TZ0504053",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0504",
+      "level": 2,
+      "name": {
+        "local": "Ulanga",
+        "en": "Ulanga",
+        "slug": "ulanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0504",
+        "level": 2,
+        "name": {
+          "local": "Ulanga",
+          "en": "Ulanga",
+          "slug": "ulanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.741",
+      "lon": "36.649"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

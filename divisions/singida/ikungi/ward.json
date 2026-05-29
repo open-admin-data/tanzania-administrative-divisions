@@ -1,0 +1,1406 @@
+[
+  {
+    "id": "TZ1305091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dung'unyi",
+      "en": "Dung'unyi",
+      "slug": "dungunyi"
+    },
+    "code": {
+      "id": "TZ1305091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.089",
+      "lon": "34.803"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ighombwe",
+      "en": "Ighombwe",
+      "slug": "ighombwe"
+    },
+    "code": {
+      "id": "TZ1305231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.988",
+      "lon": "34.243"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iglansoni",
+      "en": "Iglansoni",
+      "slug": "iglansoni"
+    },
+    "code": {
+      "id": "TZ1305151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.375",
+      "lon": "34.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ihanja",
+      "en": "Ihanja",
+      "slug": "ihanja"
+    },
+    "code": {
+      "id": "TZ1305171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.065",
+      "lon": "34.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305143",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikungi",
+      "en": "Ikungi",
+      "slug": "ikungi"
+    },
+    "code": {
+      "id": "TZ1305143",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.192",
+      "lon": "34.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Irisya",
+      "en": "Irisya",
+      "slug": "irisya"
+    },
+    "code": {
+      "id": "TZ1305261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.672",
+      "lon": "34.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iseke",
+      "en": "Iseke",
+      "slug": "iseke"
+    },
+    "code": {
+      "id": "TZ1305161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.076",
+      "lon": "34.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Issuna",
+      "en": "Issuna",
+      "slug": "issuna"
+    },
+    "code": {
+      "id": "TZ1305121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.363",
+      "lon": "34.744"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iyumbu",
+      "en": "Iyumbu",
+      "slug": "iyumbu"
+    },
+    "code": {
+      "id": "TZ1305201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.187",
+      "lon": "34.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kikio",
+      "en": "Kikio",
+      "slug": "kikio"
+    },
+    "code": {
+      "id": "TZ1305051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.979",
+      "lon": "35.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kituntu",
+      "en": "Kituntu",
+      "slug": "kituntu"
+    },
+    "code": {
+      "id": "TZ1305021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.978",
+      "lon": "34.731"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lighwa",
+      "en": "Lighwa",
+      "slug": "lighwa"
+    },
+    "code": {
+      "id": "TZ1305061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.075",
+      "lon": "34.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mang'onyi",
+      "en": "Mang'onyi",
+      "slug": "mangonyi"
+    },
+    "code": {
+      "id": "TZ1305101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.285",
+      "lon": "34.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mgungira",
+      "en": "Mgungira",
+      "slug": "mgungira"
+    },
+    "code": {
+      "id": "TZ1305211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.957",
+      "lon": "33.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Minyughe",
+      "en": "Minyughe",
+      "slug": "minyughe"
+    },
+    "code": {
+      "id": "TZ1305181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.046",
+      "lon": "34.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Misughaa",
+      "en": "Misughaa",
+      "slug": "misughaa"
+    },
+    "code": {
+      "id": "TZ1305071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.109",
+      "lon": "35.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkiwa",
+      "en": "Mkiwa",
+      "slug": "mkiwa"
+    },
+    "code": {
+      "id": "TZ1305111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.542",
+      "lon": "34.73"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtunduru",
+      "en": "Mtunduru",
+      "slug": "mtunduru"
+    },
+    "code": {
+      "id": "TZ1305241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.852",
+      "lon": "34.498"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muhintiri",
+      "en": "Muhintiri",
+      "slug": "muhintiri"
+    },
+    "code": {
+      "id": "TZ1305191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.186",
+      "lon": "34.561"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305033",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mungaa",
+      "en": "Mungaa",
+      "slug": "mungaa"
+    },
+    "code": {
+      "id": "TZ1305033",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.987",
+      "lon": "34.873"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwaru",
+      "en": "Mwaru",
+      "slug": "mwaru"
+    },
+    "code": {
+      "id": "TZ1305221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.767",
+      "lon": "34.121"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ntuntu",
+      "en": "Ntuntu",
+      "slug": "ntuntu"
+    },
+    "code": {
+      "id": "TZ1305081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.126",
+      "lon": "34.993"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Puma",
+      "en": "Puma",
+      "slug": "puma"
+    },
+    "code": {
+      "id": "TZ1305013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.011",
+      "lon": "34.791"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sepuka",
+      "en": "Sepuka",
+      "slug": "sepuka"
+    },
+    "code": {
+      "id": "TZ1305251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.736",
+      "lon": "34.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Siuyu",
+      "en": "Siuyu",
+      "slug": "siuyu"
+    },
+    "code": {
+      "id": "TZ1305041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.904",
+      "lon": "34.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1305131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Unyahati",
+      "en": "Unyahati",
+      "slug": "unyahati"
+    },
+    "code": {
+      "id": "TZ1305131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1305",
+      "level": 2,
+      "name": {
+        "local": "Ikungi",
+        "en": "Ikungi",
+        "slug": "ikungi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1305",
+        "level": 2,
+        "name": {
+          "local": "Ikungi",
+          "en": "Ikungi",
+          "slug": "ikungi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.195",
+      "lon": "34.827"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

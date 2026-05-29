@@ -1,0 +1,1784 @@
+[
+  {
+    "id": "TZ0403251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Amani",
+      "en": "Amani",
+      "slug": "amani"
+    },
+    "code": {
+      "id": "TZ0403251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.129",
+      "lon": "38.623"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bwembwera",
+      "en": "Bwembwera",
+      "slug": "bwembwera"
+    },
+    "code": {
+      "id": "TZ0403181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.194",
+      "lon": "38.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403301",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Genge",
+      "en": "Genge",
+      "slug": "genge"
+    },
+    "code": {
+      "id": "TZ0403301",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.179",
+      "lon": "38.803"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kicheba",
+      "en": "Kicheba",
+      "slug": "kicheba"
+    },
+    "code": {
+      "id": "TZ0403061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.111",
+      "lon": "38.801"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kigombe",
+      "en": "Kigombe",
+      "slug": "kigombe"
+    },
+    "code": {
+      "id": "TZ0403041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.303",
+      "lon": "38.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilulu",
+      "en": "Kilulu",
+      "slug": "kilulu"
+    },
+    "code": {
+      "id": "TZ0403131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.232",
+      "lon": "38.794"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisiwani",
+      "en": "Kisiwani",
+      "slug": "kisiwani"
+    },
+    "code": {
+      "id": "TZ0403211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.1",
+      "lon": "38.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwafungo",
+      "en": "Kwafungo",
+      "slug": "kwafungo"
+    },
+    "code": {
+      "id": "TZ0403161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.32",
+      "lon": "38.687"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403281",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwakifua",
+      "en": "Kwakifua",
+      "slug": "kwakifua"
+    },
+    "code": {
+      "id": "TZ0403281",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.225",
+      "lon": "38.744"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403291",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwemkabala",
+      "en": "Kwemkabala",
+      "slug": "kwemkabala"
+    },
+    "code": {
+      "id": "TZ0403291",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.184",
+      "lon": "38.779"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403053",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lusanga",
+      "en": "Lusanga",
+      "slug": "lusanga"
+    },
+    "code": {
+      "id": "TZ0403053",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.168",
+      "lon": "38.833"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magila",
+      "en": "Magila",
+      "slug": "magila"
+    },
+    "code": {
+      "id": "TZ0403081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.147",
+      "lon": "38.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magoroto",
+      "en": "Magoroto",
+      "slug": "magoroto"
+    },
+    "code": {
+      "id": "TZ0403071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.099",
+      "lon": "38.746"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403102",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Majengo",
+      "en": "Majengo",
+      "slug": "majengo"
+    },
+    "code": {
+      "id": "TZ0403102",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.181",
+      "lon": "38.79"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403113",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masuguru",
+      "en": "Masuguru",
+      "slug": "masuguru"
+    },
+    "code": {
+      "id": "TZ0403113",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.174",
+      "lon": "38.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403092",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbaramo",
+      "en": "Mbaramo",
+      "slug": "mbaramo"
+    },
+    "code": {
+      "id": "TZ0403092",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.167",
+      "lon": "38.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbomole",
+      "en": "Mbomole",
+      "slug": "mbomole"
+    },
+    "code": {
+      "id": "TZ0403241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.068",
+      "lon": "38.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mhamba",
+      "en": "Mhamba",
+      "slug": "mhamba"
+    },
+    "code": {
+      "id": "TZ0403271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.36",
+      "lon": "38.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Misalai",
+      "en": "Misalai",
+      "slug": "misalai"
+    },
+    "code": {
+      "id": "TZ0403221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.022",
+      "lon": "38.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Misozwe",
+      "en": "Misozwe",
+      "slug": "misozwe"
+    },
+    "code": {
+      "id": "TZ0403011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.04",
+      "lon": "38.761"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkuzi",
+      "en": "Mkuzi",
+      "slug": "mkuzi"
+    },
+    "code": {
+      "id": "TZ0403141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.262",
+      "lon": "38.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403331",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mlingano",
+      "en": "Mlingano",
+      "slug": "mlingano"
+    },
+    "code": {
+      "id": "TZ0403331",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.103",
+      "lon": "38.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403321",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpapayu",
+      "en": "Mpapayu",
+      "slug": "mpapayu"
+    },
+    "code": {
+      "id": "TZ0403321",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.214",
+      "lon": "38.861"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtindiro",
+      "en": "Mtindiro",
+      "slug": "mtindiro"
+    },
+    "code": {
+      "id": "TZ0403151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.321",
+      "lon": "38.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngomeni",
+      "en": "Ngomeni",
+      "slug": "ngomeni"
+    },
+    "code": {
+      "id": "TZ0403031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.197",
+      "lon": "38.909"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkumba",
+      "en": "Nkumba",
+      "slug": "nkumba"
+    },
+    "code": {
+      "id": "TZ0403201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.157",
+      "lon": "38.725"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Pande Darajani",
+      "en": "Pande Darajani",
+      "slug": "pande-darajani"
+    },
+    "code": {
+      "id": "TZ0403021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.058",
+      "lon": "38.858"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Potwe",
+      "en": "Potwe",
+      "slug": "potwe"
+    },
+    "code": {
+      "id": "TZ0403191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.196",
+      "lon": "38.642"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Songa",
+      "en": "Songa",
+      "slug": "songa"
+    },
+    "code": {
+      "id": "TZ0403171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.306",
+      "lon": "38.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403311",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tanganyika",
+      "en": "Tanganyika",
+      "slug": "tanganyika"
+    },
+    "code": {
+      "id": "TZ0403311",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.156",
+      "lon": "38.8"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tingeni",
+      "en": "Tingeni",
+      "slug": "tingeni"
+    },
+    "code": {
+      "id": "TZ0403121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.19",
+      "lon": "38.761"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tongwe",
+      "en": "Tongwe",
+      "slug": "tongwe"
+    },
+    "code": {
+      "id": "TZ0403261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.1",
+      "lon": "38.715"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0403231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Zirai",
+      "en": "Zirai",
+      "slug": "zirai"
+    },
+    "code": {
+      "id": "TZ0403231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0403",
+      "level": 2,
+      "name": {
+        "local": "Muheza",
+        "en": "Muheza",
+        "slug": "muheza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ04",
+        "level": 1,
+        "name": {
+          "local": "Tanga",
+          "en": "Tanga",
+          "slug": "tanga"
+        }
+      },
+      {
+        "id": "TZ0403",
+        "level": 2,
+        "name": {
+          "local": "Muheza",
+          "en": "Muheza",
+          "slug": "muheza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.976",
+      "lon": "38.682"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,434 @@
+[
+  {
+    "id": "TZ0606031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Baleni",
+      "en": "Baleni",
+      "slug": "baleni"
+    },
+    "code": {
+      "id": "TZ0606031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0606",
+      "level": 2,
+      "name": {
+        "local": "Mafia",
+        "en": "Mafia",
+        "slug": "mafia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0606",
+        "level": 2,
+        "name": {
+          "local": "Mafia",
+          "en": "Mafia",
+          "slug": "mafia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.871",
+      "lon": "39.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0606071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Jibondo",
+      "en": "Jibondo",
+      "slug": "jibondo"
+    },
+    "code": {
+      "id": "TZ0606071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0606",
+      "level": 2,
+      "name": {
+        "local": "Mafia",
+        "en": "Mafia",
+        "slug": "mafia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0606",
+        "level": 2,
+        "name": {
+          "local": "Mafia",
+          "en": "Mafia",
+          "slug": "mafia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.013",
+      "lon": "39.73"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0606011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanga",
+      "en": "Kanga",
+      "slug": "kanga"
+    },
+    "code": {
+      "id": "TZ0606011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0606",
+      "level": 2,
+      "name": {
+        "local": "Mafia",
+        "en": "Mafia",
+        "slug": "mafia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0606",
+        "level": 2,
+        "name": {
+          "local": "Mafia",
+          "en": "Mafia",
+          "slug": "mafia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.677",
+      "lon": "39.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0606061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiegeani",
+      "en": "Kiegeani",
+      "slug": "kiegeani"
+    },
+    "code": {
+      "id": "TZ0606061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0606",
+      "level": 2,
+      "name": {
+        "local": "Mafia",
+        "en": "Mafia",
+        "slug": "mafia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0606",
+        "level": 2,
+        "name": {
+          "local": "Mafia",
+          "en": "Mafia",
+          "slug": "mafia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.948",
+      "lon": "39.702"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0606043",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilindoni",
+      "en": "Kilindoni",
+      "slug": "kilindoni"
+    },
+    "code": {
+      "id": "TZ0606043",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0606",
+      "level": 2,
+      "name": {
+        "local": "Mafia",
+        "en": "Mafia",
+        "slug": "mafia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0606",
+        "level": 2,
+        "name": {
+          "local": "Mafia",
+          "en": "Mafia",
+          "slug": "mafia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.912",
+      "lon": "39.611"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0606021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kirongwe",
+      "en": "Kirongwe",
+      "slug": "kirongwe"
+    },
+    "code": {
+      "id": "TZ0606021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0606",
+      "level": 2,
+      "name": {
+        "local": "Mafia",
+        "en": "Mafia",
+        "slug": "mafia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0606",
+        "level": 2,
+        "name": {
+          "local": "Mafia",
+          "en": "Mafia",
+          "slug": "mafia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.753",
+      "lon": "39.784"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0606051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Miburani",
+      "en": "Miburani",
+      "slug": "miburani"
+    },
+    "code": {
+      "id": "TZ0606051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0606",
+      "level": 2,
+      "name": {
+        "local": "Mafia",
+        "en": "Mafia",
+        "slug": "mafia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0606",
+        "level": 2,
+        "name": {
+          "local": "Mafia",
+          "en": "Mafia",
+          "slug": "mafia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.972",
+      "lon": "39.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0606081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndagoni",
+      "en": "Ndagoni",
+      "slug": "ndagoni"
+    },
+    "code": {
+      "id": "TZ0606081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0606",
+      "level": 2,
+      "name": {
+        "local": "Mafia",
+        "en": "Mafia",
+        "slug": "mafia"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0606",
+        "level": 2,
+        "name": {
+          "local": "Mafia",
+          "en": "Mafia",
+          "slug": "mafia"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.856",
+      "lon": "39.751"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

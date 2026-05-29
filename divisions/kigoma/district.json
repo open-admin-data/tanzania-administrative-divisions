@@ -1,0 +1,378 @@
+[
+  {
+    "id": "TZ1606",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Buhigwe",
+      "en": "Buhigwe",
+      "slug": "buhigwe"
+    },
+    "code": {
+      "id": "TZ1606",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ16",
+      "level": 1,
+      "name": {
+        "local": "Kigoma",
+        "en": "Kigoma",
+        "slug": "kigoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.477",
+      "lon": "29.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1607",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kakonko",
+      "en": "Kakonko",
+      "slug": "kakonko"
+    },
+    "code": {
+      "id": "TZ1607",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ16",
+      "level": 1,
+      "name": {
+        "local": "Kigoma",
+        "en": "Kigoma",
+        "slug": "kigoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.21",
+      "lon": "30.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1602",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kasulu",
+      "en": "Kasulu",
+      "slug": "kasulu"
+    },
+    "code": {
+      "id": "TZ1602",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ16",
+      "level": 1,
+      "name": {
+        "local": "Kigoma",
+        "en": "Kigoma",
+        "slug": "kigoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 19
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.434",
+      "lon": "30.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1608",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kasulu Township Authority",
+      "en": "Kasulu Township Authority",
+      "slug": "kasulu-township-authority"
+    },
+    "code": {
+      "id": "TZ1608",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ16",
+      "level": 1,
+      "name": {
+        "local": "Kigoma",
+        "en": "Kigoma",
+        "slug": "kigoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.582",
+      "lon": "30.09"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1601",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kibondo",
+      "en": "Kibondo",
+      "slug": "kibondo"
+    },
+    "code": {
+      "id": "TZ1601",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ16",
+      "level": 1,
+      "name": {
+        "local": "Kigoma",
+        "en": "Kigoma",
+        "slug": "kigoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.184",
+      "lon": "30.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1603",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kigoma",
+      "en": "Kigoma",
+      "slug": "kigoma"
+    },
+    "code": {
+      "id": "TZ1603",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ16",
+      "level": 1,
+      "name": {
+        "local": "Kigoma",
+        "en": "Kigoma",
+        "slug": "kigoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.701",
+      "lon": "29.794"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1604",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kigoma  Urban",
+      "en": "Kigoma  Urban",
+      "slug": "kigoma-urban"
+    },
+    "code": {
+      "id": "TZ1604",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ16",
+      "level": 1,
+      "name": {
+        "local": "Kigoma",
+        "en": "Kigoma",
+        "slug": "kigoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 19
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.894",
+      "lon": "29.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1605",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uvinza",
+      "en": "Uvinza",
+      "slug": "uvinza"
+    },
+    "code": {
+      "id": "TZ1605",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ16",
+      "level": 1,
+      "name": {
+        "local": "Kigoma",
+        "en": "Kigoma",
+        "slug": "kigoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.704",
+      "lon": "30.48"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

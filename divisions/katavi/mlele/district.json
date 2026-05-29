@@ -1,0 +1,47 @@
+{
+  "id": "TZ2303",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mlele",
+    "en": "Mlele",
+    "slug": "mlele"
+  },
+  "code": {
+    "id": "TZ2303",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ23",
+    "level": 1,
+    "name": {
+      "local": "Katavi",
+      "en": "Katavi",
+      "slug": "katavi"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ23",
+      "level": 1,
+      "name": {
+        "local": "Katavi",
+        "en": "Katavi",
+        "slug": "katavi"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 24
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-6.61",
+    "lon": "31.843"
+  },
+  "metadata": {},
+  "source": {}
+}

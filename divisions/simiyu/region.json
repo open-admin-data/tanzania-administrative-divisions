@@ -1,0 +1,30 @@
+{
+  "id": "TZ24",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Simiyu",
+    "en": "Simiyu",
+    "slug": "simiyu"
+  },
+  "code": {
+    "id": "TZ24",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 5,
+    "ward": 111
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-3.132",
+    "lon": "34.323"
+  },
+  "metadata": {},
+  "source": {}
+}

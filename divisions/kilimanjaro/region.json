@@ -1,0 +1,30 @@
+{
+  "id": "TZ03",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Kilimanjaro",
+    "en": "Kilimanjaro",
+    "slug": "kilimanjaro"
+  },
+  "code": {
+    "id": "TZ03",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 7,
+    "ward": 153
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-3.732",
+    "lon": "37.647"
+  },
+  "metadata": {},
+  "source": {}
+}

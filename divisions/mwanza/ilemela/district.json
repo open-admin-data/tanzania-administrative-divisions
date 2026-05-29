@@ -1,0 +1,47 @@
+{
+  "id": "TZ1906",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ilemela",
+    "en": "Ilemela",
+    "slug": "ilemela"
+  },
+  "code": {
+    "id": "TZ1906",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ19",
+    "level": 1,
+    "name": {
+      "local": "Mwanza",
+      "en": "Mwanza",
+      "slug": "mwanza"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ19",
+      "level": 1,
+      "name": {
+        "local": "Mwanza",
+        "en": "Mwanza",
+        "slug": "mwanza"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-2.41",
+    "lon": "33.015"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,355 @@
+# Mjini Magharibi — Tanzania Administrative Divisions
+
+> 2 districts, 84 wards
+> Code: TZ53
+> Coordinates: -6.174, 39.248
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Magharibi
+
+Code: TZ5301, Coordinates: -6.174, 39.255
+Wards: 39
+
+#### Bububu
+
+Code: TZ5301033, Coordinates: -6.1, 39.226
+
+#### Bumbwisudi
+
+Code: TZ5301131, Coordinates: -6.058, 39.272
+
+#### Bweleo
+
+Code: TZ5301191, Coordinates: -6.295, 39.276
+
+#### Chuini
+
+Code: TZ5301041, Coordinates: -6.066, 39.222
+
+#### Chukwani
+
+Code: TZ5301173, Coordinates: -6.237, 39.216
+
+#### Dimani
+
+Code: TZ5301201, Coordinates: -6.273, 39.267
+
+#### Dole
+
+Code: TZ5301101, Coordinates: -6.102, 39.257
+
+#### Fumba
+
+Code: TZ5301181, Coordinates: -6.314, 39.283
+
+#### Fuoni Kibondeni
+
+Code: TZ5301083, Coordinates: -6.206, 39.283
+
+#### Fuoni Kijito Upele
+
+Code: TZ5301273, Coordinates: -6.202, 39.249
+
+#### Kama
+
+Code: TZ5301051, Coordinates: -6.047, 39.214
+
+#### Kianga
+
+Code: TZ5301093, Coordinates: -6.13, 39.255
+
+#### Kibweni
+
+Code: TZ5301323, Coordinates: -6.114, 39.221
+
+#### Kiembesamaki
+
+Code: TZ5301163, Coordinates: -6.215, 39.215
+
+#### Kihinani
+
+Code: TZ5301333, Coordinates: -6.084, 39.223
+
+#### Kinuni
+
+Code: TZ5301383, Coordinates: -6.173, 39.242
+
+#### Kisauni
+
+Code: TZ5301353, Coordinates: -6.214, 39.233
+
+#### Kizimbani
+
+Code: TZ5301111, Coordinates: -6.084, 39.265
+
+#### Kombeni
+
+Code: TZ5301211, Coordinates: -6.252, 39.277
+
+#### Magogoni
+
+Code: TZ5301242, Coordinates: -6.161, 39.234
+
+#### Maungani
+
+Code: TZ5301141, Coordinates: -6.232, 39.252
+
+#### Mbuzini
+
+Code: TZ5301121, Coordinates: -6.074, 39.24
+
+#### Melinne
+
+Code: TZ5301362, Coordinates: -6.184, 39.23
+
+#### Mfenesini
+
+Code: TZ5301061, Coordinates: -6.048, 39.232
+
+#### Mombasa
+
+Code: TZ5301342, Coordinates: -6.2, 39.221
+
+#### Mtoni
+
+Code: TZ5301023, Coordinates: -6.127, 39.225
+
+#### Mtoni Kidatu
+
+Code: TZ5301253, Coordinates: -6.138, 39.225
+
+#### Mtopepo
+
+Code: TZ5301233, Coordinates: -6.147, 39.228
+
+#### Mtufaani
+
+Code: TZ5301303, Coordinates: -6.159, 39.246
+
+#### Mwakaje
+
+Code: TZ5301071, Coordinates: -6.047, 39.262
+
+#### Mwanakwerekwe
+
+Code: TZ5301222, Coordinates: -6.178, 39.231
+
+#### Mwanyanya
+
+Code: TZ5301263, Coordinates: -6.111, 39.225
+
+#### Mwera
+
+Code: TZ5301013, Coordinates: -6.158, 39.265
+
+#### Nyamanzi
+
+Code: TZ5301391, Coordinates: -6.265, 39.247
+
+#### Pangawe
+
+Code: TZ5301373, Coordinates: -6.182, 39.249
+
+#### Shakani
+
+Code: TZ5301151, Coordinates: -6.245, 39.241
+
+#### Sharifumsa
+
+Code: TZ5301313, Coordinates: -6.121, 39.22
+
+#### Tomondo
+
+Code: TZ5301283, Coordinates: -6.191, 39.229
+
+#### Welezo
+
+Code: TZ5301292, Coordinates: -6.158, 39.228
+
+### Mjini
+
+Code: TZ5302, Coordinates: -6.167, 39.206
+Wards: 45
+
+#### Amani
+
+Code: TZ5302152, Coordinates: -6.163, 39.221
+
+#### Chumbuni
+
+Code: TZ5302122, Coordinates: -6.152, 39.218
+
+#### Gulioni
+
+Code: TZ5302082, Coordinates: -6.158, 39.203
+
+#### Jang&#39;ombe
+
+Code: TZ5302352, Coordinates: -6.174, 39.211
+
+#### Karakana
+
+Code: TZ5302402, Coordinates: -6.145, 39.217
+
+#### Kidongo Chekundu
+
+Code: TZ5302362, Coordinates: -6.169, 39.211
+
+#### Kikwajuni Bondeni
+
+Code: TZ5302242, Coordinates: -6.168, 39.195
+
+#### Kikwajuni Juu
+
+Code: TZ5302232, Coordinates: -6.17, 39.195
+
+#### Kilimahewa Bondeni
+
+Code: TZ5302412, Coordinates: -6.16, 39.218
+
+#### Kilimahewa Juu
+
+Code: TZ5302142, Coordinates: -6.161, 39.223
+
+#### Kilimani
+
+Code: TZ5302212, Coordinates: -6.183, 39.202
+
+#### Kiponda
+
+Code: TZ5302032, Coordinates: -6.16, 39.191
+
+#### Kisima Majongoo
+
+Code: TZ5302252, Coordinates: -6.167, 39.198
+
+#### Kisiwandui
+
+Code: TZ5302452, Coordinates: -6.166, 39.196
+
+#### Kwa Wazee
+
+Code: TZ5302422, Coordinates: -6.167, 39.222
+
+#### Kwaalimsha
+
+Code: TZ5302302, Coordinates: -6.164, 39.21
+
+#### Kwaalinatu
+
+Code: TZ5302392, Coordinates: -6.17, 39.205
+
+#### Kwahani
+
+Code: TZ5302382, Coordinates: -6.167, 39.208
+
+#### Kwamtipura
+
+Code: TZ5302132, Coordinates: -6.157, 39.22
+
+#### Magomeni
+
+Code: TZ5302182, Coordinates: -6.177, 39.219
+
+#### Makadara
+
+Code: TZ5302092, Coordinates: -6.158, 39.207
+
+#### Malindi
+
+Code: TZ5302042, Coordinates: -6.158, 39.197
+
+#### Matarumbeta
+
+Code: TZ5302372, Coordinates: -6.172, 39.208
+
+#### Mchangani
+
+Code: TZ5302052, Coordinates: -6.16, 39.197
+
+#### Meya
+
+Code: TZ5302442, Coordinates: -6.175, 39.215
+
+#### Miembeni
+
+Code: TZ5302222, Coordinates: -6.173, 39.202
+
+#### Migombani
+
+Code: TZ5302432, Coordinates: -6.188, 39.212
+
+#### Mikunguni
+
+Code: TZ5302312, Coordinates: -6.163, 39.207
+
+#### Mkele
+
+Code: TZ5302322, Coordinates: -6.161, 39.212
+
+#### Mkunazini
+
+Code: TZ5302022, Coordinates: -6.165, 39.192
+
+#### Mlandege
+
+Code: TZ5302062, Coordinates: -6.162, 39.2
+
+#### Mpendae
+
+Code: TZ5302192, Coordinates: -6.184, 39.215
+
+#### Muembeshauri
+
+Code: TZ5302282, Coordinates: -6.167, 39.201
+
+#### Muembetanga
+
+Code: TZ5302272, Coordinates: -6.164, 39.197
+
+#### Muungano
+
+Code: TZ5302332, Coordinates: -6.166, 39.213
+
+#### Mwembe Makumbi
+
+Code: TZ5302112, Coordinates: -6.147, 39.208
+
+#### Mwembeladu
+
+Code: TZ5302072, Coordinates: -6.163, 39.203
+
+#### Nyerere
+
+Code: TZ5302162, Coordinates: -6.173, 39.221
+
+#### Rahaleo
+
+Code: TZ5302292, Coordinates: -6.164, 39.202
+
+#### Sebleni
+
+Code: TZ5302172, Coordinates: -6.166, 39.216
+
+#### Shangani
+
+Code: TZ5302012, Coordinates: -6.166, 39.189
+
+#### Shaurimoyo
+
+Code: TZ5302102, Coordinates: -6.156, 39.208
+
+#### Sogea
+
+Code: TZ5302342, Coordinates: -6.17, 39.215
+
+#### Urusi
+
+Code: TZ5302202, Coordinates: -6.179, 39.208
+
+#### Vikokotoni
+
+Code: TZ5302262, Coordinates: -6.163, 39.196
+

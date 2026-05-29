@@ -1,0 +1,378 @@
+[
+  {
+    "id": "TZ1804",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Biharamulo",
+      "en": "Biharamulo",
+      "slug": "biharamulo"
+    },
+    "code": {
+      "id": "TZ1804",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ18",
+      "level": 1,
+      "name": {
+        "local": "Kagera",
+        "en": "Kagera",
+        "slug": "kagera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.772",
+      "lon": "31.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bukoba",
+      "en": "Bukoba",
+      "slug": "bukoba"
+    },
+    "code": {
+      "id": "TZ1802",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ18",
+      "level": 1,
+      "name": {
+        "local": "Kagera",
+        "en": "Kagera",
+        "slug": "kagera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 29
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.353",
+      "lon": "31.604"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1806",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bukoba Urban",
+      "en": "Bukoba Urban",
+      "slug": "bukoba-urban"
+    },
+    "code": {
+      "id": "TZ1806",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ18",
+      "level": 1,
+      "name": {
+        "local": "Kagera",
+        "en": "Kagera",
+        "slug": "kagera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.321",
+      "lon": "31.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1801",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Karagwe",
+      "en": "Karagwe",
+      "slug": "karagwe"
+    },
+    "code": {
+      "id": "TZ1801",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ18",
+      "level": 1,
+      "name": {
+        "local": "Kagera",
+        "en": "Kagera",
+        "slug": "kagera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 22
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.721",
+      "lon": "31.084"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1808",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kyerwa",
+      "en": "Kyerwa",
+      "slug": "kyerwa"
+    },
+    "code": {
+      "id": "TZ1808",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ18",
+      "level": 1,
+      "name": {
+        "local": "Kagera",
+        "en": "Kagera",
+        "slug": "kagera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 18
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.299",
+      "lon": "30.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1807",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Missenyi",
+      "en": "Missenyi",
+      "slug": "missenyi"
+    },
+    "code": {
+      "id": "TZ1807",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ18",
+      "level": 1,
+      "name": {
+        "local": "Kagera",
+        "en": "Kagera",
+        "slug": "kagera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.204",
+      "lon": "31.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1803",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Muleba",
+      "en": "Muleba",
+      "slug": "muleba"
+    },
+    "code": {
+      "id": "TZ1803",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ18",
+      "level": 1,
+      "name": {
+        "local": "Kagera",
+        "en": "Kagera",
+        "slug": "kagera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 43
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.923",
+      "lon": "31.903"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1805",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ngara",
+      "en": "Ngara",
+      "slug": "ngara"
+    },
+    "code": {
+      "id": "TZ1805",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ18",
+      "level": 1,
+      "name": {
+        "local": "Kagera",
+        "en": "Kagera",
+        "slug": "kagera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.626",
+      "lon": "30.738"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

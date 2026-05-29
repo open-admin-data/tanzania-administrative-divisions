@@ -1,0 +1,30 @@
+{
+  "id": "TZ01",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Dodoma",
+    "en": "Dodoma",
+    "slug": "dodoma"
+  },
+  "code": {
+    "id": "TZ01",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 7,
+    "ward": 189
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.845",
+    "lon": "36.008"
+  },
+  "metadata": {},
+  "source": {}
+}

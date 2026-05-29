@@ -1,0 +1,263 @@
+# Kusini Unguja — Tanzania Administrative Divisions
+
+> 2 districts, 61 wards
+> Code: TZ52
+> Coordinates: -6.25, 39.425
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Kati
+
+Code: TZ5201, Coordinates: -6.207, 39.399
+Wards: 40
+
+#### Bambi
+
+Code: TZ5201141, Coordinates: -6.072, 39.365
+
+#### Binguni
+
+Code: TZ5201271, Coordinates: -6.172, 39.327
+
+#### Bungi
+
+Code: TZ5201291, Coordinates: -6.25, 39.34
+
+#### Charawe
+
+Code: TZ5201341, Coordinates: -6.215, 39.429
+
+#### Cheju
+
+Code: TZ5201281, Coordinates: -6.215, 39.377
+
+#### Chwaka
+
+Code: TZ5201211, Coordinates: -6.169, 39.419
+
+#### Dunga Bweni
+
+Code: TZ5201013, Coordinates: -6.116, 39.329
+
+#### Dunga Kiembeni
+
+Code: TZ5201181, Coordinates: -6.146, 39.329
+
+#### Ghana
+
+Code: TZ5201081, Coordinates: -6.041, 39.297
+
+#### Jendele
+
+Code: TZ5201201, Coordinates: -6.171, 39.38
+
+#### Jumbi
+
+Code: TZ5201253, Coordinates: -6.197, 39.295
+
+#### Kiboje Mkwajuni
+
+Code: TZ5201071, Coordinates: -6.086, 39.309
+
+#### Kiboje Muembeshauri
+
+Code: TZ5201051, Coordinates: -6.064, 39.302
+
+#### Kidimni
+
+Code: TZ5201031, Coordinates: -6.118, 39.301
+
+#### Kikungwi
+
+Code: TZ5201311, Coordinates: -6.285, 39.352
+
+#### Koani
+
+Code: TZ5201093, Coordinates: -6.129, 39.281
+
+#### Machui
+
+Code: TZ5201041, Coordinates: -6.102, 39.284
+
+#### Marumbi
+
+Code: TZ5201221, Coordinates: -6.133, 39.416
+
+#### Mchangani
+
+Code: TZ5201171, Coordinates: -6.039, 39.342
+
+#### Mgeni Haji
+
+Code: TZ5201101, Coordinates: -6.092, 39.327
+
+#### Michamvi
+
+Code: TZ5201361, Coordinates: -6.15, 39.509
+
+#### Mitakawani
+
+Code: TZ5201121, Coordinates: -6.067, 39.335
+
+#### Miwani
+
+Code: TZ5201061, Coordinates: -6.08, 39.291
+
+#### Mpapa
+
+Code: TZ5201371, Coordinates: -6.1, 39.339
+
+#### Ndijani Mseweni
+
+Code: TZ5201191, Coordinates: -6.195, 39.345
+
+#### Ndijani Muembe Punda
+
+Code: TZ5201391, Coordinates: -6.167, 39.349
+
+#### Ng&#39;ambwa
+
+Code: TZ5201331, Coordinates: -6.365, 39.4
+
+#### Pagali
+
+Code: TZ5201151, Coordinates: -6.099, 39.369
+
+#### Pongwe
+
+Code: TZ5201241, Coordinates: -6.046, 39.408
+
+#### Tindini
+
+Code: TZ5201401, Coordinates: -6.301, 39.371
+
+#### Tunduni
+
+Code: TZ5201131, Coordinates: -6.056, 39.336
+
+#### Tunguu
+
+Code: TZ5201261, Coordinates: -6.21, 39.329
+
+#### Ubago
+
+Code: TZ5201021, Coordinates: -6.154, 39.29
+
+#### Ukongoroni
+
+Code: TZ5201351, Coordinates: -6.216, 39.464
+
+#### Umbuji
+
+Code: TZ5201161, Coordinates: -6.13, 39.372
+
+#### Unguja Ukuu Kaebona
+
+Code: TZ5201381, Coordinates: -6.274, 39.373
+
+#### Unguja Ukuu Kaepwani
+
+Code: TZ5201301, Coordinates: -6.314, 39.376
+
+#### Uroa
+
+Code: TZ5201231, Coordinates: -6.094, 39.412
+
+#### Uzi
+
+Code: TZ5201321, Coordinates: -6.325, 39.394
+
+#### Uzini
+
+Code: TZ5201111, Coordinates: -6.077, 39.333
+
+### Kusini
+
+Code: TZ5202, Coordinates: -6.327, 39.484
+Wards: 21
+
+#### Bwejuu
+
+Code: TZ5202171, Coordinates: -6.247, 39.501
+
+#### Dongwe
+
+Code: TZ5202211, Coordinates: -6.207, 39.504
+
+#### Jambiani Kibigija
+
+Code: TZ5202161, Coordinates: -6.31, 39.508
+
+#### Jambiani Kikadini
+
+Code: TZ5202051, Coordinates: -6.347, 39.524
+
+#### Kajengwa
+
+Code: TZ5202041, Coordinates: -6.385, 39.537
+
+#### Kibuteni
+
+Code: TZ5202071, Coordinates: -6.415, 39.488
+
+#### Kijini
+
+Code: TZ5202022, Coordinates: -6.424, 39.525
+
+#### Kiongoni
+
+Code: TZ5202192, Coordinates: -6.414, 39.563
+
+#### Kitogani
+
+Code: TZ5202181, Coordinates: -6.28, 39.446
+
+#### Kizimkazi Dimbani
+
+Code: TZ5202081, Coordinates: -6.415, 39.458
+
+#### Kizimkazi Mkunguni
+
+Code: TZ5202091, Coordinates: -6.457, 39.481
+
+#### Mtende
+
+Code: TZ5202061, Coordinates: -6.458, 39.527
+
+#### Muungoni
+
+Code: TZ5202141, Coordinates: -6.314, 39.444
+
+#### Muyuni A
+
+Code: TZ5202101, Coordinates: -6.342, 39.454
+
+#### Muyuni B
+
+Code: TZ5202111, Coordinates: -6.363, 39.463
+
+#### Muyuni C
+
+Code: TZ5202121, Coordinates: -6.381, 39.472
+
+#### Mzuri
+
+Code: TZ5202031, Coordinates: -6.431, 39.55
+
+#### Nganani
+
+Code: TZ5202013, Coordinates: -6.41, 39.542
+
+#### Paje
+
+Code: TZ5202151, Coordinates: -6.274, 39.502
+
+#### Pete
+
+Code: TZ5202131, Coordinates: -6.284, 39.409
+
+#### Tasani
+
+Code: TZ5202201, Coordinates: -6.427, 39.563
+

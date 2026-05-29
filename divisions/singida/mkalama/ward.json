@@ -1,0 +1,758 @@
+[
+  {
+    "id": "TZ1306061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gumanga",
+      "en": "Gumanga",
+      "slug": "gumanga"
+    },
+    "code": {
+      "id": "TZ1306061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1306",
+      "level": 2,
+      "name": {
+        "local": "Mkalama",
+        "en": "Mkalama",
+        "slug": "mkalama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1306",
+        "level": 2,
+        "name": {
+          "local": "Mkalama",
+          "en": "Mkalama",
+          "slug": "mkalama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.235",
+      "lon": "34.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1306053",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ibaga",
+      "en": "Ibaga",
+      "slug": "ibaga"
+    },
+    "code": {
+      "id": "TZ1306053",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1306",
+      "level": 2,
+      "name": {
+        "local": "Mkalama",
+        "en": "Mkalama",
+        "slug": "mkalama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1306",
+        "level": 2,
+        "name": {
+          "local": "Mkalama",
+          "en": "Mkalama",
+          "slug": "mkalama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.099",
+      "lon": "34.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1306113",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iguguno",
+      "en": "Iguguno",
+      "slug": "iguguno"
+    },
+    "code": {
+      "id": "TZ1306113",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1306",
+      "level": 2,
+      "name": {
+        "local": "Mkalama",
+        "en": "Mkalama",
+        "slug": "mkalama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1306",
+        "level": 2,
+        "name": {
+          "local": "Mkalama",
+          "en": "Mkalama",
+          "slug": "mkalama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.538",
+      "lon": "34.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1306091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilunda",
+      "en": "Ilunda",
+      "slug": "ilunda"
+    },
+    "code": {
+      "id": "TZ1306091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1306",
+      "level": 2,
+      "name": {
+        "local": "Mkalama",
+        "en": "Mkalama",
+        "slug": "mkalama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1306",
+        "level": 2,
+        "name": {
+          "local": "Mkalama",
+          "en": "Mkalama",
+          "slug": "mkalama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.386",
+      "lon": "34.807"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1306141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kikhonda",
+      "en": "Kikhonda",
+      "slug": "kikhonda"
+    },
+    "code": {
+      "id": "TZ1306141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1306",
+      "level": 2,
+      "name": {
+        "local": "Mkalama",
+        "en": "Mkalama",
+        "slug": "mkalama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1306",
+        "level": 2,
+        "name": {
+          "local": "Mkalama",
+          "en": "Mkalama",
+          "slug": "mkalama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.454",
+      "lon": "34.737"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1306101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kinyangiri",
+      "en": "Kinyangiri",
+      "slug": "kinyangiri"
+    },
+    "code": {
+      "id": "TZ1306101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1306",
+      "level": 2,
+      "name": {
+        "local": "Mkalama",
+        "en": "Mkalama",
+        "slug": "mkalama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1306",
+        "level": 2,
+        "name": {
+          "local": "Mkalama",
+          "en": "Mkalama",
+          "slug": "mkalama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.428",
+      "lon": "34.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1306131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matongo",
+      "en": "Matongo",
+      "slug": "matongo"
+    },
+    "code": {
+      "id": "TZ1306131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1306",
+      "level": 2,
+      "name": {
+        "local": "Mkalama",
+        "en": "Mkalama",
+        "slug": "mkalama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1306",
+        "level": 2,
+        "name": {
+          "local": "Mkalama",
+          "en": "Mkalama",
+          "slug": "mkalama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.07",
+      "lon": "34.746"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1306121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Miganga",
+      "en": "Miganga",
+      "slug": "miganga"
+    },
+    "code": {
+      "id": "TZ1306121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1306",
+      "level": 2,
+      "name": {
+        "local": "Mkalama",
+        "en": "Mkalama",
+        "slug": "mkalama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1306",
+        "level": 2,
+        "name": {
+          "local": "Mkalama",
+          "en": "Mkalama",
+          "slug": "mkalama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.237",
+      "lon": "34.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1306011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpambala",
+      "en": "Mpambala",
+      "slug": "mpambala"
+    },
+    "code": {
+      "id": "TZ1306011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1306",
+      "level": 2,
+      "name": {
+        "local": "Mkalama",
+        "en": "Mkalama",
+        "slug": "mkalama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1306",
+        "level": 2,
+        "name": {
+          "local": "Mkalama",
+          "en": "Mkalama",
+          "slug": "mkalama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.036",
+      "lon": "34.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1306071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msingi",
+      "en": "Msingi",
+      "slug": "msingi"
+    },
+    "code": {
+      "id": "TZ1306071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1306",
+      "level": 2,
+      "name": {
+        "local": "Mkalama",
+        "en": "Mkalama",
+        "slug": "mkalama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1306",
+        "level": 2,
+        "name": {
+          "local": "Mkalama",
+          "en": "Mkalama",
+          "slug": "mkalama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.351",
+      "lon": "34.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1306031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwanga",
+      "en": "Mwanga",
+      "slug": "mwanga"
+    },
+    "code": {
+      "id": "TZ1306031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1306",
+      "level": 2,
+      "name": {
+        "local": "Mkalama",
+        "en": "Mkalama",
+        "slug": "mkalama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1306",
+        "level": 2,
+        "name": {
+          "local": "Mkalama",
+          "en": "Mkalama",
+          "slug": "mkalama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.233",
+      "lon": "34.861"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1306021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwangeza",
+      "en": "Mwangeza",
+      "slug": "mwangeza"
+    },
+    "code": {
+      "id": "TZ1306021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1306",
+      "level": 2,
+      "name": {
+        "local": "Mkalama",
+        "en": "Mkalama",
+        "slug": "mkalama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1306",
+        "level": 2,
+        "name": {
+          "local": "Mkalama",
+          "en": "Mkalama",
+          "slug": "mkalama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.988",
+      "lon": "34.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1306081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nduguti",
+      "en": "Nduguti",
+      "slug": "nduguti"
+    },
+    "code": {
+      "id": "TZ1306081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1306",
+      "level": 2,
+      "name": {
+        "local": "Mkalama",
+        "en": "Mkalama",
+        "slug": "mkalama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1306",
+        "level": 2,
+        "name": {
+          "local": "Mkalama",
+          "en": "Mkalama",
+          "slug": "mkalama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.308",
+      "lon": "34.746"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1306041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkinto",
+      "en": "Nkinto",
+      "slug": "nkinto"
+    },
+    "code": {
+      "id": "TZ1306041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1306",
+      "level": 2,
+      "name": {
+        "local": "Mkalama",
+        "en": "Mkalama",
+        "slug": "mkalama"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1306",
+        "level": 2,
+        "name": {
+          "local": "Mkalama",
+          "en": "Mkalama",
+          "slug": "mkalama"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.161",
+      "lon": "34.771"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,596 @@
+[
+  {
+    "id": "TZ0607062",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibaha",
+      "en": "Kibaha",
+      "slug": "kibaha"
+    },
+    "code": {
+      "id": "TZ0607062",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0607",
+      "level": 2,
+      "name": {
+        "local": "Kibaha Urban",
+        "en": "Kibaha Urban",
+        "slug": "kibaha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0607",
+        "level": 2,
+        "name": {
+          "local": "Kibaha Urban",
+          "en": "Kibaha Urban",
+          "slug": "kibaha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.737",
+      "lon": "38.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0607082",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kongowe",
+      "en": "Kongowe",
+      "slug": "kongowe"
+    },
+    "code": {
+      "id": "TZ0607082",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0607",
+      "level": 2,
+      "name": {
+        "local": "Kibaha Urban",
+        "en": "Kibaha Urban",
+        "slug": "kibaha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0607",
+        "level": 2,
+        "name": {
+          "local": "Kibaha Urban",
+          "en": "Kibaha Urban",
+          "slug": "kibaha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.71",
+      "lon": "38.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0607022",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mailimoja",
+      "en": "Mailimoja",
+      "slug": "mailimoja"
+    },
+    "code": {
+      "id": "TZ0607022",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0607",
+      "level": 2,
+      "name": {
+        "local": "Kibaha Urban",
+        "en": "Kibaha Urban",
+        "slug": "kibaha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0607",
+        "level": 2,
+        "name": {
+          "local": "Kibaha Urban",
+          "en": "Kibaha Urban",
+          "slug": "kibaha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.763",
+      "lon": "39.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0607112",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbwawa",
+      "en": "Mbwawa",
+      "slug": "mbwawa"
+    },
+    "code": {
+      "id": "TZ0607112",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0607",
+      "level": 2,
+      "name": {
+        "local": "Kibaha Urban",
+        "en": "Kibaha Urban",
+        "slug": "kibaha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0607",
+        "level": 2,
+        "name": {
+          "local": "Kibaha Urban",
+          "en": "Kibaha Urban",
+          "slug": "kibaha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.622",
+      "lon": "38.786"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0607092",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Misugusugu",
+      "en": "Misugusugu",
+      "slug": "misugusugu"
+    },
+    "code": {
+      "id": "TZ0607092",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0607",
+      "level": 2,
+      "name": {
+        "local": "Kibaha Urban",
+        "en": "Kibaha Urban",
+        "slug": "kibaha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0607",
+        "level": 2,
+        "name": {
+          "local": "Kibaha Urban",
+          "en": "Kibaha Urban",
+          "slug": "kibaha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.721",
+      "lon": "38.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0607052",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkuza",
+      "en": "Mkuza",
+      "slug": "mkuza"
+    },
+    "code": {
+      "id": "TZ0607052",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0607",
+      "level": 2,
+      "name": {
+        "local": "Kibaha Urban",
+        "en": "Kibaha Urban",
+        "slug": "kibaha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0607",
+        "level": 2,
+        "name": {
+          "local": "Kibaha Urban",
+          "en": "Kibaha Urban",
+          "slug": "kibaha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.755",
+      "lon": "38.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0607072",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msangani",
+      "en": "Msangani",
+      "slug": "msangani"
+    },
+    "code": {
+      "id": "TZ0607072",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0607",
+      "level": 2,
+      "name": {
+        "local": "Kibaha Urban",
+        "en": "Kibaha Urban",
+        "slug": "kibaha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0607",
+        "level": 2,
+        "name": {
+          "local": "Kibaha Urban",
+          "en": "Kibaha Urban",
+          "slug": "kibaha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.633",
+      "lon": "38.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0607012",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Pangani",
+      "en": "Pangani",
+      "slug": "pangani"
+    },
+    "code": {
+      "id": "TZ0607012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0607",
+      "level": 2,
+      "name": {
+        "local": "Kibaha Urban",
+        "en": "Kibaha Urban",
+        "slug": "kibaha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0607",
+        "level": 2,
+        "name": {
+          "local": "Kibaha Urban",
+          "en": "Kibaha Urban",
+          "slug": "kibaha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.684",
+      "lon": "39.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0607042",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Picha ya Ndege",
+      "en": "Picha ya Ndege",
+      "slug": "picha-ya-ndege"
+    },
+    "code": {
+      "id": "TZ0607042",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0607",
+      "level": 2,
+      "name": {
+        "local": "Kibaha Urban",
+        "en": "Kibaha Urban",
+        "slug": "kibaha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0607",
+        "level": 2,
+        "name": {
+          "local": "Kibaha Urban",
+          "en": "Kibaha Urban",
+          "slug": "kibaha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.751",
+      "lon": "38.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0607032",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tumbi",
+      "en": "Tumbi",
+      "slug": "tumbi"
+    },
+    "code": {
+      "id": "TZ0607032",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0607",
+      "level": 2,
+      "name": {
+        "local": "Kibaha Urban",
+        "en": "Kibaha Urban",
+        "slug": "kibaha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0607",
+        "level": 2,
+        "name": {
+          "local": "Kibaha Urban",
+          "en": "Kibaha Urban",
+          "slug": "kibaha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.799",
+      "lon": "38.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0607102",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Visiga",
+      "en": "Visiga",
+      "slug": "visiga"
+    },
+    "code": {
+      "id": "TZ0607102",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0607",
+      "level": 2,
+      "name": {
+        "local": "Kibaha Urban",
+        "en": "Kibaha Urban",
+        "slug": "kibaha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0607",
+        "level": 2,
+        "name": {
+          "local": "Kibaha Urban",
+          "en": "Kibaha Urban",
+          "slug": "kibaha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.713",
+      "lon": "38.798"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

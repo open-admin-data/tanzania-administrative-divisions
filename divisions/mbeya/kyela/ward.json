@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "TZ1203071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bujonde",
+      "en": "Bujonde",
+      "slug": "bujonde"
+    },
+    "code": {
+      "id": "TZ1203071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1203",
+      "level": 2,
+      "name": {
+        "local": "Kyela",
+        "en": "Kyela",
+        "slug": "kyela"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1203",
+        "level": 2,
+        "name": {
+          "local": "Kyela",
+          "en": "Kyela",
+          "slug": "kyela"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.628",
+      "lon": "33.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1203111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Busale",
+      "en": "Busale",
+      "slug": "busale"
+    },
+    "code": {
+      "id": "TZ1203111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1203",
+      "level": 2,
+      "name": {
+        "local": "Kyela",
+        "en": "Kyela",
+        "slug": "kyela"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1203",
+        "level": 2,
+        "name": {
+          "local": "Kyela",
+          "en": "Kyela",
+          "slug": "kyela"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.501",
+      "lon": "33.72"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1203131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikama",
+      "en": "Ikama",
+      "slug": "ikama"
+    },
+    "code": {
+      "id": "TZ1203131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1203",
+      "level": 2,
+      "name": {
+        "local": "Kyela",
+        "en": "Kyela",
+        "slug": "kyela"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1203",
+        "level": 2,
+        "name": {
+          "local": "Kyela",
+          "en": "Kyela",
+          "slug": "kyela"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.53",
+      "lon": "33.889"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1203161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikimba",
+      "en": "Ikimba",
+      "slug": "ikimba"
+    },
+    "code": {
+      "id": "TZ1203161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1203",
+      "level": 2,
+      "name": {
+        "local": "Kyela",
+        "en": "Kyela",
+        "slug": "kyela"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1203",
+        "level": 2,
+        "name": {
+          "local": "Kyela",
+          "en": "Kyela",
+          "slug": "kyela"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.595",
+      "lon": "33.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1203081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikolo",
+      "en": "Ikolo",
+      "slug": "ikolo"
+    },
+    "code": {
+      "id": "TZ1203081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1203",
+      "level": 2,
+      "name": {
+        "local": "Kyela",
+        "en": "Kyela",
+        "slug": "kyela"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1203",
+        "level": 2,
+        "name": {
+          "local": "Kyela",
+          "en": "Kyela",
+          "slug": "kyela"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.635",
+      "lon": "33.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1203121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ipande",
+      "en": "Ipande",
+      "slug": "ipande"
+    },
+    "code": {
+      "id": "TZ1203121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1203",
+      "level": 2,
+      "name": {
+        "local": "Kyela",
+        "en": "Kyela",
+        "slug": "kyela"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1203",
+        "level": 2,
+        "name": {
+          "local": "Kyela",
+          "en": "Kyela",
+          "slug": "kyela"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.501",
+      "lon": "33.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1203143",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ipinda",
+      "en": "Ipinda",
+      "slug": "ipinda"
+    },
+    "code": {
+      "id": "TZ1203143",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1203",
+      "level": 2,
+      "name": {
+        "local": "Kyela",
+        "en": "Kyela",
+        "slug": "kyela"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1203",
+        "level": 2,
+        "name": {
+          "local": "Kyela",
+          "en": "Kyela",
+          "slug": "kyela"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.456",
+      "lon": "33.889"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1203171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itope",
+      "en": "Itope",
+      "slug": "itope"
+    },
+    "code": {
+      "id": "TZ1203171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1203",
+      "level": 2,
+      "name": {
+        "local": "Kyela",
+        "en": "Kyela",
+        "slug": "kyela"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1203",
+        "level": 2,
+        "name": {
+          "local": "Kyela",
+          "en": "Kyela",
+          "slug": "kyela"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.554",
+      "lon": "33.8"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1203061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kajunjumele",
+      "en": "Kajunjumele",
+      "slug": "kajunjumele"
+    },
+    "code": {
+      "id": "TZ1203061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1203",
+      "level": 2,
+      "name": {
+        "local": "Kyela",
+        "en": "Kyela",
+        "slug": "kyela"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1203",
+        "level": 2,
+        "name": {
+          "local": "Kyela",
+          "en": "Kyela",
+          "slug": "kyela"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.599",
+      "lon": "33.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1203091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katumbasongwe",
+      "en": "Katumbasongwe",
+      "slug": "katumbasongwe"
+    },
+    "code": {
+      "id": "TZ1203091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1203",
+      "level": 2,
+      "name": {
+        "local": "Kyela",
+        "en": "Kyela",
+        "slug": "kyela"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1203",
+        "level": 2,
+        "name": {
+          "local": "Kyela",
+          "en": "Kyela",
+          "slug": "kyela"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.648",
+      "lon": "33.851"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1203202",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kyela",
+      "en": "Kyela",
+      "slug": "kyela"
+    },
+    "code": {
+      "id": "TZ1203202",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1203",
+      "level": 2,
+      "name": {
+        "local": "Kyela",
+        "en": "Kyela",
+        "slug": "kyela"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1203",
+        "level": 2,
+        "name": {
+          "local": "Kyela",
+          "en": "Kyela",
+          "slug": "kyela"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.593",
+      "lon": "33.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1203011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lusungo",
+      "en": "Lusungo",
+      "slug": "lusungo"
+    },
+    "code": {
+      "id": "TZ1203011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1203",
+      "level": 2,
+      "name": {
+        "local": "Kyela",
+        "en": "Kyela",
+        "slug": "kyela"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1203",
+        "level": 2,
+        "name": {
+          "local": "Kyela",
+          "en": "Kyela",
+          "slug": "kyela"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.505",
+      "lon": "33.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1203021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makwale",
+      "en": "Makwale",
+      "slug": "makwale"
+    },
+    "code": {
+      "id": "TZ1203021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1203",
+      "level": 2,
+      "name": {
+        "local": "Kyela",
+        "en": "Kyela",
+        "slug": "kyela"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1203",
+        "level": 2,
+        "name": {
+          "local": "Kyela",
+          "en": "Kyela",
+          "slug": "kyela"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.42",
+      "lon": "33.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1203031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matema",
+      "en": "Matema",
+      "slug": "matema"
+    },
+    "code": {
+      "id": "TZ1203031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1203",
+      "level": 2,
+      "name": {
+        "local": "Kyela",
+        "en": "Kyela",
+        "slug": "kyela"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1203",
+        "level": 2,
+        "name": {
+          "local": "Kyela",
+          "en": "Kyela",
+          "slug": "kyela"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.452",
+      "lon": "34.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1203181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muungano",
+      "en": "Muungano",
+      "slug": "muungano"
+    },
+    "code": {
+      "id": "TZ1203181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1203",
+      "level": 2,
+      "name": {
+        "local": "Kyela",
+        "en": "Kyela",
+        "slug": "kyela"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1203",
+        "level": 2,
+        "name": {
+          "local": "Kyela",
+          "en": "Kyela",
+          "slug": "kyela"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.47",
+      "lon": "33.841"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1203041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwaya",
+      "en": "Mwaya",
+      "slug": "mwaya"
+    },
+    "code": {
+      "id": "TZ1203041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1203",
+      "level": 2,
+      "name": {
+        "local": "Kyela",
+        "en": "Kyela",
+        "slug": "kyela"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1203",
+        "level": 2,
+        "name": {
+          "local": "Kyela",
+          "en": "Kyela",
+          "slug": "kyela"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.55",
+      "lon": "33.893"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1203051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndobo",
+      "en": "Ndobo",
+      "slug": "ndobo"
+    },
+    "code": {
+      "id": "TZ1203051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1203",
+      "level": 2,
+      "name": {
+        "local": "Kyela",
+        "en": "Kyela",
+        "slug": "kyela"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1203",
+        "level": 2,
+        "name": {
+          "local": "Kyela",
+          "en": "Kyela",
+          "slug": "kyela"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.472",
+      "lon": "33.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1203101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngana",
+      "en": "Ngana",
+      "slug": "ngana"
+    },
+    "code": {
+      "id": "TZ1203101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1203",
+      "level": 2,
+      "name": {
+        "local": "Kyela",
+        "en": "Kyela",
+        "slug": "kyela"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1203",
+        "level": 2,
+        "name": {
+          "local": "Kyela",
+          "en": "Kyela",
+          "slug": "kyela"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.559",
+      "lon": "33.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1203151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngonga",
+      "en": "Ngonga",
+      "slug": "ngonga"
+    },
+    "code": {
+      "id": "TZ1203151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1203",
+      "level": 2,
+      "name": {
+        "local": "Kyela",
+        "en": "Kyela",
+        "slug": "kyela"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1203",
+        "level": 2,
+        "name": {
+          "local": "Kyela",
+          "en": "Kyela",
+          "slug": "kyela"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.666",
+      "lon": "33.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1203191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Talatala",
+      "en": "Talatala",
+      "slug": "talatala"
+    },
+    "code": {
+      "id": "TZ1203191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1203",
+      "level": 2,
+      "name": {
+        "local": "Kyela",
+        "en": "Kyela",
+        "slug": "kyela"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1203",
+        "level": 2,
+        "name": {
+          "local": "Kyela",
+          "en": "Kyela",
+          "slug": "kyela"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.506",
+      "lon": "33.878"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

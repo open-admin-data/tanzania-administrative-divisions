@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "TZ0802201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chiponda",
+      "en": "Chiponda",
+      "slug": "chiponda"
+    },
+    "code": {
+      "id": "TZ0802201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.13",
+      "lon": "39.394"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilangala",
+      "en": "Kilangala",
+      "slug": "kilangala"
+    },
+    "code": {
+      "id": "TZ0802051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.736",
+      "lon": "39.586"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilolambwani",
+      "en": "Kilolambwani",
+      "slug": "kilolambwani"
+    },
+    "code": {
+      "id": "TZ0802041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.592",
+      "lon": "39.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kitomanga",
+      "en": "Kitomanga",
+      "slug": "kitomanga"
+    },
+    "code": {
+      "id": "TZ0802021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.596",
+      "lon": "39.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802063",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiwalala",
+      "en": "Kiwalala",
+      "slug": "kiwalala"
+    },
+    "code": {
+      "id": "TZ0802063",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.21",
+      "lon": "39.593"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiwawa",
+      "en": "Kiwawa",
+      "slug": "kiwawa"
+    },
+    "code": {
+      "id": "TZ0802251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.854",
+      "lon": "39.256"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Longa",
+      "en": "Longa",
+      "slug": "longa"
+    },
+    "code": {
+      "id": "TZ0802221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.172",
+      "lon": "39.487"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802293",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Majengo",
+      "en": "Majengo",
+      "slug": "majengo"
+    },
+    "code": {
+      "id": "TZ0802293",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.287",
+      "lon": "39.369"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mandwanga",
+      "en": "Mandwanga",
+      "slug": "mandwanga"
+    },
+    "code": {
+      "id": "TZ0802181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.511",
+      "lon": "39.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matimba",
+      "en": "Matimba",
+      "slug": "matimba"
+    },
+    "code": {
+      "id": "TZ0802271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.836",
+      "lon": "39.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mchinga",
+      "en": "Mchinga",
+      "slug": "mchinga"
+    },
+    "code": {
+      "id": "TZ0802031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.7",
+      "lon": "39.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Milola",
+      "en": "Milola",
+      "slug": "milola"
+    },
+    "code": {
+      "id": "TZ0802241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.961",
+      "lon": "39.247"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mipingo",
+      "en": "Mipingo",
+      "slug": "mipingo"
+    },
+    "code": {
+      "id": "TZ0802011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.704",
+      "lon": "39.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mnara",
+      "en": "Mnara",
+      "slug": "mnara"
+    },
+    "code": {
+      "id": "TZ0802191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.139",
+      "lon": "39.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mnolela",
+      "en": "Mnolela",
+      "slug": "mnolela"
+    },
+    "code": {
+      "id": "TZ0802081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.211",
+      "lon": "39.69"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802113",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtama",
+      "en": "Mtama",
+      "slug": "mtama"
+    },
+    "code": {
+      "id": "TZ0802113",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.315",
+      "lon": "39.387"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtua",
+      "en": "Mtua",
+      "slug": "mtua"
+    },
+    "code": {
+      "id": "TZ0802151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.231",
+      "lon": "39.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtumbya",
+      "en": "Mtumbya",
+      "slug": "mtumbya"
+    },
+    "code": {
+      "id": "TZ0802261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.31",
+      "lon": "39.486"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nachunyu",
+      "en": "Nachunyu",
+      "slug": "nachunyu"
+    },
+    "code": {
+      "id": "TZ0802101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.117",
+      "lon": "39.879"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nahukahuka",
+      "en": "Nahukahuka",
+      "slug": "nahukahuka"
+    },
+    "code": {
+      "id": "TZ0802161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.425",
+      "lon": "39.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802301",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namangale",
+      "en": "Namangale",
+      "slug": "namangale"
+    },
+    "code": {
+      "id": "TZ0802301",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.35",
+      "lon": "39.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namupa",
+      "en": "Namupa",
+      "slug": "namupa"
+    },
+    "code": {
+      "id": "TZ0802131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.186",
+      "lon": "39.155"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802281",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nangaru",
+      "en": "Nangaru",
+      "slug": "nangaru"
+    },
+    "code": {
+      "id": "TZ0802281",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.841",
+      "lon": "39.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Navanga",
+      "en": "Navanga",
+      "slug": "navanga"
+    },
+    "code": {
+      "id": "TZ0802071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.067",
+      "lon": "39.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyangamara",
+      "en": "Nyangamara",
+      "slug": "nyangamara"
+    },
+    "code": {
+      "id": "TZ0802171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.415",
+      "lon": "39.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802123",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyangao",
+      "en": "Nyangao",
+      "slug": "nyangao"
+    },
+    "code": {
+      "id": "TZ0802123",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.281",
+      "lon": "39.277"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyengedi",
+      "en": "Nyengedi",
+      "slug": "nyengedi"
+    },
+    "code": {
+      "id": "TZ0802141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.246",
+      "lon": "39.441"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Pangatena",
+      "en": "Pangatena",
+      "slug": "pangatena"
+    },
+    "code": {
+      "id": "TZ0802211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.212",
+      "lon": "39.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rutamba",
+      "en": "Rutamba",
+      "slug": "rutamba"
+    },
+    "code": {
+      "id": "TZ0802231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.963",
+      "lon": "39.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0802091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sudi",
+      "en": "Sudi",
+      "slug": "sudi"
+    },
+    "code": {
+      "id": "TZ0802091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0802",
+      "level": 2,
+      "name": {
+        "local": "Lindi",
+        "en": "Lindi",
+        "slug": "lindi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0802",
+        "level": 2,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.17",
+      "lon": "39.921"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

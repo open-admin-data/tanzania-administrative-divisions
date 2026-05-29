@@ -1,0 +1,773 @@
+# Kagera — Tanzania Administrative Divisions
+
+> 8 districts, 181 wards
+> Code: TZ18
+> Coordinates: -2.172, 31.514
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Biharamulo
+
+Code: TZ1804, Coordinates: -2.772, 31.26
+Wards: 15
+
+#### Biharamulo Mjini
+
+Code: TZ1804033, Coordinates: -2.66, 31.31
+
+#### Bisibo
+
+Code: TZ1804041, Coordinates: -2.688, 31.217
+
+#### Kabindi
+
+Code: TZ1804081, Coordinates: -2.788, 31.501
+
+#### Kalenge
+
+Code: TZ1804151, Coordinates: -3.183, 31.117
+
+#### Kaniha
+
+Code: TZ1804131, Coordinates: -3.22, 31.427
+
+#### Lusahunga
+
+Code: TZ1804121, Coordinates: -2.928, 31.191
+
+#### Nemba
+
+Code: TZ1804111, Coordinates: -3.028, 31.412
+
+#### Nyabusozi
+
+Code: TZ1804101, Coordinates: -2.881, 31.479
+
+#### Nyakahura
+
+Code: TZ1804011, Coordinates: -2.602, 30.976
+
+#### Nyamahanga
+
+Code: TZ1804061, Coordinates: -2.755, 31.311
+
+#### Nyamigogo
+
+Code: TZ1804091, Coordinates: -2.803, 31.62
+
+#### Nyantakara
+
+Code: TZ1804141, Coordinates: -3.169, 31.34
+
+#### Nyarubungo
+
+Code: TZ1804051, Coordinates: -2.61, 31.449
+
+#### Runazi
+
+Code: TZ1804071, Coordinates: -2.83, 31.416
+
+#### Ruziba
+
+Code: TZ1804021, Coordinates: -2.405, 31.221
+
+### Bukoba
+
+Code: TZ1802, Coordinates: -1.353, 31.604
+Wards: 29
+
+#### Buhendangabo
+
+Code: TZ1802041, Coordinates: -1.207, 31.805
+
+#### Bujugo
+
+Code: TZ1802081, Coordinates: -1.393, 31.706
+
+#### Butelankuzi
+
+Code: TZ1802161, Coordinates: -1.531, 31.543
+
+#### Butulage
+
+Code: TZ1802221, Coordinates: -1.548, 31.424
+
+#### Ibwera
+
+Code: TZ1802141, Coordinates: -1.497, 31.637
+
+#### Izimbya
+
+Code: TZ1802211, Coordinates: -1.508, 31.487
+
+#### Kaagya
+
+Code: TZ1802031, Coordinates: -1.174, 31.832
+
+#### Kaibanja
+
+Code: TZ1802271, Coordinates: -1.415, 31.559
+
+#### Kanyangereko
+
+Code: TZ1802101, Coordinates: -1.451, 31.775
+
+#### Karabagaine
+
+Code: TZ1802071, Coordinates: -1.343, 31.745
+
+#### Kasharu
+
+Code: TZ1802281, Coordinates: -1.338, 31.629
+
+#### Katerero
+
+Code: TZ1802111, Coordinates: -1.469, 31.697
+
+#### Katoma
+
+Code: TZ1802061, Coordinates: -1.277, 31.752
+
+#### Katoro
+
+Code: TZ1802263, Coordinates: -1.382, 31.499
+
+#### Kemondo
+
+Code: TZ1802123, Coordinates: -1.471, 31.744
+
+#### Kibirizi
+
+Code: TZ1802201, Coordinates: -1.615, 31.394
+
+#### Kikomero
+
+Code: TZ1802191, Coordinates: -1.639, 31.53
+
+#### Kishanje
+
+Code: TZ1802021, Coordinates: -1.099, 31.817
+
+#### Kishogo
+
+Code: TZ1802291, Coordinates: -1.39, 31.629
+
+#### Kyamulaile
+
+Code: TZ1802251, Coordinates: -1.405, 31.406
+
+#### Maruku
+
+Code: TZ1802091, Coordinates: -1.404, 31.779
+
+#### Mikoni
+
+Code: TZ1802151, Coordinates: -1.538, 31.58
+
+#### Mugajwale
+
+Code: TZ1802241, Coordinates: -1.463, 31.455
+
+#### Nyakato
+
+Code: TZ1802051, Coordinates: -1.247, 31.822
+
+#### Nyakibimbili
+
+Code: TZ1802131, Coordinates: -1.449, 31.631
+
+#### Rubafu
+
+Code: TZ1802011, Coordinates: -1.054, 31.841
+
+#### Rubale
+
+Code: TZ1802171, Coordinates: -1.584, 31.512
+
+#### Ruhunga
+
+Code: TZ1802231, Coordinates: -1.497, 31.39
+
+#### Rukoma
+
+Code: TZ1802181, Coordinates: -1.643, 31.439
+
+### Bukoba Urban
+
+Code: TZ1806, Coordinates: -1.321, 31.817
+Wards: 14
+
+#### Bakoba
+
+Code: TZ1806082, Coordinates: -1.357, 31.812
+
+#### Bilele
+
+Code: TZ1806072, Coordinates: -1.331, 31.811
+
+#### Buhemba
+
+Code: TZ1806032, Coordinates: -1.282, 31.806
+
+#### Hamugembe
+
+Code: TZ1806012, Coordinates: -1.328, 31.806
+
+#### Ijuganyondo
+
+Code: TZ1806092, Coordinates: -1.365, 31.79
+
+#### Kagondo
+
+Code: TZ1806122, Coordinates: -1.319, 31.779
+
+#### Kahororo
+
+Code: TZ1806042, Coordinates: -1.307, 31.844
+
+#### Kashai
+
+Code: TZ1806052, Coordinates: -1.318, 31.819
+
+#### Kibeta
+
+Code: TZ1806112, Coordinates: -1.339, 31.791
+
+#### Kitendaguro
+
+Code: TZ1806102, Coordinates: -1.363, 31.802
+
+#### Miembeni
+
+Code: TZ1806062, Coordinates: -1.339, 31.831
+
+#### Nshambya
+
+Code: TZ1806022, Coordinates: -1.31, 31.805
+
+#### Nyanga
+
+Code: TZ1806132, Coordinates: -1.284, 31.781
+
+#### Rwamishenye
+
+Code: TZ1806142, Coordinates: -1.325, 31.795
+
+### Karagwe
+
+Code: TZ1801, Coordinates: -1.721, 31.084
+Wards: 22
+
+#### Bugene
+
+Code: TZ1801073, Coordinates: -1.572, 31.164
+
+#### Bweranyange
+
+Code: TZ1801161, Coordinates: -1.854, 30.863
+
+#### Chanika
+
+Code: TZ1801051, Coordinates: -1.464, 31.047
+
+#### Chonyonyo
+
+Code: TZ1801221, Coordinates: -1.576, 31.029
+
+#### Igurwa
+
+Code: TZ1801011, Coordinates: -1.284, 31.054
+
+#### Ihanda
+
+Code: TZ1801211, Coordinates: -1.548, 31.077
+
+#### Ihembe
+
+Code: TZ1801101, Coordinates: -1.694, 31.194
+
+#### Kanoni
+
+Code: TZ1801021, Coordinates: -1.359, 31.048
+
+#### Kayanga
+
+Code: TZ1801063, Coordinates: -1.528, 31.155
+
+#### Kibondo
+
+Code: TZ1801171, Coordinates: -1.753, 30.975
+
+#### Kihanga
+
+Code: TZ1801031, Coordinates: -1.342, 31.213
+
+#### Kiruruma
+
+Code: TZ1801191, Coordinates: -1.636, 30.932
+
+#### Kituntu
+
+Code: TZ1801041, Coordinates: -1.405, 31.114
+
+#### Ndama
+
+Code: TZ1801083, Coordinates: -1.497, 31.133
+
+#### Nyabiyonza
+
+Code: TZ1801181, Coordinates: -1.694, 30.992
+
+#### Nyaishozi
+
+Code: TZ1801111, Coordinates: -1.74, 31.09
+
+#### Nyakabanga
+
+Code: TZ1801151, Coordinates: -2.006, 31.002
+
+#### Nyakahanga
+
+Code: TZ1801203, Coordinates: -1.649, 31.108
+
+#### Nyakakika
+
+Code: TZ1801141, Coordinates: -2.016, 30.91
+
+#### Nyakasimbi
+
+Code: TZ1801131, Coordinates: -2.026, 31.084
+
+#### Rugera
+
+Code: TZ1801091, Coordinates: -1.486, 31.28
+
+#### Rugu
+
+Code: TZ1801121, Coordinates: -2.004, 31.203
+
+### Kyerwa
+
+Code: TZ1808, Coordinates: -1.299, 30.78
+Wards: 18
+
+#### Bugomora
+
+Code: TZ1808061, Coordinates: -1.077, 30.746
+
+#### Businde
+
+Code: TZ1808091, Coordinates: -1.134, 30.957
+
+#### Isingiro
+
+Code: TZ1808011, Coordinates: -1.33, 30.685
+
+#### Kaisho
+
+Code: TZ1808021, Coordinates: -1.28, 30.631
+
+#### Kamuli
+
+Code: TZ1808101, Coordinates: -1.259, 30.881
+
+#### Kibale
+
+Code: TZ1808071, Coordinates: -1.096, 30.808
+
+#### Kibingo
+
+Code: TZ1808041, Coordinates: -1.171, 30.598
+
+#### Kikukuru
+
+Code: TZ1808131, Coordinates: -1.344, 30.898
+
+#### Kimuli
+
+Code: TZ1808121, Coordinates: -1.397, 30.929
+
+#### Kyerwa
+
+Code: TZ1808181, Coordinates: -1.358, 30.806
+
+#### Mabira
+
+Code: TZ1808081, Coordinates: -1.272, 30.949
+
+#### Murongo
+
+Code: TZ1808051, Coordinates: -1.086, 30.633
+
+#### Nkwenda
+
+Code: TZ1808151, Coordinates: -1.479, 30.866
+
+#### Nyakatuntu
+
+Code: TZ1808111, Coordinates: -1.284, 30.806
+
+#### Rukuraijo
+
+Code: TZ1808161, Coordinates: -1.489, 30.807
+
+#### Rutunguru
+
+Code: TZ1808031, Coordinates: -1.202, 30.724
+
+#### Rwabwere
+
+Code: TZ1808141, Coordinates: -1.511, 30.946
+
+#### Songambele
+
+Code: TZ1808171, Coordinates: -1.564, 30.843
+
+### Missenyi
+
+Code: TZ1807, Coordinates: -1.204, 31.305
+Wards: 20
+
+#### Bugandika
+
+Code: TZ1807141, Coordinates: -1.288, 31.66
+
+#### Bugorora
+
+Code: TZ1807161, Coordinates: -1.243, 31.578
+
+#### Buyango
+
+Code: TZ1807101, Coordinates: -1.125, 31.641
+
+#### Bwanjai
+
+Code: TZ1807111, Coordinates: -1.199, 31.706
+
+#### Gera
+
+Code: TZ1807131, Coordinates: -1.247, 31.737
+
+#### Ishozi
+
+Code: TZ1807121, Coordinates: -1.159, 31.766
+
+#### Ishunju
+
+Code: TZ1807091, Coordinates: -1.125, 31.784
+
+#### Kakunyu
+
+Code: TZ1807011, Coordinates: -1.105, 31.051
+
+#### Kanyigo
+
+Code: TZ1807081, Coordinates: -1.099, 31.737
+
+#### Kashenye
+
+Code: TZ1807071, Coordinates: -1.019, 31.734
+
+#### Kassambya
+
+Code: TZ1807043, Coordinates: -1.189, 31.482
+
+#### Kilimilil
+
+Code: TZ1807191, Coordinates: -1.317, 31.383
+
+#### Kitobo
+
+Code: TZ1807151, Coordinates: -1.215, 31.64
+
+#### Kyaka
+
+Code: TZ1807173, Coordinates: -1.286, 31.427
+
+#### Mabale
+
+Code: TZ1807201, Coordinates: -1.364, 31.377
+
+#### Minziro
+
+Code: TZ1807051, Coordinates: -1.073, 31.565
+
+#### Mushasha
+
+Code: TZ1807181, Coordinates: -1.274, 31.5
+
+#### Mutukula
+
+Code: TZ1807033, Coordinates: -1.042, 31.383
+
+#### Nsunga
+
+Code: TZ1807021, Coordinates: -1.155, 31.284
+
+#### Ruzinga
+
+Code: TZ1807061, Coordinates: -1.065, 31.658
+
+### Muleba
+
+Code: TZ1803, Coordinates: -1.923, 31.903
+Wards: 43
+
+#### Biirabo
+
+Code: TZ1803281, Coordinates: -1.858, 31.546
+
+#### Bisheke
+
+Code: TZ1803261, Coordinates: -1.988, 31.521
+
+#### Buganguzi
+
+Code: TZ1803381, Coordinates: -1.675, 31.575
+
+#### Buhangaza
+
+Code: TZ1803141, Coordinates: -1.718, 31.644
+
+#### Bulyakashaju
+
+Code: TZ1803401, Coordinates: -1.597, 31.579
+
+#### Bumbire
+
+Code: TZ1803051, Coordinates: -1.681, 31.871
+
+#### Bureza
+
+Code: TZ1803111, Coordinates: -1.818, 31.664
+
+#### Burungura
+
+Code: TZ1803271, Coordinates: -1.93, 31.41
+
+#### Goziba
+
+Code: TZ1803031, Coordinates: -1.466, 32.611
+
+#### Gwanseli
+
+Code: TZ1803171, Coordinates: -1.901, 31.645
+
+#### Ibuga
+
+Code: TZ1803391, Coordinates: -1.652, 31.613
+
+#### Ijumbi
+
+Code: TZ1803361, Coordinates: -1.708, 31.615
+
+#### Ikondo
+
+Code: TZ1803131, Coordinates: -1.804, 31.615
+
+#### Ikuza
+
+Code: TZ1803061, Coordinates: -2.132, 31.774
+
+#### Izigo
+
+Code: TZ1803071, Coordinates: -1.623, 31.73
+
+#### Kabirizi
+
+Code: TZ1803331, Coordinates: -1.743, 31.522
+
+#### Kagoma
+
+Code: TZ1803091, Coordinates: -1.728, 31.693
+
+#### Kamachumu
+
+Code: TZ1803413, Coordinates: -1.601, 31.617
+
+#### Karambi
+
+Code: TZ1803241, Coordinates: -2.112, 31.454
+
+#### Kasharunga
+
+Code: TZ1803191, Coordinates: -2.06, 31.459
+
+#### Kashasha
+
+Code: TZ1803351, Coordinates: -1.779, 31.604
+
+#### Katoke
+
+Code: TZ1803081, Coordinates: -1.643, 31.698
+
+#### Kerebe
+
+Code: TZ1803041, Coordinates: -1.475, 32.057
+
+#### Kibanga
+
+Code: TZ1803181, Coordinates: -1.874, 31.578
+
+#### Kikuku
+
+Code: TZ1803101, Coordinates: -1.776, 31.676
+
+#### Kimwani
+
+Code: TZ1803211, Coordinates: -2.143, 31.648
+
+#### Kishanda
+
+Code: TZ1803371, Coordinates: -1.731, 31.561
+
+#### Kyebitembe
+
+Code: TZ1803231, Coordinates: -2.219, 31.448
+
+#### Mafumbo
+
+Code: TZ1803431, Coordinates: -1.638, 31.658
+
+#### Magata (Karutanga)
+
+Code: TZ1803161, Coordinates: -1.859, 31.635
+
+#### Mayondwe
+
+Code: TZ1803021, Coordinates: -1.554, 31.737
+
+#### Mazinga
+
+Code: TZ1803151, Coordinates: -1.992, 31.796
+
+#### Mubunda
+
+Code: TZ1803251, Coordinates: -1.949, 31.454
+
+#### Muhutwe
+
+Code: TZ1803011, Coordinates: -1.546, 31.699
+
+#### Muleba
+
+Code: TZ1803123, Coordinates: -1.828, 31.65
+
+#### Mushabago
+
+Code: TZ1803291, Coordinates: -1.74, 31.491
+
+#### Ngenge
+
+Code: TZ1803311, Coordinates: -1.782, 31.404
+
+#### Nshamba
+
+Code: TZ1803343, Coordinates: -1.789, 31.56
+
+#### Nyakabango
+
+Code: TZ1803221, Coordinates: -2.283, 31.618
+
+#### Nyakatanga
+
+Code: TZ1803301, Coordinates: -1.819, 31.479
+
+#### Ruhanga
+
+Code: TZ1803421, Coordinates: -1.56, 31.641
+
+#### Rulanda
+
+Code: TZ1803201, Coordinates: -1.988, 31.602
+
+#### Rutoro
+
+Code: TZ1803321, Coordinates: -1.738, 31.299
+
+### Ngara
+
+Code: TZ1805, Coordinates: -2.626, 30.738
+Wards: 20
+
+#### Bugarama
+
+Code: TZ1805071, Coordinates: -2.844, 30.515
+
+#### Bukiriro
+
+Code: TZ1805081, Coordinates: -2.743, 30.538
+
+#### Kabanga
+
+Code: TZ1805093, Coordinates: -2.639, 30.488
+
+#### Kanazi
+
+Code: TZ1805111, Coordinates: -2.566, 30.584
+
+#### Kasulo
+
+Code: TZ1805201, Coordinates: -2.454, 30.913
+
+#### Keza
+
+Code: TZ1805041, Coordinates: -2.752, 30.744
+
+#### Kibimba
+
+Code: TZ1805171, Coordinates: -2.548, 30.659
+
+#### Kirushya
+
+Code: TZ1805131, Coordinates: -2.459, 30.54
+
+#### Mabawe
+
+Code: TZ1805101, Coordinates: -2.587, 30.513
+
+#### Mbuba
+
+Code: TZ1805181, Coordinates: -2.633, 30.604
+
+#### Muganza
+
+Code: TZ1805061, Coordinates: -2.887, 30.672
+
+#### Mugoma
+
+Code: TZ1805121, Coordinates: -2.524, 30.526
+
+#### Murukulazo
+
+Code: TZ1805191, Coordinates: -2.42, 30.726
+
+#### Murusagamba
+
+Code: TZ1805051, Coordinates: -2.88, 30.849
+
+#### Ngara Mjini
+
+Code: TZ1805163, Coordinates: -2.498, 30.647
+
+#### Ntobeye
+
+Code: TZ1805141, Coordinates: -2.455, 30.62
+
+#### Nyakisasa
+
+Code: TZ1805021, Coordinates: -2.628, 30.721
+
+#### Nyamiyaga
+
+Code: TZ1805151, Coordinates: -2.491, 30.716
+
+#### Rulenge
+
+Code: TZ1805033, Coordinates: -2.734, 30.619
+
+#### Rusumo
+
+Code: TZ1805011, Coordinates: -2.42, 30.794
+

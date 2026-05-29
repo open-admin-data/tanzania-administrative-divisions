@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "TZ0801051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chumo",
+      "en": "Chumo",
+      "slug": "chumo"
+    },
+    "code": {
+      "id": "TZ0801051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0801",
+      "level": 2,
+      "name": {
+        "local": "Kilwa",
+        "en": "Kilwa",
+        "slug": "kilwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0801",
+        "level": 2,
+        "name": {
+          "local": "Kilwa",
+          "en": "Kilwa",
+          "slug": "kilwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.543",
+      "lon": "39.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0801071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kandawale",
+      "en": "Kandawale",
+      "slug": "kandawale"
+    },
+    "code": {
+      "id": "TZ0801071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0801",
+      "level": 2,
+      "name": {
+        "local": "Kilwa",
+        "en": "Kilwa",
+        "slug": "kilwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0801",
+        "level": 2,
+        "name": {
+          "local": "Kilwa",
+          "en": "Kilwa",
+          "slug": "kilwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.608",
+      "lon": "38.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0801211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibata",
+      "en": "Kibata",
+      "slug": "kibata"
+    },
+    "code": {
+      "id": "TZ0801211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0801",
+      "level": 2,
+      "name": {
+        "local": "Kilwa",
+        "en": "Kilwa",
+        "slug": "kilwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0801",
+        "level": 2,
+        "name": {
+          "local": "Kilwa",
+          "en": "Kilwa",
+          "slug": "kilwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.428",
+      "lon": "38.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0801171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kikole",
+      "en": "Kikole",
+      "slug": "kikole"
+    },
+    "code": {
+      "id": "TZ0801171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0801",
+      "level": 2,
+      "name": {
+        "local": "Kilwa",
+        "en": "Kilwa",
+        "slug": "kilwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0801",
+        "level": 2,
+        "name": {
+          "local": "Kilwa",
+          "en": "Kilwa",
+          "slug": "kilwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.835",
+      "lon": "39.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0801041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kinjumbi",
+      "en": "Kinjumbi",
+      "slug": "kinjumbi"
+    },
+    "code": {
+      "id": "TZ0801041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0801",
+      "level": 2,
+      "name": {
+        "local": "Kilwa",
+        "en": "Kilwa",
+        "slug": "kilwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0801",
+        "level": 2,
+        "name": {
+          "local": "Kilwa",
+          "en": "Kilwa",
+          "slug": "kilwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.362",
+      "lon": "39.158"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0801061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kipatimu",
+      "en": "Kipatimu",
+      "slug": "kipatimu"
+    },
+    "code": {
+      "id": "TZ0801061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0801",
+      "level": 2,
+      "name": {
+        "local": "Kilwa",
+        "en": "Kilwa",
+        "slug": "kilwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0801",
+        "level": 2,
+        "name": {
+          "local": "Kilwa",
+          "en": "Kilwa",
+          "slug": "kilwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.53",
+      "lon": "38.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0801131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kirnjernje",
+      "en": "Kirnjernje",
+      "slug": "kirnjernje"
+    },
+    "code": {
+      "id": "TZ0801131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0801",
+      "level": 2,
+      "name": {
+        "local": "Kilwa",
+        "en": "Kilwa",
+        "slug": "kilwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0801",
+        "level": 2,
+        "name": {
+          "local": "Kilwa",
+          "en": "Kilwa",
+          "slug": "kilwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.499",
+      "lon": "39.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0801183",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kivinjesingino",
+      "en": "Kivinjesingino",
+      "slug": "kivinjesingino"
+    },
+    "code": {
+      "id": "TZ0801183",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0801",
+      "level": 2,
+      "name": {
+        "local": "Kilwa",
+        "en": "Kilwa",
+        "slug": "kilwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0801",
+        "level": 2,
+        "name": {
+          "local": "Kilwa",
+          "en": "Kilwa",
+          "slug": "kilwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.815",
+      "lon": "39.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0801151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lihimalyao",
+      "en": "Lihimalyao",
+      "slug": "lihimalyao"
+    },
+    "code": {
+      "id": "TZ0801151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0801",
+      "level": 2,
+      "name": {
+        "local": "Kilwa",
+        "en": "Kilwa",
+        "slug": "kilwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0801",
+        "level": 2,
+        "name": {
+          "local": "Kilwa",
+          "en": "Kilwa",
+          "slug": "kilwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.398",
+      "lon": "39.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0801111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Likawage",
+      "en": "Likawage",
+      "slug": "likawage"
+    },
+    "code": {
+      "id": "TZ0801111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0801",
+      "level": 2,
+      "name": {
+        "local": "Kilwa",
+        "en": "Kilwa",
+        "slug": "kilwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0801",
+        "level": 2,
+        "name": {
+          "local": "Kilwa",
+          "en": "Kilwa",
+          "slug": "kilwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.183",
+      "lon": "38.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0801141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mandawa",
+      "en": "Mandawa",
+      "slug": "mandawa"
+    },
+    "code": {
+      "id": "TZ0801141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0801",
+      "level": 2,
+      "name": {
+        "local": "Kilwa",
+        "en": "Kilwa",
+        "slug": "kilwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0801",
+        "level": 2,
+        "name": {
+          "local": "Kilwa",
+          "en": "Kilwa",
+          "slug": "kilwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.175",
+      "lon": "39.338"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0801202",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masoko",
+      "en": "Masoko",
+      "slug": "masoko"
+    },
+    "code": {
+      "id": "TZ0801202",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0801",
+      "level": 2,
+      "name": {
+        "local": "Kilwa",
+        "en": "Kilwa",
+        "slug": "kilwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0801",
+        "level": 2,
+        "name": {
+          "local": "Kilwa",
+          "en": "Kilwa",
+          "slug": "kilwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.921",
+      "lon": "39.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0801101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Miguruwe",
+      "en": "Miguruwe",
+      "slug": "miguruwe"
+    },
+    "code": {
+      "id": "TZ0801101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0801",
+      "level": 2,
+      "name": {
+        "local": "Kilwa",
+        "en": "Kilwa",
+        "slug": "kilwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0801",
+        "level": 2,
+        "name": {
+          "local": "Kilwa",
+          "en": "Kilwa",
+          "slug": "kilwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.026",
+      "lon": "38.657"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0801031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mingumbi",
+      "en": "Mingumbi",
+      "slug": "mingumbi"
+    },
+    "code": {
+      "id": "TZ0801031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0801",
+      "level": 2,
+      "name": {
+        "local": "Kilwa",
+        "en": "Kilwa",
+        "slug": "kilwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0801",
+        "level": 2,
+        "name": {
+          "local": "Kilwa",
+          "en": "Kilwa",
+          "slug": "kilwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.54",
+      "lon": "39.145"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0801021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Miteja",
+      "en": "Miteja",
+      "slug": "miteja"
+    },
+    "code": {
+      "id": "TZ0801021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0801",
+      "level": 2,
+      "name": {
+        "local": "Kilwa",
+        "en": "Kilwa",
+        "slug": "kilwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0801",
+        "level": 2,
+        "name": {
+          "local": "Kilwa",
+          "en": "Kilwa",
+          "slug": "kilwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.621",
+      "lon": "39.274"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0801091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mitole",
+      "en": "Mitole",
+      "slug": "mitole"
+    },
+    "code": {
+      "id": "TZ0801091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0801",
+      "level": 2,
+      "name": {
+        "local": "Kilwa",
+        "en": "Kilwa",
+        "slug": "kilwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0801",
+        "level": 2,
+        "name": {
+          "local": "Kilwa",
+          "en": "Kilwa",
+          "slug": "kilwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.819",
+      "lon": "39.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0801121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nanjirinji",
+      "en": "Nanjirinji",
+      "slug": "nanjirinji"
+    },
+    "code": {
+      "id": "TZ0801121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0801",
+      "level": 2,
+      "name": {
+        "local": "Kilwa",
+        "en": "Kilwa",
+        "slug": "kilwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0801",
+        "level": 2,
+        "name": {
+          "local": "Kilwa",
+          "en": "Kilwa",
+          "slug": "kilwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.572",
+      "lon": "38.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0801081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Njinjo",
+      "en": "Njinjo",
+      "slug": "njinjo"
+    },
+    "code": {
+      "id": "TZ0801081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0801",
+      "level": 2,
+      "name": {
+        "local": "Kilwa",
+        "en": "Kilwa",
+        "slug": "kilwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0801",
+        "level": 2,
+        "name": {
+          "local": "Kilwa",
+          "en": "Kilwa",
+          "slug": "kilwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.826",
+      "lon": "38.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0801161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Pande",
+      "en": "Pande",
+      "slug": "pande"
+    },
+    "code": {
+      "id": "TZ0801161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0801",
+      "level": 2,
+      "name": {
+        "local": "Kilwa",
+        "en": "Kilwa",
+        "slug": "kilwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0801",
+        "level": 2,
+        "name": {
+          "local": "Kilwa",
+          "en": "Kilwa",
+          "slug": "kilwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.138",
+      "lon": "39.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0801191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Songosongo",
+      "en": "Songosongo",
+      "slug": "songosongo"
+    },
+    "code": {
+      "id": "TZ0801191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0801",
+      "level": 2,
+      "name": {
+        "local": "Kilwa",
+        "en": "Kilwa",
+        "slug": "kilwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0801",
+        "level": 2,
+        "name": {
+          "local": "Kilwa",
+          "en": "Kilwa",
+          "slug": "kilwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.42",
+      "lon": "39.58"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0801011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tingi",
+      "en": "Tingi",
+      "slug": "tingi"
+    },
+    "code": {
+      "id": "TZ0801011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0801",
+      "level": 2,
+      "name": {
+        "local": "Kilwa",
+        "en": "Kilwa",
+        "slug": "kilwa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0801",
+        "level": 2,
+        "name": {
+          "local": "Kilwa",
+          "en": "Kilwa",
+          "slug": "kilwa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.504",
+      "lon": "39.254"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

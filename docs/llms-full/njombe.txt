@@ -1,0 +1,423 @@
+# Njombe — Tanzania Administrative Divisions
+
+> 6 districts, 96 wards
+> Code: TZ22
+> Coordinates: -9.601, 34.667
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Ludewa
+
+Code: TZ2205, Coordinates: -10.023, 34.646
+Wards: 25
+
+#### Ibumi
+
+Code: TZ2205121, Coordinates: -10.189, 34.983
+
+#### Iwela
+
+Code: TZ2205171, Coordinates: -10.264, 34.617
+
+#### Kilondo
+
+Code: TZ2205021, Coordinates: -9.724, 34.298
+
+#### Lifuma
+
+Code: TZ2205241, Coordinates: -9.959, 34.517
+
+#### Luana
+
+Code: TZ2205211, Coordinates: -9.957, 34.606
+
+#### Ludende
+
+Code: TZ2205201, Coordinates: -9.97, 34.729
+
+#### Ludewa
+
+Code: TZ2205193, Coordinates: -10.107, 34.687
+
+#### Lugarawa
+
+Code: TZ2205073, Coordinates: -9.82, 34.795
+
+#### Luilo
+
+Code: TZ2205141, Coordinates: -10.377, 34.804
+
+#### Lumbila
+
+Code: TZ2205011, Coordinates: -9.56, 34.154
+
+#### Lupanga
+
+Code: TZ2205041, Coordinates: -9.705, 34.427
+
+#### Lupingu
+
+Code: TZ2205181, Coordinates: -10.102, 34.574
+
+#### Madilu
+
+Code: TZ2205091, Coordinates: -9.752, 34.815
+
+#### Madope
+
+Code: TZ2205081, Coordinates: -9.698, 34.62
+
+#### Makonde
+
+Code: TZ2205221, Coordinates: -9.875, 34.438
+
+#### Manda
+
+Code: TZ2205163, Coordinates: -10.43, 34.627
+
+#### Masasi
+
+Code: TZ2205151, Coordinates: -10.474, 34.746
+
+#### Mavanga
+
+Code: TZ2205111, Coordinates: -9.847, 35.115
+
+#### Mawengi
+
+Code: TZ2205031, Coordinates: -9.841, 34.489
+
+#### Milo
+
+Code: TZ2205061, Coordinates: -9.868, 34.599
+
+#### Mkongobaki
+
+Code: TZ2205231, Coordinates: -9.857, 34.726
+
+#### Mlangali
+
+Code: TZ2205053, Coordinates: -9.747, 34.564
+
+#### Mundindi
+
+Code: TZ2205101, Coordinates: -9.867, 34.999
+
+#### Nkomang&#39;ombe
+
+Code: TZ2205131, Coordinates: -10.264, 34.71
+
+#### Ruhuhu
+
+Code: TZ2205251, Coordinates: -10.512, 34.618
+
+### Makambako Township Authority
+
+Code: TZ2206, Coordinates: -8.902, 34.916
+Wards: 8
+
+#### Kitandililo
+
+Code: TZ2206071, Coordinates: -8.863, 35.022
+
+#### Lyamkena
+
+Code: TZ2206043, Coordinates: -8.903, 34.809
+
+#### Mahongole
+
+Code: TZ2206061, Coordinates: -8.939, 35.025
+
+#### Mjimwema
+
+Code: TZ2206022, Coordinates: -8.865, 34.837
+
+#### Mlowa
+
+Code: TZ2206031, Coordinates: -8.851, 34.887
+
+#### Mwembetogwa
+
+Code: TZ2206052, Coordinates: -8.84, 34.804
+
+#### Ubena
+
+Code: TZ2206013, Coordinates: -8.83, 34.844
+
+#### Utengule
+
+Code: TZ2206081, Coordinates: -8.959, 34.763
+
+### Makete
+
+Code: TZ2203, Coordinates: -9.274, 34.147
+Wards: 22
+
+#### Bulongwa
+
+Code: TZ2203061, Coordinates: -9.321, 34.072
+
+#### Ikuwo
+
+Code: TZ2203141, Coordinates: -9.049, 34.082
+
+#### Iniho
+
+Code: TZ2203081, Coordinates: -9.268, 34.013
+
+#### Ipelele
+
+Code: TZ2203091, Coordinates: -9.238, 33.961
+
+#### Ipepo
+
+Code: TZ2203161, Coordinates: -9.497, 34.309
+
+#### Isapulano
+
+Code: TZ2203201, Coordinates: -9.217, 34.052
+
+#### Itundu
+
+Code: TZ2203221, Coordinates: -9.017, 33.978
+
+#### Iwawa
+
+Code: TZ2203023, Coordinates: -9.216, 34.115
+
+#### Kigala
+
+Code: TZ2203211, Coordinates: -9.075, 34.164
+
+#### Kigulu
+
+Code: TZ2203101, Coordinates: -9.185, 33.885
+
+#### Kipagalo
+
+Code: TZ2203071, Coordinates: -9.406, 34.043
+
+#### Kitulo
+
+Code: TZ2203131, Coordinates: -9.03, 33.944
+
+#### Lupalilo
+
+Code: TZ2203011, Coordinates: -9.332, 34.151
+
+#### Lupila
+
+Code: TZ2203041, Coordinates: -9.613, 34.289
+
+#### Luwumbu
+
+Code: TZ2203191, Coordinates: -9.41, 34.114
+
+#### Mang&#39;oto
+
+Code: TZ2203013, Coordinates: -9.298, 34.277
+
+#### Matamba
+
+Code: TZ2203113, Coordinates: -8.935, 33.919
+
+#### Mbalatse
+
+Code: TZ2203171, Coordinates: -9.437, 34.402
+
+#### Mfumbi
+
+Code: TZ2203151, Coordinates: -9.025, 34.23
+
+#### Mlondwe
+
+Code: TZ2203121, Coordinates: -8.937, 34.032
+
+#### Tandala
+
+Code: TZ2203181, Coordinates: -9.361, 34.222
+
+#### Ukwama
+
+Code: TZ2203051, Coordinates: -9.479, 34.173
+
+### Njombe
+
+Code: TZ2204, Coordinates: -9.284, 35.138
+Wards: 11
+
+#### Idamba
+
+Code: TZ2204111, Coordinates: -9.48, 35.265
+
+#### Igongolo
+
+Code: TZ2204021, Coordinates: -8.977, 34.923
+
+#### Ikondo
+
+Code: TZ2204091, Coordinates: -9.1, 35.325
+
+#### Ikuna
+
+Code: TZ2204051, Coordinates: -9.188, 34.914
+
+#### Kichiwa
+
+Code: TZ2204031, Coordinates: -9.09, 34.907
+
+#### Kidegembye
+
+Code: TZ2204061, Coordinates: -9.27, 35.045
+
+#### Lupembe
+
+Code: TZ2204083, Coordinates: -9.253, 35.275
+
+#### Matembwe
+
+Code: TZ2204073, Coordinates: -9.273, 35.144
+
+#### Mfriga
+
+Code: TZ2204101, Coordinates: -9.35, 35.409
+
+#### Mtwango
+
+Code: TZ2204013, Coordinates: -9.023, 34.813
+
+#### Ninga
+
+Code: TZ2204041, Coordinates: -9.096, 35.05
+
+### Njombe Urban
+
+Code: TZ2201, Coordinates: -9.468, 34.849
+Wards: 13
+
+#### Ihanga
+
+Code: TZ2201061, Coordinates: -9.496, 35.13
+
+#### Iwungilo
+
+Code: TZ2201071, Coordinates: -9.59, 34.915
+
+#### Kifanya
+
+Code: TZ2201051, Coordinates: -9.605, 35.105
+
+#### Lugenge
+
+Code: TZ2201111, Coordinates: -9.47, 34.616
+
+#### Luponde
+
+Code: TZ2201083, Coordinates: -9.583, 34.749
+
+#### Makowo
+
+Code: TZ2201101, Coordinates: -9.599, 34.457
+
+#### Matola
+
+Code: TZ2201091, Coordinates: -9.561, 34.602
+
+#### Mjimwema
+
+Code: TZ2201022, Coordinates: -9.342, 34.833
+
+#### Njombe Mjini
+
+Code: TZ2201012, Coordinates: -9.344, 34.769
+
+#### Ramadhani
+
+Code: TZ2201032, Coordinates: -9.283, 34.763
+
+#### Utalingolo
+
+Code: TZ2201131, Coordinates: -9.443, 34.684
+
+#### Uwemba
+
+Code: TZ2201123, Coordinates: -9.465, 34.785
+
+#### Yakobi
+
+Code: TZ2201041, Coordinates: -9.389, 34.9
+
+### Wanging&#39;ombe
+
+Code: TZ2202, Coordinates: -9.053, 34.584
+Wards: 17
+
+#### Igima
+
+Code: TZ2202091, Coordinates: -9.197, 34.735
+
+#### Igosi
+
+Code: TZ2202141, Coordinates: -9.285, 34.495
+
+#### Igwachanya
+
+Code: TZ2202071, Coordinates: -9.038, 34.61
+
+#### Ilembula
+
+Code: TZ2202043, Coordinates: -8.918, 34.659
+
+#### Imalinyi
+
+Code: TZ2202101, Coordinates: -9.186, 34.609
+
+#### Kidugala
+
+Code: TZ2202161, Coordinates: -9.144, 34.54
+
+#### Kijombe
+
+Code: TZ2202021, Coordinates: -8.744, 34.63
+
+#### Kipengere
+
+Code: TZ2202131, Coordinates: -9.321, 34.421
+
+#### Luduga
+
+Code: TZ2202171, Coordinates: -8.97, 34.437
+
+#### Makoga
+
+Code: TZ2202121, Coordinates: -9.327, 34.562
+
+#### Mdandu
+
+Code: TZ2202081, Coordinates: -9.107, 34.696
+
+#### Saja
+
+Code: TZ2202011, Coordinates: -8.741, 34.772
+
+#### Uhambule
+
+Code: TZ2202051, Coordinates: -8.889, 34.717
+
+#### Ulembwe
+
+Code: TZ2202111, Coordinates: -9.328, 34.628
+
+#### Usuka
+
+Code: TZ2202061, Coordinates: -8.978, 34.651
+
+#### Wangama
+
+Code: TZ2202151, Coordinates: -9.193, 34.41
+
+#### Wanging&#39;ombe
+
+Code: TZ2202033, Coordinates: -8.844, 34.686
+

@@ -1,0 +1,47 @@
+{
+  "id": "TZ0506",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mvomero",
+    "en": "Mvomero",
+    "slug": "mvomero"
+  },
+  "code": {
+    "id": "TZ0506",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ05",
+    "level": 1,
+    "name": {
+      "local": "Morogoro",
+      "en": "Morogoro",
+      "slug": "morogoro"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ05",
+      "level": 1,
+      "name": {
+        "local": "Morogoro",
+        "en": "Morogoro",
+        "slug": "morogoro"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-6.599",
+    "lon": "37.634"
+  },
+  "metadata": {},
+  "source": {}
+}

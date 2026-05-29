@@ -1,0 +1,47 @@
+{
+  "id": "TZ0402",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Korogwe",
+    "en": "Korogwe",
+    "slug": "korogwe"
+  },
+  "code": {
+    "id": "TZ0402",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ04",
+    "level": 1,
+    "name": {
+      "local": "Tanga",
+      "en": "Tanga",
+      "slug": "tanga"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ04",
+      "level": 1,
+      "name": {
+        "local": "Tanga",
+        "en": "Tanga",
+        "slug": "tanga"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 20
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-4.931",
+    "lon": "38.335"
+  },
+  "metadata": {},
+  "source": {}
+}

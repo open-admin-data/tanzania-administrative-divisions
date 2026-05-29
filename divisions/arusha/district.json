@@ -1,0 +1,331 @@
+[
+  {
+    "id": "TZ0206",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Arusha",
+      "en": "Arusha",
+      "slug": "arusha"
+    },
+    "code": {
+      "id": "TZ0206",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ02",
+      "level": 1,
+      "name": {
+        "local": "Arusha",
+        "en": "Arusha",
+        "slug": "arusha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.359",
+      "lon": "36.679"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0203",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Arusha Urban",
+      "en": "Arusha Urban",
+      "slug": "arusha-urban"
+    },
+    "code": {
+      "id": "TZ0203",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ02",
+      "level": 1,
+      "name": {
+        "local": "Arusha",
+        "en": "Arusha",
+        "slug": "arusha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 19
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.448",
+      "lon": "36.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0204",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Karatu",
+      "en": "Karatu",
+      "slug": "karatu"
+    },
+    "code": {
+      "id": "TZ0204",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ02",
+      "level": 1,
+      "name": {
+        "local": "Arusha",
+        "en": "Arusha",
+        "slug": "arusha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.487",
+      "lon": "35.362"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0207",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Longido",
+      "en": "Longido",
+      "slug": "longido"
+    },
+    "code": {
+      "id": "TZ0207",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ02",
+      "level": 1,
+      "name": {
+        "local": "Arusha",
+        "en": "Arusha",
+        "slug": "arusha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.642",
+      "lon": "36.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0202",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Meru",
+      "en": "Meru",
+      "slug": "meru"
+    },
+    "code": {
+      "id": "TZ0202",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ02",
+      "level": 1,
+      "name": {
+        "local": "Arusha",
+        "en": "Arusha",
+        "slug": "arusha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.323",
+      "lon": "36.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0201",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Monduli",
+      "en": "Monduli",
+      "slug": "monduli"
+    },
+    "code": {
+      "id": "TZ0201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ02",
+      "level": 1,
+      "name": {
+        "local": "Arusha",
+        "en": "Arusha",
+        "slug": "arusha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.452",
+      "lon": "36.235"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0205",
+    "level": 2,
+    "level_name": {
+      "local": "Wilaya",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ngorongoro",
+      "en": "Ngorongoro",
+      "slug": "ngorongoro"
+    },
+    "code": {
+      "id": "TZ0205",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ02",
+      "level": 1,
+      "name": {
+        "local": "Arusha",
+        "en": "Arusha",
+        "slug": "arusha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.654",
+      "lon": "35.505"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

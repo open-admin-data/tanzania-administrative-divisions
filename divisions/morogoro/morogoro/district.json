@@ -1,0 +1,47 @@
+{
+  "id": "TZ0502",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Morogoro",
+    "en": "Morogoro",
+    "slug": "morogoro"
+  },
+  "code": {
+    "id": "TZ0502",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ05",
+    "level": 1,
+    "name": {
+      "local": "Morogoro",
+      "en": "Morogoro",
+      "slug": "morogoro"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ05",
+      "level": 1,
+      "name": {
+        "local": "Morogoro",
+        "en": "Morogoro",
+        "slug": "morogoro"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 29
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.052",
+    "lon": "37.826"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,1028 @@
+[
+  {
+    "id": "TZ0203052",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Baraa",
+      "en": "Baraa",
+      "slug": "baraa"
+    },
+    "code": {
+      "id": "TZ0203052",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0203",
+      "level": 2,
+      "name": {
+        "local": "Arusha Urban",
+        "en": "Arusha Urban",
+        "slug": "arusha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0203",
+        "level": 2,
+        "name": {
+          "local": "Arusha Urban",
+          "en": "Arusha Urban",
+          "slug": "arusha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.375",
+      "lon": "36.738"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0203112",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Daraja Mbili",
+      "en": "Daraja Mbili",
+      "slug": "daraja-mbili"
+    },
+    "code": {
+      "id": "TZ0203112",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0203",
+      "level": 2,
+      "name": {
+        "local": "Arusha Urban",
+        "en": "Arusha Urban",
+        "slug": "arusha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0203",
+        "level": 2,
+        "name": {
+          "local": "Arusha Urban",
+          "en": "Arusha Urban",
+          "slug": "arusha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.382",
+      "lon": "36.69"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0203172",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Elerai",
+      "en": "Elerai",
+      "slug": "elerai"
+    },
+    "code": {
+      "id": "TZ0203172",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0203",
+      "level": 2,
+      "name": {
+        "local": "Arusha Urban",
+        "en": "Arusha Urban",
+        "slug": "arusha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0203",
+        "level": 2,
+        "name": {
+          "local": "Arusha Urban",
+          "en": "Arusha Urban",
+          "slug": "arusha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.365",
+      "lon": "36.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0203162",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Engutoto",
+      "en": "Engutoto",
+      "slug": "engutoto"
+    },
+    "code": {
+      "id": "TZ0203162",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0203",
+      "level": 2,
+      "name": {
+        "local": "Arusha Urban",
+        "en": "Arusha Urban",
+        "slug": "arusha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0203",
+        "level": 2,
+        "name": {
+          "local": "Arusha Urban",
+          "en": "Arusha Urban",
+          "slug": "arusha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.443",
+      "lon": "36.715"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0203022",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaloleni",
+      "en": "Kaloleni",
+      "slug": "kaloleni"
+    },
+    "code": {
+      "id": "TZ0203022",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0203",
+      "level": 2,
+      "name": {
+        "local": "Arusha Urban",
+        "en": "Arusha Urban",
+        "slug": "arusha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0203",
+        "level": 2,
+        "name": {
+          "local": "Arusha Urban",
+          "en": "Arusha Urban",
+          "slug": "arusha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.363",
+      "lon": "36.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0203012",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kati",
+      "en": "Kati",
+      "slug": "kati"
+    },
+    "code": {
+      "id": "TZ0203012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0203",
+      "level": 2,
+      "name": {
+        "local": "Arusha Urban",
+        "en": "Arusha Urban",
+        "slug": "arusha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0203",
+        "level": 2,
+        "name": {
+          "local": "Arusha Urban",
+          "en": "Arusha Urban",
+          "slug": "arusha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.372",
+      "lon": "36.687"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0203042",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kimandolu",
+      "en": "Kimandolu",
+      "slug": "kimandolu"
+    },
+    "code": {
+      "id": "TZ0203042",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0203",
+      "level": 2,
+      "name": {
+        "local": "Arusha Urban",
+        "en": "Arusha Urban",
+        "slug": "arusha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0203",
+        "level": 2,
+        "name": {
+          "local": "Arusha Urban",
+          "en": "Arusha Urban",
+          "slug": "arusha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.373",
+      "lon": "36.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0203082",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lemara",
+      "en": "Lemara",
+      "slug": "lemara"
+    },
+    "code": {
+      "id": "TZ0203082",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0203",
+      "level": 2,
+      "name": {
+        "local": "Arusha Urban",
+        "en": "Arusha Urban",
+        "slug": "arusha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0203",
+        "level": 2,
+        "name": {
+          "local": "Arusha Urban",
+          "en": "Arusha Urban",
+          "slug": "arusha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.421",
+      "lon": "36.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0203152",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Levolosi",
+      "en": "Levolosi",
+      "slug": "levolosi"
+    },
+    "code": {
+      "id": "TZ0203152",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0203",
+      "level": 2,
+      "name": {
+        "local": "Arusha Urban",
+        "en": "Arusha Urban",
+        "slug": "arusha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0203",
+        "level": 2,
+        "name": {
+          "local": "Arusha Urban",
+          "en": "Arusha Urban",
+          "slug": "arusha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.367",
+      "lon": "36.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0203192",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Moshono",
+      "en": "Moshono",
+      "slug": "moshono"
+    },
+    "code": {
+      "id": "TZ0203192",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0203",
+      "level": 2,
+      "name": {
+        "local": "Arusha Urban",
+        "en": "Arusha Urban",
+        "slug": "arusha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0203",
+        "level": 2,
+        "name": {
+          "local": "Arusha Urban",
+          "en": "Arusha Urban",
+          "slug": "arusha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.418",
+      "lon": "36.739"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0203142",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngarenaro",
+      "en": "Ngarenaro",
+      "slug": "ngarenaro"
+    },
+    "code": {
+      "id": "TZ0203142",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0203",
+      "level": 2,
+      "name": {
+        "local": "Arusha Urban",
+        "en": "Arusha Urban",
+        "slug": "arusha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0203",
+        "level": 2,
+        "name": {
+          "local": "Arusha Urban",
+          "en": "Arusha Urban",
+          "slug": "arusha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.366",
+      "lon": "36.674"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0203182",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Olasiti",
+      "en": "Olasiti",
+      "slug": "olasiti"
+    },
+    "code": {
+      "id": "TZ0203182",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0203",
+      "level": 2,
+      "name": {
+        "local": "Arusha Urban",
+        "en": "Arusha Urban",
+        "slug": "arusha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0203",
+        "level": 2,
+        "name": {
+          "local": "Arusha Urban",
+          "en": "Arusha Urban",
+          "slug": "arusha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.405",
+      "lon": "36.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0203062",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Oloirieni",
+      "en": "Oloirieni",
+      "slug": "oloirieni"
+    },
+    "code": {
+      "id": "TZ0203062",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0203",
+      "level": 2,
+      "name": {
+        "local": "Arusha Urban",
+        "en": "Arusha Urban",
+        "slug": "arusha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0203",
+        "level": 2,
+        "name": {
+          "local": "Arusha Urban",
+          "en": "Arusha Urban",
+          "slug": "arusha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.387",
+      "lon": "36.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0203032",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sekei",
+      "en": "Sekei",
+      "slug": "sekei"
+    },
+    "code": {
+      "id": "TZ0203032",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0203",
+      "level": 2,
+      "name": {
+        "local": "Arusha Urban",
+        "en": "Arusha Urban",
+        "slug": "arusha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0203",
+        "level": 2,
+        "name": {
+          "local": "Arusha Urban",
+          "en": "Arusha Urban",
+          "slug": "arusha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.367",
+      "lon": "36.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0203102",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sokoni I",
+      "en": "Sokoni I",
+      "slug": "sokoni-i"
+    },
+    "code": {
+      "id": "TZ0203102",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0203",
+      "level": 2,
+      "name": {
+        "local": "Arusha Urban",
+        "en": "Arusha Urban",
+        "slug": "arusha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0203",
+        "level": 2,
+        "name": {
+          "local": "Arusha Urban",
+          "en": "Arusha Urban",
+          "slug": "arusha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.409",
+      "lon": "36.68"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0203132",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sombetini",
+      "en": "Sombetini",
+      "slug": "sombetini"
+    },
+    "code": {
+      "id": "TZ0203132",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0203",
+      "level": 2,
+      "name": {
+        "local": "Arusha Urban",
+        "en": "Arusha Urban",
+        "slug": "arusha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0203",
+        "level": 2,
+        "name": {
+          "local": "Arusha Urban",
+          "en": "Arusha Urban",
+          "slug": "arusha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.392",
+      "lon": "36.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0203092",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Terrat",
+      "en": "Terrat",
+      "slug": "terrat"
+    },
+    "code": {
+      "id": "TZ0203092",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0203",
+      "level": 2,
+      "name": {
+        "local": "Arusha Urban",
+        "en": "Arusha Urban",
+        "slug": "arusha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0203",
+        "level": 2,
+        "name": {
+          "local": "Arusha Urban",
+          "en": "Arusha Urban",
+          "slug": "arusha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.48",
+      "lon": "36.679"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0203072",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Themi",
+      "en": "Themi",
+      "slug": "themi"
+    },
+    "code": {
+      "id": "TZ0203072",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0203",
+      "level": 2,
+      "name": {
+        "local": "Arusha Urban",
+        "en": "Arusha Urban",
+        "slug": "arusha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0203",
+        "level": 2,
+        "name": {
+          "local": "Arusha Urban",
+          "en": "Arusha Urban",
+          "slug": "arusha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.389",
+      "lon": "36.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0203122",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Unga Ltd",
+      "en": "Unga Ltd",
+      "slug": "unga-ltd"
+    },
+    "code": {
+      "id": "TZ0203122",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0203",
+      "level": 2,
+      "name": {
+        "local": "Arusha Urban",
+        "en": "Arusha Urban",
+        "slug": "arusha-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ02",
+        "level": 1,
+        "name": {
+          "local": "Arusha",
+          "en": "Arusha",
+          "slug": "arusha"
+        }
+      },
+      {
+        "id": "TZ0203",
+        "level": 2,
+        "name": {
+          "local": "Arusha Urban",
+          "en": "Arusha Urban",
+          "slug": "arusha-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.38",
+      "lon": "36.678"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

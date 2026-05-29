@@ -1,0 +1,30 @@
+{
+  "id": "TZ53",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Mjini Magharibi",
+    "en": "Mjini Magharibi",
+    "slug": "mjini-magharibi"
+  },
+  "code": {
+    "id": "TZ53",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 2,
+    "ward": 84
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-6.174",
+    "lon": "39.248"
+  },
+  "metadata": {},
+  "source": {}
+}

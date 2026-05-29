@@ -1,0 +1,1784 @@
+[
+  {
+    "id": "TZ5502161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chambani",
+      "en": "Chambani",
+      "slug": "chambani"
+    },
+    "code": {
+      "id": "TZ5502161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.346",
+      "lon": "39.781"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502333",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Changaweni",
+      "en": "Changaweni",
+      "slug": "changaweni"
+    },
+    "code": {
+      "id": "TZ5502333",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.368",
+      "lon": "39.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chokocho",
+      "en": "Chokocho",
+      "slug": "chokocho"
+    },
+    "code": {
+      "id": "TZ5502071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.423",
+      "lon": "39.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chumbageni",
+      "en": "Chumbageni",
+      "slug": "chumbageni"
+    },
+    "code": {
+      "id": "TZ5502221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.324",
+      "lon": "39.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502281",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Jombwe",
+      "en": "Jombwe",
+      "slug": "jombwe"
+    },
+    "code": {
+      "id": "TZ5502281",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.419",
+      "lon": "39.758"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kangani",
+      "en": "Kangani",
+      "slug": "kangani"
+    },
+    "code": {
+      "id": "TZ5502091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.424",
+      "lon": "39.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502291",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kendwa",
+      "en": "Kendwa",
+      "slug": "kendwa"
+    },
+    "code": {
+      "id": "TZ5502291",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.385",
+      "lon": "39.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502103",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kengeja",
+      "en": "Kengeja",
+      "slug": "kengeja"
+    },
+    "code": {
+      "id": "TZ5502103",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.424",
+      "lon": "39.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisiwa Panza",
+      "en": "Kisiwa Panza",
+      "slug": "kisiwa-panza"
+    },
+    "code": {
+      "id": "TZ5502081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.443",
+      "lon": "39.616"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiwani",
+      "en": "Kiwani",
+      "slug": "kiwani"
+    },
+    "code": {
+      "id": "TZ5502121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.4",
+      "lon": "39.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kuukuu",
+      "en": "Kuukuu",
+      "slug": "kuukuu"
+    },
+    "code": {
+      "id": "TZ5502251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.442",
+      "lon": "39.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makombeni",
+      "en": "Makombeni",
+      "slug": "makombeni"
+    },
+    "code": {
+      "id": "TZ5502021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.334",
+      "lon": "39.654"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makoongwe",
+      "en": "Makoongwe",
+      "slug": "makoongwe"
+    },
+    "code": {
+      "id": "TZ5502031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.379",
+      "lon": "39.618"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502183",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbuguani",
+      "en": "Mbuguani",
+      "slug": "mbuguani"
+    },
+    "code": {
+      "id": "TZ5502183",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.35",
+      "lon": "39.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502232",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbuyuni",
+      "en": "Mbuyuni",
+      "slug": "mbuyuni"
+    },
+    "code": {
+      "id": "TZ5502232",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.367",
+      "lon": "39.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502311",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mgagadu",
+      "en": "Mgagadu",
+      "slug": "mgagadu"
+    },
+    "code": {
+      "id": "TZ5502311",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.34",
+      "lon": "39.727"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Michenzani",
+      "en": "Michenzani",
+      "slug": "michenzani"
+    },
+    "code": {
+      "id": "TZ5502061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.4",
+      "lon": "39.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502301",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Minazini",
+      "en": "Minazini",
+      "slug": "minazini"
+    },
+    "code": {
+      "id": "TZ5502301",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.373",
+      "lon": "39.727"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mizingani",
+      "en": "Mizingani",
+      "slug": "mizingani"
+    },
+    "code": {
+      "id": "TZ5502141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.355",
+      "lon": "39.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mjimbini",
+      "en": "Mjimbini",
+      "slug": "mjimbini"
+    },
+    "code": {
+      "id": "TZ5502261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.404",
+      "lon": "39.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkanyageni",
+      "en": "Mkanyageni",
+      "slug": "mkanyageni"
+    },
+    "code": {
+      "id": "TZ5502051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.409",
+      "lon": "39.665"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502321",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkungu",
+      "en": "Mkungu",
+      "slug": "mkungu"
+    },
+    "code": {
+      "id": "TZ5502321",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.401",
+      "lon": "39.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502133",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtambile",
+      "en": "Mtambile",
+      "slug": "mtambile"
+    },
+    "code": {
+      "id": "TZ5502133",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.376",
+      "lon": "39.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtangani",
+      "en": "Mtangani",
+      "slug": "mtangani"
+    },
+    "code": {
+      "id": "TZ5502201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.377",
+      "lon": "39.77"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muambe",
+      "en": "Muambe",
+      "slug": "muambe"
+    },
+    "code": {
+      "id": "TZ5502111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.427",
+      "lon": "39.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502012",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ng'ombeni",
+      "en": "Ng'ombeni",
+      "slug": "ngombeni"
+    },
+    "code": {
+      "id": "TZ5502012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.352",
+      "lon": "39.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngwachani",
+      "en": "Ngwachani",
+      "slug": "ngwachani"
+    },
+    "code": {
+      "id": "TZ5502151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.329",
+      "lon": "39.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shamiani",
+      "en": "Shamiani",
+      "slug": "shamiani"
+    },
+    "code": {
+      "id": "TZ5502271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.453",
+      "lon": "39.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shidi",
+      "en": "Shidi",
+      "slug": "shidi"
+    },
+    "code": {
+      "id": "TZ5502041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.383",
+      "lon": "39.654"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Stahabu",
+      "en": "Stahabu",
+      "slug": "stahabu"
+    },
+    "code": {
+      "id": "TZ5502241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.411",
+      "lon": "39.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ukutini",
+      "en": "Ukutini",
+      "slug": "ukutini"
+    },
+    "code": {
+      "id": "TZ5502211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.348",
+      "lon": "39.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502192",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uweleni",
+      "en": "Uweleni",
+      "slug": "uweleni"
+    },
+    "code": {
+      "id": "TZ5502192",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.362",
+      "lon": "39.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ5502171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Wambaa",
+      "en": "Wambaa",
+      "slug": "wambaa"
+    },
+    "code": {
+      "id": "TZ5502171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ5502",
+      "level": 2,
+      "name": {
+        "local": "Mkoani",
+        "en": "Mkoani",
+        "slug": "mkoani"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ55",
+        "level": 1,
+        "name": {
+          "local": "Kusini Pemba",
+          "en": "Kusini Pemba",
+          "slug": "kusini-pemba"
+        }
+      },
+      {
+        "id": "TZ5502",
+        "level": 2,
+        "name": {
+          "local": "Mkoani",
+          "en": "Mkoani",
+          "slug": "mkoani"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.298",
+      "lon": "39.679"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

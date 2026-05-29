@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "TZ0902241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chihangu",
+      "en": "Chihangu",
+      "slug": "chihangu"
+    },
+    "code": {
+      "id": "TZ0902241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.603",
+      "lon": "39.229"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilangala",
+      "en": "Chilangala",
+      "slug": "chilangala"
+    },
+    "code": {
+      "id": "TZ0902101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.559",
+      "lon": "39.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chitekete",
+      "en": "Chitekete",
+      "slug": "chitekete"
+    },
+    "code": {
+      "id": "TZ0902081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.797",
+      "lon": "39.224"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chiwonga",
+      "en": "Chiwonga",
+      "slug": "chiwonga"
+    },
+    "code": {
+      "id": "TZ0902161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.547",
+      "lon": "39.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902123",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kitangari",
+      "en": "Kitangari",
+      "slug": "kitangari"
+    },
+    "code": {
+      "id": "TZ0902123",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.663",
+      "lon": "39.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luchindu",
+      "en": "Luchindu",
+      "slug": "luchindu"
+    },
+    "code": {
+      "id": "TZ0902013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.93",
+      "lon": "39.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makonga",
+      "en": "Makonga",
+      "slug": "makonga"
+    },
+    "code": {
+      "id": "TZ0902221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.845",
+      "lon": "39.285"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makote",
+      "en": "Makote",
+      "slug": "makote"
+    },
+    "code": {
+      "id": "TZ0902021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.928",
+      "lon": "39.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makukwe",
+      "en": "Makukwe",
+      "slug": "makukwe"
+    },
+    "code": {
+      "id": "TZ0902181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.815",
+      "lon": "39.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malatu",
+      "en": "Malatu",
+      "slug": "malatu"
+    },
+    "code": {
+      "id": "TZ0902131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.728",
+      "lon": "39.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maputi",
+      "en": "Maputi",
+      "slug": "maputi"
+    },
+    "code": {
+      "id": "TZ0902171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.627",
+      "lon": "39.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mchemo",
+      "en": "Mchemo",
+      "slug": "mchemo"
+    },
+    "code": {
+      "id": "TZ0902141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.709",
+      "lon": "39.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mcholi I",
+      "en": "Mcholi I",
+      "slug": "mcholi-i"
+    },
+    "code": {
+      "id": "TZ0902051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.991",
+      "lon": "39.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mcholi II",
+      "en": "Mcholi II",
+      "slug": "mcholi-ii"
+    },
+    "code": {
+      "id": "TZ0902201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.925",
+      "lon": "39.415"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902281",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mdimba MpeleMpele",
+      "en": "Mdimba MpeleMpele",
+      "slug": "mdimba-mpelempele"
+    },
+    "code": {
+      "id": "TZ0902281",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.785",
+      "lon": "39.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkoma II",
+      "en": "Mkoma II",
+      "slug": "mkoma-ii"
+    },
+    "code": {
+      "id": "TZ0902111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.412",
+      "lon": "39.281"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkunya",
+      "en": "Mkunya",
+      "slug": "mkunya"
+    },
+    "code": {
+      "id": "TZ0902041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.008",
+      "lon": "39.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkwedu",
+      "en": "Mkwedu",
+      "slug": "mkwedu"
+    },
+    "code": {
+      "id": "TZ0902191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.838",
+      "lon": "39.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mnekachi",
+      "en": "Mnekachi",
+      "slug": "mnekachi"
+    },
+    "code": {
+      "id": "TZ0902071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.843",
+      "lon": "39.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mnyambe",
+      "en": "Mnyambe",
+      "slug": "mnyambe"
+    },
+    "code": {
+      "id": "TZ0902091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.677",
+      "lon": "39.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902213",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtonya",
+      "en": "Mtonya",
+      "slug": "mtonya"
+    },
+    "code": {
+      "id": "TZ0902213",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.963",
+      "lon": "39.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtopwa",
+      "en": "Mtopwa",
+      "slug": "mtopwa"
+    },
+    "code": {
+      "id": "TZ0902151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.678",
+      "lon": "39.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtunguru",
+      "en": "Mtunguru",
+      "slug": "mtunguru"
+    },
+    "code": {
+      "id": "TZ0902271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.753",
+      "lon": "39.384"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nakahako",
+      "en": "Nakahako",
+      "slug": "nakahako"
+    },
+    "code": {
+      "id": "TZ0902231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.757",
+      "lon": "39.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nambali",
+      "en": "Nambali",
+      "slug": "nambali"
+    },
+    "code": {
+      "id": "TZ0902251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.509",
+      "lon": "39.307"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namiyonga",
+      "en": "Namiyonga",
+      "slug": "namiyonga"
+    },
+    "code": {
+      "id": "TZ0902061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.866",
+      "lon": "39.324"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nandwahi",
+      "en": "Nandwahi",
+      "slug": "nandwahi"
+    },
+    "code": {
+      "id": "TZ0902261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.613",
+      "lon": "39.395"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0902031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nanguruwe",
+      "en": "Nanguruwe",
+      "slug": "nanguruwe"
+    },
+    "code": {
+      "id": "TZ0902031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0902",
+      "level": 2,
+      "name": {
+        "local": "Newala",
+        "en": "Newala",
+        "slug": "newala"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0902",
+        "level": 2,
+        "name": {
+          "local": "Newala",
+          "en": "Newala",
+          "slug": "newala"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.022",
+      "lon": "39.346"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

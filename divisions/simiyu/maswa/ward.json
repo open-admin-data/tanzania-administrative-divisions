@@ -1,0 +1,1406 @@
+[
+  {
+    "id": "TZ2404241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Badi",
+      "en": "Badi",
+      "slug": "badi"
+    },
+    "code": {
+      "id": "TZ2404241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.238",
+      "lon": "33.511"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404263",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Binza",
+      "en": "Binza",
+      "slug": "binza"
+    },
+    "code": {
+      "id": "TZ2404263",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.21",
+      "lon": "33.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Buchambi",
+      "en": "Buchambi",
+      "slug": "buchambi"
+    },
+    "code": {
+      "id": "TZ2404171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.088",
+      "lon": "33.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Budekwa",
+      "en": "Budekwa",
+      "slug": "budekwa"
+    },
+    "code": {
+      "id": "TZ2404101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.473",
+      "lon": "33.831"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Busilili",
+      "en": "Busilili",
+      "slug": "busilili"
+    },
+    "code": {
+      "id": "TZ2404111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.339",
+      "lon": "33.781"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dakama",
+      "en": "Dakama",
+      "slug": "dakama"
+    },
+    "code": {
+      "id": "TZ2404081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.49",
+      "lon": "34.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ipililo",
+      "en": "Ipililo",
+      "slug": "ipililo"
+    },
+    "code": {
+      "id": "TZ2404031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.095",
+      "lon": "34.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isanga",
+      "en": "Isanga",
+      "slug": "isanga"
+    },
+    "code": {
+      "id": "TZ2404141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.21",
+      "lon": "33.644"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kadoto",
+      "en": "Kadoto",
+      "slug": "kadoto"
+    },
+    "code": {
+      "id": "TZ2404181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.006",
+      "lon": "33.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kulimi",
+      "en": "Kulimi",
+      "slug": "kulimi"
+    },
+    "code": {
+      "id": "TZ2404221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.092",
+      "lon": "33.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404093",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lalago",
+      "en": "Lalago",
+      "slug": "lalago"
+    },
+    "code": {
+      "id": "TZ2404093",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.412",
+      "lon": "33.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404233",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malampaka",
+      "en": "Malampaka",
+      "slug": "malampaka"
+    },
+    "code": {
+      "id": "TZ2404233",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.117",
+      "lon": "33.52"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masela",
+      "en": "Masela",
+      "slug": "masela"
+    },
+    "code": {
+      "id": "TZ2404131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.334",
+      "lon": "33.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpindo",
+      "en": "Mpindo",
+      "slug": "mpindo"
+    },
+    "code": {
+      "id": "TZ2404071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.347",
+      "lon": "34.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwamanenge",
+      "en": "Mwamanenge",
+      "slug": "mwamanenge"
+    },
+    "code": {
+      "id": "TZ2404051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.197",
+      "lon": "33.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwamashimba",
+      "en": "Mwamashimba",
+      "slug": "mwamashimba"
+    },
+    "code": {
+      "id": "TZ2404161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.079",
+      "lon": "33.786"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwang'honoli",
+      "en": "Mwang'honoli",
+      "slug": "mwanghonoli"
+    },
+    "code": {
+      "id": "TZ2404211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.04",
+      "lon": "33.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ng'wigwa",
+      "en": "Ng'wigwa",
+      "slug": "ngwigwa"
+    },
+    "code": {
+      "id": "TZ2404011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.213",
+      "lon": "33.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nguliguli",
+      "en": "Nguliguli",
+      "slug": "nguliguli"
+    },
+    "code": {
+      "id": "TZ2404021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.128",
+      "lon": "33.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyabubinza",
+      "en": "Nyabubinza",
+      "slug": "nyabubinza"
+    },
+    "code": {
+      "id": "TZ2404201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.953",
+      "lon": "33.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404253",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyalikungu",
+      "en": "Nyalikungu",
+      "slug": "nyalikungu"
+    },
+    "code": {
+      "id": "TZ2404253",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.155",
+      "lon": "33.789"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Senani",
+      "en": "Senani",
+      "slug": "senani"
+    },
+    "code": {
+      "id": "TZ2404041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.195",
+      "lon": "34.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sengwa",
+      "en": "Sengwa",
+      "slug": "sengwa"
+    },
+    "code": {
+      "id": "TZ2404121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.45",
+      "lon": "33.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shishiyu",
+      "en": "Shishiyu",
+      "slug": "shishiyu"
+    },
+    "code": {
+      "id": "TZ2404191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.899",
+      "lon": "33.604"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sukuma",
+      "en": "Sukuma",
+      "slug": "sukuma"
+    },
+    "code": {
+      "id": "TZ2404061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.247",
+      "lon": "33.835"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2404151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Zanzui",
+      "en": "Zanzui",
+      "slug": "zanzui"
+    },
+    "code": {
+      "id": "TZ2404151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2404",
+      "level": 2,
+      "name": {
+        "local": "Maswa",
+        "en": "Maswa",
+        "slug": "maswa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ24",
+        "level": 1,
+        "name": {
+          "local": "Simiyu",
+          "en": "Simiyu",
+          "slug": "simiyu"
+        }
+      },
+      {
+        "id": "TZ2404",
+        "level": 2,
+        "name": {
+          "local": "Maswa",
+          "en": "Maswa",
+          "slug": "maswa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.099",
+      "lon": "33.849"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

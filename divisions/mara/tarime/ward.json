@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "TZ2001141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Binagi",
+      "en": "Binagi",
+      "slug": "binagi"
+    },
+    "code": {
+      "id": "TZ2001141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.34",
+      "lon": "34.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001162",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bomani",
+      "en": "Bomani",
+      "slug": "bomani"
+    },
+    "code": {
+      "id": "TZ2001162",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.348",
+      "lon": "34.37"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bumera",
+      "en": "Bumera",
+      "slug": "bumera"
+    },
+    "code": {
+      "id": "TZ2001201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.282",
+      "lon": "34.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001281",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Genyange",
+      "en": "Genyange",
+      "slug": "genyange"
+    },
+    "code": {
+      "id": "TZ2001281",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.334",
+      "lon": "34.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gorong'a",
+      "en": "Gorong'a",
+      "slug": "goronga"
+    },
+    "code": {
+      "id": "TZ2001101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.456",
+      "lon": "34.679"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001301",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itiryo",
+      "en": "Itiryo",
+      "slug": "itiryo"
+    },
+    "code": {
+      "id": "TZ2001301",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.389",
+      "lon": "34.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kemambo",
+      "en": "Kemambo",
+      "slug": "kemambo"
+    },
+    "code": {
+      "id": "TZ2001121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.511",
+      "lon": "34.571"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kentare",
+      "en": "Kentare",
+      "slug": "kentare"
+    },
+    "code": {
+      "id": "TZ2001251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.355",
+      "lon": "34.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibasuka",
+      "en": "Kibasuka",
+      "slug": "kibasuka"
+    },
+    "code": {
+      "id": "TZ2001131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.441",
+      "lon": "34.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiore",
+      "en": "Kiore",
+      "slug": "kiore"
+    },
+    "code": {
+      "id": "TZ2001221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.436",
+      "lon": "34.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Komaswa",
+      "en": "Komaswa",
+      "slug": "komaswa"
+    },
+    "code": {
+      "id": "TZ2001211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.436",
+      "lon": "34.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Manga",
+      "en": "Manga",
+      "slug": "manga"
+    },
+    "code": {
+      "id": "TZ2001191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.428",
+      "lon": "34.285"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001183",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matongo",
+      "en": "Matongo",
+      "slug": "matongo"
+    },
+    "code": {
+      "id": "TZ2001183",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.475",
+      "lon": "34.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbogi",
+      "en": "Mbogi",
+      "slug": "mbogi"
+    },
+    "code": {
+      "id": "TZ2001271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.304",
+      "lon": "34.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muriba",
+      "en": "Muriba",
+      "slug": "muriba"
+    },
+    "code": {
+      "id": "TZ2001081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.385",
+      "lon": "34.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwema",
+      "en": "Mwema",
+      "slug": "mwema"
+    },
+    "code": {
+      "id": "TZ2001021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.236",
+      "lon": "34.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyakonga",
+      "en": "Nyakonga",
+      "slug": "nyakonga"
+    },
+    "code": {
+      "id": "TZ2001051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.355",
+      "lon": "34.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamaranga",
+      "en": "Nyamaranga",
+      "slug": "nyamaranga"
+    },
+    "code": {
+      "id": "TZ2001261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.27",
+      "lon": "34.457"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001242",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamisangura",
+      "en": "Nyamisangura",
+      "slug": "nyamisangura"
+    },
+    "code": {
+      "id": "TZ2001242",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.331",
+      "lon": "34.369"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamwaga",
+      "en": "Nyamwaga",
+      "slug": "nyamwaga"
+    },
+    "code": {
+      "id": "TZ2001071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.382",
+      "lon": "34.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyandoto",
+      "en": "Nyandoto",
+      "slug": "nyandoto"
+    },
+    "code": {
+      "id": "TZ2001171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.324",
+      "lon": "34.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001291",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyansicha",
+      "en": "Nyansicha",
+      "slug": "nyansicha"
+    },
+    "code": {
+      "id": "TZ2001291",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.355",
+      "lon": "34.644"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyanungu",
+      "en": "Nyanungu",
+      "slug": "nyanungu"
+    },
+    "code": {
+      "id": "TZ2001091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.409",
+      "lon": "34.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyarero",
+      "en": "Nyarero",
+      "slug": "nyarero"
+    },
+    "code": {
+      "id": "TZ2001061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.359",
+      "lon": "34.52"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyarokoba",
+      "en": "Nyarokoba",
+      "slug": "nyarokoba"
+    },
+    "code": {
+      "id": "TZ2001111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.501",
+      "lon": "34.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Pemba",
+      "en": "Pemba",
+      "slug": "pemba"
+    },
+    "code": {
+      "id": "TZ2001041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.295",
+      "lon": "34.507"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001232",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sabasaba",
+      "en": "Sabasaba",
+      "slug": "sabasaba"
+    },
+    "code": {
+      "id": "TZ2001232",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.336",
+      "lon": "34.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001033",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sirari",
+      "en": "Sirari",
+      "slug": "sirari"
+    },
+    "code": {
+      "id": "TZ2001033",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.248",
+      "lon": "34.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Susuni",
+      "en": "Susuni",
+      "slug": "susuni"
+    },
+    "code": {
+      "id": "TZ2001011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.234",
+      "lon": "34.345"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2001153",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Turwa",
+      "en": "Turwa",
+      "slug": "turwa"
+    },
+    "code": {
+      "id": "TZ2001153",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2001",
+      "level": 2,
+      "name": {
+        "local": "Tarime",
+        "en": "Tarime",
+        "slug": "tarime"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ20",
+        "level": 1,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara"
+        }
+      },
+      {
+        "id": "TZ2001",
+        "level": 2,
+        "name": {
+          "local": "Tarime",
+          "en": "Tarime",
+          "slug": "tarime"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.344",
+      "lon": "34.404"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "id": "TZ55",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Kusini Pemba",
+    "en": "Kusini Pemba",
+    "slug": "kusini-pemba"
+  },
+  "code": {
+    "id": "TZ55",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 2,
+    "ward": 62
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.323",
+    "lon": "39.709"
+  },
+  "metadata": {},
+  "source": {}
+}

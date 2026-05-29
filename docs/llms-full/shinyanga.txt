@@ -1,0 +1,506 @@
+# Shinyanga — Tanzania Administrative Divisions
+
+> 5 districts, 118 wards
+> Code: TZ17
+> Coordinates: -3.76, 32.958
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Kahama
+
+Code: TZ1704, Coordinates: -3.76, 32.341
+Wards: 35
+
+#### Bugarama
+
+Code: TZ1704023, Coordinates: -3.278, 32.426
+
+#### Bukomela
+
+Code: TZ1704211, Coordinates: -4.091, 32.323
+
+#### Bulige
+
+Code: TZ1704111, Coordinates: -3.5, 32.662
+
+#### Bulungwa
+
+Code: TZ1704291, Coordinates: -4.009, 32.206
+
+#### Bulyanhulu
+
+Code: TZ1704013, Coordinates: -3.255, 32.491
+
+#### Busangi
+
+Code: TZ1704081, Coordinates: -3.649, 32.536
+
+#### Chambo
+
+Code: TZ1704181, Coordinates: -4.208, 32.664
+
+#### Chela
+
+Code: TZ1704071, Coordinates: -3.502, 32.546
+
+#### Chona
+
+Code: TZ1704171, Coordinates: -4.106, 32.601
+
+#### Idahina
+
+Code: TZ1704281, Coordinates: -3.845, 32.073
+
+#### Igunda
+
+Code: TZ1704231, Coordinates: -3.984, 32.462
+
+#### Igwamanoni
+
+Code: TZ1704251, Coordinates: -3.791, 32.25
+
+#### Isaka
+
+Code: TZ1704163, Coordinates: -3.85, 32.923
+
+#### Jana
+
+Code: TZ1704151, Coordinates: -3.762, 32.906
+
+#### Kashishi
+
+Code: TZ1704121, Coordinates: -3.498, 32.773
+
+#### Kinamapula
+
+Code: TZ1704241, Coordinates: -4.01, 32.348
+
+#### Kisuke
+
+Code: TZ1704191, Coordinates: -4.09, 32.404
+
+#### Lunguya
+
+Code: TZ1704031, Coordinates: -3.382, 32.424
+
+#### Mapamba
+
+Code: TZ1704201, Coordinates: -4.146, 32.465
+
+#### Mega
+
+Code: TZ1704061, Coordinates: -3.57, 32.383
+
+#### Mpunze
+
+Code: TZ1704261, Coordinates: -3.891, 32.392
+
+#### Mwalugulu
+
+Code: TZ1704141, Coordinates: -3.801, 32.812
+
+#### Mwanase
+
+Code: TZ1704131, Coordinates: -3.636, 32.756
+
+#### Ngaya
+
+Code: TZ1704101, Coordinates: -3.613, 32.652
+
+#### Ntobo
+
+Code: TZ1704091, Coordinates: -3.656, 32.462
+
+#### Nyankende
+
+Code: TZ1704301, Coordinates: -3.915, 31.988
+
+#### Sabasabini
+
+Code: TZ1704271, Coordinates: -3.911, 32.301
+
+#### Segese
+
+Code: TZ1704053, Coordinates: -3.518, 32.438
+
+#### Shilela
+
+Code: TZ1704041, Coordinates: -3.461, 32.409
+
+#### Ubagwe
+
+Code: TZ1704351, Coordinates: -4.117, 31.899
+
+#### Ukune
+
+Code: TZ1704221, Coordinates: -4.044, 32.503
+
+#### Ulewe
+
+Code: TZ1704311, Coordinates: -4.03, 31.926
+
+#### Ulowa
+
+Code: TZ1704343, Coordinates: -4.177, 32.118
+
+#### Ushetu
+
+Code: TZ1704321, Coordinates: -4.181, 32.233
+
+#### Uyogo
+
+Code: TZ1704331, Coordinates: -4.227, 32.389
+
+### Kahama Township Authority
+
+Code: TZ1705, Coordinates: -3.838, 32.609
+Wards: 20
+
+#### Busoka
+
+Code: TZ1705171, Coordinates: -3.746, 32.55
+
+#### Isagehe
+
+Code: TZ1705041, Coordinates: -3.911, 32.791
+
+#### Iyenze
+
+Code: TZ1705191, Coordinates: -3.978, 32.655
+
+#### Kagongwa
+
+Code: TZ1705063, Coordinates: -3.865, 32.78
+
+#### Kahama Mjini
+
+Code: TZ1705152, Coordinates: -3.826, 32.595
+
+#### Kilago
+
+Code: TZ1705181, Coordinates: -3.971, 32.598
+
+#### Kinaga
+
+Code: TZ1705031, Coordinates: -3.701, 32.659
+
+#### Majengo
+
+Code: TZ1705163, Coordinates: -3.817, 32.605
+
+#### Malunga
+
+Code: TZ1705083, Coordinates: -3.802, 32.583
+
+#### Mhongolo
+
+Code: TZ1705093, Coordinates: -3.799, 32.628
+
+#### Mhungula
+
+Code: TZ1705123, Coordinates: -3.851, 32.583
+
+#### Mondo
+
+Code: TZ1705051, Coordinates: -3.837, 32.728
+
+#### Mwendakulima
+
+Code: TZ1705103, Coordinates: -3.853, 32.666
+
+#### Ngogwa
+
+Code: TZ1705011, Coordinates: -3.783, 32.494
+
+#### Nyahanga
+
+Code: TZ1705073, Coordinates: -3.819, 32.566
+
+#### Nyandekwa
+
+Code: TZ1705201, Coordinates: -3.907, 32.48
+
+#### Nyasubi
+
+Code: TZ1705143, Coordinates: -3.832, 32.62
+
+#### Nyihogo
+
+Code: TZ1705132, Coordinates: -3.842, 32.598
+
+#### Wendele
+
+Code: TZ1705021, Coordinates: -3.775, 32.414
+
+#### Zongomera
+
+Code: TZ1705111, Coordinates: -3.852, 32.555
+
+### Kishapu
+
+Code: TZ1702, Coordinates: -3.68, 33.693
+Wards: 20
+
+#### Bubiki
+
+Code: TZ1702021, Coordinates: -3.399, 33.39
+
+#### Bunambiyu
+
+Code: TZ1702011, Coordinates: -3.412, 33.272
+
+#### Itilima
+
+Code: TZ1702201, Coordinates: -3.791, 33.534
+
+#### Kiloleli
+
+Code: TZ1702171, Coordinates: -3.852, 33.677
+
+#### Kishapu
+
+Code: TZ1702083, Coordinates: -3.622, 33.851
+
+#### Lagana
+
+Code: TZ1702141, Coordinates: -3.917, 33.923
+
+#### Masanga
+
+Code: TZ1702131, Coordinates: -3.95, 34.071
+
+#### Mondo
+
+Code: TZ1702051, Coordinates: -3.4, 33.557
+
+#### Mwadui Lohumbo
+
+Code: TZ1702063, Coordinates: -3.485, 33.637
+
+#### Mwakipoya
+
+Code: TZ1702091, Coordinates: -3.603, 33.965
+
+#### Mwamalasa
+
+Code: TZ1702121, Coordinates: -3.923, 34.14
+
+#### Mwamashele
+
+Code: TZ1702151, Coordinates: -3.751, 33.843
+
+#### Ngofila
+
+Code: TZ1702161, Coordinates: -3.876, 33.772
+
+#### Seke Bugoro
+
+Code: TZ1702041, Coordinates: -3.374, 33.49
+
+#### Shagihilu
+
+Code: TZ1702101, Coordinates: -3.743, 33.961
+
+#### Somagedi
+
+Code: TZ1702111, Coordinates: -3.739, 34.051
+
+#### Songwa
+
+Code: TZ1702033, Coordinates: -3.525, 33.514
+
+#### Talaga
+
+Code: TZ1702191, Coordinates: -3.743, 33.583
+
+#### Uchunga
+
+Code: TZ1702071, Coordinates: -3.6, 33.732
+
+#### Ukenyenge
+
+Code: TZ1702181, Coordinates: -3.695, 33.663
+
+### Shinyanga
+
+Code: TZ1703, Coordinates: -3.598, 33.107
+Wards: 26
+
+#### Bukene
+
+Code: TZ1703201, Coordinates: -3.703, 33.197
+
+#### Didia
+
+Code: TZ1703041, Coordinates: -3.801, 33.038
+
+#### Ilola
+
+Code: TZ1703031, Coordinates: -3.732, 33.011
+
+#### Imesela
+
+Code: TZ1703011, Coordinates: -3.737, 33.093
+
+#### Iselamagazi
+
+Code: TZ1703101, Coordinates: -3.574, 33.141
+
+#### Itwangi
+
+Code: TZ1703051, Coordinates: -3.819, 33.112
+
+#### Lyabukande
+
+Code: TZ1703111, Coordinates: -3.54, 32.906
+
+#### Lyabusalu
+
+Code: TZ1703231, Coordinates: -3.507, 33.097
+
+#### Lyamidati
+
+Code: TZ1703261, Coordinates: -3.646, 32.951
+
+#### Masengwa
+
+Code: TZ1703211, Coordinates: -3.834, 33.461
+
+#### Mwakitolyoo
+
+Code: TZ1703071, Coordinates: -3.385, 32.769
+
+#### Mwalukwa
+
+Code: TZ1703241, Coordinates: -3.506, 33.354
+
+#### Mwamala
+
+Code: TZ1703141, Coordinates: -3.743, 33.309
+
+#### Mwantini
+
+Code: TZ1703121, Coordinates: -3.669, 33.251
+
+#### Mwenge
+
+Code: TZ1703221, Coordinates: -3.313, 32.794
+
+#### Nsalala
+
+Code: TZ1703191, Coordinates: -3.921, 33.198
+
+#### Nyamalogo
+
+Code: TZ1703251, Coordinates: -3.607, 33.209
+
+#### Nyida
+
+Code: TZ1703181, Coordinates: -3.917, 33.081
+
+#### Pandagichiza
+
+Code: TZ1703131, Coordinates: -3.526, 33.287
+
+#### Puni
+
+Code: TZ1703171, Coordinates: -3.887, 32.989
+
+#### Salawe
+
+Code: TZ1703081, Coordinates: -3.327, 32.886
+
+#### Samuye
+
+Code: TZ1703151, Coordinates: -3.818, 33.374
+
+#### Solwa
+
+Code: TZ1703091, Coordinates: -3.412, 32.927
+
+#### Tinde
+
+Code: TZ1703063, Coordinates: -3.853, 33.172
+
+#### Usanda
+
+Code: TZ1703161, Coordinates: -3.849, 33.278
+
+#### Usule
+
+Code: TZ1703021, Coordinates: -3.752, 33.192
+
+### Shinyanga Urban
+
+Code: TZ1701, Coordinates: -3.624, 33.449
+Wards: 17
+
+#### Chamaguha
+
+Code: TZ1701062, Coordinates: -3.67, 33.442
+
+#### Chibe
+
+Code: TZ1701133, Coordinates: -3.608, 33.375
+
+#### Ibadakuli
+
+Code: TZ1701043, Coordinates: -3.626, 33.482
+
+#### Ibinzamata
+
+Code: TZ1701072, Coordinates: -3.681, 33.416
+
+#### Kambarage
+
+Code: TZ1701122, Coordinates: -3.652, 33.391
+
+#### Kitangili
+
+Code: TZ1701082, Coordinates: -3.683, 33.44
+
+#### Kizumbi
+
+Code: TZ1701091, Coordinates: -3.72, 33.423
+
+#### Kolandoto
+
+Code: TZ1701021, Coordinates: -3.624, 33.535
+
+#### Lubaga
+
+Code: TZ1701142, Coordinates: -3.639, 33.392
+
+#### Masekelo
+
+Code: TZ1701162, Coordinates: -3.678, 33.399
+
+#### Mwamalili
+
+Code: TZ1701011, Coordinates: -3.557, 33.469
+
+#### Mwawaza
+
+Code: TZ1701101, Coordinates: -3.67, 33.354
+
+#### Ndala
+
+Code: TZ1701112, Coordinates: -3.666, 33.396
+
+#### Ndembezi
+
+Code: TZ1701152, Coordinates: -3.63, 33.435
+
+#### Ngokolo
+
+Code: TZ1701032, Coordinates: -3.643, 33.426
+
+#### Old Shinyanga
+
+Code: TZ1701173, Coordinates: -3.558, 33.391
+
+#### Shinyanga Mjini
+
+Code: TZ1701052, Coordinates: -3.667, 33.426
+

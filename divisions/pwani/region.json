@@ -1,0 +1,30 @@
+{
+  "id": "TZ06",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Pwani",
+    "en": "Pwani",
+    "slug": "pwani"
+  },
+  "code": {
+    "id": "TZ06",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 7,
+    "ward": 111
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.177",
+    "lon": "38.851"
+  },
+  "metadata": {},
+  "source": {}
+}

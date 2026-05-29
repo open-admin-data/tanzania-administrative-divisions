@@ -1,0 +1,47 @@
+{
+  "id": "TZ0903",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Masasi",
+    "en": "Masasi",
+    "slug": "masasi"
+  },
+  "code": {
+    "id": "TZ0903",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ09",
+    "level": 1,
+    "name": {
+      "local": "Mtwara",
+      "en": "Mtwara",
+      "slug": "mtwara"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ09",
+      "level": 1,
+      "name": {
+        "local": "Mtwara",
+        "en": "Mtwara",
+        "slug": "mtwara"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 22
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-10.762",
+    "lon": "38.821"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,758 @@
+[
+  {
+    "id": "TZ0906131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chipuputa",
+      "en": "Chipuputa",
+      "slug": "chipuputa"
+    },
+    "code": {
+      "id": "TZ0906131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0906",
+      "level": 2,
+      "name": {
+        "local": "Nanyumbu",
+        "en": "Nanyumbu",
+        "slug": "nanyumbu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0906",
+        "level": 2,
+        "name": {
+          "local": "Nanyumbu",
+          "en": "Nanyumbu",
+          "slug": "nanyumbu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.08",
+      "lon": "38.396"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0906043",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Likokona",
+      "en": "Likokona",
+      "slug": "likokona"
+    },
+    "code": {
+      "id": "TZ0906043",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0906",
+      "level": 2,
+      "name": {
+        "local": "Nanyumbu",
+        "en": "Nanyumbu",
+        "slug": "nanyumbu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0906",
+        "level": 2,
+        "name": {
+          "local": "Nanyumbu",
+          "en": "Nanyumbu",
+          "slug": "nanyumbu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.842",
+      "lon": "38.214"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0906031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lumesule",
+      "en": "Lumesule",
+      "slug": "lumesule"
+    },
+    "code": {
+      "id": "TZ0906031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0906",
+      "level": 2,
+      "name": {
+        "local": "Nanyumbu",
+        "en": "Nanyumbu",
+        "slug": "nanyumbu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0906",
+        "level": 2,
+        "name": {
+          "local": "Nanyumbu",
+          "en": "Nanyumbu",
+          "slug": "nanyumbu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.84",
+      "lon": "38.071"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0906013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mangaka",
+      "en": "Mangaka",
+      "slug": "mangaka"
+    },
+    "code": {
+      "id": "TZ0906013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0906",
+      "level": 2,
+      "name": {
+        "local": "Nanyumbu",
+        "en": "Nanyumbu",
+        "slug": "nanyumbu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0906",
+        "level": 2,
+        "name": {
+          "local": "Nanyumbu",
+          "en": "Nanyumbu",
+          "slug": "nanyumbu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.938",
+      "lon": "38.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0906081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maratani",
+      "en": "Maratani",
+      "slug": "maratani"
+    },
+    "code": {
+      "id": "TZ0906081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0906",
+      "level": 2,
+      "name": {
+        "local": "Nanyumbu",
+        "en": "Nanyumbu",
+        "slug": "nanyumbu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0906",
+        "level": 2,
+        "name": {
+          "local": "Nanyumbu",
+          "en": "Nanyumbu",
+          "slug": "nanyumbu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.988",
+      "lon": "38.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0906121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masuguru",
+      "en": "Masuguru",
+      "slug": "masuguru"
+    },
+    "code": {
+      "id": "TZ0906121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0906",
+      "level": 2,
+      "name": {
+        "local": "Nanyumbu",
+        "en": "Nanyumbu",
+        "slug": "nanyumbu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0906",
+        "level": 2,
+        "name": {
+          "local": "Nanyumbu",
+          "en": "Nanyumbu",
+          "slug": "nanyumbu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.298",
+      "lon": "38.391"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0906071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mikangaula",
+      "en": "Mikangaula",
+      "slug": "mikangaula"
+    },
+    "code": {
+      "id": "TZ0906071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0906",
+      "level": 2,
+      "name": {
+        "local": "Nanyumbu",
+        "en": "Nanyumbu",
+        "slug": "nanyumbu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0906",
+        "level": 2,
+        "name": {
+          "local": "Nanyumbu",
+          "en": "Nanyumbu",
+          "slug": "nanyumbu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.853",
+      "lon": "38.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0906101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkonona",
+      "en": "Mkonona",
+      "slug": "mkonona"
+    },
+    "code": {
+      "id": "TZ0906101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0906",
+      "level": 2,
+      "name": {
+        "local": "Nanyumbu",
+        "en": "Nanyumbu",
+        "slug": "nanyumbu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0906",
+        "level": 2,
+        "name": {
+          "local": "Nanyumbu",
+          "en": "Nanyumbu",
+          "slug": "nanyumbu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.187",
+      "lon": "38.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0906061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mnanje",
+      "en": "Mnanje",
+      "slug": "mnanje"
+    },
+    "code": {
+      "id": "TZ0906061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0906",
+      "level": 2,
+      "name": {
+        "local": "Nanyumbu",
+        "en": "Nanyumbu",
+        "slug": "nanyumbu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0906",
+        "level": 2,
+        "name": {
+          "local": "Nanyumbu",
+          "en": "Nanyumbu",
+          "slug": "nanyumbu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.895",
+      "lon": "38.702"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0906091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nandete",
+      "en": "Nandete",
+      "slug": "nandete"
+    },
+    "code": {
+      "id": "TZ0906091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0906",
+      "level": 2,
+      "name": {
+        "local": "Nanyumbu",
+        "en": "Nanyumbu",
+        "slug": "nanyumbu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0906",
+        "level": 2,
+        "name": {
+          "local": "Nanyumbu",
+          "en": "Nanyumbu",
+          "slug": "nanyumbu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.94",
+      "lon": "38.793"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0906021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nangomba",
+      "en": "Nangomba",
+      "slug": "nangomba"
+    },
+    "code": {
+      "id": "TZ0906021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0906",
+      "level": 2,
+      "name": {
+        "local": "Nanyumbu",
+        "en": "Nanyumbu",
+        "slug": "nanyumbu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0906",
+        "level": 2,
+        "name": {
+          "local": "Nanyumbu",
+          "en": "Nanyumbu",
+          "slug": "nanyumbu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.902",
+      "lon": "38.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0906111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nanyumbu",
+      "en": "Nanyumbu",
+      "slug": "nanyumbu"
+    },
+    "code": {
+      "id": "TZ0906111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0906",
+      "level": 2,
+      "name": {
+        "local": "Nanyumbu",
+        "en": "Nanyumbu",
+        "slug": "nanyumbu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0906",
+        "level": 2,
+        "name": {
+          "local": "Nanyumbu",
+          "en": "Nanyumbu",
+          "slug": "nanyumbu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.169",
+      "lon": "38.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0906141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Napacho",
+      "en": "Napacho",
+      "slug": "napacho"
+    },
+    "code": {
+      "id": "TZ0906141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0906",
+      "level": 2,
+      "name": {
+        "local": "Nanyumbu",
+        "en": "Nanyumbu",
+        "slug": "nanyumbu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0906",
+        "level": 2,
+        "name": {
+          "local": "Nanyumbu",
+          "en": "Nanyumbu",
+          "slug": "nanyumbu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.126",
+      "lon": "38.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0906051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sengenya",
+      "en": "Sengenya",
+      "slug": "sengenya"
+    },
+    "code": {
+      "id": "TZ0906051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0906",
+      "level": 2,
+      "name": {
+        "local": "Nanyumbu",
+        "en": "Nanyumbu",
+        "slug": "nanyumbu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ09",
+        "level": 1,
+        "name": {
+          "local": "Mtwara",
+          "en": "Mtwara",
+          "slug": "mtwara"
+        }
+      },
+      {
+        "id": "TZ0906",
+        "level": 2,
+        "name": {
+          "local": "Nanyumbu",
+          "en": "Nanyumbu",
+          "slug": "nanyumbu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.823",
+      "lon": "38.319"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

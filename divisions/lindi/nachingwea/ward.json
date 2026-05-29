@@ -1,0 +1,1406 @@
+[
+  {
+    "id": "TZ0803141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chiola",
+      "en": "Chiola",
+      "slug": "chiola"
+    },
+    "code": {
+      "id": "TZ0803141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.212",
+      "lon": "38.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiegei",
+      "en": "Kiegei",
+      "slug": "kiegei"
+    },
+    "code": {
+      "id": "TZ0803121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.453",
+      "lon": "37.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilima Rondo",
+      "en": "Kilima Rondo",
+      "slug": "kilima-rondo"
+    },
+    "code": {
+      "id": "TZ0803101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.533",
+      "lon": "37.969"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803023",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilimanihewa",
+      "en": "Kilimanihewa",
+      "slug": "kilimanihewa"
+    },
+    "code": {
+      "id": "TZ0803023",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.377",
+      "lon": "38.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kipara Mnero",
+      "en": "Kipara Mnero",
+      "slug": "kipara-mnero"
+    },
+    "code": {
+      "id": "TZ0803061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.133",
+      "lon": "38.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lionja",
+      "en": "Lionja",
+      "slug": "lionja"
+    },
+    "code": {
+      "id": "TZ0803071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.159",
+      "lon": "38.447"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Marambo",
+      "en": "Marambo",
+      "slug": "marambo"
+    },
+    "code": {
+      "id": "TZ0803241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.233",
+      "lon": "38.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matekwe",
+      "en": "Matekwe",
+      "slug": "matekwe"
+    },
+    "code": {
+      "id": "TZ0803231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.627",
+      "lon": "38.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbondo",
+      "en": "Mbondo",
+      "slug": "mbondo"
+    },
+    "code": {
+      "id": "TZ0803111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.392",
+      "lon": "38.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Minero Miembeni",
+      "en": "Minero Miembeni",
+      "slug": "minero-miembeni"
+    },
+    "code": {
+      "id": "TZ0803041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.275",
+      "lon": "38.598"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Minerongongo",
+      "en": "Minerongongo",
+      "slug": "minerongongo"
+    },
+    "code": {
+      "id": "TZ0803221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.173",
+      "lon": "38.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkoka",
+      "en": "Mkoka",
+      "slug": "mkoka"
+    },
+    "code": {
+      "id": "TZ0803131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.095",
+      "lon": "38.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkotokuyana",
+      "en": "Mkotokuyana",
+      "slug": "mkotokuyana"
+    },
+    "code": {
+      "id": "TZ0803171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.392",
+      "lon": "38.877"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpiruka",
+      "en": "Mpiruka",
+      "slug": "mpiruka"
+    },
+    "code": {
+      "id": "TZ0803151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.314",
+      "lon": "38.808"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtua",
+      "en": "Mtua",
+      "slug": "mtua"
+    },
+    "code": {
+      "id": "TZ0803211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.409",
+      "lon": "38.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803183",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Naipanga",
+      "en": "Naipanga",
+      "slug": "naipanga"
+    },
+    "code": {
+      "id": "TZ0803183",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.457",
+      "lon": "38.839"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Naipingo",
+      "en": "Naipingo",
+      "slug": "naipingo"
+    },
+    "code": {
+      "id": "TZ0803201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.448",
+      "lon": "38.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namapwia",
+      "en": "Namapwia",
+      "slug": "namapwia"
+    },
+    "code": {
+      "id": "TZ0803051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.007",
+      "lon": "38.674"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namatula",
+      "en": "Namatula",
+      "slug": "namatula"
+    },
+    "code": {
+      "id": "TZ0803251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.374",
+      "lon": "38.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803012",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nambambo",
+      "en": "Nambambo",
+      "slug": "nambambo"
+    },
+    "code": {
+      "id": "TZ0803012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.369",
+      "lon": "38.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namikango",
+      "en": "Namikango",
+      "slug": "namikango"
+    },
+    "code": {
+      "id": "TZ0803081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.188",
+      "lon": "38.557"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nangowe",
+      "en": "Nangowe",
+      "slug": "nangowe"
+    },
+    "code": {
+      "id": "TZ0803161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.329",
+      "lon": "38.69"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nditi",
+      "en": "Nditi",
+      "slug": "nditi"
+    },
+    "code": {
+      "id": "TZ0803091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.068",
+      "lon": "38.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndomoni",
+      "en": "Ndomoni",
+      "slug": "ndomoni"
+    },
+    "code": {
+      "id": "TZ0803261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.529",
+      "lon": "38.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ruponda",
+      "en": "Ruponda",
+      "slug": "ruponda"
+    },
+    "code": {
+      "id": "TZ0803031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.247",
+      "lon": "38.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0803191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Stesheni",
+      "en": "Stesheni",
+      "slug": "stesheni"
+    },
+    "code": {
+      "id": "TZ0803191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0803",
+      "level": 2,
+      "name": {
+        "local": "Nachingwea",
+        "en": "Nachingwea",
+        "slug": "nachingwea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ08",
+        "level": 1,
+        "name": {
+          "local": "Lindi",
+          "en": "Lindi",
+          "slug": "lindi"
+        }
+      },
+      {
+        "id": "TZ0803",
+        "level": 2,
+        "name": {
+          "local": "Nachingwea",
+          "en": "Nachingwea",
+          "slug": "nachingwea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.448",
+      "lon": "38.778"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

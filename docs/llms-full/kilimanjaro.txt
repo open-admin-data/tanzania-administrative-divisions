@@ -1,0 +1,656 @@
+# Kilimanjaro — Tanzania Administrative Divisions
+
+> 7 districts, 153 wards
+> Code: TZ03
+> Coordinates: -3.732, 37.647
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Hai
+
+Code: TZ0305, Coordinates: -3.24, 37.187
+Wards: 14
+
+#### Hai Mjini
+
+Code: TZ0305102, Coordinates: -3.363, 37.154
+
+#### KIA
+
+Code: TZ0305133, Coordinates: -3.417, 37.114
+
+#### Machame Kaskazini
+
+Code: TZ0305031, Coordinates: -3.186, 37.254
+
+#### Machame Kusini
+
+Code: TZ0305021, Coordinates: -3.359, 37.257
+
+#### Machame Magharibi
+
+Code: TZ0305041, Coordinates: -3.104, 37.244
+
+#### Machame Mashariki
+
+Code: TZ0305011, Coordinates: -3.155, 37.276
+
+#### Machame Narumu
+
+Code: TZ0305141, Coordinates: -3.278, 37.245
+
+#### Machame Uroki
+
+Code: TZ0305051, Coordinates: -3.243, 37.207
+
+#### Machame Weruweru
+
+Code: TZ0305121, Coordinates: -3.421, 37.268
+
+#### Masama Kati
+
+Code: TZ0305111, Coordinates: -3.207, 37.164
+
+#### Masama Kusini
+
+Code: TZ0305083, Coordinates: -3.296, 37.16
+
+#### Masama Magharibi
+
+Code: TZ0305071, Coordinates: -3.198, 37.142
+
+#### Masama Mashariki
+
+Code: TZ0305061, Coordinates: -3.145, 37.212
+
+#### Masama Rundugai
+
+Code: TZ0305093, Coordinates: -3.427, 37.227
+
+### Moshi
+
+Code: TZ0304, Coordinates: -3.37, 37.432
+Wards: 31
+
+#### Arusha Chini
+
+Code: TZ0304221, Coordinates: -3.513, 37.353
+
+#### Kahe
+
+Code: TZ0304121, Coordinates: -3.51, 37.43
+
+#### Kahe Mashariki
+
+Code: TZ0304131, Coordinates: -3.482, 37.509
+
+#### Kibosho Kati
+
+Code: TZ0304241, Coordinates: -3.186, 37.322
+
+#### Kibosho Magharibi
+
+Code: TZ0304251, Coordinates: -3.196, 37.288
+
+#### Kibosho Mashariki
+
+Code: TZ0304231, Coordinates: -3.208, 37.343
+
+#### Kilema Kaskazini
+
+Code: TZ0304081, Coordinates: -3.264, 37.469
+
+#### Kilema Kati
+
+Code: TZ0304311, Coordinates: -3.293, 37.492
+
+#### Kilema Kusini
+
+Code: TZ0304091, Coordinates: -3.366, 37.517
+
+#### Kimochi
+
+Code: TZ0304301, Coordinates: -3.316, 37.414
+
+#### Kindi
+
+Code: TZ0304261, Coordinates: -3.321, 37.292
+
+#### Kirima
+
+Code: TZ0304281, Coordinates: -3.28, 37.301
+
+#### KiruaVunjo Kusini
+
+Code: TZ0304271, Coordinates: -3.376, 37.458
+
+#### KiruaVunjo Magharibi
+
+Code: TZ0304111, Coordinates: -3.286, 37.456
+
+#### KiruaVunjo Mashariki
+
+Code: TZ0304101, Coordinates: -3.34, 37.491
+
+#### Mabogini
+
+Code: TZ0304211, Coordinates: -3.451, 37.372
+
+#### Makuyuni
+
+Code: TZ0304073, Coordinates: -3.398, 37.574
+
+#### Mamba Kaskazini
+
+Code: TZ0304031, Coordinates: -3.263, 37.542
+
+#### Mamba Kusini
+
+Code: TZ0304041, Coordinates: -3.306, 37.544
+
+#### Marangu Magharibi
+
+Code: TZ0304061, Coordinates: -3.262, 37.494
+
+#### Marangu Mashariki
+
+Code: TZ0304051, Coordinates: -3.29, 37.53
+
+#### Mbokomu
+
+Code: TZ0304161, Coordinates: -3.278, 37.394
+
+#### Mwika Kusini
+
+Code: TZ0304011, Coordinates: -3.327, 37.579
+
+#### MwikaKaskazini
+
+Code: TZ0304021, Coordinates: -3.262, 37.576
+
+#### Okaoni
+
+Code: TZ0304291, Coordinates: -3.183, 37.308
+
+#### Old Moshi Magharibi
+
+Code: TZ0304151, Coordinates: -3.355, 37.385
+
+#### Old Moshi Mashariki
+
+Code: TZ0304141, Coordinates: -3.282, 37.409
+
+#### Uru Kaskazini
+
+Code: TZ0304201, Coordinates: -3.212, 37.369
+
+#### Uru Kusini
+
+Code: TZ0304191, Coordinates: -3.285, 37.333
+
+#### Uru Mashariki
+
+Code: TZ0304171, Coordinates: -3.263, 37.39
+
+#### Uru Shimbwe
+
+Code: TZ0304181, Coordinates: -3.237, 37.385
+
+### Moshi Urban
+
+Code: TZ0306, Coordinates: -3.346, 37.343
+Wards: 21
+
+#### Boma Mbuzi
+
+Code: TZ0306192, Coordinates: -3.376, 37.341
+
+#### Bondeni
+
+Code: TZ0306092, Coordinates: -3.361, 37.338
+
+#### Kaloleni
+
+Code: TZ0306112, Coordinates: -3.376, 37.352
+
+#### Karanga
+
+Code: TZ0306142, Coordinates: -3.341, 37.302
+
+#### Kiboriloni
+
+Code: TZ0306122, Coordinates: -3.338, 37.376
+
+#### Kilimanjaro
+
+Code: TZ0306012, Coordinates: -3.337, 37.329
+
+#### Kiusa
+
+Code: TZ0306082, Coordinates: -3.352, 37.334
+
+#### Korongoni
+
+Code: TZ0306072, Coordinates: -3.366, 37.328
+
+#### Longuo B
+
+Code: TZ0306152, Coordinates: -3.318, 37.323
+
+#### Majengo
+
+Code: TZ0306042, Coordinates: -3.343, 37.351
+
+#### Mawenzi
+
+Code: TZ0306052, Coordinates: -3.349, 37.342
+
+#### Mfumuni
+
+Code: TZ0306172, Coordinates: -3.336, 37.344
+
+#### Miembeni
+
+Code: TZ0306162, Coordinates: -3.356, 37.353
+
+#### Mji Mpya
+
+Code: TZ0306032, Coordinates: -3.351, 37.361
+
+#### Msaranga
+
+Code: TZ0306132, Coordinates: -3.352, 37.37
+
+#### Ng&#39;ambo
+
+Code: TZ0306202, Coordinates: -3.352, 37.383
+
+#### Njoro
+
+Code: TZ0306022, Coordinates: -3.357, 37.344
+
+#### Pasua
+
+Code: TZ0306102, Coordinates: -3.377, 37.334
+
+#### Rau
+
+Code: TZ0306062, Coordinates: -3.327, 37.344
+
+#### Shirimatunda
+
+Code: TZ0306212, Coordinates: -3.364, 37.309
+
+#### Soweto
+
+Code: TZ0306182, Coordinates: -3.358, 37.322
+
+### Mwanga
+
+Code: TZ0302, Coordinates: -3.684, 37.681
+Wards: 20
+
+#### Chomvu
+
+Code: TZ0302111, Coordinates: -3.723, 37.669
+
+#### Jipe
+
+Code: TZ0302091, Coordinates: -3.602, 37.72
+
+#### Kifula
+
+Code: TZ0302041, Coordinates: -3.64, 37.676
+
+#### Kighare
+
+Code: TZ0302051, Coordinates: -3.682, 37.662
+
+#### Kigoningoni
+
+Code: TZ0302191, Coordinates: -3.684, 37.733
+
+#### Kileo
+
+Code: TZ0302013, Coordinates: -3.508, 37.556
+
+#### Kilomeni
+
+Code: TZ0302141, Coordinates: -3.771, 37.662
+
+#### Kirongwe
+
+Code: TZ0302061, Coordinates: -3.703, 37.69
+
+#### Kirya
+
+Code: TZ0302133, Coordinates: -3.831, 37.514
+
+#### Kivisini
+
+Code: TZ0302201, Coordinates: -3.546, 37.634
+
+#### Kwakoa
+
+Code: TZ0302071, Coordinates: -3.784, 37.716
+
+#### Lang&#39;ata
+
+Code: TZ0302163, Coordinates: -3.662, 37.479
+
+#### Lembeni
+
+Code: TZ0302083, Coordinates: -3.76, 37.594
+
+#### Mgagao
+
+Code: TZ0302171, Coordinates: -3.86, 37.68
+
+#### Msangeni
+
+Code: TZ0302031, Coordinates: -3.62, 37.628
+
+#### Mwanga
+
+Code: TZ0302022, Coordinates: -3.641, 37.549
+
+#### Mwaniko
+
+Code: TZ0302101, Coordinates: -3.586, 37.671
+
+#### Ngujini
+
+Code: TZ0302121, Coordinates: -3.732, 37.631
+
+#### Shighatini
+
+Code: TZ0302151, Coordinates: -3.665, 37.624
+
+#### Toloha
+
+Code: TZ0302181, Coordinates: -3.789, 37.855
+
+### Rombo
+
+Code: TZ0301, Coordinates: -3.126, 37.48
+Wards: 24
+
+#### Aleni
+
+Code: TZ0301051, Coordinates: -3.228, 37.566
+
+#### Holili
+
+Code: TZ0301243, Coordinates: -3.364, 37.637
+
+#### Katangara Mrere
+
+Code: TZ0301121, Coordinates: -3.136, 37.522
+
+#### Kelamfua Mokala
+
+Code: TZ0301083, Coordinates: -3.194, 37.542
+
+#### Keni Mengeni
+
+Code: TZ0301041, Coordinates: -3.25, 37.572
+
+#### Kirongo Samanga
+
+Code: TZ0301151, Coordinates: -3.099, 37.57
+
+#### Kirwa Keni
+
+Code: TZ0301111, Coordinates: -3.166, 37.541
+
+#### Kisale Msaranga
+
+Code: TZ0301131, Coordinates: -3.147, 37.646
+
+#### Kitirima Kingachi
+
+Code: TZ0301161, Coordinates: -3.074, 37.582
+
+#### Mahida
+
+Code: TZ0301023, Coordinates: -3.31, 37.617
+
+#### Makiidi
+
+Code: TZ0301071, Coordinates: -3.205, 37.529
+
+#### Mamsera
+
+Code: TZ0301011, Coordinates: -3.3, 37.646
+
+#### Manda
+
+Code: TZ0301231, Coordinates: -3.247, 37.608
+
+#### Marangu Kitowo
+
+Code: TZ0301211, Coordinates: -3.123, 37.645
+
+#### Mengwe
+
+Code: TZ0301031, Coordinates: -3.259, 37.615
+
+#### Motamburu Kitendeni
+
+Code: TZ0301201, Coordinates: -2.988, 37.385
+
+#### Mrao Keryo
+
+Code: TZ0301101, Coordinates: -3.166, 37.592
+
+#### Nanjara Reha
+
+Code: TZ0301181, Coordinates: -3.079, 37.506
+
+#### Ngoyoni
+
+Code: TZ0301221, Coordinates: -3.273, 37.667
+
+#### Olele
+
+Code: TZ0301141, Coordinates: -3.114, 37.531
+
+#### Shimbi
+
+Code: TZ0301061, Coordinates: -3.206, 37.561
+
+#### Tarakea Motamburu
+
+Code: TZ0301193, Coordinates: -3.053, 37.464
+
+#### Ubetu Kahe
+
+Code: TZ0301171, Coordinates: -3.077, 37.55
+
+#### Ushiri Ikuini
+
+Code: TZ0301091, Coordinates: -3.177, 37.542
+
+### Same
+
+Code: TZ0303, Coordinates: -4.203, 37.932
+Wards: 31
+
+#### Bendera
+
+Code: TZ0303163, Coordinates: -4.549, 38.081
+
+#### Bombo
+
+Code: TZ0303111, Coordinates: -4.264, 37.997
+
+#### Bwambo
+
+Code: TZ0303191, Coordinates: -4.366, 37.952
+
+#### Chome
+
+Code: TZ0303211, Coordinates: -4.27, 37.924
+
+#### Hedaru
+
+Code: TZ0303243, Coordinates: -4.483, 37.879
+
+#### Kalemawe
+
+Code: TZ0303301, Coordinates: -4.395, 38.168
+
+#### Kihurio
+
+Code: TZ0303153, Coordinates: -4.464, 38.061
+
+#### Kirangare
+
+Code: TZ0303251, Coordinates: -4.449, 37.974
+
+#### Kisima
+
+Code: TZ0303262, Coordinates: -4.084, 37.757
+
+#### Kisiwani
+
+Code: TZ0303043, Coordinates: -4, 38.153
+
+#### Lugulu
+
+Code: TZ0303311, Coordinates: -4.336, 38.01
+
+#### Mabilioni
+
+Code: TZ0303291, Coordinates: -4.526, 37.821
+
+#### Makanya
+
+Code: TZ0303233, Coordinates: -4.365, 37.78
+
+#### Maore
+
+Code: TZ0303133, Coordinates: -4.263, 38.16
+
+#### Mhezi
+
+Code: TZ0303071, Coordinates: -4.148, 37.876
+
+#### Mpinji
+
+Code: TZ0303181, Coordinates: -4.358, 37.97
+
+#### Mshewa
+
+Code: TZ0303061, Coordinates: -4.153, 37.911
+
+#### Msindo
+
+Code: TZ0303051, Coordinates: -4.194, 37.971
+
+#### Mtii
+
+Code: TZ0303121, Coordinates: -4.303, 38.005
+
+#### Mwembe
+
+Code: TZ0303083, Coordinates: -4.206, 37.766
+
+#### Myamba
+
+Code: TZ0303171, Coordinates: -4.402, 38.015
+
+#### Ndungu
+
+Code: TZ0303143, Coordinates: -4.37, 38.059
+
+#### Njoro
+
+Code: TZ0303031, Coordinates: -3.975, 37.659
+
+#### Ruvu
+
+Code: TZ0303021, Coordinates: -4.227, 37.581
+
+#### Same
+
+Code: TZ0303012, Coordinates: -4.041, 37.697
+
+#### Stesheni
+
+Code: TZ0303272, Coordinates: -4.111, 37.683
+
+#### Suji
+
+Code: TZ0303221, Coordinates: -4.353, 37.901
+
+#### Vudee
+
+Code: TZ0303091, Coordinates: -4.202, 37.877
+
+#### Vuje
+
+Code: TZ0303101, Coordinates: -4.245, 37.991
+
+#### Vumari
+
+Code: TZ0303281, Coordinates: -3.988, 37.795
+
+#### Vunta
+
+Code: TZ0303201, Coordinates: -4.519, 37.994
+
+### Siha
+
+Code: TZ0307, Coordinates: -3.108, 37.077
+Wards: 12
+
+#### Biriri
+
+Code: TZ0307051, Coordinates: -3.215, 37.048
+
+#### Gararagua
+
+Code: TZ0307031, Coordinates: -3.121, 37.072
+
+#### Ivaeny
+
+Code: TZ0307091, Coordinates: -3.159, 37.143
+
+#### Karansi
+
+Code: TZ0307111, Coordinates: -3.165, 36.947
+
+#### Kashisha
+
+Code: TZ0307101, Coordinates: -3.16, 37.149
+
+#### Livishi
+
+Code: TZ0307081, Coordinates: -3.122, 37.136
+
+#### Makiwaru
+
+Code: TZ0307061, Coordinates: -3.238, 37.026
+
+#### Nasai
+
+Code: TZ0307071, Coordinates: -3.187, 37.086
+
+#### Ndumeti
+
+Code: TZ0307011, Coordinates: -2.988, 37.082
+
+#### Ngarenairobi
+
+Code: TZ0307023, Coordinates: -3.075, 37.104
+
+#### Olkolili
+
+Code: TZ0307121, Coordinates: -3.306, 37.087
+
+#### Sanya Juu
+
+Code: TZ0307042, Coordinates: -3.188, 37.048
+

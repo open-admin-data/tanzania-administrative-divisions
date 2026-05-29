@@ -1,0 +1,1406 @@
+[
+  {
+    "id": "TZ0605093",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bungu",
+      "en": "Bungu",
+      "slug": "bungu"
+    },
+    "code": {
+      "id": "TZ0605093",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.592",
+      "lon": "39.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605203",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chemchem",
+      "en": "Chemchem",
+      "slug": "chemchem"
+    },
+    "code": {
+      "id": "TZ0605203",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.085",
+      "lon": "38.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605123",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chumbi",
+      "en": "Chumbi",
+      "slug": "chumbi"
+    },
+    "code": {
+      "id": "TZ0605123",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.177",
+      "lon": "39.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dimani",
+      "en": "Dimani",
+      "slug": "dimani"
+    },
+    "code": {
+      "id": "TZ0605221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.702",
+      "lon": "38.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikwiriri",
+      "en": "Ikwiriri",
+      "slug": "ikwiriri"
+    },
+    "code": {
+      "id": "TZ0605013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.957",
+      "lon": "39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605083",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibiti",
+      "en": "Kibiti",
+      "slug": "kibiti"
+    },
+    "code": {
+      "id": "TZ0605083",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.656",
+      "lon": "38.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiongoroni",
+      "en": "Kiongoroni",
+      "slug": "kiongoroni"
+    },
+    "code": {
+      "id": "TZ0605181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.209",
+      "lon": "39.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mahege",
+      "en": "Mahege",
+      "slug": "mahege"
+    },
+    "code": {
+      "id": "TZ0605101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.681",
+      "lon": "39.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maparoni",
+      "en": "Maparoni",
+      "slug": "maparoni"
+    },
+    "code": {
+      "id": "TZ0605191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8",
+      "lon": "39.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbuchi",
+      "en": "Mbuchi",
+      "slug": "mbuchi"
+    },
+    "code": {
+      "id": "TZ0605171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.091",
+      "lon": "39.326"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbwara",
+      "en": "Mbwara",
+      "slug": "mbwara"
+    },
+    "code": {
+      "id": "TZ0605131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.226",
+      "lon": "38.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mchukwi",
+      "en": "Mchukwi",
+      "slug": "mchukwi"
+    },
+    "code": {
+      "id": "TZ0605111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.792",
+      "lon": "39.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605023",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mgomba",
+      "en": "Mgomba",
+      "slug": "mgomba"
+    },
+    "code": {
+      "id": "TZ0605023",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.933",
+      "lon": "38.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mjawa",
+      "en": "Mjawa",
+      "slug": "mjawa"
+    },
+    "code": {
+      "id": "TZ0605241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.564",
+      "lon": "39.103"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkongo",
+      "en": "Mkongo",
+      "slug": "mkongo"
+    },
+    "code": {
+      "id": "TZ0605051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.902",
+      "lon": "38.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mlanzi",
+      "en": "Mlanzi",
+      "slug": "mlanzi"
+    },
+    "code": {
+      "id": "TZ0605251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.705",
+      "lon": "39.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtawanya",
+      "en": "Mtawanya",
+      "slug": "mtawanya"
+    },
+    "code": {
+      "id": "TZ0605231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.595",
+      "lon": "38.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtunda",
+      "en": "Mtunda",
+      "slug": "mtunda"
+    },
+    "code": {
+      "id": "TZ0605141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.921",
+      "lon": "39.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwambao",
+      "en": "Mwambao",
+      "slug": "mwambao"
+    },
+    "code": {
+      "id": "TZ0605261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.623",
+      "lon": "39.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwaseni",
+      "en": "Mwaseni",
+      "slug": "mwaseni"
+    },
+    "code": {
+      "id": "TZ0605071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.9",
+      "lon": "38.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngarambe",
+      "en": "Ngarambe",
+      "slug": "ngarambe"
+    },
+    "code": {
+      "id": "TZ0605211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.316",
+      "lon": "38.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngorongo",
+      "en": "Ngorongo",
+      "slug": "ngorongo"
+    },
+    "code": {
+      "id": "TZ0605061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.773",
+      "lon": "38.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ruaruke",
+      "en": "Ruaruke",
+      "slug": "ruaruke"
+    },
+    "code": {
+      "id": "TZ0605151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.801",
+      "lon": "39.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Salale",
+      "en": "Salale",
+      "slug": "salale"
+    },
+    "code": {
+      "id": "TZ0605161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.827",
+      "lon": "39.344"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605032",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Umwe",
+      "en": "Umwe",
+      "slug": "umwe"
+    },
+    "code": {
+      "id": "TZ0605032",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.918",
+      "lon": "38.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0605043",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Utete",
+      "en": "Utete",
+      "slug": "utete"
+    },
+    "code": {
+      "id": "TZ0605043",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0605",
+      "level": 2,
+      "name": {
+        "local": "Rufiji",
+        "en": "Rufiji",
+        "slug": "rufiji"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ06",
+        "level": 1,
+        "name": {
+          "local": "Pwani",
+          "en": "Pwani",
+          "slug": "pwani"
+        }
+      },
+      {
+        "id": "TZ0605",
+        "level": 2,
+        "name": {
+          "local": "Rufiji",
+          "en": "Rufiji",
+          "slug": "rufiji"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8",
+      "lon": "38.595"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,426 @@
+# Geita — Tanzania Administrative Divisions
+
+> 5 districts, 98 wards
+> Code: TZ25
+> Coordinates: -3.353, 31.971
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Bukombe
+
+Code: TZ2504, Coordinates: -3.788, 31.654
+Wards: 13
+
+#### Bugelenga
+
+Code: TZ2504111, Coordinates: -3.646, 32.018
+
+#### Bukombe
+
+Code: TZ2504101, Coordinates: -3.547, 32.071
+
+#### Busonzo
+
+Code: TZ2504051, Coordinates: -3.222, 31.65
+
+#### Butinzya
+
+Code: TZ2504071, Coordinates: -3.36, 31.914
+
+#### Igulwa
+
+Code: TZ2504133, Coordinates: -3.492, 31.814
+
+#### Iyogelo
+
+Code: TZ2504121, Coordinates: -3.985, 31.696
+
+#### Lyambamgongo
+
+Code: TZ2504091, Coordinates: -3.475, 32.009
+
+#### Namonge
+
+Code: TZ2504031, Coordinates: -3.634, 31.335
+
+#### Ng&#39;anzo
+
+Code: TZ2504061, Coordinates: -3.338, 31.77
+
+#### Runzewe Magharibi
+
+Code: TZ2504021, Coordinates: -3.816, 31.459
+
+#### Runzewe Mashariki
+
+Code: TZ2504011, Coordinates: -3.575, 31.63
+
+#### Ushirombo
+
+Code: TZ2504081, Coordinates: -3.503, 31.857
+
+#### Uyovu
+
+Code: TZ2504043, Coordinates: -3.323, 31.498
+
+### Chato
+
+Code: TZ2505, Coordinates: -2.845, 31.667
+Wards: 22
+
+#### Bukome
+
+Code: TZ2505141, Coordinates: -2.782, 31.727
+
+#### Buseresere
+
+Code: TZ2505183, Coordinates: -2.954, 31.88
+
+#### Butengorumasa
+
+Code: TZ2505191, Coordinates: -3.056, 31.846
+
+#### Buziku
+
+Code: TZ2505153, Coordinates: -3.068, 31.617
+
+#### Bwanga
+
+Code: TZ2505213, Coordinates: -3.06, 31.772
+
+#### Bwera
+
+Code: TZ2505221, Coordinates: -3.074, 31.666
+
+#### Bwina
+
+Code: TZ2505113, Coordinates: -2.625, 31.814
+
+#### Bwongera
+
+Code: TZ2505021, Coordinates: -2.373, 31.669
+
+#### Chato
+
+Code: TZ2505093, Coordinates: -2.64, 31.767
+
+#### Ichwankima
+
+Code: TZ2505051, Coordinates: -2.544, 31.561
+
+#### Ilemela
+
+Code: TZ2505081, Coordinates: -2.634, 31.648
+
+#### Ilyamchele
+
+Code: TZ2505131, Coordinates: -2.731, 31.611
+
+#### Iparamasa
+
+Code: TZ2505201, Coordinates: -3.241, 31.778
+
+#### Kachwamba
+
+Code: TZ2505061, Coordinates: -2.662, 31.596
+
+#### Kasenga
+
+Code: TZ2505071, Coordinates: -2.634, 31.483
+
+#### Katende
+
+Code: TZ2505121, Coordinates: -2.718, 31.667
+
+#### Kigongo
+
+Code: TZ2505031, Coordinates: -2.459, 31.744
+
+#### Makurugusi
+
+Code: TZ2505171, Coordinates: -2.884, 31.779
+
+#### Muganza
+
+Code: TZ2505013, Coordinates: -2.365, 31.738
+
+#### Muungano
+
+Code: TZ2505103, Coordinates: -2.632, 31.747
+
+#### Nyamirembe
+
+Code: TZ2505041, Coordinates: -2.512, 31.681
+
+#### Nyarutembo
+
+Code: TZ2505161, Coordinates: -2.99, 31.579
+
+### Geita
+
+Code: TZ2501, Coordinates: -2.782, 32.179
+Wards: 35
+
+#### Bugalama
+
+Code: TZ2501101, Coordinates: -2.713, 32.236
+
+#### Bugulula
+
+Code: TZ2501021, Coordinates: -2.717, 32.163
+
+#### Bujula
+
+Code: TZ2501201, Coordinates: -3.152, 32.388
+
+#### Bukoli
+
+Code: TZ2501211, Coordinates: -3.234, 32.322
+
+#### Bukondo
+
+Code: TZ2501321, Coordinates: -2.703, 31.933
+
+#### Bulela
+
+Code: TZ2501151, Coordinates: -2.877, 32.514
+
+#### Bung&#39;wangoko
+
+Code: TZ2501141, Coordinates: -2.782, 32.366
+
+#### Busanda
+
+Code: TZ2501271, Coordinates: -3.012, 32.079
+
+#### Butobela
+
+Code: TZ2501221, Coordinates: -3.254, 32.389
+
+#### Chigunga
+
+Code: TZ2501331, Coordinates: -2.812, 31.994
+
+#### Ihanamilo
+
+Code: TZ2501161, Coordinates: -2.958, 32.313
+
+#### Isulwabutunde
+
+Code: TZ2501121, Coordinates: -2.672, 32.375
+
+#### Kagu
+
+Code: TZ2501011, Coordinates: -2.749, 32.069
+
+#### Kakubilo
+
+Code: TZ2501041, Coordinates: -2.621, 32.079
+
+#### Kalangalala
+
+Code: TZ2501352, Coordinates: -2.879, 32.28
+
+#### Kamena
+
+Code: TZ2501181, Coordinates: -3.08, 32.285
+
+#### Kamhanga
+
+Code: TZ2501091, Coordinates: -2.724, 32.3
+
+#### Kasamwa
+
+Code: TZ2501133, Coordinates: -2.842, 32.451
+
+#### Kaseme
+
+Code: TZ2501261, Coordinates: -3.117, 31.965
+
+#### Katoma
+
+Code: TZ2501061, Coordinates: -2.542, 32.068
+
+#### Katoro
+
+Code: TZ2501283, Coordinates: -3.044, 31.971
+
+#### Lubanga
+
+Code: TZ2501111, Coordinates: -2.644, 32.44
+
+#### Lwamgasa
+
+Code: TZ2501251, Coordinates: -3.124, 32.099
+
+#### Lwezera
+
+Code: TZ2501081, Coordinates: -2.584, 32.203
+
+#### Mtakuja
+
+Code: TZ2501341, Coordinates: -2.876, 32.117
+
+#### Nkome
+
+Code: TZ2501053, Coordinates: -2.413, 31.91
+
+#### Nyachiluluma
+
+Code: TZ2501311, Coordinates: -2.753, 31.875
+
+#### Nyakagomba
+
+Code: TZ2501301, Coordinates: -2.859, 31.934
+
+#### Nyakamwaga
+
+Code: TZ2501241, Coordinates: -3.013, 32.205
+
+#### Nyamalimbe
+
+Code: TZ2501191, Coordinates: -3.097, 32.411
+
+#### Nyamigota
+
+Code: TZ2501291, Coordinates: -2.947, 32.014
+
+#### Nyanguku
+
+Code: TZ2501171, Coordinates: -2.958, 32.358
+
+#### Nyarugusu
+
+Code: TZ2501231, Coordinates: -3.165, 32.245
+
+#### Nzera
+
+Code: TZ2501071, Coordinates: -2.596, 32.149
+
+#### Senga
+
+Code: TZ2501031, Coordinates: -2.656, 32.025
+
+### Mbogwe
+
+Code: TZ2503, Coordinates: -3.47, 32.127
+Wards: 16
+
+#### Bukandwe
+
+Code: TZ2503131, Coordinates: -3.677, 32.281
+
+#### Ikobe
+
+Code: TZ2503021, Coordinates: -3.342, 31.997
+
+#### Ikunguigazi
+
+Code: TZ2503041, Coordinates: -3.244, 31.955
+
+#### Ilolangulu
+
+Code: TZ2503061, Coordinates: -3.261, 32.123
+
+#### Iponya
+
+Code: TZ2503161, Coordinates: -3.725, 32.082
+
+#### Isebya
+
+Code: TZ2503051, Coordinates: -3.208, 32.061
+
+#### Lugunga
+
+Code: TZ2503113, Coordinates: -3.554, 32.219
+
+#### Lulembela
+
+Code: TZ2503031, Coordinates: -3.27, 31.894
+
+#### Masumbwe
+
+Code: TZ2503153, Coordinates: -3.695, 32.146
+
+#### Mbogwe
+
+Code: TZ2503071, Coordinates: -3.347, 32.17
+
+#### Mgemo
+
+Code: TZ2503081, Coordinates: -3.285, 32.233
+
+#### Nanda
+
+Code: TZ2503011, Coordinates: -3.404, 32.081
+
+#### Ng&#39;homolwa
+
+Code: TZ2503141, Coordinates: -3.704, 32.351
+
+#### Nyakafulu
+
+Code: TZ2503123, Coordinates: -3.616, 32.154
+
+#### Nyasato
+
+Code: TZ2503101, Coordinates: -3.433, 32.211
+
+#### Ushirika
+
+Code: TZ2503091, Coordinates: -3.397, 32.272
+
+### Nyang&#39;hwale
+
+Code: TZ2502, Coordinates: -3.178, 32.588
+Wards: 12
+
+#### Bukwimba
+
+Code: TZ2502051, Coordinates: -3.38, 32.6
+
+#### Busolwa
+
+Code: TZ2502021, Coordinates: -2.996, 32.613
+
+#### Izunya
+
+Code: TZ2502081, Coordinates: -3.207, 32.624
+
+#### Kafita
+
+Code: TZ2502061, Coordinates: -3.256, 32.598
+
+#### Kakura
+
+Code: TZ2502031, Coordinates: -3.085, 32.732
+
+#### Kharumwa
+
+Code: TZ2502071, Coordinates: -3.182, 32.656
+
+#### Mwingiro
+
+Code: TZ2502091, Coordinates: -3.173, 32.506
+
+#### Nyabulanda
+
+Code: TZ2502101, Coordinates: -3.106, 32.55
+
+#### Nyang&#39;hwale
+
+Code: TZ2502111, Coordinates: -3.066, 32.573
+
+#### Nyijundu
+
+Code: TZ2502121, Coordinates: -3.081, 32.662
+
+#### Nyugwa
+
+Code: TZ2502041, Coordinates: -3.251, 32.723
+
+#### Shabaka
+
+Code: TZ2502011, Coordinates: -2.984, 32.46
+

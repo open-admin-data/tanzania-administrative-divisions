@@ -1,0 +1,974 @@
+[
+  {
+    "id": "TZ1005163",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Hanga",
+      "en": "Hanga",
+      "slug": "hanga"
+    },
+    "code": {
+      "id": "TZ1005163",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1005",
+      "level": 2,
+      "name": {
+        "local": "Namtumbo",
+        "en": "Namtumbo",
+        "slug": "namtumbo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1005",
+        "level": 2,
+        "name": {
+          "local": "Namtumbo",
+          "en": "Namtumbo",
+          "slug": "namtumbo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.447",
+      "lon": "35.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1005091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kitanda",
+      "en": "Kitanda",
+      "slug": "kitanda"
+    },
+    "code": {
+      "id": "TZ1005091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1005",
+      "level": 2,
+      "name": {
+        "local": "Namtumbo",
+        "en": "Namtumbo",
+        "slug": "namtumbo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1005",
+        "level": 2,
+        "name": {
+          "local": "Namtumbo",
+          "en": "Namtumbo",
+          "slug": "namtumbo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.014",
+      "lon": "35.839"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1005031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ligera",
+      "en": "Ligera",
+      "slug": "ligera"
+    },
+    "code": {
+      "id": "TZ1005031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1005",
+      "level": 2,
+      "name": {
+        "local": "Namtumbo",
+        "en": "Namtumbo",
+        "slug": "namtumbo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1005",
+        "level": 2,
+        "name": {
+          "local": "Namtumbo",
+          "en": "Namtumbo",
+          "slug": "namtumbo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.976",
+      "lon": "36.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1005141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Likuyuseka",
+      "en": "Likuyuseka",
+      "slug": "likuyuseka"
+    },
+    "code": {
+      "id": "TZ1005141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1005",
+      "level": 2,
+      "name": {
+        "local": "Namtumbo",
+        "en": "Namtumbo",
+        "slug": "namtumbo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1005",
+        "level": 2,
+        "name": {
+          "local": "Namtumbo",
+          "en": "Namtumbo",
+          "slug": "namtumbo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.02",
+      "lon": "36.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1005171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Limamu",
+      "en": "Limamu",
+      "slug": "limamu"
+    },
+    "code": {
+      "id": "TZ1005171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1005",
+      "level": 2,
+      "name": {
+        "local": "Namtumbo",
+        "en": "Namtumbo",
+        "slug": "namtumbo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1005",
+        "level": 2,
+        "name": {
+          "local": "Namtumbo",
+          "en": "Namtumbo",
+          "slug": "namtumbo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.884",
+      "lon": "35.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1005131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Litola",
+      "en": "Litola",
+      "slug": "litola"
+    },
+    "code": {
+      "id": "TZ1005131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1005",
+      "level": 2,
+      "name": {
+        "local": "Namtumbo",
+        "en": "Namtumbo",
+        "slug": "namtumbo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1005",
+        "level": 2,
+        "name": {
+          "local": "Namtumbo",
+          "en": "Namtumbo",
+          "slug": "namtumbo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.533",
+      "lon": "35.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1005071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luchili",
+      "en": "Luchili",
+      "slug": "luchili"
+    },
+    "code": {
+      "id": "TZ1005071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1005",
+      "level": 2,
+      "name": {
+        "local": "Namtumbo",
+        "en": "Namtumbo",
+        "slug": "namtumbo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1005",
+        "level": 2,
+        "name": {
+          "local": "Namtumbo",
+          "en": "Namtumbo",
+          "slug": "namtumbo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.68",
+      "lon": "36.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1005101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luegu",
+      "en": "Luegu",
+      "slug": "luegu"
+    },
+    "code": {
+      "id": "TZ1005101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1005",
+      "level": 2,
+      "name": {
+        "local": "Namtumbo",
+        "en": "Namtumbo",
+        "slug": "namtumbo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1005",
+        "level": 2,
+        "name": {
+          "local": "Namtumbo",
+          "en": "Namtumbo",
+          "slug": "namtumbo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.546",
+      "lon": "36.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1005041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lusewa",
+      "en": "Lusewa",
+      "slug": "lusewa"
+    },
+    "code": {
+      "id": "TZ1005041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1005",
+      "level": 2,
+      "name": {
+        "local": "Namtumbo",
+        "en": "Namtumbo",
+        "slug": "namtumbo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1005",
+        "level": 2,
+        "name": {
+          "local": "Namtumbo",
+          "en": "Namtumbo",
+          "slug": "namtumbo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.294",
+      "lon": "36.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1005051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magazini",
+      "en": "Magazini",
+      "slug": "magazini"
+    },
+    "code": {
+      "id": "TZ1005051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1005",
+      "level": 2,
+      "name": {
+        "local": "Namtumbo",
+        "en": "Namtumbo",
+        "slug": "namtumbo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1005",
+        "level": 2,
+        "name": {
+          "local": "Namtumbo",
+          "en": "Namtumbo",
+          "slug": "namtumbo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.336",
+      "lon": "36.615"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1005181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mchomoro",
+      "en": "Mchomoro",
+      "slug": "mchomoro"
+    },
+    "code": {
+      "id": "TZ1005181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1005",
+      "level": 2,
+      "name": {
+        "local": "Namtumbo",
+        "en": "Namtumbo",
+        "slug": "namtumbo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1005",
+        "level": 2,
+        "name": {
+          "local": "Namtumbo",
+          "en": "Namtumbo",
+          "slug": "namtumbo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.728",
+      "lon": "36.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1005121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mgombasi",
+      "en": "Mgombasi",
+      "slug": "mgombasi"
+    },
+    "code": {
+      "id": "TZ1005121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1005",
+      "level": 2,
+      "name": {
+        "local": "Namtumbo",
+        "en": "Namtumbo",
+        "slug": "namtumbo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1005",
+        "level": 2,
+        "name": {
+          "local": "Namtumbo",
+          "en": "Namtumbo",
+          "slug": "namtumbo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.038",
+      "lon": "36.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1005021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkongo",
+      "en": "Mkongo",
+      "slug": "mkongo"
+    },
+    "code": {
+      "id": "TZ1005021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1005",
+      "level": 2,
+      "name": {
+        "local": "Namtumbo",
+        "en": "Namtumbo",
+        "slug": "namtumbo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1005",
+        "level": 2,
+        "name": {
+          "local": "Namtumbo",
+          "en": "Namtumbo",
+          "slug": "namtumbo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.701",
+      "lon": "35.958"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1005151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mputa",
+      "en": "Mputa",
+      "slug": "mputa"
+    },
+    "code": {
+      "id": "TZ1005151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1005",
+      "level": 2,
+      "name": {
+        "local": "Namtumbo",
+        "en": "Namtumbo",
+        "slug": "namtumbo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1005",
+        "level": 2,
+        "name": {
+          "local": "Namtumbo",
+          "en": "Namtumbo",
+          "slug": "namtumbo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.289",
+      "lon": "35.861"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1005061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msindo",
+      "en": "Msindo",
+      "slug": "msindo"
+    },
+    "code": {
+      "id": "TZ1005061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1005",
+      "level": 2,
+      "name": {
+        "local": "Namtumbo",
+        "en": "Namtumbo",
+        "slug": "namtumbo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1005",
+        "level": 2,
+        "name": {
+          "local": "Namtumbo",
+          "en": "Namtumbo",
+          "slug": "namtumbo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.579",
+      "lon": "35.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1005081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namabengo",
+      "en": "Namabengo",
+      "slug": "namabengo"
+    },
+    "code": {
+      "id": "TZ1005081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1005",
+      "level": 2,
+      "name": {
+        "local": "Namtumbo",
+        "en": "Namtumbo",
+        "slug": "namtumbo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1005",
+        "level": 2,
+        "name": {
+          "local": "Namtumbo",
+          "en": "Namtumbo",
+          "slug": "namtumbo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.595",
+      "lon": "35.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1005113",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namtumbo",
+      "en": "Namtumbo",
+      "slug": "namtumbo"
+    },
+    "code": {
+      "id": "TZ1005113",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1005",
+      "level": 2,
+      "name": {
+        "local": "Namtumbo",
+        "en": "Namtumbo",
+        "slug": "namtumbo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1005",
+        "level": 2,
+        "name": {
+          "local": "Namtumbo",
+          "en": "Namtumbo",
+          "slug": "namtumbo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.442",
+      "lon": "36.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1005013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rwinga",
+      "en": "Rwinga",
+      "slug": "rwinga"
+    },
+    "code": {
+      "id": "TZ1005013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1005",
+      "level": 2,
+      "name": {
+        "local": "Namtumbo",
+        "en": "Namtumbo",
+        "slug": "namtumbo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ10",
+        "level": 1,
+        "name": {
+          "local": "Ruvuma",
+          "en": "Ruvuma",
+          "slug": "ruvuma"
+        }
+      },
+      {
+        "id": "TZ1005",
+        "level": 2,
+        "name": {
+          "local": "Namtumbo",
+          "en": "Namtumbo",
+          "slug": "namtumbo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.477",
+      "lon": "36.206"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

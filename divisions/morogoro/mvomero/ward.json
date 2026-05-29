@@ -1,0 +1,920 @@
+[
+  {
+    "id": "TZ0506101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bunduki",
+      "en": "Bunduki",
+      "slug": "bunduki"
+    },
+    "code": {
+      "id": "TZ0506101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0506",
+      "level": 2,
+      "name": {
+        "local": "Mvomero",
+        "en": "Mvomero",
+        "slug": "mvomero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0506",
+        "level": 2,
+        "name": {
+          "local": "Mvomero",
+          "en": "Mvomero",
+          "slug": "mvomero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.025",
+      "lon": "37.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0506071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Diongoya",
+      "en": "Diongoya",
+      "slug": "diongoya"
+    },
+    "code": {
+      "id": "TZ0506071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0506",
+      "level": 2,
+      "name": {
+        "local": "Mvomero",
+        "en": "Mvomero",
+        "slug": "mvomero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0506",
+        "level": 2,
+        "name": {
+          "local": "Mvomero",
+          "en": "Mvomero",
+          "slug": "mvomero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.079",
+      "lon": "37.623"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0506161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Doma",
+      "en": "Doma",
+      "slug": "doma"
+    },
+    "code": {
+      "id": "TZ0506161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0506",
+      "level": 2,
+      "name": {
+        "local": "Mvomero",
+        "en": "Mvomero",
+        "slug": "mvomero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0506",
+        "level": 2,
+        "name": {
+          "local": "Mvomero",
+          "en": "Mvomero",
+          "slug": "mvomero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.082",
+      "lon": "37.326"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0506021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Hembeti",
+      "en": "Hembeti",
+      "slug": "hembeti"
+    },
+    "code": {
+      "id": "TZ0506021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0506",
+      "level": 2,
+      "name": {
+        "local": "Mvomero",
+        "en": "Mvomero",
+        "slug": "mvomero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0506",
+        "level": 2,
+        "name": {
+          "local": "Mvomero",
+          "en": "Mvomero",
+          "slug": "mvomero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.279",
+      "lon": "37.579"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0506091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanga",
+      "en": "Kanga",
+      "slug": "kanga"
+    },
+    "code": {
+      "id": "TZ0506091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0506",
+      "level": 2,
+      "name": {
+        "local": "Mvomero",
+        "en": "Mvomero",
+        "slug": "mvomero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0506",
+        "level": 2,
+        "name": {
+          "local": "Mvomero",
+          "en": "Mvomero",
+          "slug": "mvomero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.992",
+      "lon": "37.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0506041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibati",
+      "en": "Kibati",
+      "slug": "kibati"
+    },
+    "code": {
+      "id": "TZ0506041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0506",
+      "level": 2,
+      "name": {
+        "local": "Mvomero",
+        "en": "Mvomero",
+        "slug": "mvomero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0506",
+        "level": 2,
+        "name": {
+          "local": "Mvomero",
+          "en": "Mvomero",
+          "slug": "mvomero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.928",
+      "lon": "37.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0506111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kikeo",
+      "en": "Kikeo",
+      "slug": "kikeo"
+    },
+    "code": {
+      "id": "TZ0506111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0506",
+      "level": 2,
+      "name": {
+        "local": "Mvomero",
+        "en": "Mvomero",
+        "slug": "mvomero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0506",
+        "level": 2,
+        "name": {
+          "local": "Mvomero",
+          "en": "Mvomero",
+          "slug": "mvomero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.242",
+      "lon": "37.537"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0506123",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Langali",
+      "en": "Langali",
+      "slug": "langali"
+    },
+    "code": {
+      "id": "TZ0506123",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0506",
+      "level": 2,
+      "name": {
+        "local": "Mvomero",
+        "en": "Mvomero",
+        "slug": "mvomero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0506",
+        "level": 2,
+        "name": {
+          "local": "Mvomero",
+          "en": "Mvomero",
+          "slug": "mvomero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.048",
+      "lon": "37.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0506031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maskati",
+      "en": "Maskati",
+      "slug": "maskati"
+    },
+    "code": {
+      "id": "TZ0506031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0506",
+      "level": 2,
+      "name": {
+        "local": "Mvomero",
+        "en": "Mvomero",
+        "slug": "mvomero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0506",
+        "level": 2,
+        "name": {
+          "local": "Mvomero",
+          "en": "Mvomero",
+          "slug": "mvomero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.1",
+      "lon": "37.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0506171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Melela",
+      "en": "Melela",
+      "slug": "melela"
+    },
+    "code": {
+      "id": "TZ0506171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0506",
+      "level": 2,
+      "name": {
+        "local": "Mvomero",
+        "en": "Mvomero",
+        "slug": "mvomero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0506",
+        "level": 2,
+        "name": {
+          "local": "Mvomero",
+          "en": "Mvomero",
+          "slug": "mvomero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.904",
+      "lon": "37.373"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0506063",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mhonda",
+      "en": "Mhonda",
+      "slug": "mhonda"
+    },
+    "code": {
+      "id": "TZ0506063",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0506",
+      "level": 2,
+      "name": {
+        "local": "Mvomero",
+        "en": "Mvomero",
+        "slug": "mvomero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0506",
+        "level": 2,
+        "name": {
+          "local": "Mvomero",
+          "en": "Mvomero",
+          "slug": "mvomero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.095",
+      "lon": "37.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0506151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mlali",
+      "en": "Mlali",
+      "slug": "mlali"
+    },
+    "code": {
+      "id": "TZ0506151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0506",
+      "level": 2,
+      "name": {
+        "local": "Mvomero",
+        "en": "Mvomero",
+        "slug": "mvomero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0506",
+        "level": 2,
+        "name": {
+          "local": "Mvomero",
+          "en": "Mvomero",
+          "slug": "mvomero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.014",
+      "lon": "37.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0506083",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtibwa",
+      "en": "Mtibwa",
+      "slug": "mtibwa"
+    },
+    "code": {
+      "id": "TZ0506083",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0506",
+      "level": 2,
+      "name": {
+        "local": "Mvomero",
+        "en": "Mvomero",
+        "slug": "mvomero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0506",
+        "level": 2,
+        "name": {
+          "local": "Mvomero",
+          "en": "Mvomero",
+          "slug": "mvomero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.187",
+      "lon": "37.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0506013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mvomero",
+      "en": "Mvomero",
+      "slug": "mvomero"
+    },
+    "code": {
+      "id": "TZ0506013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0506",
+      "level": 2,
+      "name": {
+        "local": "Mvomero",
+        "en": "Mvomero",
+        "slug": "mvomero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0506",
+        "level": 2,
+        "name": {
+          "local": "Mvomero",
+          "en": "Mvomero",
+          "slug": "mvomero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.414",
+      "lon": "37.541"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0506141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mzumbe",
+      "en": "Mzumbe",
+      "slug": "mzumbe"
+    },
+    "code": {
+      "id": "TZ0506141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0506",
+      "level": 2,
+      "name": {
+        "local": "Mvomero",
+        "en": "Mvomero",
+        "slug": "mvomero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0506",
+        "level": 2,
+        "name": {
+          "local": "Mvomero",
+          "en": "Mvomero",
+          "slug": "mvomero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.796",
+      "lon": "37.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0506051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sungaji",
+      "en": "Sungaji",
+      "slug": "sungaji"
+    },
+    "code": {
+      "id": "TZ0506051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0506",
+      "level": 2,
+      "name": {
+        "local": "Mvomero",
+        "en": "Mvomero",
+        "slug": "mvomero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0506",
+        "level": 2,
+        "name": {
+          "local": "Mvomero",
+          "en": "Mvomero",
+          "slug": "mvomero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.18",
+      "lon": "37.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0506131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tchenzema",
+      "en": "Tchenzema",
+      "slug": "tchenzema"
+    },
+    "code": {
+      "id": "TZ0506131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0506",
+      "level": 2,
+      "name": {
+        "local": "Mvomero",
+        "en": "Mvomero",
+        "slug": "mvomero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ05",
+        "level": 1,
+        "name": {
+          "local": "Morogoro",
+          "en": "Morogoro",
+          "slug": "morogoro"
+        }
+      },
+      {
+        "id": "TZ0506",
+        "level": 2,
+        "name": {
+          "local": "Mvomero",
+          "en": "Mvomero",
+          "slug": "mvomero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.114",
+      "lon": "37.578"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

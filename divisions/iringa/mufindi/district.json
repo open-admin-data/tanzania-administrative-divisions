@@ -1,0 +1,47 @@
+{
+  "id": "TZ1102",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mufindi",
+    "en": "Mufindi",
+    "slug": "mufindi"
+  },
+  "code": {
+    "id": "TZ1102",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ11",
+    "level": 1,
+    "name": {
+      "local": "Iringa",
+      "en": "Iringa",
+      "slug": "iringa"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ11",
+      "level": 1,
+      "name": {
+        "local": "Iringa",
+        "en": "Iringa",
+        "slug": "iringa"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 27
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.57",
+    "lon": "35.333"
+  },
+  "metadata": {},
+  "source": {}
+}

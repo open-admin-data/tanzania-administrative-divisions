@@ -1,0 +1,47 @@
+{
+  "id": "TZ0103",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kongwa",
+    "en": "Kongwa",
+    "slug": "kongwa"
+  },
+  "code": {
+    "id": "TZ0103",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ01",
+    "level": 1,
+    "name": {
+      "local": "Dodoma",
+      "en": "Dodoma",
+      "slug": "dodoma"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ01",
+      "level": 1,
+      "name": {
+        "local": "Dodoma",
+        "en": "Dodoma",
+        "slug": "dodoma"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 22
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.974",
+    "lon": "36.607"
+  },
+  "metadata": {},
+  "source": {}
+}

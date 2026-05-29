@@ -1,0 +1,47 @@
+{
+  "id": "TZ0405",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pangani",
+    "en": "Pangani",
+    "slug": "pangani"
+  },
+  "code": {
+    "id": "TZ0405",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ04",
+    "level": 1,
+    "name": {
+      "local": "Tanga",
+      "en": "Tanga",
+      "slug": "tanga"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ04",
+      "level": 1,
+      "name": {
+        "local": "Tanga",
+        "en": "Tanga",
+        "slug": "tanga"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.615",
+    "lon": "38.843"
+  },
+  "metadata": {},
+  "source": {}
+}

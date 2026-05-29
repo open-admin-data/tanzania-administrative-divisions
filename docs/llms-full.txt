@@ -1,0 +1,73 @@
+# Tanzania Administrative Divisions — Full Reference
+
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Per-Region Data Files
+
+- [Dodoma](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/dodoma.txt) — 7 districts, 189 wards
+- [Arusha](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/arusha.txt) — 7 districts, 123 wards
+- [Kilimanjaro](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/kilimanjaro.txt) — 7 districts, 153 wards
+- [Tanga](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/tanga.txt) — 10 districts, 215 wards
+- [Morogoro](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/morogoro.txt) — 7 districts, 154 wards
+- [Pwani](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/pwani.txt) — 7 districts, 111 wards
+- [Dar-es-salaam](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/dar-es-salaam.txt) — 3 districts, 90 wards
+- [Lindi](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/lindi.txt) — 6 districts, 136 wards
+- [Mtwara](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/mtwara.txt) — 7 districts, 149 wards
+- [Ruvuma](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/ruvuma.txt) — 6 districts, 140 wards
+- [Iringa](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/iringa.txt) — 5 districts, 93 wards
+- [Mbeya](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/mbeya.txt) — 6 districts, 154 wards
+- [Songwe](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/songwe.txt) — 5 districts, 64 wards
+- [Singida](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/singida.txt) — 6 districts, 124 wards
+- [Tabora](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/tabora.txt) — 7 districts, 166 wards
+- [Rukwa](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/rukwa.txt) — 4 districts, 64 wards
+- [Kigoma](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/kigoma.txt) — 8 districts, 111 wards
+- [Shinyanga](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/shinyanga.txt) — 5 districts, 118 wards
+- [Kagera](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/kagera.txt) — 8 districts, 181 wards
+- [Mwanza](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/mwanza.txt) — 7 districts, 154 wards
+- [Mara](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/mara.txt) — 7 districts, 154 wards
+- [Manyara](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/manyara.txt) — 6 districts, 122 wards
+- [Njombe](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/njombe.txt) — 6 districts, 96 wards
+- [Katavi](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/katavi.txt) — 3 districts, 42 wards
+- [Simiyu](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/simiyu.txt) — 5 districts, 111 wards
+- [Geita](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/geita.txt) — 5 districts, 98 wards
+- [Kaskazini Unguja](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/kaskazini-unguja.txt) — 2 districts, 65 wards
+- [Kusini Unguja](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/kusini-unguja.txt) — 2 districts, 61 wards
+- [Mjini Magharibi](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/mjini-magharibi.txt) — 2 districts, 84 wards
+- [Kaskazini Pemba](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/kaskazini-pemba.txt) — 2 districts, 59 wards
+- [Kusini Pemba](https://github.com/open-admin-data/tanzania-administrative-divisions/blob/main/docs/llms-full/kusini-pemba.txt) — 2 districts, 62 wards
+
+## Summary
+
+| Region | Districts | Wards | 
+|---|---|---|
+| Dodoma | 7 | 189 | 
+| Arusha | 7 | 123 | 
+| Kilimanjaro | 7 | 153 | 
+| Tanga | 10 | 215 | 
+| Morogoro | 7 | 154 | 
+| Pwani | 7 | 111 | 
+| Dar-es-salaam | 3 | 90 | 
+| Lindi | 6 | 136 | 
+| Mtwara | 7 | 149 | 
+| Ruvuma | 6 | 140 | 
+| Iringa | 5 | 93 | 
+| Mbeya | 6 | 154 | 
+| Songwe | 5 | 64 | 
+| Singida | 6 | 124 | 
+| Tabora | 7 | 166 | 
+| Rukwa | 4 | 64 | 
+| Kigoma | 8 | 111 | 
+| Shinyanga | 5 | 118 | 
+| Kagera | 8 | 181 | 
+| Mwanza | 7 | 154 | 
+| Mara | 7 | 154 | 
+| Manyara | 6 | 122 | 
+| Njombe | 6 | 96 | 
+| Katavi | 3 | 42 | 
+| Simiyu | 5 | 111 | 
+| Geita | 5 | 98 | 
+| Kaskazini Unguja | 2 | 65 | 
+| Kusini Unguja | 2 | 61 | 
+| Mjini Magharibi | 2 | 84 | 
+| Kaskazini Pemba | 2 | 59 | 
+| Kusini Pemba | 2 | 62 | 

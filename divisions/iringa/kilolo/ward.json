@@ -1,0 +1,1190 @@
+[
+  {
+    "id": "TZ1104111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Boma la Ng'ombe",
+      "en": "Boma la Ng'ombe",
+      "slug": "boma-la-ngombe"
+    },
+    "code": {
+      "id": "TZ1104111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1104",
+      "level": 2,
+      "name": {
+        "local": "Kilolo",
+        "en": "Kilolo",
+        "slug": "kilolo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1104",
+        "level": 2,
+        "name": {
+          "local": "Kilolo",
+          "en": "Kilolo",
+          "slug": "kilolo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.222",
+      "lon": "35.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1104081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dabaga",
+      "en": "Dabaga",
+      "slug": "dabaga"
+    },
+    "code": {
+      "id": "TZ1104081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1104",
+      "level": 2,
+      "name": {
+        "local": "Kilolo",
+        "en": "Kilolo",
+        "slug": "kilolo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1104",
+        "level": 2,
+        "name": {
+          "local": "Kilolo",
+          "en": "Kilolo",
+          "slug": "kilolo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.071",
+      "lon": "35.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1104201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ibumu",
+      "en": "Ibumu",
+      "slug": "ibumu"
+    },
+    "code": {
+      "id": "TZ1104201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1104",
+      "level": 2,
+      "name": {
+        "local": "Kilolo",
+        "en": "Kilolo",
+        "slug": "kilolo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1104",
+        "level": 2,
+        "name": {
+          "local": "Kilolo",
+          "en": "Kilolo",
+          "slug": "kilolo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.403",
+      "lon": "36.065"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1104121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Idete",
+      "en": "Idete",
+      "slug": "idete"
+    },
+    "code": {
+      "id": "TZ1104121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1104",
+      "level": 2,
+      "name": {
+        "local": "Kilolo",
+        "en": "Kilolo",
+        "slug": "kilolo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1104",
+        "level": 2,
+        "name": {
+          "local": "Kilolo",
+          "en": "Kilolo",
+          "slug": "kilolo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.163",
+      "lon": "36.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1104161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ihimbo",
+      "en": "Ihimbo",
+      "slug": "ihimbo"
+    },
+    "code": {
+      "id": "TZ1104161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1104",
+      "level": 2,
+      "name": {
+        "local": "Kilolo",
+        "en": "Kilolo",
+        "slug": "kilolo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1104",
+        "level": 2,
+        "name": {
+          "local": "Kilolo",
+          "en": "Kilolo",
+          "slug": "kilolo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.943",
+      "lon": "35.86"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1104033",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilula",
+      "en": "Ilula",
+      "slug": "ilula"
+    },
+    "code": {
+      "id": "TZ1104033",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1104",
+      "level": 2,
+      "name": {
+        "local": "Kilolo",
+        "en": "Kilolo",
+        "slug": "kilolo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1104",
+        "level": 2,
+        "name": {
+          "local": "Kilolo",
+          "en": "Kilolo",
+          "slug": "kilolo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.671",
+      "lon": "36.103"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1104011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Image",
+      "en": "Image",
+      "slug": "image"
+    },
+    "code": {
+      "id": "TZ1104011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1104",
+      "level": 2,
+      "name": {
+        "local": "Kilolo",
+        "en": "Kilolo",
+        "slug": "kilolo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1104",
+        "level": 2,
+        "name": {
+          "local": "Kilolo",
+          "en": "Kilolo",
+          "slug": "kilolo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.583",
+      "lon": "36.103"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1104021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Irole",
+      "en": "Irole",
+      "slug": "irole"
+    },
+    "code": {
+      "id": "TZ1104021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1104",
+      "level": 2,
+      "name": {
+        "local": "Kilolo",
+        "en": "Kilolo",
+        "slug": "kilolo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1104",
+        "level": 2,
+        "name": {
+          "local": "Kilolo",
+          "en": "Kilolo",
+          "slug": "kilolo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.735",
+      "lon": "35.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1104221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kimala",
+      "en": "Kimala",
+      "slug": "kimala"
+    },
+    "code": {
+      "id": "TZ1104221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1104",
+      "level": 2,
+      "name": {
+        "local": "Kilolo",
+        "en": "Kilolo",
+        "slug": "kilolo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1104",
+        "level": 2,
+        "name": {
+          "local": "Kilolo",
+          "en": "Kilolo",
+          "slug": "kilolo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.193",
+      "lon": "36.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1104171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lugalo",
+      "en": "Lugalo",
+      "slug": "lugalo"
+    },
+    "code": {
+      "id": "TZ1104171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1104",
+      "level": 2,
+      "name": {
+        "local": "Kilolo",
+        "en": "Kilolo",
+        "slug": "kilolo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1104",
+        "level": 2,
+        "name": {
+          "local": "Kilolo",
+          "en": "Kilolo",
+          "slug": "kilolo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.721",
+      "lon": "35.955"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1104061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mahenge",
+      "en": "Mahenge",
+      "slug": "mahenge"
+    },
+    "code": {
+      "id": "TZ1104061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1104",
+      "level": 2,
+      "name": {
+        "local": "Kilolo",
+        "en": "Kilolo",
+        "slug": "kilolo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1104",
+        "level": 2,
+        "name": {
+          "local": "Kilolo",
+          "en": "Kilolo",
+          "slug": "kilolo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.44",
+      "lon": "36.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1104131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masisiwe",
+      "en": "Masisiwe",
+      "slug": "masisiwe"
+    },
+    "code": {
+      "id": "TZ1104131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1104",
+      "level": 2,
+      "name": {
+        "local": "Kilolo",
+        "en": "Kilolo",
+        "slug": "kilolo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1104",
+        "level": 2,
+        "name": {
+          "local": "Kilolo",
+          "en": "Kilolo",
+          "slug": "kilolo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.309",
+      "lon": "35.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1104191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mlafu",
+      "en": "Mlafu",
+      "slug": "mlafu"
+    },
+    "code": {
+      "id": "TZ1104191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1104",
+      "level": 2,
+      "name": {
+        "local": "Kilolo",
+        "en": "Kilolo",
+        "slug": "kilolo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1104",
+        "level": 2,
+        "name": {
+          "local": "Kilolo",
+          "en": "Kilolo",
+          "slug": "kilolo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.784",
+      "lon": "36.11"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1104071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtitu",
+      "en": "Mtitu",
+      "slug": "mtitu"
+    },
+    "code": {
+      "id": "TZ1104071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1104",
+      "level": 2,
+      "name": {
+        "local": "Kilolo",
+        "en": "Kilolo",
+        "slug": "kilolo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1104",
+        "level": 2,
+        "name": {
+          "local": "Kilolo",
+          "en": "Kilolo",
+          "slug": "kilolo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.993",
+      "lon": "35.833"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1104151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ng'ang'ange",
+      "en": "Ng'ang'ange",
+      "slug": "ngangange"
+    },
+    "code": {
+      "id": "TZ1104151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1104",
+      "level": 2,
+      "name": {
+        "local": "Kilolo",
+        "en": "Kilolo",
+        "slug": "kilolo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1104",
+        "level": 2,
+        "name": {
+          "local": "Kilolo",
+          "en": "Kilolo",
+          "slug": "kilolo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.179",
+      "lon": "35.926"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1104141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ng'uruhe",
+      "en": "Ng'uruhe",
+      "slug": "nguruhe"
+    },
+    "code": {
+      "id": "TZ1104141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1104",
+      "level": 2,
+      "name": {
+        "local": "Kilolo",
+        "en": "Kilolo",
+        "slug": "kilolo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1104",
+        "level": 2,
+        "name": {
+          "local": "Kilolo",
+          "en": "Kilolo",
+          "slug": "kilolo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.135",
+      "lon": "35.797"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1104183",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyalumbu",
+      "en": "Nyalumbu",
+      "slug": "nyalumbu"
+    },
+    "code": {
+      "id": "TZ1104183",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1104",
+      "level": 2,
+      "name": {
+        "local": "Kilolo",
+        "en": "Kilolo",
+        "slug": "kilolo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1104",
+        "level": 2,
+        "name": {
+          "local": "Kilolo",
+          "en": "Kilolo",
+          "slug": "kilolo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.669",
+      "lon": "36.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1104211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ruaha Mbuyuni",
+      "en": "Ruaha Mbuyuni",
+      "slug": "ruaha-mbuyuni"
+    },
+    "code": {
+      "id": "TZ1104211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1104",
+      "level": 2,
+      "name": {
+        "local": "Kilolo",
+        "en": "Kilolo",
+        "slug": "kilolo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1104",
+        "level": 2,
+        "name": {
+          "local": "Kilolo",
+          "en": "Kilolo",
+          "slug": "kilolo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.511",
+      "lon": "36.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1104051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Udekwa",
+      "en": "Udekwa",
+      "slug": "udekwa"
+    },
+    "code": {
+      "id": "TZ1104051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1104",
+      "level": 2,
+      "name": {
+        "local": "Kilolo",
+        "en": "Kilolo",
+        "slug": "kilolo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1104",
+        "level": 2,
+        "name": {
+          "local": "Kilolo",
+          "en": "Kilolo",
+          "slug": "kilolo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.843",
+      "lon": "36.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1104041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uhambingeto",
+      "en": "Uhambingeto",
+      "slug": "uhambingeto"
+    },
+    "code": {
+      "id": "TZ1104041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1104",
+      "level": 2,
+      "name": {
+        "local": "Kilolo",
+        "en": "Kilolo",
+        "slug": "kilolo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1104",
+        "level": 2,
+        "name": {
+          "local": "Kilolo",
+          "en": "Kilolo",
+          "slug": "kilolo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.575",
+      "lon": "35.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1104091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ukumbi",
+      "en": "Ukumbi",
+      "slug": "ukumbi"
+    },
+    "code": {
+      "id": "TZ1104091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1104",
+      "level": 2,
+      "name": {
+        "local": "Kilolo",
+        "en": "Kilolo",
+        "slug": "kilolo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1104",
+        "level": 2,
+        "name": {
+          "local": "Kilolo",
+          "en": "Kilolo",
+          "slug": "kilolo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.095",
+      "lon": "35.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1104101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ukwega",
+      "en": "Ukwega",
+      "slug": "ukwega"
+    },
+    "code": {
+      "id": "TZ1104101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1104",
+      "level": 2,
+      "name": {
+        "local": "Kilolo",
+        "en": "Kilolo",
+        "slug": "kilolo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ11",
+        "level": 1,
+        "name": {
+          "local": "Iringa",
+          "en": "Iringa",
+          "slug": "iringa"
+        }
+      },
+      {
+        "id": "TZ1104",
+        "level": 2,
+        "name": {
+          "local": "Kilolo",
+          "en": "Kilolo",
+          "slug": "kilolo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.936",
+      "lon": "36.146"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "id": "TZ20",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Mara",
+    "en": "Mara",
+    "slug": "mara"
+  },
+  "code": {
+    "id": "TZ20",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 7,
+    "ward": 154
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-1.762",
+    "lon": "34.234"
+  },
+  "metadata": {},
+  "source": {}
+}

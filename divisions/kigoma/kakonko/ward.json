@@ -1,0 +1,596 @@
+[
+  {
+    "id": "TZ1607091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gwamumpu",
+      "en": "Gwamumpu",
+      "slug": "gwamumpu"
+    },
+    "code": {
+      "id": "TZ1607091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1607",
+      "level": 2,
+      "name": {
+        "local": "Kakonko",
+        "en": "Kakonko",
+        "slug": "kakonko"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1607",
+        "level": 2,
+        "name": {
+          "local": "Kakonko",
+          "en": "Kakonko",
+          "slug": "kakonko"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.386",
+      "lon": "30.737"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1607053",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kakonko",
+      "en": "Kakonko",
+      "slug": "kakonko"
+    },
+    "code": {
+      "id": "TZ1607053",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1607",
+      "level": 2,
+      "name": {
+        "local": "Kakonko",
+        "en": "Kakonko",
+        "slug": "kakonko"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1607",
+        "level": 2,
+        "name": {
+          "local": "Kakonko",
+          "en": "Kakonko",
+          "slug": "kakonko"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.276",
+      "lon": "31.034"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1607081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasanda",
+      "en": "Kasanda",
+      "slug": "kasanda"
+    },
+    "code": {
+      "id": "TZ1607081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1607",
+      "level": 2,
+      "name": {
+        "local": "Kakonko",
+        "en": "Kakonko",
+        "slug": "kakonko"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1607",
+        "level": 2,
+        "name": {
+          "local": "Kakonko",
+          "en": "Kakonko",
+          "slug": "kakonko"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.399",
+      "lon": "30.864"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1607041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasunga",
+      "en": "Kasunga",
+      "slug": "kasunga"
+    },
+    "code": {
+      "id": "TZ1607041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1607",
+      "level": 2,
+      "name": {
+        "local": "Kakonko",
+        "en": "Kakonko",
+        "slug": "kakonko"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1607",
+        "level": 2,
+        "name": {
+          "local": "Kakonko",
+          "en": "Kakonko",
+          "slug": "kakonko"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.224",
+      "lon": "30.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1607101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katanga",
+      "en": "Katanga",
+      "slug": "katanga"
+    },
+    "code": {
+      "id": "TZ1607101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1607",
+      "level": 2,
+      "name": {
+        "local": "Kakonko",
+        "en": "Kakonko",
+        "slug": "kakonko"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1607",
+        "level": 2,
+        "name": {
+          "local": "Kakonko",
+          "en": "Kakonko",
+          "slug": "kakonko"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.455",
+      "lon": "30.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1607061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kiziguzigu",
+      "en": "Kiziguzigu",
+      "slug": "kiziguzigu"
+    },
+    "code": {
+      "id": "TZ1607061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1607",
+      "level": 2,
+      "name": {
+        "local": "Kakonko",
+        "en": "Kakonko",
+        "slug": "kakonko"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1607",
+        "level": 2,
+        "name": {
+          "local": "Kakonko",
+          "en": "Kakonko",
+          "slug": "kakonko"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.359",
+      "lon": "31.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1607111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mugunzu",
+      "en": "Mugunzu",
+      "slug": "mugunzu"
+    },
+    "code": {
+      "id": "TZ1607111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1607",
+      "level": 2,
+      "name": {
+        "local": "Kakonko",
+        "en": "Kakonko",
+        "slug": "kakonko"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1607",
+        "level": 2,
+        "name": {
+          "local": "Kakonko",
+          "en": "Kakonko",
+          "slug": "kakonko"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.528",
+      "lon": "30.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1607031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muhange",
+      "en": "Muhange",
+      "slug": "muhange"
+    },
+    "code": {
+      "id": "TZ1607031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1607",
+      "level": 2,
+      "name": {
+        "local": "Kakonko",
+        "en": "Kakonko",
+        "slug": "kakonko"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1607",
+        "level": 2,
+        "name": {
+          "local": "Kakonko",
+          "en": "Kakonko",
+          "slug": "kakonko"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.112",
+      "lon": "30.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1607011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyabibuye",
+      "en": "Nyabibuye",
+      "slug": "nyabibuye"
+    },
+    "code": {
+      "id": "TZ1607011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1607",
+      "level": 2,
+      "name": {
+        "local": "Kakonko",
+        "en": "Kakonko",
+        "slug": "kakonko"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1607",
+        "level": 2,
+        "name": {
+          "local": "Kakonko",
+          "en": "Kakonko",
+          "slug": "kakonko"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.021",
+      "lon": "30.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1607021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamtukuza",
+      "en": "Nyamtukuza",
+      "slug": "nyamtukuza"
+    },
+    "code": {
+      "id": "TZ1607021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1607",
+      "level": 2,
+      "name": {
+        "local": "Kakonko",
+        "en": "Kakonko",
+        "slug": "kakonko"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1607",
+        "level": 2,
+        "name": {
+          "local": "Kakonko",
+          "en": "Kakonko",
+          "slug": "kakonko"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.952",
+      "lon": "30.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1607071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rugenge",
+      "en": "Rugenge",
+      "slug": "rugenge"
+    },
+    "code": {
+      "id": "TZ1607071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1607",
+      "level": 2,
+      "name": {
+        "local": "Kakonko",
+        "en": "Kakonko",
+        "slug": "kakonko"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1607",
+        "level": 2,
+        "name": {
+          "local": "Kakonko",
+          "en": "Kakonko",
+          "slug": "kakonko"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.283",
+      "lon": "30.803"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

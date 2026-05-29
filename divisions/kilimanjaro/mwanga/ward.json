@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "TZ0302111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chomvu",
+      "en": "Chomvu",
+      "slug": "chomvu"
+    },
+    "code": {
+      "id": "TZ0302111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0302",
+      "level": 2,
+      "name": {
+        "local": "Mwanga",
+        "en": "Mwanga",
+        "slug": "mwanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0302",
+        "level": 2,
+        "name": {
+          "local": "Mwanga",
+          "en": "Mwanga",
+          "slug": "mwanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.723",
+      "lon": "37.669"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0302091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Jipe",
+      "en": "Jipe",
+      "slug": "jipe"
+    },
+    "code": {
+      "id": "TZ0302091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0302",
+      "level": 2,
+      "name": {
+        "local": "Mwanga",
+        "en": "Mwanga",
+        "slug": "mwanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0302",
+        "level": 2,
+        "name": {
+          "local": "Mwanga",
+          "en": "Mwanga",
+          "slug": "mwanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.602",
+      "lon": "37.72"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0302041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kifula",
+      "en": "Kifula",
+      "slug": "kifula"
+    },
+    "code": {
+      "id": "TZ0302041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0302",
+      "level": 2,
+      "name": {
+        "local": "Mwanga",
+        "en": "Mwanga",
+        "slug": "mwanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0302",
+        "level": 2,
+        "name": {
+          "local": "Mwanga",
+          "en": "Mwanga",
+          "slug": "mwanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.64",
+      "lon": "37.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0302051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kighare",
+      "en": "Kighare",
+      "slug": "kighare"
+    },
+    "code": {
+      "id": "TZ0302051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0302",
+      "level": 2,
+      "name": {
+        "local": "Mwanga",
+        "en": "Mwanga",
+        "slug": "mwanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0302",
+        "level": 2,
+        "name": {
+          "local": "Mwanga",
+          "en": "Mwanga",
+          "slug": "mwanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.682",
+      "lon": "37.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0302191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kigoningoni",
+      "en": "Kigoningoni",
+      "slug": "kigoningoni"
+    },
+    "code": {
+      "id": "TZ0302191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0302",
+      "level": 2,
+      "name": {
+        "local": "Mwanga",
+        "en": "Mwanga",
+        "slug": "mwanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0302",
+        "level": 2,
+        "name": {
+          "local": "Mwanga",
+          "en": "Mwanga",
+          "slug": "mwanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.684",
+      "lon": "37.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0302013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kileo",
+      "en": "Kileo",
+      "slug": "kileo"
+    },
+    "code": {
+      "id": "TZ0302013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0302",
+      "level": 2,
+      "name": {
+        "local": "Mwanga",
+        "en": "Mwanga",
+        "slug": "mwanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0302",
+        "level": 2,
+        "name": {
+          "local": "Mwanga",
+          "en": "Mwanga",
+          "slug": "mwanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.508",
+      "lon": "37.556"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0302141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilomeni",
+      "en": "Kilomeni",
+      "slug": "kilomeni"
+    },
+    "code": {
+      "id": "TZ0302141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0302",
+      "level": 2,
+      "name": {
+        "local": "Mwanga",
+        "en": "Mwanga",
+        "slug": "mwanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0302",
+        "level": 2,
+        "name": {
+          "local": "Mwanga",
+          "en": "Mwanga",
+          "slug": "mwanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.771",
+      "lon": "37.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0302061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kirongwe",
+      "en": "Kirongwe",
+      "slug": "kirongwe"
+    },
+    "code": {
+      "id": "TZ0302061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0302",
+      "level": 2,
+      "name": {
+        "local": "Mwanga",
+        "en": "Mwanga",
+        "slug": "mwanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0302",
+        "level": 2,
+        "name": {
+          "local": "Mwanga",
+          "en": "Mwanga",
+          "slug": "mwanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.703",
+      "lon": "37.69"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0302133",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kirya",
+      "en": "Kirya",
+      "slug": "kirya"
+    },
+    "code": {
+      "id": "TZ0302133",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0302",
+      "level": 2,
+      "name": {
+        "local": "Mwanga",
+        "en": "Mwanga",
+        "slug": "mwanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0302",
+        "level": 2,
+        "name": {
+          "local": "Mwanga",
+          "en": "Mwanga",
+          "slug": "mwanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.831",
+      "lon": "37.514"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0302201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kivisini",
+      "en": "Kivisini",
+      "slug": "kivisini"
+    },
+    "code": {
+      "id": "TZ0302201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0302",
+      "level": 2,
+      "name": {
+        "local": "Mwanga",
+        "en": "Mwanga",
+        "slug": "mwanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0302",
+        "level": 2,
+        "name": {
+          "local": "Mwanga",
+          "en": "Mwanga",
+          "slug": "mwanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.546",
+      "lon": "37.634"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0302071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwakoa",
+      "en": "Kwakoa",
+      "slug": "kwakoa"
+    },
+    "code": {
+      "id": "TZ0302071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0302",
+      "level": 2,
+      "name": {
+        "local": "Mwanga",
+        "en": "Mwanga",
+        "slug": "mwanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0302",
+        "level": 2,
+        "name": {
+          "local": "Mwanga",
+          "en": "Mwanga",
+          "slug": "mwanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.784",
+      "lon": "37.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0302163",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lang'ata",
+      "en": "Lang'ata",
+      "slug": "langata"
+    },
+    "code": {
+      "id": "TZ0302163",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0302",
+      "level": 2,
+      "name": {
+        "local": "Mwanga",
+        "en": "Mwanga",
+        "slug": "mwanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0302",
+        "level": 2,
+        "name": {
+          "local": "Mwanga",
+          "en": "Mwanga",
+          "slug": "mwanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.662",
+      "lon": "37.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0302083",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lembeni",
+      "en": "Lembeni",
+      "slug": "lembeni"
+    },
+    "code": {
+      "id": "TZ0302083",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0302",
+      "level": 2,
+      "name": {
+        "local": "Mwanga",
+        "en": "Mwanga",
+        "slug": "mwanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0302",
+        "level": 2,
+        "name": {
+          "local": "Mwanga",
+          "en": "Mwanga",
+          "slug": "mwanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.76",
+      "lon": "37.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0302171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mgagao",
+      "en": "Mgagao",
+      "slug": "mgagao"
+    },
+    "code": {
+      "id": "TZ0302171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0302",
+      "level": 2,
+      "name": {
+        "local": "Mwanga",
+        "en": "Mwanga",
+        "slug": "mwanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0302",
+        "level": 2,
+        "name": {
+          "local": "Mwanga",
+          "en": "Mwanga",
+          "slug": "mwanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.86",
+      "lon": "37.68"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0302031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msangeni",
+      "en": "Msangeni",
+      "slug": "msangeni"
+    },
+    "code": {
+      "id": "TZ0302031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0302",
+      "level": 2,
+      "name": {
+        "local": "Mwanga",
+        "en": "Mwanga",
+        "slug": "mwanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0302",
+        "level": 2,
+        "name": {
+          "local": "Mwanga",
+          "en": "Mwanga",
+          "slug": "mwanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.62",
+      "lon": "37.628"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0302022",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwanga",
+      "en": "Mwanga",
+      "slug": "mwanga"
+    },
+    "code": {
+      "id": "TZ0302022",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0302",
+      "level": 2,
+      "name": {
+        "local": "Mwanga",
+        "en": "Mwanga",
+        "slug": "mwanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0302",
+        "level": 2,
+        "name": {
+          "local": "Mwanga",
+          "en": "Mwanga",
+          "slug": "mwanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.641",
+      "lon": "37.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0302101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwaniko",
+      "en": "Mwaniko",
+      "slug": "mwaniko"
+    },
+    "code": {
+      "id": "TZ0302101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0302",
+      "level": 2,
+      "name": {
+        "local": "Mwanga",
+        "en": "Mwanga",
+        "slug": "mwanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0302",
+        "level": 2,
+        "name": {
+          "local": "Mwanga",
+          "en": "Mwanga",
+          "slug": "mwanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.586",
+      "lon": "37.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0302121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngujini",
+      "en": "Ngujini",
+      "slug": "ngujini"
+    },
+    "code": {
+      "id": "TZ0302121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0302",
+      "level": 2,
+      "name": {
+        "local": "Mwanga",
+        "en": "Mwanga",
+        "slug": "mwanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0302",
+        "level": 2,
+        "name": {
+          "local": "Mwanga",
+          "en": "Mwanga",
+          "slug": "mwanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.732",
+      "lon": "37.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0302151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shighatini",
+      "en": "Shighatini",
+      "slug": "shighatini"
+    },
+    "code": {
+      "id": "TZ0302151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0302",
+      "level": 2,
+      "name": {
+        "local": "Mwanga",
+        "en": "Mwanga",
+        "slug": "mwanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0302",
+        "level": 2,
+        "name": {
+          "local": "Mwanga",
+          "en": "Mwanga",
+          "slug": "mwanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.665",
+      "lon": "37.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0302181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Toloha",
+      "en": "Toloha",
+      "slug": "toloha"
+    },
+    "code": {
+      "id": "TZ0302181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0302",
+      "level": 2,
+      "name": {
+        "local": "Mwanga",
+        "en": "Mwanga",
+        "slug": "mwanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ03",
+        "level": 1,
+        "name": {
+          "local": "Kilimanjaro",
+          "en": "Kilimanjaro",
+          "slug": "kilimanjaro"
+        }
+      },
+      {
+        "id": "TZ0302",
+        "level": 2,
+        "name": {
+          "local": "Mwanga",
+          "en": "Mwanga",
+          "slug": "mwanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.789",
+      "lon": "37.855"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

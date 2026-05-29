@@ -1,0 +1,47 @@
+{
+  "id": "TZ1407",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kaliua",
+    "en": "Kaliua",
+    "slug": "kaliua"
+  },
+  "code": {
+    "id": "TZ1407",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ14",
+    "level": 1,
+    "name": {
+      "local": "Tabora",
+      "en": "Tabora",
+      "slug": "tabora"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ14",
+      "level": 1,
+      "name": {
+        "local": "Tabora",
+        "en": "Tabora",
+        "slug": "tabora"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 21
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-4.945",
+    "lon": "31.766"
+  },
+  "metadata": {},
+  "source": {}
+}

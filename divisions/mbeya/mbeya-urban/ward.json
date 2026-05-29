@@ -1,0 +1,1946 @@
+[
+  {
+    "id": "TZ1208232",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Forest",
+      "en": "Forest",
+      "slug": "forest"
+    },
+    "code": {
+      "id": "TZ1208232",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.908",
+      "lon": "33.444"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208332",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ghana",
+      "en": "Ghana",
+      "slug": "ghana"
+    },
+    "code": {
+      "id": "TZ1208332",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.89",
+      "lon": "33.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208112",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iduda",
+      "en": "Iduda",
+      "slug": "iduda"
+    },
+    "code": {
+      "id": "TZ1208112",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.951",
+      "lon": "33.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208092",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iganjo",
+      "en": "Iganjo",
+      "slug": "iganjo"
+    },
+    "code": {
+      "id": "TZ1208092",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.919",
+      "lon": "33.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208032",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iganzo",
+      "en": "Iganzo",
+      "slug": "iganzo"
+    },
+    "code": {
+      "id": "TZ1208032",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.879",
+      "lon": "33.461"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208082",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igawilo",
+      "en": "Igawilo",
+      "slug": "igawilo"
+    },
+    "code": {
+      "id": "TZ1208082",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.9",
+      "lon": "33.559"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208162",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilemi",
+      "en": "Ilemi",
+      "slug": "ilemi"
+    },
+    "code": {
+      "id": "TZ1208162",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.894",
+      "lon": "33.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208142",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilomba",
+      "en": "Ilomba",
+      "slug": "ilomba"
+    },
+    "code": {
+      "id": "TZ1208142",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.933",
+      "lon": "33.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208022",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isanga",
+      "en": "Isanga",
+      "slug": "isanga"
+    },
+    "code": {
+      "id": "TZ1208022",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.897",
+      "lon": "33.456"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208172",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isyesye",
+      "en": "Isyesye",
+      "slug": "isyesye"
+    },
+    "code": {
+      "id": "TZ1208172",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.889",
+      "lon": "33.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208052",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itagano",
+      "en": "Itagano",
+      "slug": "itagano"
+    },
+    "code": {
+      "id": "TZ1208052",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.857",
+      "lon": "33.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208292",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itende",
+      "en": "Itende",
+      "slug": "itende"
+    },
+    "code": {
+      "id": "TZ1208292",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.897",
+      "lon": "33.399"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208062",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itezi",
+      "en": "Itezi",
+      "slug": "itezi"
+    },
+    "code": {
+      "id": "TZ1208062",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.883",
+      "lon": "33.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208352",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itiji",
+      "en": "Itiji",
+      "slug": "itiji"
+    },
+    "code": {
+      "id": "TZ1208352",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.903",
+      "lon": "33.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208282",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iwambi",
+      "en": "Iwambi",
+      "slug": "iwambi"
+    },
+    "code": {
+      "id": "TZ1208282",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.921",
+      "lon": "33.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208192",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iyela",
+      "en": "Iyela",
+      "slug": "iyela"
+    },
+    "code": {
+      "id": "TZ1208192",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.927",
+      "lon": "33.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208272",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iyunga",
+      "en": "Iyunga",
+      "slug": "iyunga"
+    },
+    "code": {
+      "id": "TZ1208272",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.939",
+      "lon": "33.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208302",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iziwa",
+      "en": "Iziwa",
+      "slug": "iziwa"
+    },
+    "code": {
+      "id": "TZ1208302",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.866",
+      "lon": "33.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208262",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalobe",
+      "en": "Kalobe",
+      "slug": "kalobe"
+    },
+    "code": {
+      "id": "TZ1208262",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.916",
+      "lon": "33.409"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208212",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maanga",
+      "en": "Maanga",
+      "slug": "maanga"
+    },
+    "code": {
+      "id": "TZ1208212",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.907",
+      "lon": "33.457"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208242",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mabatini",
+      "en": "Mabatini",
+      "slug": "mabatini"
+    },
+    "code": {
+      "id": "TZ1208242",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.909",
+      "lon": "33.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208362",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maendeleo",
+      "en": "Maendeleo",
+      "slug": "maendeleo"
+    },
+    "code": {
+      "id": "TZ1208362",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.895",
+      "lon": "33.436"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208322",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Majengo",
+      "en": "Majengo",
+      "slug": "majengo"
+    },
+    "code": {
+      "id": "TZ1208322",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.895",
+      "lon": "33.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208222",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbalizi RD",
+      "en": "Mbalizi RD",
+      "slug": "mbalizi-rd"
+    },
+    "code": {
+      "id": "TZ1208222",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.903",
+      "lon": "33.443"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208152",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwakibete",
+      "en": "Mwakibete",
+      "slug": "mwakibete"
+    },
+    "code": {
+      "id": "TZ1208152",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.932",
+      "lon": "33.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208042",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwansekwa",
+      "en": "Mwansekwa",
+      "slug": "mwansekwa"
+    },
+    "code": {
+      "id": "TZ1208042",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.86",
+      "lon": "33.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208122",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwasanga",
+      "en": "Mwasanga",
+      "slug": "mwasanga"
+    },
+    "code": {
+      "id": "TZ1208122",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.956",
+      "lon": "33.509"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208342",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nonde",
+      "en": "Nonde",
+      "slug": "nonde"
+    },
+    "code": {
+      "id": "TZ1208342",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.891",
+      "lon": "33.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208072",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nsalaga",
+      "en": "Nsalaga",
+      "slug": "nsalaga"
+    },
+    "code": {
+      "id": "TZ1208072",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.867",
+      "lon": "33.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208312",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nsoho",
+      "en": "Nsoho",
+      "slug": "nsoho"
+    },
+    "code": {
+      "id": "TZ1208312",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.878",
+      "lon": "33.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208252",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nzovwe",
+      "en": "Nzovwe",
+      "slug": "nzovwe"
+    },
+    "code": {
+      "id": "TZ1208252",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.924",
+      "lon": "33.436"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208182",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ruanda",
+      "en": "Ruanda",
+      "slug": "ruanda"
+    },
+    "code": {
+      "id": "TZ1208182",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.908",
+      "lon": "33.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208202",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sinde",
+      "en": "Sinde",
+      "slug": "sinde"
+    },
+    "code": {
+      "id": "TZ1208202",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.901",
+      "lon": "33.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208012",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sisimba",
+      "en": "Sisimba",
+      "slug": "sisimba"
+    },
+    "code": {
+      "id": "TZ1208012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.89",
+      "lon": "33.445"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208132",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tembela",
+      "en": "Tembela",
+      "slug": "tembela"
+    },
+    "code": {
+      "id": "TZ1208132",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.941",
+      "lon": "33.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1208102",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Uyole",
+      "en": "Uyole",
+      "slug": "uyole"
+    },
+    "code": {
+      "id": "TZ1208102",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1208",
+      "level": 2,
+      "name": {
+        "local": "Mbeya Urban",
+        "en": "Mbeya Urban",
+        "slug": "mbeya-urban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ12",
+        "level": 1,
+        "name": {
+          "local": "Mbeya",
+          "en": "Mbeya",
+          "slug": "mbeya"
+        }
+      },
+      {
+        "id": "TZ1208",
+        "level": 2,
+        "name": {
+          "local": "Mbeya Urban",
+          "en": "Mbeya Urban",
+          "slug": "mbeya-urban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.917",
+      "lon": "33.531"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

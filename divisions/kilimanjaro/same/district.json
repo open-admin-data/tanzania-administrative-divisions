@@ -1,0 +1,47 @@
+{
+  "id": "TZ0303",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Same",
+    "en": "Same",
+    "slug": "same"
+  },
+  "code": {
+    "id": "TZ0303",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ03",
+    "level": 1,
+    "name": {
+      "local": "Kilimanjaro",
+      "en": "Kilimanjaro",
+      "slug": "kilimanjaro"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ03",
+      "level": 1,
+      "name": {
+        "local": "Kilimanjaro",
+        "en": "Kilimanjaro",
+        "slug": "kilimanjaro"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 31
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-4.203",
+    "lon": "37.932"
+  },
+  "metadata": {},
+  "source": {}
+}

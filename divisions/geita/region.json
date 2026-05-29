@@ -1,0 +1,30 @@
+{
+  "id": "TZ25",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Geita",
+    "en": "Geita",
+    "slug": "geita"
+  },
+  "code": {
+    "id": "TZ25",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 5,
+    "ward": 98
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-3.353",
+    "lon": "31.971"
+  },
+  "metadata": {},
+  "source": {}
+}

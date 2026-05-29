@@ -1,0 +1,488 @@
+[
+  {
+    "id": "TZ1608082",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasulu Mjini",
+      "en": "Kasulu Mjini",
+      "slug": "kasulu-mjini"
+    },
+    "code": {
+      "id": "TZ1608082",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1608",
+      "level": 2,
+      "name": {
+        "local": "Kasulu Township Authority",
+        "en": "Kasulu Township Authority",
+        "slug": "kasulu-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1608",
+        "level": 2,
+        "name": {
+          "local": "Kasulu Township Authority",
+          "en": "Kasulu Township Authority",
+          "slug": "kasulu-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.563",
+      "lon": "30.102"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1608021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kigondo",
+      "en": "Kigondo",
+      "slug": "kigondo"
+    },
+    "code": {
+      "id": "TZ1608021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1608",
+      "level": 2,
+      "name": {
+        "local": "Kasulu Township Authority",
+        "en": "Kasulu Township Authority",
+        "slug": "kasulu-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1608",
+        "level": 2,
+        "name": {
+          "local": "Kasulu Township Authority",
+          "en": "Kasulu Township Authority",
+          "slug": "kasulu-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.557",
+      "lon": "30.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1608031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msambara",
+      "en": "Msambara",
+      "slug": "msambara"
+    },
+    "code": {
+      "id": "TZ1608031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1608",
+      "level": 2,
+      "name": {
+        "local": "Kasulu Township Authority",
+        "en": "Kasulu Township Authority",
+        "slug": "kasulu-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1608",
+        "level": 2,
+        "name": {
+          "local": "Kasulu Township Authority",
+          "en": "Kasulu Township Authority",
+          "slug": "kasulu-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.489",
+      "lon": "30.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1608011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muganza",
+      "en": "Muganza",
+      "slug": "muganza"
+    },
+    "code": {
+      "id": "TZ1608011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1608",
+      "level": 2,
+      "name": {
+        "local": "Kasulu Township Authority",
+        "en": "Kasulu Township Authority",
+        "slug": "kasulu-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1608",
+        "level": 2,
+        "name": {
+          "local": "Kasulu Township Authority",
+          "en": "Kasulu Township Authority",
+          "slug": "kasulu-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.459",
+      "lon": "30.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1608091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muhunga",
+      "en": "Muhunga",
+      "slug": "muhunga"
+    },
+    "code": {
+      "id": "TZ1608091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1608",
+      "level": 2,
+      "name": {
+        "local": "Kasulu Township Authority",
+        "en": "Kasulu Township Authority",
+        "slug": "kasulu-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1608",
+        "level": 2,
+        "name": {
+          "local": "Kasulu Township Authority",
+          "en": "Kasulu Township Authority",
+          "slug": "kasulu-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.612",
+      "lon": "30.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1608061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Murufiti",
+      "en": "Murufiti",
+      "slug": "murufiti"
+    },
+    "code": {
+      "id": "TZ1608061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1608",
+      "level": 2,
+      "name": {
+        "local": "Kasulu Township Authority",
+        "en": "Kasulu Township Authority",
+        "slug": "kasulu-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1608",
+        "level": 2,
+        "name": {
+          "local": "Kasulu Township Authority",
+          "en": "Kasulu Township Authority",
+          "slug": "kasulu-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.636",
+      "lon": "30.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1608071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyansha",
+      "en": "Nyansha",
+      "slug": "nyansha"
+    },
+    "code": {
+      "id": "TZ1608071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1608",
+      "level": 2,
+      "name": {
+        "local": "Kasulu Township Authority",
+        "en": "Kasulu Township Authority",
+        "slug": "kasulu-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1608",
+        "level": 2,
+        "name": {
+          "local": "Kasulu Township Authority",
+          "en": "Kasulu Township Authority",
+          "slug": "kasulu-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.611",
+      "lon": "30.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1608051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyumbigwa",
+      "en": "Nyumbigwa",
+      "slug": "nyumbigwa"
+    },
+    "code": {
+      "id": "TZ1608051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1608",
+      "level": 2,
+      "name": {
+        "local": "Kasulu Township Authority",
+        "en": "Kasulu Township Authority",
+        "slug": "kasulu-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1608",
+        "level": 2,
+        "name": {
+          "local": "Kasulu Township Authority",
+          "en": "Kasulu Township Authority",
+          "slug": "kasulu-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.681",
+      "lon": "30.155"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1608041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ruhita",
+      "en": "Ruhita",
+      "slug": "ruhita"
+    },
+    "code": {
+      "id": "TZ1608041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1608",
+      "level": 2,
+      "name": {
+        "local": "Kasulu Township Authority",
+        "en": "Kasulu Township Authority",
+        "slug": "kasulu-township-authority"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ16",
+        "level": 1,
+        "name": {
+          "local": "Kigoma",
+          "en": "Kigoma",
+          "slug": "kigoma"
+        }
+      },
+      {
+        "id": "TZ1608",
+        "level": 2,
+        "name": {
+          "local": "Kasulu Township Authority",
+          "en": "Kasulu Township Authority",
+          "slug": "kasulu-township-authority"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.541",
+      "lon": "30.219"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

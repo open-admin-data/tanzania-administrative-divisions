@@ -1,0 +1,30 @@
+{
+  "id": "TZ13",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Singida",
+    "en": "Singida",
+    "slug": "singida"
+  },
+  "code": {
+    "id": "TZ13",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 6,
+    "ward": 124
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.668",
+    "lon": "34.421"
+  },
+  "metadata": {},
+  "source": {}
+}

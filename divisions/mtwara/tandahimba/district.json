@@ -1,0 +1,47 @@
+{
+  "id": "TZ0904",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tandahimba",
+    "en": "Tandahimba",
+    "slug": "tandahimba"
+  },
+  "code": {
+    "id": "TZ0904",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ09",
+    "level": 1,
+    "name": {
+      "local": "Mtwara",
+      "en": "Mtwara",
+      "slug": "mtwara"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ09",
+      "level": 1,
+      "name": {
+        "local": "Mtwara",
+        "en": "Mtwara",
+        "slug": "mtwara"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 30
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-10.663",
+    "lon": "39.619"
+  },
+  "metadata": {},
+  "source": {}
+}

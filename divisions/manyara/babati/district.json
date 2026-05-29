@@ -1,0 +1,47 @@
+{
+  "id": "TZ2101",
+  "level": 2,
+  "level_name": {
+    "local": "Wilaya",
+    "en": "District"
+  },
+  "name": {
+    "local": "Babati",
+    "en": "Babati",
+    "slug": "babati"
+  },
+  "code": {
+    "id": "TZ2101",
+    "iso": null
+  },
+  "parent": {
+    "id": "TZ21",
+    "level": 1,
+    "name": {
+      "local": "Manyara",
+      "en": "Manyara",
+      "slug": "manyara"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TZ21",
+      "level": 1,
+      "name": {
+        "local": "Manyara",
+        "en": "Manyara",
+        "slug": "manyara"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 21
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-4.024",
+    "lon": "35.75"
+  },
+  "metadata": {},
+  "source": {}
+}

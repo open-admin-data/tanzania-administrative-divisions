@@ -1,0 +1,8 @@
+id,name.local,name.en,name.slug,code.id,children_count.ward,geo.lat,geo.lon
+TZ0305,Hai,Hai,hai,TZ0305,14,-3.24,37.187
+TZ0304,Moshi,Moshi,moshi,TZ0304,31,-3.37,37.432
+TZ0306,Moshi Urban,Moshi Urban,moshi-urban,TZ0306,21,-3.346,37.343
+TZ0302,Mwanga,Mwanga,mwanga,TZ0302,20,-3.684,37.681
+TZ0301,Rombo,Rombo,rombo,TZ0301,24,-3.126,37.48
+TZ0303,Same,Same,same,TZ0303,31,-4.203,37.932
+TZ0307,Siha,Siha,siha,TZ0307,12,-3.108,37.077

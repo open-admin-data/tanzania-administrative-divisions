@@ -1,0 +1,290 @@
+# Songwe — Tanzania Administrative Divisions
+
+> 5 districts, 64 wards
+> Code: TZ26
+> Coordinates: -8.275, 32.855
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Ileje
+
+Code: TZ2605, Coordinates: -9.39, 33.282
+Wards: 18
+
+#### Bupigu
+
+Code: TZ2605131, Coordinates: -9.475, 33.321
+
+#### Chitete
+
+Code: TZ2605151, Coordinates: -9.385, 33.076
+
+#### Ibaba
+
+Code: TZ2605031, Coordinates: -9.373, 33.371
+
+#### Ikinga
+
+Code: TZ2605101, Coordinates: -9.529, 33.603
+
+#### Isongole
+
+Code: TZ2605143, Coordinates: -9.47, 33.169
+
+#### Itale
+
+Code: TZ2605021, Coordinates: -9.298, 33.313
+
+#### Itumba
+
+Code: TZ2605013, Coordinates: -9.418, 33.199
+
+#### Kafule
+
+Code: TZ2605111, Coordinates: -9.534, 33.542
+
+#### Kalembo
+
+Code: TZ2605181, Coordinates: -9.459, 33.45
+
+#### Lubanda
+
+Code: TZ2605071, Coordinates: -9.361, 33.474
+
+#### Luswisi
+
+Code: TZ2605051, Coordinates: -9.354, 33.547
+
+#### Malangali
+
+Code: TZ2605121, Coordinates: -9.563, 33.468
+
+#### Mbebe
+
+Code: TZ2605161, Coordinates: -9.341, 32.945
+
+#### Mlale
+
+Code: TZ2605171, Coordinates: -9.339, 33.138
+
+#### Ndola
+
+Code: TZ2605041, Coordinates: -9.327, 33.242
+
+#### Ngulilo
+
+Code: TZ2605061, Coordinates: -9.24, 33.46
+
+#### Ngulugulu
+
+Code: TZ2605081, Coordinates: -9.426, 33.564
+
+#### Sange
+
+Code: TZ2605091, Coordinates: -9.414, 33.493
+
+### Mbozi
+
+Code: TZ2606, Coordinates: -8.972, 32.884
+Wards: 18
+
+#### Bara
+
+Code: TZ2606021, Coordinates: -8.754, 32.803
+
+#### Halungu
+
+Code: TZ2606131, Coordinates: -8.93, 32.797
+
+#### Igamba
+
+Code: TZ2606121, Coordinates: -8.96, 32.948
+
+#### Ihanda
+
+Code: TZ2606011, Coordinates: -9.134, 32.835
+
+#### Ipunga
+
+Code: TZ2606161, Coordinates: -9.109, 32.767
+
+#### Isandula
+
+Code: TZ2606171, Coordinates: -9.211, 32.879
+
+#### Isansa
+
+Code: TZ2606061, Coordinates: -8.819, 32.974
+
+#### Itaka
+
+Code: TZ2606051, Coordinates: -8.892, 32.729
+
+#### Iyula
+
+Code: TZ2606081, Coordinates: -9.082, 33.186
+
+#### Mlangali
+
+Code: TZ2606101, Coordinates: -9.107, 33.066
+
+#### Mlowo
+
+Code: TZ2606153, Coordinates: -9.052, 32.975
+
+#### Msia
+
+Code: TZ2606141, Coordinates: -9.019, 32.774
+
+#### Myovizi
+
+Code: TZ2606111, Coordinates: -8.98, 33.056
+
+#### Nambinzo
+
+Code: TZ2606041, Coordinates: -8.732, 32.625
+
+#### Nanyala
+
+Code: TZ2606031, Coordinates: -8.895, 33.134
+
+#### Nyambili
+
+Code: TZ2606091, Coordinates: -9.229, 33.055
+
+#### Ruanda
+
+Code: TZ2606071, Coordinates: -8.991, 33.105
+
+#### Vwawa
+
+Code: TZ2606182, Coordinates: -9.118, 32.946
+
+### Momba
+
+Code: TZ2609, Coordinates: -8.789, 32.466
+Wards: 13
+
+#### Chilulumo
+
+Code: TZ2609011, Coordinates: -8.686, 32.384
+
+#### Chitete
+
+Code: TZ2609061, Coordinates: -8.793, 32.501
+
+#### Chiwezi
+
+Code: TZ2609083, Coordinates: -9.183, 32.748
+
+#### Ivuna
+
+Code: TZ2609031, Coordinates: -8.458, 32.528
+
+#### Kamsamba
+
+Code: TZ2609021, Coordinates: -8.368, 32.351
+
+#### Kapele
+
+Code: TZ2609111, Coordinates: -8.97, 32.212
+
+#### Mkulwe
+
+Code: TZ2609051, Coordinates: -8.572, 32.344
+
+#### Mpapa
+
+Code: TZ2609041, Coordinates: -8.416, 32.391
+
+#### Msangano
+
+Code: TZ2609071, Coordinates: -8.978, 32.578
+
+#### Myunga
+
+Code: TZ2609131, Coordinates: -8.86, 32.285
+
+#### Ndalembo
+
+Code: TZ2609101, Coordinates: -8.964, 32.46
+
+#### Nkangamo
+
+Code: TZ2609091, Coordinates: -9.188, 32.605
+
+#### Nzoka
+
+Code: TZ2609121, Coordinates: -8.753, 32.167
+
+### Songwe
+
+Code: TZ2601, Coordinates: -7.825, 32.637
+Wards: 14
+
+#### Galula
+
+Code: TZ2601141, Coordinates: -8.652, 33.009
+
+#### Gua
+
+Code: TZ2601211, Coordinates: -7.484, 32.372
+
+#### Ifyenkenya
+
+Code: TZ2601241, Coordinates: -8.669, 33.168
+
+#### Kanga
+
+Code: TZ2601131, Coordinates: -8.569, 33.106
+
+#### Kapalala
+
+Code: TZ2601201, Coordinates: -8.071, 32.754
+
+#### Magamba
+
+Code: TZ2601251, Coordinates: -8.624, 32.913
+
+#### Mbangala
+
+Code: TZ2601191, Coordinates: -8.296, 32.877
+
+#### Mbuyuni
+
+Code: TZ2601151, Coordinates: -8.517, 32.999
+
+#### Mkwajuni
+
+Code: TZ2601183, Coordinates: -8.428, 33.028
+
+#### Mwambani
+
+Code: TZ2601271, Coordinates: -8.503, 33.043
+
+#### Namkukwe
+
+Code: TZ2601171, Coordinates: -8.578, 32.704
+
+#### Ngwala
+
+Code: TZ2601221, Coordinates: -7.451, 32.82
+
+#### Saza
+
+Code: TZ2601261, Coordinates: -8.33, 33.058
+
+#### Totowe
+
+Code: TZ2601161, Coordinates: -8.56, 32.883
+
+### Tunduma
+
+Code: TZ2610, Coordinates: -9.303, 32.802
+Wards: 1
+
+#### Tunduma
+
+Code: TZ2610012, Coordinates: -9.303, 32.802
+

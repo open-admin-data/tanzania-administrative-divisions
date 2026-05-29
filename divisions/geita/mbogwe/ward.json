@@ -1,0 +1,866 @@
+[
+  {
+    "id": "TZ2503131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bukandwe",
+      "en": "Bukandwe",
+      "slug": "bukandwe"
+    },
+    "code": {
+      "id": "TZ2503131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2503",
+      "level": 2,
+      "name": {
+        "local": "Mbogwe",
+        "en": "Mbogwe",
+        "slug": "mbogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2503",
+        "level": 2,
+        "name": {
+          "local": "Mbogwe",
+          "en": "Mbogwe",
+          "slug": "mbogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.677",
+      "lon": "32.281"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2503021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikobe",
+      "en": "Ikobe",
+      "slug": "ikobe"
+    },
+    "code": {
+      "id": "TZ2503021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2503",
+      "level": 2,
+      "name": {
+        "local": "Mbogwe",
+        "en": "Mbogwe",
+        "slug": "mbogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2503",
+        "level": 2,
+        "name": {
+          "local": "Mbogwe",
+          "en": "Mbogwe",
+          "slug": "mbogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.342",
+      "lon": "31.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2503041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikunguigazi",
+      "en": "Ikunguigazi",
+      "slug": "ikunguigazi"
+    },
+    "code": {
+      "id": "TZ2503041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2503",
+      "level": 2,
+      "name": {
+        "local": "Mbogwe",
+        "en": "Mbogwe",
+        "slug": "mbogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2503",
+        "level": 2,
+        "name": {
+          "local": "Mbogwe",
+          "en": "Mbogwe",
+          "slug": "mbogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.244",
+      "lon": "31.955"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2503061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilolangulu",
+      "en": "Ilolangulu",
+      "slug": "ilolangulu"
+    },
+    "code": {
+      "id": "TZ2503061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2503",
+      "level": 2,
+      "name": {
+        "local": "Mbogwe",
+        "en": "Mbogwe",
+        "slug": "mbogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2503",
+        "level": 2,
+        "name": {
+          "local": "Mbogwe",
+          "en": "Mbogwe",
+          "slug": "mbogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.261",
+      "lon": "32.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2503161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iponya",
+      "en": "Iponya",
+      "slug": "iponya"
+    },
+    "code": {
+      "id": "TZ2503161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2503",
+      "level": 2,
+      "name": {
+        "local": "Mbogwe",
+        "en": "Mbogwe",
+        "slug": "mbogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2503",
+        "level": 2,
+        "name": {
+          "local": "Mbogwe",
+          "en": "Mbogwe",
+          "slug": "mbogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.725",
+      "lon": "32.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2503051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isebya",
+      "en": "Isebya",
+      "slug": "isebya"
+    },
+    "code": {
+      "id": "TZ2503051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2503",
+      "level": 2,
+      "name": {
+        "local": "Mbogwe",
+        "en": "Mbogwe",
+        "slug": "mbogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2503",
+        "level": 2,
+        "name": {
+          "local": "Mbogwe",
+          "en": "Mbogwe",
+          "slug": "mbogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.208",
+      "lon": "32.061"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2503113",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lugunga",
+      "en": "Lugunga",
+      "slug": "lugunga"
+    },
+    "code": {
+      "id": "TZ2503113",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2503",
+      "level": 2,
+      "name": {
+        "local": "Mbogwe",
+        "en": "Mbogwe",
+        "slug": "mbogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2503",
+        "level": 2,
+        "name": {
+          "local": "Mbogwe",
+          "en": "Mbogwe",
+          "slug": "mbogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.554",
+      "lon": "32.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2503031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lulembela",
+      "en": "Lulembela",
+      "slug": "lulembela"
+    },
+    "code": {
+      "id": "TZ2503031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2503",
+      "level": 2,
+      "name": {
+        "local": "Mbogwe",
+        "en": "Mbogwe",
+        "slug": "mbogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2503",
+        "level": 2,
+        "name": {
+          "local": "Mbogwe",
+          "en": "Mbogwe",
+          "slug": "mbogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.27",
+      "lon": "31.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2503153",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masumbwe",
+      "en": "Masumbwe",
+      "slug": "masumbwe"
+    },
+    "code": {
+      "id": "TZ2503153",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2503",
+      "level": 2,
+      "name": {
+        "local": "Mbogwe",
+        "en": "Mbogwe",
+        "slug": "mbogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2503",
+        "level": 2,
+        "name": {
+          "local": "Mbogwe",
+          "en": "Mbogwe",
+          "slug": "mbogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.695",
+      "lon": "32.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2503071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbogwe",
+      "en": "Mbogwe",
+      "slug": "mbogwe"
+    },
+    "code": {
+      "id": "TZ2503071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2503",
+      "level": 2,
+      "name": {
+        "local": "Mbogwe",
+        "en": "Mbogwe",
+        "slug": "mbogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2503",
+        "level": 2,
+        "name": {
+          "local": "Mbogwe",
+          "en": "Mbogwe",
+          "slug": "mbogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.347",
+      "lon": "32.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2503081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mgemo",
+      "en": "Mgemo",
+      "slug": "mgemo"
+    },
+    "code": {
+      "id": "TZ2503081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2503",
+      "level": 2,
+      "name": {
+        "local": "Mbogwe",
+        "en": "Mbogwe",
+        "slug": "mbogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2503",
+        "level": 2,
+        "name": {
+          "local": "Mbogwe",
+          "en": "Mbogwe",
+          "slug": "mbogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.285",
+      "lon": "32.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2503011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nanda",
+      "en": "Nanda",
+      "slug": "nanda"
+    },
+    "code": {
+      "id": "TZ2503011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2503",
+      "level": 2,
+      "name": {
+        "local": "Mbogwe",
+        "en": "Mbogwe",
+        "slug": "mbogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2503",
+        "level": 2,
+        "name": {
+          "local": "Mbogwe",
+          "en": "Mbogwe",
+          "slug": "mbogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.404",
+      "lon": "32.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2503141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ng'homolwa",
+      "en": "Ng'homolwa",
+      "slug": "nghomolwa"
+    },
+    "code": {
+      "id": "TZ2503141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2503",
+      "level": 2,
+      "name": {
+        "local": "Mbogwe",
+        "en": "Mbogwe",
+        "slug": "mbogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2503",
+        "level": 2,
+        "name": {
+          "local": "Mbogwe",
+          "en": "Mbogwe",
+          "slug": "mbogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.704",
+      "lon": "32.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2503123",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyakafulu",
+      "en": "Nyakafulu",
+      "slug": "nyakafulu"
+    },
+    "code": {
+      "id": "TZ2503123",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2503",
+      "level": 2,
+      "name": {
+        "local": "Mbogwe",
+        "en": "Mbogwe",
+        "slug": "mbogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2503",
+        "level": 2,
+        "name": {
+          "local": "Mbogwe",
+          "en": "Mbogwe",
+          "slug": "mbogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.616",
+      "lon": "32.154"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2503101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyasato",
+      "en": "Nyasato",
+      "slug": "nyasato"
+    },
+    "code": {
+      "id": "TZ2503101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2503",
+      "level": 2,
+      "name": {
+        "local": "Mbogwe",
+        "en": "Mbogwe",
+        "slug": "mbogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2503",
+        "level": 2,
+        "name": {
+          "local": "Mbogwe",
+          "en": "Mbogwe",
+          "slug": "mbogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.433",
+      "lon": "32.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ2503091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ushirika",
+      "en": "Ushirika",
+      "slug": "ushirika"
+    },
+    "code": {
+      "id": "TZ2503091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ2503",
+      "level": 2,
+      "name": {
+        "local": "Mbogwe",
+        "en": "Mbogwe",
+        "slug": "mbogwe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ25",
+        "level": 1,
+        "name": {
+          "local": "Geita",
+          "en": "Geita",
+          "slug": "geita"
+        }
+      },
+      {
+        "id": "TZ2503",
+        "level": 2,
+        "name": {
+          "local": "Mbogwe",
+          "en": "Mbogwe",
+          "slug": "mbogwe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.397",
+      "lon": "32.272"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

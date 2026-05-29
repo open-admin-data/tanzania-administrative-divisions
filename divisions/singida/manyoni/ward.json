@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "TZ1303211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Aghondi",
+      "en": "Aghondi",
+      "slug": "aghondi"
+    },
+    "code": {
+      "id": "TZ1303211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.718",
+      "lon": "34.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chikola",
+      "en": "Chikola",
+      "slug": "chikola"
+    },
+    "code": {
+      "id": "TZ1303111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.064",
+      "lon": "34.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chikuyu",
+      "en": "Chikuyu",
+      "slug": "chikuyu"
+    },
+    "code": {
+      "id": "TZ1303041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.898",
+      "lon": "35.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Heka",
+      "en": "Heka",
+      "slug": "heka"
+    },
+    "code": {
+      "id": "TZ1303121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.142",
+      "lon": "34.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Idodyandole",
+      "en": "Idodyandole",
+      "slug": "idodyandole"
+    },
+    "code": {
+      "id": "TZ1303101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.912",
+      "lon": "34.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ipande",
+      "en": "Ipande",
+      "slug": "ipande"
+    },
+    "code": {
+      "id": "TZ1303191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.923",
+      "lon": "34.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isseke",
+      "en": "Isseke",
+      "slug": "isseke"
+    },
+    "code": {
+      "id": "TZ1303151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.621",
+      "lon": "34.915"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303303",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itigi Majengo",
+      "en": "Itigi Majengo",
+      "slug": "itigi-majengo"
+    },
+    "code": {
+      "id": "TZ1303303",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.686",
+      "lon": "34.482"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303183",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itigi Mjini",
+      "en": "Itigi Mjini",
+      "slug": "itigi-mjini"
+    },
+    "code": {
+      "id": "TZ1303183",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.713",
+      "lon": "34.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303063",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kintinku",
+      "en": "Kintinku",
+      "slug": "kintinku"
+    },
+    "code": {
+      "id": "TZ1303063",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.846",
+      "lon": "35.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303291",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kitaraka",
+      "en": "Kitaraka",
+      "slug": "kitaraka"
+    },
+    "code": {
+      "id": "TZ1303291",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.902",
+      "lon": "34.307"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Majiri",
+      "en": "Majiri",
+      "slug": "majiri"
+    },
+    "code": {
+      "id": "TZ1303081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.041",
+      "lon": "35.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makanda",
+      "en": "Makanda",
+      "slug": "makanda"
+    },
+    "code": {
+      "id": "TZ1303051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.692",
+      "lon": "35.254"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makuru",
+      "en": "Makuru",
+      "slug": "makuru"
+    },
+    "code": {
+      "id": "TZ1303031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.47",
+      "lon": "35.057"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makutupora",
+      "en": "Makutupora",
+      "slug": "makutupora"
+    },
+    "code": {
+      "id": "TZ1303251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.677",
+      "lon": "35.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303013",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Manyoni",
+      "en": "Manyoni",
+      "slug": "manyoni"
+    },
+    "code": {
+      "id": "TZ1303013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.741",
+      "lon": "34.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mgandu",
+      "en": "Mgandu",
+      "slug": "mgandu"
+    },
+    "code": {
+      "id": "TZ1303171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.025",
+      "lon": "34.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303283",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mitundu",
+      "en": "Mitundu",
+      "slug": "mitundu"
+    },
+    "code": {
+      "id": "TZ1303283",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.054",
+      "lon": "34.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkwese",
+      "en": "Mkwese",
+      "slug": "mkwese"
+    },
+    "code": {
+      "id": "TZ1303221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.564",
+      "lon": "34.835"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muhalala",
+      "en": "Muhalala",
+      "slug": "muhalala"
+    },
+    "code": {
+      "id": "TZ1303231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.814",
+      "lon": "34.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mvumi",
+      "en": "Mvumi",
+      "slug": "mvumi"
+    },
+    "code": {
+      "id": "TZ1303071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.006",
+      "lon": "35.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwamagembe",
+      "en": "Mwamagembe",
+      "slug": "mwamagembe"
+    },
+    "code": {
+      "id": "TZ1303271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.615",
+      "lon": "34.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkonko",
+      "en": "Nkonko",
+      "slug": "nkonko"
+    },
+    "code": {
+      "id": "TZ1303131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.335",
+      "lon": "34.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rungwa",
+      "en": "Rungwa",
+      "slug": "rungwa"
+    },
+    "code": {
+      "id": "TZ1303161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.147",
+      "lon": "34.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sanjaranda",
+      "en": "Sanjaranda",
+      "slug": "sanjaranda"
+    },
+    "code": {
+      "id": "TZ1303201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.645",
+      "lon": "34.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sanza",
+      "en": "Sanza",
+      "slug": "sanza"
+    },
+    "code": {
+      "id": "TZ1303141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.321",
+      "lon": "35.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Saranda",
+      "en": "Saranda",
+      "slug": "saranda"
+    },
+    "code": {
+      "id": "TZ1303241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.679",
+      "lon": "35.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sasajila",
+      "en": "Sasajila",
+      "slug": "sasajila"
+    },
+    "code": {
+      "id": "TZ1303091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.936",
+      "lon": "34.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sasilo",
+      "en": "Sasilo",
+      "slug": "sasilo"
+    },
+    "code": {
+      "id": "TZ1303261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.252",
+      "lon": "34.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1303023",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Solya",
+      "en": "Solya",
+      "slug": "solya"
+    },
+    "code": {
+      "id": "TZ1303023",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1303",
+      "level": 2,
+      "name": {
+        "local": "Manyoni",
+        "en": "Manyoni",
+        "slug": "manyoni"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ13",
+        "level": 1,
+        "name": {
+          "local": "Singida",
+          "en": "Singida",
+          "slug": "singida"
+        }
+      },
+      {
+        "id": "TZ1303",
+        "level": 2,
+        "name": {
+          "local": "Manyoni",
+          "en": "Manyoni",
+          "slug": "manyoni"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.839",
+      "lon": "34.936"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

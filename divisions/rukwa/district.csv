@@ -1,0 +1,5 @@
+id,name.local,name.en,name.slug,code.id,children_count.ward,geo.lat,geo.lon
+TZ1501,Kalambo,Kalambo,kalambo,TZ1501,17,-8.538,31.581
+TZ1503,Nkasi,Nkasi,nkasi,TZ1503,17,-7.587,31.011
+TZ1502,Sumbawanga,Sumbawanga,sumbawanga,TZ1502,15,-8.085,31.915
+TZ1504,Sumbawanga Urban,Sumbawanga Urban,sumbawanga-urban,TZ1504,15,-7.975,31.629

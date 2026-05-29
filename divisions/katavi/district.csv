@@ -1,0 +1,4 @@
+id,name.local,name.en,name.slug,code.id,children_count.ward,geo.lat,geo.lon
+TZ2303,Mlele,Mlele,mlele,TZ2303,24,-6.61,31.843
+TZ2302,Mpanda,Mpanda,mpanda,TZ2302,9,-6.035,30.545
+TZ2301,Mpanda Urban,Mpanda Urban,mpanda-urban,TZ2301,9,-6.409,30.989

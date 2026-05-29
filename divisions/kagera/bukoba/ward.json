@@ -1,0 +1,1568 @@
+[
+  {
+    "id": "TZ1802041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Buhendangabo",
+      "en": "Buhendangabo",
+      "slug": "buhendangabo"
+    },
+    "code": {
+      "id": "TZ1802041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.207",
+      "lon": "31.805"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802081",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bujugo",
+      "en": "Bujugo",
+      "slug": "bujugo"
+    },
+    "code": {
+      "id": "TZ1802081",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.393",
+      "lon": "31.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Butelankuzi",
+      "en": "Butelankuzi",
+      "slug": "butelankuzi"
+    },
+    "code": {
+      "id": "TZ1802161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.531",
+      "lon": "31.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Butulage",
+      "en": "Butulage",
+      "slug": "butulage"
+    },
+    "code": {
+      "id": "TZ1802221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.548",
+      "lon": "31.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ibwera",
+      "en": "Ibwera",
+      "slug": "ibwera"
+    },
+    "code": {
+      "id": "TZ1802141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.497",
+      "lon": "31.637"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Izimbya",
+      "en": "Izimbya",
+      "slug": "izimbya"
+    },
+    "code": {
+      "id": "TZ1802211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.508",
+      "lon": "31.487"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaagya",
+      "en": "Kaagya",
+      "slug": "kaagya"
+    },
+    "code": {
+      "id": "TZ1802031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.174",
+      "lon": "31.832"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaibanja",
+      "en": "Kaibanja",
+      "slug": "kaibanja"
+    },
+    "code": {
+      "id": "TZ1802271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.415",
+      "lon": "31.559"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanyangereko",
+      "en": "Kanyangereko",
+      "slug": "kanyangereko"
+    },
+    "code": {
+      "id": "TZ1802101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.451",
+      "lon": "31.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Karabagaine",
+      "en": "Karabagaine",
+      "slug": "karabagaine"
+    },
+    "code": {
+      "id": "TZ1802071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.343",
+      "lon": "31.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802281",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasharu",
+      "en": "Kasharu",
+      "slug": "kasharu"
+    },
+    "code": {
+      "id": "TZ1802281",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.338",
+      "lon": "31.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katerero",
+      "en": "Katerero",
+      "slug": "katerero"
+    },
+    "code": {
+      "id": "TZ1802111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.469",
+      "lon": "31.697"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katoma",
+      "en": "Katoma",
+      "slug": "katoma"
+    },
+    "code": {
+      "id": "TZ1802061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.277",
+      "lon": "31.752"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802263",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katoro",
+      "en": "Katoro",
+      "slug": "katoro"
+    },
+    "code": {
+      "id": "TZ1802263",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.382",
+      "lon": "31.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802123",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kemondo",
+      "en": "Kemondo",
+      "slug": "kemondo"
+    },
+    "code": {
+      "id": "TZ1802123",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.471",
+      "lon": "31.744"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibirizi",
+      "en": "Kibirizi",
+      "slug": "kibirizi"
+    },
+    "code": {
+      "id": "TZ1802201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.615",
+      "lon": "31.394"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kikomero",
+      "en": "Kikomero",
+      "slug": "kikomero"
+    },
+    "code": {
+      "id": "TZ1802191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.639",
+      "lon": "31.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kishanje",
+      "en": "Kishanje",
+      "slug": "kishanje"
+    },
+    "code": {
+      "id": "TZ1802021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.099",
+      "lon": "31.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802291",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kishogo",
+      "en": "Kishogo",
+      "slug": "kishogo"
+    },
+    "code": {
+      "id": "TZ1802291",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.39",
+      "lon": "31.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kyamulaile",
+      "en": "Kyamulaile",
+      "slug": "kyamulaile"
+    },
+    "code": {
+      "id": "TZ1802251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.405",
+      "lon": "31.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maruku",
+      "en": "Maruku",
+      "slug": "maruku"
+    },
+    "code": {
+      "id": "TZ1802091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.404",
+      "lon": "31.779"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mikoni",
+      "en": "Mikoni",
+      "slug": "mikoni"
+    },
+    "code": {
+      "id": "TZ1802151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.538",
+      "lon": "31.58"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mugajwale",
+      "en": "Mugajwale",
+      "slug": "mugajwale"
+    },
+    "code": {
+      "id": "TZ1802241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.463",
+      "lon": "31.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyakato",
+      "en": "Nyakato",
+      "slug": "nyakato"
+    },
+    "code": {
+      "id": "TZ1802051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.247",
+      "lon": "31.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyakibimbili",
+      "en": "Nyakibimbili",
+      "slug": "nyakibimbili"
+    },
+    "code": {
+      "id": "TZ1802131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.449",
+      "lon": "31.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rubafu",
+      "en": "Rubafu",
+      "slug": "rubafu"
+    },
+    "code": {
+      "id": "TZ1802011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.054",
+      "lon": "31.841"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802171",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rubale",
+      "en": "Rubale",
+      "slug": "rubale"
+    },
+    "code": {
+      "id": "TZ1802171",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.584",
+      "lon": "31.512"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ruhunga",
+      "en": "Ruhunga",
+      "slug": "ruhunga"
+    },
+    "code": {
+      "id": "TZ1802231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.497",
+      "lon": "31.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ1802181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rukoma",
+      "en": "Rukoma",
+      "slug": "rukoma"
+    },
+    "code": {
+      "id": "TZ1802181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ1802",
+      "level": 2,
+      "name": {
+        "local": "Bukoba",
+        "en": "Bukoba",
+        "slug": "bukoba"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ18",
+        "level": 1,
+        "name": {
+          "local": "Kagera",
+          "en": "Kagera",
+          "slug": "kagera"
+        }
+      },
+      {
+        "id": "TZ1802",
+        "level": 2,
+        "name": {
+          "local": "Bukoba",
+          "en": "Bukoba",
+          "slug": "bukoba"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.643",
+      "lon": "31.439"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

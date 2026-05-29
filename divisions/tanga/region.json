@@ -1,0 +1,30 @@
+{
+  "id": "TZ04",
+  "level": 1,
+  "level_name": {
+    "local": "Mkoa",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Tanga",
+    "en": "Tanga",
+    "slug": "tanga"
+  },
+  "code": {
+    "id": "TZ04",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 10,
+    "ward": 215
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.064",
+    "lon": "38.12"
+  },
+  "metadata": {},
+  "source": {}
+}

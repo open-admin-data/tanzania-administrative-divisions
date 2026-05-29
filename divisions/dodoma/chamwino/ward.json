@@ -1,0 +1,1730 @@
+[
+  {
+    "id": "TZ0104083",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Buigiri",
+      "en": "Buigiri",
+      "slug": "buigiri"
+    },
+    "code": {
+      "id": "TZ0104083",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.125",
+      "lon": "36.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104301",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chiboli",
+      "en": "Chiboli",
+      "slug": "chiboli"
+    },
+    "code": {
+      "id": "TZ0104301",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.901",
+      "lon": "35.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104071",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilonwa",
+      "en": "Chilonwa",
+      "slug": "chilonwa"
+    },
+    "code": {
+      "id": "TZ0104071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.017",
+      "lon": "36.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104261",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chinugulu",
+      "en": "Chinugulu",
+      "slug": "chinugulu"
+    },
+    "code": {
+      "id": "TZ0104261",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.895",
+      "lon": "35.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104041",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dabalo",
+      "en": "Dabalo",
+      "slug": "dabalo"
+    },
+    "code": {
+      "id": "TZ0104041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.767",
+      "lon": "36.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104221",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Fufu",
+      "en": "Fufu",
+      "slug": "fufu"
+    },
+    "code": {
+      "id": "TZ0104221",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.747",
+      "lon": "35.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104161",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Handali",
+      "en": "Handali",
+      "slug": "handali"
+    },
+    "code": {
+      "id": "TZ0104161",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.326",
+      "lon": "36.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104011",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Haneti",
+      "en": "Haneti",
+      "slug": "haneti"
+    },
+    "code": {
+      "id": "TZ0104011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.539",
+      "lon": "35.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104281",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Huzi",
+      "en": "Huzi",
+      "slug": "huzi"
+    },
+    "code": {
+      "id": "TZ0104281",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.649",
+      "lon": "35.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104181",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Idifu",
+      "en": "Idifu",
+      "slug": "idifu"
+    },
+    "code": {
+      "id": "TZ0104181",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.439",
+      "lon": "36.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104131",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Igandu",
+      "en": "Igandu",
+      "slug": "igandu"
+    },
+    "code": {
+      "id": "TZ0104131",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.39",
+      "lon": "36.122"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104111",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikowa",
+      "en": "Ikowa",
+      "slug": "ikowa"
+    },
+    "code": {
+      "id": "TZ0104111",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.22",
+      "lon": "36.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104201",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iringamvumi",
+      "en": "Iringamvumi",
+      "slug": "iringamvumi"
+    },
+    "code": {
+      "id": "TZ0104201",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.497",
+      "lon": "35.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104031",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itiso",
+      "en": "Itiso",
+      "slug": "itiso"
+    },
+    "code": {
+      "id": "TZ0104031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.661",
+      "lon": "35.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104291",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Loje",
+      "en": "Loje",
+      "slug": "loje"
+    },
+    "code": {
+      "id": "TZ0104291",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.861",
+      "lon": "35.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104091",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Majeleko",
+      "en": "Majeleko",
+      "slug": "majeleko"
+    },
+    "code": {
+      "id": "TZ0104091",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.064",
+      "lon": "36.203"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104191",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makang'wa",
+      "en": "Makang'wa",
+      "slug": "makangwa"
+    },
+    "code": {
+      "id": "TZ0104191",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.491",
+      "lon": "35.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104101",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Manchali",
+      "en": "Manchali",
+      "slug": "manchali"
+    },
+    "code": {
+      "id": "TZ0104101",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.175",
+      "lon": "36.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104271",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Manda",
+      "en": "Manda",
+      "slug": "manda"
+    },
+    "code": {
+      "id": "TZ0104271",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.85",
+      "lon": "35.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104211",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Manzase",
+      "en": "Manzase",
+      "slug": "manzase"
+    },
+    "code": {
+      "id": "TZ0104211",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.677",
+      "lon": "35.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104051",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Membe",
+      "en": "Membe",
+      "slug": "membe"
+    },
+    "code": {
+      "id": "TZ0104051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.909",
+      "lon": "36.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104231",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mlowa Bwawani",
+      "en": "Mlowa Bwawani",
+      "slug": "mlowa-bwawani"
+    },
+    "code": {
+      "id": "TZ0104231",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.644",
+      "lon": "35.795"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104241",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpwayungu",
+      "en": "Mpwayungu",
+      "slug": "mpwayungu"
+    },
+    "code": {
+      "id": "TZ0104241",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.692",
+      "lon": "35.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104121",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msamalo",
+      "en": "Msamalo",
+      "slug": "msamalo"
+    },
+    "code": {
+      "id": "TZ0104121",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.254",
+      "lon": "36.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104061",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msanga",
+      "en": "Msanga",
+      "slug": "msanga"
+    },
+    "code": {
+      "id": "TZ0104061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.002",
+      "lon": "36.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104141",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muungano",
+      "en": "Muungano",
+      "slug": "muungano"
+    },
+    "code": {
+      "id": "TZ0104141",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.306",
+      "lon": "35.879"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104151",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mvumi Makulu",
+      "en": "Mvumi Makulu",
+      "slug": "mvumi-makulu"
+    },
+    "code": {
+      "id": "TZ0104151",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.353",
+      "lon": "35.841"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104173",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mvumi Mission",
+      "en": "Mvumi Mission",
+      "slug": "mvumi-mission"
+    },
+    "code": {
+      "id": "TZ0104173",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.375",
+      "lon": "35.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104251",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nghambaku",
+      "en": "Nghambaku",
+      "slug": "nghambaku"
+    },
+    "code": {
+      "id": "TZ0104251",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.927",
+      "lon": "35.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104311",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nhinhi",
+      "en": "Nhinhi",
+      "slug": "nhinhi"
+    },
+    "code": {
+      "id": "TZ0104311",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.536",
+      "lon": "35.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104021",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Segala",
+      "en": "Segala",
+      "slug": "segala"
+    },
+    "code": {
+      "id": "TZ0104021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.534",
+      "lon": "36.195"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TZ0104321",
+    "level": 3,
+    "level_name": {
+      "local": "Kata",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Zajilwa",
+      "en": "Zajilwa",
+      "slug": "zajilwa"
+    },
+    "code": {
+      "id": "TZ0104321",
+      "iso": null
+    },
+    "parent": {
+      "id": "TZ0104",
+      "level": 2,
+      "name": {
+        "local": "Chamwino",
+        "en": "Chamwino",
+        "slug": "chamwino"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TZ01",
+        "level": 1,
+        "name": {
+          "local": "Dodoma",
+          "en": "Dodoma",
+          "slug": "dodoma"
+        }
+      },
+      {
+        "id": "TZ0104",
+        "level": 2,
+        "name": {
+          "local": "Chamwino",
+          "en": "Chamwino",
+          "slug": "chamwino"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.473",
+      "lon": "36.097"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]
