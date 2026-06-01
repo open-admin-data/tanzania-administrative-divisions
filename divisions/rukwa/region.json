@@ -26,5 +26,9 @@
     "lon": "31.477"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tz/regions/rukwa/",
+    "api": "https://openadmindata.org/api/tz/"
+  }
 }

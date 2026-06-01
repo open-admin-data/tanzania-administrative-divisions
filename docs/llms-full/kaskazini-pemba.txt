@@ -3,7 +3,7 @@
 > 2 districts, 59 wards
 > Code: TZ54
 > Coordinates: -5.036, 39.753
-> Last updated: 2026-05-29. License: CC-BY-4.0.
+> Last updated: 2026-06-01. License: CC-BY-4.0.
 
 ## Districts
 

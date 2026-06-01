@@ -26,5 +26,9 @@
     "lon": "39.753"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tz/regions/kaskazini-pemba/",
+    "api": "https://openadmindata.org/api/tz/"
+  }
 }

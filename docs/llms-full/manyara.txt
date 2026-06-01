@@ -3,7 +3,7 @@
 > 6 districts, 122 wards
 > Code: TZ21
 > Coordinates: -4.7, 36.432
-> Last updated: 2026-05-29. License: CC-BY-4.0.
+> Last updated: 2026-06-01. License: CC-BY-4.0.
 
 ## Districts
 

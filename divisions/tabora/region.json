@@ -26,5 +26,9 @@
     "lon": "32.64"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tz/regions/tabora/",
+    "api": "https://openadmindata.org/api/tz/"
+  }
 }

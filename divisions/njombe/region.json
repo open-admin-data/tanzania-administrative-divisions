@@ -26,5 +26,9 @@
     "lon": "34.667"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tz/regions/njombe/",
+    "api": "https://openadmindata.org/api/tz/"
+  }
 }

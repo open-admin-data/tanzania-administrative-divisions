@@ -26,5 +26,9 @@
     "lon": "36.92"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tz/regions/morogoro/",
+    "api": "https://openadmindata.org/api/tz/"
+  }
 }

@@ -3,7 +3,7 @@
 > 7 districts, 153 wards
 > Code: TZ03
 > Coordinates: -3.732, 37.647
-> Last updated: 2026-05-29. License: CC-BY-4.0.
+> Last updated: 2026-06-01. License: CC-BY-4.0.
 
 ## Districts
 

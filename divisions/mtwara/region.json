@@ -26,5 +26,9 @@
     "lon": "39.222"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tz/regions/mtwara/",
+    "api": "https://openadmindata.org/api/tz/"
+  }
 }

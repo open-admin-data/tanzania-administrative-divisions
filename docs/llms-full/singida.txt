@@ -3,7 +3,7 @@
 > 6 districts, 124 wards
 > Code: TZ13
 > Coordinates: -5.668, 34.421
-> Last updated: 2026-05-29. License: CC-BY-4.0.
+> Last updated: 2026-06-01. License: CC-BY-4.0.
 
 ## Districts
 

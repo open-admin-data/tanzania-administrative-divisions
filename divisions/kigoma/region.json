@@ -26,5 +26,9 @@
     "lon": "30.541"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tz/regions/kigoma/",
+    "api": "https://openadmindata.org/api/tz/"
+  }
 }

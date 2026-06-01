@@ -3,7 +3,7 @@
 > 2 districts, 62 wards
 > Code: TZ55
 > Coordinates: -5.323, 39.709
-> Last updated: 2026-05-29. License: CC-BY-4.0.
+> Last updated: 2026-06-01. License: CC-BY-4.0.
 
 ## Districts
 

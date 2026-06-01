@@ -26,5 +26,9 @@
     "lon": "34.323"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tz/regions/simiyu/",
+    "api": "https://openadmindata.org/api/tz/"
+  }
 }

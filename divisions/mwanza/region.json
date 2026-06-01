@@ -26,5 +26,9 @@
     "lon": "32.861"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tz/regions/mwanza/",
+    "api": "https://openadmindata.org/api/tz/"
+  }
 }

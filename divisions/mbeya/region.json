@@ -26,5 +26,9 @@
     "lon": "33.931"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tz/regions/mbeya/",
+    "api": "https://openadmindata.org/api/tz/"
+  }
 }

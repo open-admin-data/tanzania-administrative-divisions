@@ -26,5 +26,9 @@
     "lon": "39.28"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tz/regions/dar-es-salaam/",
+    "api": "https://openadmindata.org/api/tz/"
+  }
 }

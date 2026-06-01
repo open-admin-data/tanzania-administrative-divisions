@@ -26,5 +26,9 @@
     "lon": "38.851"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tz/regions/pwani/",
+    "api": "https://openadmindata.org/api/tz/"
+  }
 }

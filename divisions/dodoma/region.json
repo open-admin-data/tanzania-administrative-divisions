@@ -26,5 +26,9 @@
     "lon": "36.008"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tz/regions/dodoma/",
+    "api": "https://openadmindata.org/api/tz/"
+  }
 }

@@ -3,7 +3,7 @@
 > 10 districts, 215 wards
 > Code: TZ04
 > Coordinates: -5.064, 38.12
-> Last updated: 2026-05-29. License: CC-BY-4.0.
+> Last updated: 2026-06-01. License: CC-BY-4.0.
 
 ## Districts
 

@@ -26,5 +26,9 @@
     "lon": "32.958"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tz/regions/shinyanga/",
+    "api": "https://openadmindata.org/api/tz/"
+  }
 }

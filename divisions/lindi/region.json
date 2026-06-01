@@ -26,5 +26,9 @@
     "lon": "38.424"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tz/regions/lindi/",
+    "api": "https://openadmindata.org/api/tz/"
+  }
 }

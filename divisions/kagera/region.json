@@ -26,5 +26,9 @@
     "lon": "31.514"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tz/regions/kagera/",
+    "api": "https://openadmindata.org/api/tz/"
+  }
 }

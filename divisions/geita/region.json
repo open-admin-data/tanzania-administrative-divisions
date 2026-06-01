@@ -26,5 +26,9 @@
     "lon": "31.971"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tz/regions/geita/",
+    "api": "https://openadmindata.org/api/tz/"
+  }
 }

@@ -3,7 +3,7 @@
 > 2 districts, 61 wards
 > Code: TZ52
 > Coordinates: -6.25, 39.425
-> Last updated: 2026-05-29. License: CC-BY-4.0.
+> Last updated: 2026-06-01. License: CC-BY-4.0.
 
 ## Districts
 

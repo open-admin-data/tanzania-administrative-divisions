@@ -27,7 +27,11 @@
       "lon": "36.008"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/dodoma/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ02",
@@ -57,7 +61,11 @@
       "lon": "36.089"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/arusha/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ03",
@@ -87,7 +95,11 @@
       "lon": "37.647"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/kilimanjaro/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ04",
@@ -117,7 +129,11 @@
       "lon": "38.12"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/tanga/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ05",
@@ -147,7 +163,11 @@
       "lon": "36.92"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/morogoro/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ06",
@@ -177,7 +197,11 @@
       "lon": "38.851"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/pwani/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ07",
@@ -207,7 +231,11 @@
       "lon": "39.28"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/dar-es-salaam/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ08",
@@ -237,7 +265,11 @@
       "lon": "38.424"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/lindi/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ09",
@@ -267,7 +299,11 @@
       "lon": "39.222"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/mtwara/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ10",
@@ -297,7 +333,11 @@
       "lon": "36.341"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/ruvuma/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ11",
@@ -327,7 +367,11 @@
       "lon": "35.519"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/iringa/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ12",
@@ -357,7 +401,11 @@
       "lon": "33.931"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/mbeya/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ26",
@@ -387,7 +435,11 @@
       "lon": "32.855"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/songwe/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ13",
@@ -417,7 +469,11 @@
       "lon": "34.421"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/singida/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ14",
@@ -447,7 +503,11 @@
       "lon": "32.64"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/tabora/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ15",
@@ -477,7 +537,11 @@
       "lon": "31.477"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/rukwa/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ16",
@@ -507,7 +571,11 @@
       "lon": "30.541"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/kigoma/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ17",
@@ -537,7 +605,11 @@
       "lon": "32.958"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/shinyanga/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ18",
@@ -567,7 +639,11 @@
       "lon": "31.514"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/kagera/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ19",
@@ -597,7 +673,11 @@
       "lon": "32.861"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/mwanza/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ20",
@@ -627,7 +707,11 @@
       "lon": "34.234"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/mara/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ21",
@@ -657,7 +741,11 @@
       "lon": "36.432"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/manyara/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ22",
@@ -687,7 +775,11 @@
       "lon": "34.667"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/njombe/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ23",
@@ -717,7 +809,11 @@
       "lon": "31.331"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/katavi/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ24",
@@ -747,7 +843,11 @@
       "lon": "34.323"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/simiyu/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ25",
@@ -777,7 +877,11 @@
       "lon": "31.971"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/geita/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ51",
@@ -807,7 +911,11 @@
       "lon": "39.291"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/kaskazini-unguja/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ52",
@@ -837,7 +945,11 @@
       "lon": "39.425"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/kusini-unguja/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ53",
@@ -867,7 +979,11 @@
       "lon": "39.248"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/mjini-magharibi/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ54",
@@ -897,7 +1013,11 @@
       "lon": "39.753"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/kaskazini-pemba/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   },
   {
     "id": "TZ55",
@@ -927,6 +1047,10 @@
       "lon": "39.709"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/tz/regions/kusini-pemba/",
+      "api": "https://openadmindata.org/api/tz/"
+    }
   }
 ]

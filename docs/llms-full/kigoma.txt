@@ -3,7 +3,7 @@
 > 8 districts, 111 wards
 > Code: TZ16
 > Coordinates: -4.699, 30.541
-> Last updated: 2026-05-29. License: CC-BY-4.0.
+> Last updated: 2026-06-01. License: CC-BY-4.0.
 
 ## Districts
 

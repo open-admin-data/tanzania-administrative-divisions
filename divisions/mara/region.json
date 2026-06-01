@@ -26,5 +26,9 @@
     "lon": "34.234"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tz/regions/mara/",
+    "api": "https://openadmindata.org/api/tz/"
+  }
 }
